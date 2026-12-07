@@ -311,6 +311,9 @@ function registerServiceWorker() {
   sw.register('service-worker.js', { updateViaCache: 'none' }).then(reg => {
     const offer = worker => {
       if (!worker || !sw.controller || document.getElementById('sw-update')) return; // first install: nothing to replace
+      // On the login page nothing can be lost, so apply the new version straight away (this also
+      // picks up a login that was configured after the old version was cached).
+      if (document.getElementById('login')) { sessionStorage.setItem('pv.sw-update', '1'); worker.postMessage('skip-waiting'); return; }
       const bar = document.createElement('div');
       bar.id = 'sw-update'; bar.className = 'sw-update'; bar.setAttribute('role', 'status');
       bar.innerHTML = '<i data-lucide="refresh-cw"></i><span>A new version of PrepVault is available.</span><button class="btn btn-sm btn-primary" type="button">Reload</button><button class="icon-btn" type="button" aria-label="Later"><i data-lucide="x"></i></button>';
@@ -320,6 +323,7 @@ function registerServiceWorker() {
       later.addEventListener('click', () => bar.remove());
     };
     if (reg.waiting) offer(reg.waiting);
+    if (document.getElementById('login')) reg.update().catch(() => { /* offline */ });
     reg.addEventListener('updatefound', () => {
       const w = reg.installing;
       w?.addEventListener('statechange', () => { if (w.state === 'installed') offer(w); });
