@@ -64,7 +64,7 @@ git push -u origin main
 
 ```bash
 git status                             # review what changed
-node --test tests/ && node tools/validate.mjs
+node --test "tests/*.test.mjs" && node tools/validate.mjs
 git add -A && git commit -m "Describe the change"
 git push                               # the workflow validates and redeploys
 ```
@@ -135,7 +135,7 @@ This writes `sw-precache.js` with a content hash. The hash changes the cache nam
 ## Tests
 
 ```bash
-node --test tests/
+node --test "tests/*.test.mjs"
 ```
 
 These are unit tests for:
