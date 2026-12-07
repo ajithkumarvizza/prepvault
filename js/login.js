@@ -54,7 +54,7 @@ export function showLogin() {
         <h1>Log in</h1>
         <p class="text-2 login__sub">This app is restricted to its owner. Enter your username and password.</p>
         ${notice ? `<div class="notice ${notice.tone}" role="status"><i data-lucide="${notice.icon}"></i><div><p>${esc(notice.text)}</p></div></div>` : ''}
-        ${!configured ? `<div class="notice danger" role="alert"><i data-lucide="key-round"></i><div><p><strong>Login has not been set up.</strong> The owner must set the username and password on the computer that hosts the app, by running <code>node tools/set-credentials.mjs</code> in the project folder, then reload this page.</p></div></div>` : ''}
+        ${!configured ? `<div class="notice danger" role="alert"><i data-lucide="key-round"></i><div><p><strong>Login has not been set up.</strong> The owner must set the username and password from the project folder: <code>node tools/set-credentials.mjs</code> for a local copy, or <code>node tools/set-credentials.mjs --github</code> for the GitHub Pages site (then redeploy). Reload this page afterwards.</p></div></div>` : ''}
         ${configured && !crypto ? `<div class="notice danger" role="alert"><i data-lucide="shield-alert"></i><div><p><strong>Secure login is unavailable here.</strong> Open the app over HTTPS or from localhost; browsers disable the required cryptography on plain HTTP.</p></div></div>` : ''}
         <div class="field">
           <label for="login-user">Username</label>
