@@ -1,0 +1,2844 @@
+{
+"paperId": "ugc-2012-12-p2-087",
+"catalog": {
+"id": "ugc-2012-12-p2-087",
+"examId": "ugc-net",
+"cycleId": "ugc-2012-12",
+"cycle": "December 2012",
+"year": 2012,
+"month": 12,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "87",
+"subjectName": "Computer Science and Applications",
+"subjectId": "ugc-p2-087",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_december2012.php",
+"answerKeyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_dec2012.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [
+"parsed 47 of 50 questions"
+],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2012-12-p2-087-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "diagram",
+"text": "Consider the circuit shown below. In a certain steady state, Y is at logical ‘l’. What are possible values of A, B, C ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A = 0, B = 0, C = 1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A = 0, B = C = 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A = 1, B = C = 0"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A = B = 1, C = 1"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The circuit feeds the output f back into a NAND gate with A; that NAND output and B drive a second NAND, whose output is ANDed with C to give f. With A = 0, B = 0, C = 1 (option A), the first NAND gives 1, the second NAND gives NAND(1, 0) = 1, and the AND gate gives 1, so an output of 1 is self-consistent. Any case with C = 0 forces the output to 0, and A = 0, B = C = 1 gives NAND(1, 1) = 0 at the second gate, so the output is 0.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Option D (A = B = C = 1) is also a consistent steady state: the first NAND gives NAND(1,1) = 0, the second gives NAND(0,1) = 1, and AND(1,1) = 1. So the official answer A is not the only possible set of values.",
+"reviewNotes": "The question says Y but the output in the figure is labelled f. The figure (gate circuit with feedback) cannot be reproduced as text."
+},
+{
+"id": "ugc-2012-12-p2-087-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The worst case time complexity of AVL tree is better in comparison to binary search tree for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Search and Insert Operations"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Search and Delete Operations"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Insert and Delete Operations"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Search, Insert and Delete Operations"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An AVL tree stays height-balanced, so its height is O(log n) and search, insert and delete all take O(log n) in the worst case. An unbalanced binary search tree can turn into a chain, so all three operations take O(n) in the worst case. AVL is better for all three operations.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The GSM network is divided into the following three major systems :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "SS, BSS, OSS"
+},
+{
+"id": "B",
+"label": "B",
+"text": "BSS, BSC, MSC"
+},
+{
+"id": "C",
+"label": "C",
+"text": "CELL, BSC, OSS"
+},
+{
+"id": "D",
+"label": "D",
+"text": "SS, CELL, MSC"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A GSM network has three major systems: the Switching System (SS, which includes the MSC, HLR and VLR), the Base Station System (BSS, which includes the BSC and BTS), and the Operation and Support System (OSS). The BSC, MSC and cells are parts of these systems, not systems in their own right.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The power set of the set {φ} is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "{φ}"
+},
+{
+"id": "B",
+"label": "B",
+"text": "{φ, {φ}}"
+},
+{
+"id": "C",
+"label": "C",
+"text": "{0}"
+},
+{
+"id": "D",
+"label": "D",
+"text": "{0, φ, {φ}}"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The power set of a set with one element has 2 subsets: the empty set φ and the set itself. For {φ}, these are φ and {φ}, so the power set is {φ, {φ}}.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser lost the φ symbols and all four options; they were restored from the PDF."
+},
+{
+"id": "ugc-2012-12-p2-087-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "If the disk head is located initially at 32, find the number of disk moves required with FCFS if the disk queue of I/O blocks requests are 98, 37, 14, 124, 65, 67.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "239"
+},
+{
+"id": "B",
+"label": "B",
+"text": "310"
+},
+{
+"id": "C",
+"label": "C",
+"text": "321"
+},
+{
+"id": "D",
+"label": "D",
+"text": "325"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "FCFS serves the requests in arrival order: 32→98 (66), 98→37 (61), 37→14 (23), 14→124 (110), 124→65 (59), 65→67 (2). The total head movement is 66 + 61 + 23 + 110 + 59 + 2 = 321 cylinders.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Component level design is concerned with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Flow oriented analysis"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Class based analysis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both of the above"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In Pressman's analysis-to-design mapping, component-level design comes from the class-based elements (class diagrams, CRC models) and the flow-oriented elements (data flow diagrams, processing narratives) of the analysis model. So it is concerned with both.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The ‘C’ language is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Context free language"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Context sensitive language"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Regular language"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The syntax of C is specified by a context-free grammar (BNF), and compilers parse it with context-free parsing methods. The official key therefore treats C as a context-free language.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Strictly speaking, rules such as 'declare a variable before use' cannot be expressed by a context-free grammar, so C as a full language is often called context-sensitive. Option B is defensible, but the key's reading (A) is the conventional textbook answer."
+},
+{
+"id": "ugc-2012-12-p2-087-q008",
+"number": 8,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The Mobile Application Protocol (MAP) typically runs on top of which protocol ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "SNMP (Simple Network Management Protocol)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "SMTP (Simple Mail Transfer Protocol)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "SS7 (Signalling System 7)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "HTTP (Hyper Text Transfer Protocol)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The GSM Mobile Application Part (MAP) is an SS7 application-layer protocol. It runs over TCAP/SCCP in the Signalling System 7 stack and is used between the MSC, HLR and VLR for mobility management.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q009",
+"number": 9,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "If a packet arrive with an M-bit value is ‘l’ and a fragmentation offset value ‘0’, then it is ______ fragment.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "First"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Middle"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Last"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In IPv4, M (more fragments) = 1 means more fragments follow, and a fragment offset of 0 means this fragment holds the start of the datagram. Together they identify the first fragment.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q010",
+"number": 10,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The number of bit strings of length eight that will either start with a 1 bit or end with two bits 00 shall be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "32"
+},
+{
+"id": "B",
+"label": "B",
+"text": "64"
+},
+{
+"id": "C",
+"label": "C",
+"text": "128"
+},
+{
+"id": "D",
+"label": "D",
+"text": "160"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "By inclusion–exclusion: 2^7 = 128 strings start with 1, 2^6 = 64 strings end with 00, and 2^5 = 32 strings do both. So 128 + 64 − 32 = 160.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "In compiler design ‘reducing the strength’ refers to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "reducing the range of values of input variables."
+},
+{
+"id": "B",
+"label": "B",
+"text": "code optimization using cheaper machine instructions."
+},
+{
+"id": "C",
+"label": "C",
+"text": "reducing efficiency of program."
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Strength reduction is a code optimization that replaces a costly operation with an equivalent cheaper one. Examples are replacing multiplication by repeated addition in loops, or x*2 by a shift or x+x.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q012",
+"number": 12,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of register ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Absolute"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Indirect"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Immediate"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Index"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In index (displacement) addressing, the effective address is a constant from the instruction plus the contents of a register (EA = X + [R]). Absolute addressing puts the address itself in the instruction, indirect addressing reads the address from memory, and immediate addressing puts the operand itself in the instruction.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q013",
+"number": 13,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which of the following is true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A relation in BCNF is always in 3NF."
+},
+{
+"id": "B",
+"label": "B",
+"text": "A relation in 3NF is always in BCNF."
+},
+{
+"id": "C",
+"label": "C",
+"text": "BCNF and 3NF are same."
+},
+{
+"id": "D",
+"label": "D",
+"text": "A relation in BCNF is not in 3NF."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "BCNF is a stricter form of 3NF: every determinant must be a candidate key. So every BCNF relation is also in 3NF, but a 3NF relation need not be in BCNF.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q014",
+"number": 14,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Given memory partitions of 100 K, 500 K, 200 K, 300 K and 600 K (in order) and processes of 212 K, 417 K, 112 K, and 426 K (in order), using the first-fit algorithm, in which partition would the process requiring 426 K be placed ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "500 K"
+},
+{
+"id": "B",
+"label": "B",
+"text": "200 K"
+},
+{
+"id": "C",
+"label": "C",
+"text": "300 K"
+},
+{
+"id": "D",
+"label": "D",
+"text": "600 K"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This question was dropped in the official key. With first fit, 212 K goes to the 500 K partition, 417 K to the 600 K partition and 112 K to the next hole that fits it. No remaining hole (100 K, 300 K, and the 288 K/183 K/88 K leftovers) can hold 426 K, so the process must wait and none of the options is correct.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Dropped in the official key; suggestedAnswer is left empty because no option is correct."
+},
+{
+"id": "ugc-2012-12-p2-087-q015",
+"number": 15,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "What is the size of the Unicode character in Windows Operating System ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "8-Bits"
+},
+{
+"id": "B",
+"label": "B",
+"text": "16-Bits"
+},
+{
+"id": "C",
+"label": "C",
+"text": "32-Bits"
+},
+{
+"id": "D",
+"label": "D",
+"text": "64-Bits"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Windows stores Unicode text as UTF-16, and its wide character type (WCHAR/wchar_t) is 16 bits. So a Unicode character in the Windows API is 16 bits.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q016",
+"number": 16,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "In which tree, for every node the height of its left subtree and right subtree differ almost by one ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Binary search tree"
+},
+{
+"id": "B",
+"label": "B",
+"text": "AVL tree"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Threaded Binary Tree"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Complete Binary Tree"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An AVL tree is a height-balanced binary search tree: at every node, the heights of the left and right subtrees differ by at most one (balance factor −1, 0 or +1).",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q017",
+"number": 17,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The design issue of Datalink Layer in OSI Reference Model is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Framing"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Representation of bits"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Synchronization of bits"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Connection control"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Framing is a core design issue of the data link layer, which divides the bit stream from the physical layer into frames. Representation of bits and bit synchronization are physical-layer issues.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q018",
+"number": 18,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Given the following expressions of a grammar\nE → E * F / F + E / F\nF → F – F / id\nWhich of the following is true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "* has higher precedence than +"
+},
+{
+"id": "B",
+"label": "B",
+"text": "– has higher precedence than *"
+},
+{
+"id": "C",
+"label": "C",
+"text": "+ and – have same precedence"
+},
+{
+"id": "D",
+"label": "D",
+"text": "+ has higher precedence than *"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In a grammar, an operator generated at a deeper level (closer to id) binds more tightly. '–' is produced by F, which sits below E, so '–' has higher precedence than both '*' and '+'. '*' and '+' are both produced at the same level E, so they have equal precedence.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser dropped the first production and the arrows; restored from the PDF ('/' is printed for alternation)."
+},
+{
+"id": "ugc-2012-12-p2-087-q019",
+"number": 19,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The maturity levels used to measure a process are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Initial, Repeatable, Defined, Managed, Optimized."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Primary, Secondary, Defined, Managed, Optimized."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Initial, Stating, Defined, Managed, Optimized."
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The SEI Capability Maturity Model has five maturity levels: Initial, Repeatable, Defined, Managed and Optimizing.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q020",
+"number": 20,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The problem of indefinite blockage of low-priority jobs in general priority scheduling algorithm can be solved using :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Parity bit"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Aging"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Compaction"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Timer"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Priority scheduling can cause starvation, where a low-priority process waits forever. Aging solves this by gradually raising the priority of processes that have waited a long time.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q021",
+"number": 21,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which API is used to draw a circle ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Circle ( )"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ellipse ( )"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Round Rect ( )"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Pie ( )"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Windows GDI has no Circle() function. A circle is drawn with Ellipse() using a square bounding rectangle, because a circle is an ellipse with equal axes.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q022",
+"number": 22,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "In DML, RECONNCT command cannot be used with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "OPTIONAL Set"
+},
+{
+"id": "B",
+"label": "B",
+"text": "FIXED Set"
+},
+{
+"id": "C",
+"label": "C",
+"text": "MANDATOR Set"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the CODASYL (network model) DML, a member record in a FIXED set can never be moved to another owner, so RECONNECT cannot be used with it. RECONNECT is allowed for MANDATORY sets (the record moves to another occurrence of the same set) and for OPTIONAL sets.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'RECONNCT' and 'MANDATOR' are spelled this way in the PDF."
+},
+{
+"id": "ugc-2012-12-p2-087-q023",
+"number": 23,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Coaxial cables are categorized by Radio Government rating are adapted for specialized functions. Category RG-59 with impedance 75 Ω used for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Cable TV"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ethernet"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Thin Ethernet"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Thick Ethernet"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "RG-59 is 75 Ω coaxial cable used for cable TV. RG-58 (50 Ω) is used for thin Ethernet and RG-11 (50 Ω) for thick Ethernet.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser dropped the Ω symbol and attached stray text ('command') to option D."
+},
+{
+"id": "ugc-2012-12-p2-087-q024",
+"number": 24,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "RAD stands for ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Rapid and Design"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Rapid Aided Development"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Rapid Application Development"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Rapid Application Design"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "RAD stands for Rapid Application Development, an incremental process model with a very short development cycle.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q025",
+"number": 25,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Suppose that someone starts with a chain letter. Each person who receives the letter is asked to send it on to 4 other people. Some people do this, while some do not send any letter. How many people have seen the letter, including the first person, if no one receives more than one letter and if the chain letter ends after there have been 100 people who read it but did not send it out ? Also find how many people sent out the letter ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "122 & 22"
+},
+{
+"id": "B",
+"label": "B",
+"text": "111 & 11"
+},
+{
+"id": "C",
+"label": "C",
+"text": "133 & 33"
+},
+{
+"id": "D",
+"label": "D",
+"text": "144 & 44"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The chain forms a full 4-ary tree with 100 leaves (people who did not send the letter). For a full m-ary tree, the number of internal vertices is i = (l − 1)/(m − 1) = 99/3 = 33, so 33 people sent the letter. The total number of vertices is n = mi + 1 = 133, so 133 people saw it.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q026",
+"number": 26,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "A hash function f defined as f (key) = key mod 13, with linear probing is used to insert keys 55, 58, 68, 91, 27, 145. What will be the location of 79 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This question was dropped in the official key. The keys hash to 55→3, 58→6, 68→3 (probes to 4), 91→0, 27→1 and 145→2. Key 79 hashes to 1, and linear probing finds slots 1, 2, 3 and 4 occupied, so 79 goes to location 5, which is not among the options.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Dropped in the official key; no option is correct, so suggestedAnswer is empty. The parser lost options B and C; restored from the PDF."
+},
+{
+"id": "ugc-2012-12-p2-087-q027",
+"number": 27,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which of the following is true while converting CFG to LL(I) grammar ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Remove left recursion alone"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Factoring grammar alone"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both of the above"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "To make a grammar suitable for LL(1) (printed 'LL(I)') predictive parsing, you must both remove left recursion and left-factor the grammar, so that a single lookahead symbol chooses a unique production.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q028",
+"number": 28,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Identify the Risk factors which are associated with Electronic payment system.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Fraudulent use of Credit Cards."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sending Credit Card details over internet."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Remote storage of Credit Card details."
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Electronic payment systems face all three risks: fraudulent use of card numbers, interception of card details sent over the Internet, and compromise of card details stored on remote merchant or processor servers.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q029",
+"number": 29,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which of the following are two special functions that are meant for handling exception, that occur during exception handling itself ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Void terminate ( ) and Void unexpected ( )"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Non void terminate ( ) and void unexpected ( )"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Void terminate ( ) and non void unexpected ( )"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Non void terminate ( ) and non void unexpected ( )"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In C++, two special functions handle failures of the exception-handling mechanism itself: void terminate() (called, for example, when an exception is thrown during stack unwinding or is not caught) and void unexpected() (called when an exception specification is violated). Both return void.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q030",
+"number": 30,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which of the following memory allocation scheme suffers from external fragmentation ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Segmentation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Pure demand paging"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Swapping"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Paging"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Segmentation allocates variable-sized blocks of memory, so free memory gets broken into scattered holes that may be too small to use: external fragmentation. Paging uses fixed-size frames, so it suffers only from internal fragmentation.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q031",
+"number": 31,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Basis path testing falls under",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "system testing"
+},
+{
+"id": "B",
+"label": "B",
+"text": "white box testing"
+},
+{
+"id": "C",
+"label": "C",
+"text": "black box testing"
+},
+{
+"id": "D",
+"label": "D",
+"text": "unit testing"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Basis path testing (McCabe) is a white-box technique. It uses the cyclomatic complexity of the program's control-flow graph to derive a set of linearly independent paths to test.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q032",
+"number": 32,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The User Work Area (UWA) is a set of Program variables declared in the host program to communicate the contents of individual records between",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "DBMS & the Host record"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Host program and Host record"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Host program and DBMS"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Host program and Host language"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In the network (CODASYL) model, the User Work Area is a set of program variables in the host program. Records are passed through it between the application program and the DBMS: the DBMS places retrieved records there, and the program places records there for storage.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q033",
+"number": 33,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "diagram",
+"text": "Consider the tree given below :\nUsing the property of eccentricity of a vertex, find every vertex that is the centre of the given tree.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "d & h"
+},
+{
+"id": "B",
+"label": "B",
+"text": "c & k"
+},
+{
+"id": "C",
+"label": "C",
+"text": "g, b, c, h, i, m"
+},
+{
+"id": "D",
+"label": "D",
+"text": "c & h"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The centre of a tree is the set of vertices with minimum eccentricity. In the figure, c connects to the branches a–b, e–d and f–g, and h connects to i–j, k–l and m–n, with c adjacent to h. Both c and h have eccentricity 3 (for example, c to j is c–h–i–j), and every other vertex has a larger eccentricity, so the centres are c and h.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The tree diagram cannot be reproduced as text. Edges read from the figure: a–b, b–c, e–d, d–c, f–g, g–c, c–h, h–i, i–j, h–k, k–l, h–m, m–n."
+},
+{
+"id": "ugc-2012-12-p2-087-q034",
+"number": 34,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "The maximum number of keys stored in a B-tree of order m and depth d is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "md + 1 – 1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(md+1 – 1) / (m – 1)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(m – 1) (md + 1 – 1)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(md – 1) / (m – 1)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "This question was dropped in the official key, probably because the exponents were printed on the baseline ('md + 1' instead of m^(d+1)). The intended result is that a B-tree of order m has at most m − 1 keys in each node and m^k nodes at level k. Over levels 0..d this gives (m − 1)(1 + m + … + m^d) = m^(d+1) − 1 keys, which is option A as intended.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Dropped in the official key. Options are transcribed as printed; B and D are printed as fractions, and the exponents (m^(d+1), m^d) appear to have been lost in printing. The parser merged the options."
+},
+{
+"id": "ugc-2012-12-p2-087-q035",
+"number": 35,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which of the following is the most powerful parring method ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "LL(I)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Canonical LR"
+},
+{
+"id": "C",
+"label": "C",
+"text": "SLR"
+},
+{
+"id": "D",
+"label": "D",
+"text": "LALR"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Canonical LR(1) parsing accepts the largest class of grammars among these methods: LL(1) ⊂ LR(1), and SLR ⊂ LALR ⊂ canonical LR. So canonical LR is the most powerful.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'parring' and 'LL(I)' are printed this way in the PDF."
+},
+{
+"id": "ugc-2012-12-p2-087-q036",
+"number": 36,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "In UNIX, which of the following command is used to set the task priority ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "init"
+},
+{
+"id": "B",
+"label": "B",
+"text": "nice"
+},
+{
+"id": "C",
+"label": "C",
+"text": "kill"
+},
+{
+"id": "D",
+"label": "D",
+"text": "PS"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The nice command runs a process with a changed scheduling priority (nice value); renice changes the priority of a running process. init is the first process, kill sends signals and ps lists processes.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q037",
+"number": 37,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "AES is a round cipher based on the Rijndal Algorithm that uses a 128-bit block of data. AES has three different configurations. ______ rounds with a key size of 128 bits, ______ rounds with a key size of 192 bits and ______ rounds with a key size of 256 bits.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "5, 7, 15"
+},
+{
+"id": "B",
+"label": "B",
+"text": "10, 12, 14"
+},
+{
+"id": "C",
+"label": "C",
+"text": "5, 6, 7"
+},
+{
+"id": "D",
+"label": "D",
+"text": "20, 12, 14"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "AES (Rijndael) uses 10 rounds with a 128-bit key, 12 rounds with a 192-bit key and 14 rounds with a 256-bit key.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q038",
+"number": 38,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "match",
+"text": "Match the following IC families with their basic circuits :\na. TTL — 1. NAND\nb. ECL — 2. NOR\nc. CMOS — 3. Inverter\nCode :\na b c",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 2 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 2 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2 3 1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2 1 3"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The basic gate of the TTL family is the NAND gate, the basic gate of ECL is the OR/NOR gate, and the basic CMOS circuit is the inverter. So a-1, b-2, c-3.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options are the printed code rows (the List-II numbers for a, b, c)."
+},
+{
+"id": "ugc-2012-12-p2-087-q039",
+"number": 39,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "match",
+"text": "Match the following with respect to C++ data types :\na. User defined type — 1. Qualifier\nb. Built in type — 2. Union\nc. Derived type — 3. Void\nd. Long double — 4. Pointer\nCode :\na b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2 3 4 1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 1 4 2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4 1 2 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "3 4 1 2"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In C++, a union is a user-defined type, void is a built-in type, and a pointer is a derived type. In 'long double', 'long' acts as a qualifier (modifier) on double. So a-2, b-3, c-4, d-1.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options are the printed code rows (the List-II numbers for a, b, c, d)."
+},
+{
+"id": "ugc-2012-12-p2-087-q040",
+"number": 40,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Given an empty stack, after performing push (1), push (2), Pop, push (3), push (4), Pop, Pop, push(5), Pop, what is the value of the top of the stack ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Tracing the stack: [1] → [1,2] → pop → [1] → [1,3] → [1,3,4] → pop → [1,3] → pop → [1] → [1,5] → pop → [1]. The top of the stack is 1.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q041",
+"number": 41,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Enumeration is a process of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Declaring a set of numbers"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sorting a list of strings"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Assigning a legal values possible for a variable"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sequencing a list of operators"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An enumeration (enum) lists the legal values a variable of that type may take, as named constants. So enumeration is the process of assigning the possible legal values for a variable.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q042",
+"number": 42,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Which of the following mode declaration is used in C++ to open a file for input ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "ios : : app"
+},
+{
+"id": "B",
+"label": "B",
+"text": "in : : ios"
+},
+{
+"id": "C",
+"label": "C",
+"text": "ios : : file"
+},
+{
+"id": "D",
+"label": "D",
+"text": "ios : : in"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "ios::in opens a file for reading (input). ios::app opens a file for appending output, and 'in::ios' and 'ios::file' are not valid modes.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q043",
+"number": 43,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Data Encryption Techniques are particularly used for ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "protecting data in Data Communication System."
+},
+{
+"id": "B",
+"label": "B",
+"text": "reduce Storage Space Requirement."
+},
+{
+"id": "C",
+"label": "C",
+"text": "enhances Data Integrity."
+},
+{
+"id": "D",
+"label": "D",
+"text": "decreases Data Integrity."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Encryption protects the confidentiality of data, especially while it travels over communication networks where it can be intercepted. It does not reduce storage space, which is the job of compression.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-12-p2-087-q044",
+"number": 44,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Let L be a set accepted by a non-deterministic finite automaton. The number of states in non-deterministic finite automaton is |Q|. The maximum number of states in equivalent finite automaton that accepts L is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "|Q|"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2|Q|"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2^|Q| – 1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2^|Q|"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The subset construction builds a DFA whose states are subsets of the NFA's state set Q. There are 2^|Q| such subsets, so the equivalent DFA has at most 2^|Q| states.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options C and D have |Q| as a superscript in the PDF; written here as 2^|Q|."
+},
+{
+"id": "ugc-2012-12-p2-087-q045",
+"number": 45,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "What is the result of the following expression ?\n(1 & 2) + (3 & 4)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "0"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "& is bitwise AND. 1 & 2 = 01 & 10 = 0, and 3 & 4 = 011 & 100 = 0. So the result is 0 + 0 = 0.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser lost options B and C; restored from the PDF."
+},
+{
+"id": "ugc-2012-12-p2-087-q046",
+"number": 46,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"text": "Back propagation is a learning technique that adjusts weights in the neural network by propagating weight changes.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Forward from source to sink"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Backward from sink to source"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Forward from source to hidden nodes"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Backward from since to hidden nodes"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Backpropagation computes the error at the output layer (sink) and propagates the error gradients backward through the hidden layers towards the input layer (source), adjusting the weights along the way.",
+"unitId": "ugc-p2-087-u10",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'since' in option D is printed this way in the PDF (presumably 'sink')."
+},
+{
+"id": "ugc-2012-12-p2-087-q047",
+"number": 47,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "match",
+"text": "Match the following :\na. TTL — 1. High fan out\nb. ECL — 2. Low propagation delay\nc. CMOS — 3. High power dissipation\nCode :\na b c",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3 2 1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1 2 3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1 3 2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "3 1 2"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "ECL is the fastest logic family (lowest propagation delay), and CMOS has very high fan-out because its inputs draw almost no current. Of the remaining property, TTL is matched with high power dissipation relative to CMOS, giving a-3, b-2, c-1.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser merged Q47's code table with Q48–Q50; separated here. Options are the printed code rows (the List-II numbers for a, b, c). ECL actually dissipates the most power of the three, but no option pairs ECL with both 2 and 3."
+},
+{
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"id": "ugc-2012-12-p2-087-q048",
+"number": 48,
+"page": 7,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"added-in-review"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"text": "______ is an “umbrella” activity that is applied throughout the software engineering process.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Debugging"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Testing"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Designing"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Software quality assurance"
+}
+],
+"passage": null,
+"unitId": "ugc-p2-087-u06",
+"difficulty": "easy",
+"explanation": "Pressman describes software quality assurance as an umbrella activity that applies throughout the software process, alongside project tracking, risk management and configuration management. Debugging, testing and design are framework activities that happen at particular stages.",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser missed this question (merged into Q47). The parsed data has no official key for it, so the answer is the reviewer's own.",
+"verification": "verified-against-pdf"
+},
+{
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"id": "ugc-2012-12-p2-087-q049",
+"number": 49,
+"page": 7,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"added-in-review"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"text": "Identify the operation which is commutative but not associative ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "OR"
+},
+{
+"id": "B",
+"label": "B",
+"text": "NOR"
+},
+{
+"id": "C",
+"label": "C",
+"text": "EX-OR"
+},
+{
+"id": "D",
+"label": "D",
+"text": "NAND"
+}
+],
+"passage": null,
+"unitId": "ugc-p2-087-u02",
+"difficulty": "medium",
+"explanation": "OR and EX-OR are both commutative and associative. NOR and NAND are commutative but not associative; for example, NOR(NOR(1,0),0) = 1 but NOR(1,NOR(0,0)) = 0. So both B and D fit the description.",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Both NOR (B) and NAND (D) are commutative but not associative, so the question has two correct options. No official key is available in the parsed data.",
+"reviewNotes": "The parser missed this question (merged into Q47). The PDF line reads 'Identify the operation which is commutative...' with 'is' set at the end of the first line. The parsed data has no official key, so the answer is the reviewer's own.",
+"verification": "verified-against-pdf"
+},
+{
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2012-12-p2-087",
+"year": 2012,
+"cycle": "December 2012",
+"type": "mcq",
+"id": "ugc-2012-12-p2-087-q050",
+"number": 50,
+"page": 7,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"added-in-review"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2012, Paper II (Computer Science and Applications), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/Dec2012_paper-II/D-87-12.pdf",
+"keyUrl": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"text": "Given a Relation POSITION (Posting-No, Skill), then query to retrieve all distinct pairs of posting-nos. requiring skill is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Select p.posting-No, p.posting-No\nfrom position p\nwhere p.skill = p.skill\nand p.posting-No < p.posting-No"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Select p1.posting-No, p2.posting-No\nfrom position p1, position p2\nwhere p1.skill = p2.skill"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Select p1.posting-No, p2.posting-No\nfrom position p1, position p2\nwhere p1.skill = p2.skill\nand p1.posting-No < p2.posting-No"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Select p1.posting-No, p2.posting-No\nfrom position p1, position p2\nwhere p1.skill = p2.skill\nand p1.posting-No = p2.posting-No"
+}
+],
+"passage": null,
+"unitId": "ugc-p2-087-u04",
+"difficulty": "medium",
+"explanation": "Pairing postings that need the same skill requires a self-join of POSITION on skill. The condition p1.posting-No < p2.posting-No removes pairs of a posting with itself and keeps only one of the mirrored pairs (x, y) and (y, x), so each distinct pair is listed once.",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser missed this question's number (merged into Q47). The parsed data has no official key, so the answer is the reviewer's own.",
+"verification": "verified-against-pdf"
+}
+],
+"answerKey": {
+"id": "ugc-2012-12-p2-087-key",
+"paperId": "ugc-2012-12-p2-087",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/D2012_updatekeys/SC087_II.pdf",
+"answers": {
+"1": "A",
+"26": "*",
+"2": "D",
+"27": "C",
+"3": "A",
+"28": "D",
+"4": "B",
+"29": "A",
+"5": "C",
+"30": "A",
+"6": "C",
+"31": "B",
+"7": "A",
+"32": "C",
+"8": "C",
+"33": "D",
+"9": "A",
+"34": "*",
+"10": "D",
+"35": "B",
+"11": "B",
+"36": "B",
+"12": "D",
+"37": "B",
+"13": "A",
+"38": "A",
+"14": "*",
+"39": "A",
+"15": "B",
+"40": "D",
+"16": "B",
+"41": "C",
+"17": "A",
+"42": "D",
+"18": "B",
+"43": "A",
+"19": "A",
+"44": "D",
+"20": "B",
+"45": "D",
+"21": "B",
+"46": "B",
+"22": "B",
+"47": "A",
+"23": "A",
+"48": "D",
+"24": "C",
+"49": "D",
+"25": "C",
+"50": "C"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-7",
+"reviewed": 50,
+"verified": 50,
+"added": 3,
+"concerns": 3,
+"badTopic": 0,
+"suggested": 0
+}
+}

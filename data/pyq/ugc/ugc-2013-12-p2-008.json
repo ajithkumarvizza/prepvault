@@ -1,0 +1,2827 @@
+{
+"paperId": "ugc-2013-12-p2-008",
+"catalog": {
+"id": "ugc-2013-12-p2-008",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-12",
+"cycle": "December 2013",
+"year": 2013,
+"month": 12,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "08",
+"subjectName": "Commerce",
+"subjectId": "ugc-p2-008",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_december2013.php",
+"answerKeyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_december2013.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2013-12-p2-008-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Who is the fiscal agent and advisor to Government in monetary and financial matters ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "NABARD"
+},
+{
+"id": "B",
+"label": "B",
+"text": "SBI"
+},
+{
+"id": "C",
+"label": "C",
+"text": "RBI"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Reserve Bank of India acts as banker, fiscal agent and adviser to the Government in monetary and financial matters, besides managing public debt. NABARD and SBI have no such statutory advisory role.",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the items of List – I with the items of List – II :\nList – I\n(a) National Manufacturing Competitiveness Council (NMCC)\n(b) National Investment Fund (NIP)\n(c) The Industries (Development and Regulation) Act (IDRA), 1951\n(d) Increase in Employment\nList – II\n(i) Industrial Licensing Policy\n(ii) Eleventh Five Year Plan\n(iii) The Competition Act, 2002\n(iv) Public Sector Undertakings\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(iv) (i) (ii) (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iii) (iv) (i) (ii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(iv) (iii) (ii) (i)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Per the official key (B): NMCC – Competition Act, 2002 (competitiveness policy); National Investment Fund – Public Sector Undertakings (it holds disinvestment proceeds from PSUs); IDRA, 1951 – Industrial Licensing Policy (the Act is the basis of industrial licensing); increase in employment – Eleventh Five Year Plan (a stated target of the Plan).",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser text was garbled (two-column list); list rebuilt from page image. The abbreviation is printed '(NIP)' (presumably NIF) and is kept as printed."
+},
+{
+"id": "ugc-2013-12-p2-008-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Kyoto Protocol pertains to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Capital formulation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Globalisation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Environmental protection"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Unemployment reduction"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Kyoto Protocol (1997) under the UN Framework Convention on Climate Change binds developed countries to cut greenhouse-gas emissions, so it pertains to environmental protection.",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Uruguay Round pertains to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "WTO"
+},
+{
+"id": "B",
+"label": "B",
+"text": "IMF"
+},
+{
+"id": "C",
+"label": "C",
+"text": "GATT"
+},
+{
+"id": "D",
+"label": "D",
+"text": "World Bank"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Uruguay Round (1986–94) was the eighth round of multilateral trade negotiations under GATT; its outcome created the WTO in 1995. The round itself was conducted under GATT.",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following are outside the scope of the Consumer Protection Act, 1986 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Newspaper industry"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Services provided under contract of personal service"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Banking industry"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (B)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key is (D). The Act's definition of 'service' expressly excludes services rendered under a contract of personal service, and the key treats the newspaper industry as also outside the Act, whereas banking services are covered.",
+"unitId": "ugc-p2-008-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following is ‘true’ regarding the Prudence Principle of Accounting ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Taking care of the future losses"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Taking care of the future profits"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Taking care of bad debts"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Taking care of inventory and depreciation"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Prudence (conservatism) means anticipating no profits but providing for all foreseeable losses. Hence it is about taking care of future losses.",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following is a non-operating expense ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Salary of Managing Director"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Depreciation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Advertisement expenditure"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Interest on loan"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Interest on loans is a financing cost, not a cost of carrying on the operations of the business, so it is treated as a non-operating expense. Managerial salary, depreciation and advertising are operating expenses.",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "A and B are partners sharing profits in the ratio of 3 : 2. Their books showed goodwill at ₹ 3,000. C is admitted with 1/4th share of profits and brings ₹ 10,000 as his capital. But he is not able to bring in cash for his share of goodwill ₹ 3,000. How will you treat this ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Goodwill is raised by ₹ 12,000"
+},
+{
+"id": "B",
+"label": "B",
+"text": "C will remain as debtor for ₹ 3,000"
+},
+{
+"id": "C",
+"label": "C",
+"text": "C’s A/c. is debited for ₹ 3,000"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Goodwill is raised by ₹ 9,000"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This question was dropped in the official key, so no option is scored. C's ₹ 3,000 for a 1/4 share values the firm's goodwill at ₹ 12,000; under the old practice goodwill already in the books (₹ 3,000) would be raised by ₹ 9,000, while under AS-26 C's capital/current account would instead be debited, so more than one option is defensible.",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Rupee symbol was extracted as '`' and the fraction 1/4th was lost; fixed from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "If there is mutual indebtedness between the transferor company and the transferee company in business combination, which of the following is correct ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "No adjustment is required in the books of the transferor company."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Adjustment is required in the books of the transferor company."
+},
+{
+"id": "C",
+"label": "C",
+"text": "No adjustment is required in the books of the transferee company."
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In an amalgamation, mutual debts between the transferor and transferee companies are cancelled in the transferee company's books after the take-over. No adjustment is needed in the transferor company's books, which are simply closed.",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Improvement of profit-volume ratio can be done by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Increasing selling price"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Altering sales mixture"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Reducing variable cost"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "P/V ratio = contribution ÷ sales. Raising the selling price, reducing variable cost per unit, or shifting the sales mix towards products with higher P/V ratios all raise it, so all the options apply.",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Business Economics is a subject which",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "studies economic relationships"
+},
+{
+"id": "B",
+"label": "B",
+"text": "studies economic activities at the aggregate level"
+},
+{
+"id": "C",
+"label": "C",
+"text": "deals with the tools of economics used for decision making in business"
+},
+{
+"id": "D",
+"label": "D",
+"text": "studies optimum allocation of limited resources"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Business (managerial) economics applies economic theory and tools to business decision-making and forward planning. Aggregate-level study is macroeconomics, and the other options describe economics in general.",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match List – I with List – II and select the correct code for the answer :\nList – I\n(a) Cross elasticity is zero\n(b) Shut-down point\n(c) Slutsky theorem\n(d) Production Possibility Curve\nList – II\n(i) Price = AVC\n(ii) Two commodities are independent\n(iii) Transformation line\n(iv) Substitution effect\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(ii) (iv) (i) (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iii) (ii) (iv) (i)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i) (iii) (ii) (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii) (i) (iv) (iii)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Zero cross elasticity means the goods are independent; a firm shuts down where price equals minimum AVC; Slutsky's theorem splits a price effect into substitution and income effects; the production possibility curve is also called the transformation line. So (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii).",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q013",
+"number": 13,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "assertion-reason",
+"text": "Assertion (A) : The demand curve has negative slope showing inverse relationship between price and the quantity demanded.\nReason (R) : This applies only to Giffen goods.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are true."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is false, but (R) is true."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (R) are false."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The demand curve normally slopes downward, showing the inverse price–quantity relation, so (A) is true. Giffen goods are the exception where the curve slopes upward, so (R) is false.",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q014",
+"number": 14,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The consumer is said to be in equilibrium when he plans his expenditure on x, y and z commodities in such a way that he ultimately attains :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "MUx = MUy = Mz"
+},
+{
+"id": "B",
+"label": "B",
+"text": "MUx/Px = MUy/Py = MUz/Pz"
+},
+{
+"id": "C",
+"label": "C",
+"text": "MUx/Px = MUy/Py = MUz/Pz = MUm"
+},
+{
+"id": "D",
+"label": "D",
+"text": "MUx/Px < MUy/Py < MUz/Pz < MUm"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under the law of equi-marginal utility the consumer is in equilibrium when the marginal utility per rupee is equal across all goods and equal to the marginal utility of money: MUx/Px = MUy/Py = MUz/Pz = MUm.",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options are printed as fractions (MU over P); the parser dropped the MU numerators. Rebuilt from page image; option (A) is printed with 'Mz'."
+},
+{
+"id": "ugc-2013-12-p2-008-q015",
+"number": 15,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the items in List – I with those in List – II and select the correct code for the answer :\nList – I\n(a) Monopoly\n(b) Monopolistic competition\n(c) Perfect competition\n(d) Oligopoly\nList – II\n(i) Price Taker\n(ii) Homogeneous product’s price maker\n(iii) Heterogeneous product\n(iv) Price Rigidity\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(ii) (iii) (i) (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i) (ii) (iv) (iii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iii) (iv) (ii) (i)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(iv) (i) (iii) (ii)"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A monopolist sets the price of its (single, homogeneous) product; monopolistic competition is marked by differentiated (heterogeneous) products; a perfectly competitive firm is a price taker; oligopoly is associated with price rigidity (kinked demand). So (a)-(ii), (b)-(iii), (c)-(i), (d)-(iv).",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the following items in List – I with most suitable options in List – II :\nList – I\n(a) Fisher\n(b) Karl Pearson\n(c) Thomas Baye’s\n(d) Karl Gauss\nList – II\n(i) Inverse probability\n(ii) Normal Distribution\n(iii) Correlation Coefficient\n(iv) Index Numbers\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iv) (iii) (i) (ii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iv) (ii) (iii) (i)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(iv) (ii) (i) (iii)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Fisher is known for his ideal index number, Karl Pearson for the correlation coefficient, Bayes for inverse probability (Bayes' theorem), and Gauss for the normal distribution. So (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii).",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The law of statistics, which says ‘Moderately large number of items chosen at random from a large group possess the characteristics of the large group’, is referred to as :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Central Limit Theorem"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Law of Statistical Regularity"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Law of Inertia of Large Numbers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Law of Statistical Regularity says that a reasonably large sample drawn at random tends to have the characteristics of the population. The law of inertia of large numbers concerns the stability of large aggregates.",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "A distribution, where the value of arithmetic mean is maximum as compared to median and mode, is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Normal distribution"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Positively-skewed distribution"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Negatively-skewed distribution"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of these"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In a positively skewed distribution the long right tail pulls the mean up, giving Mean > Median > Mode. In a normal distribution all three are equal.",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q019",
+"number": 19,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The most appropriate average to be used to compute the average rate of growth in population is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Arithmetic mean"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Median"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Geometric mean"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Harmonic mean"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Growth rates compound, so the average rate of growth over several periods is found with the geometric mean, which averages ratios correctly.",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q020",
+"number": 20,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "“The life expectancy of people in Kerala is more than that of Tamil Nadu.” This statement is an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Descriptive Hypothesis"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Causal Hypothesis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Correlational Hypothesis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The statement only describes a difference in a characteristic between two populations, without claiming a cause or an association between variables. It is therefore a descriptive hypothesis.",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q021",
+"number": 21,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the items of List – I with the items of List – II and choose the correct answer :\nList – I\n(a) Intrapersonal communication\n(b) Element of a communication event\n(c) Objective of organisational communication\n(d) Goals of organisational communication\nList – II\n(i) Information sharing\n(ii) Development of ‘will’ to work\n(iii) Thinking\n(iv) Purpose\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iii) (iv) (ii) (i)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii) (iii) (i) (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(iv) (iii) (ii) (i)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Per the official key (B): intrapersonal communication is thinking (communication within oneself); purpose is an element of a communication event; developing the 'will' to work is treated as the objective, and information sharing as the goal, of organisational communication. So (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i).",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser badly garbled this question (merged with code tables of Q15–Q17); text and options rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q022",
+"number": 22,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "According to the Boston Consulting Group, a business which has a high growth rate but a weak market share is referred to as a",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Cash Cow"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Dog"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Question Mark"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Star"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the BCG growth-share matrix, a business in a high-growth market with low relative market share is a Question Mark (problem child). Stars have high share and high growth, cash cows high share and low growth, dogs low share and low growth.",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q023",
+"number": 23,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "‘No ideas are ever criticized’ and ‘the more radical the ideas are the better’ – are the rules of which decision making process ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Programmed decision-making"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Non-programmed decision making"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Brainstorming"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Group discussion"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Osborn's brainstorming rules are: no criticism of ideas, free-wheeling (the wilder the better), quantity of ideas, and combination/improvement of ideas. These are the rules quoted.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser misplaced the word 'decision' between options (B) and (C); fixed from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q024",
+"number": 24,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "According to McClelland’s Needs Theory, which of the following is not a motivating need ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Need for Power"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Need for Security"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Need for Achievement"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Need for Affiliation"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "McClelland's acquired-needs theory identifies three needs: achievement, power and affiliation. The need for security belongs to Maslow's hierarchy, not McClelland's theory.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In the managerial grid, developed by Blake and Mouton, a manager who has high consideration for production but little concern for people is known as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1.1 Management"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1.9 Management"
+},
+{
+"id": "C",
+"label": "C",
+"text": "9.1 Management"
+},
+{
+"id": "D",
+"label": "D",
+"text": "5.5 Management"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "On the Blake–Mouton grid the first number is concern for production and the second concern for people. High production with low people concern is the 9,1 (authority–compliance, task) style.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q026",
+"number": 26,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following is not the major component of holistic marketing ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Relationship marketing"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Integrated marketing"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Customer satisfaction"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Socially-responsible marketing"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Kotler's holistic marketing has four components: relationship marketing, integrated marketing, internal marketing and performance (socially responsible) marketing. Customer satisfaction is a goal of marketing, not one of these components.",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q027",
+"number": 27,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the legislations listed below do not form part of the marketing environment of India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Drugs and Cosmetics Act, 1940"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Prevention of Food and Adulteration Act, 1954"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Monopolies and Restrictive Trade Practices Act, 1969"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (B) and (C)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The MRTP Act, 1969 was repealed and replaced by the Competition Act, 2002, and the Prevention of Food Adulteration Act, 1954 was replaced by the Food Safety and Standards Act, 2006. The Drugs and Cosmetics Act, 1940 is still in force, so (B) and (C) are no longer part of the legal marketing environment.",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Option (D) was truncated by the parser; fixed. Option (B) is transcribed as printed ('Food and Adulteration'); the Act's actual title is the Prevention of Food Adulteration Act, 1954."
+},
+{
+"id": "ugc-2013-12-p2-008-q028",
+"number": 28,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The set of all actual and potential buyers of a product is known as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Customer group"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Industry"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Market"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Kotler defines a market as the set of all actual and potential buyers of a product. An industry is the set of sellers.",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q029",
+"number": 29,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In the model of consumer behaviour given by Philip Kotler, what constitutes the marketing stimuli ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Marketing environment"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Four P’s of marketing"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Consumer needs and wants"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Kotler's stimulus–response model of buyer behaviour, marketing stimuli are the four Ps (product, price, place, promotion); other stimuli come from the economic, technological, political and cultural environment.",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q030",
+"number": 30,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The factor that exerts the broadest and deepest influence on consumer behaviour is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Culture"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sub-culture"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Social class"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Income"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Kotler states that cultural factors exert the broadest and deepest influence on consumer behaviour, culture being the most basic determinant of a person's wants and behaviour.",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q031",
+"number": 31,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which one of the following is not among the assumptions of the Modigliani-Miller model ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Perfect capital market"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Equivalent risk classes"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Unity for dividend payout ratio"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Absence of taxes"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key is (C). Perfect capital markets, firms grouped into equivalent (homogeneous) risk classes and absence of corporate taxes are the core MM assumptions; the key treats a payout ratio of unity as not being one of them.",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Standard texts (e.g. Prasanna Chandra, I.M. Pandey) list a 100% dividend payout as one of the MM (1958) capital-structure assumptions, alongside perfect markets, homogeneous risk classes and no taxes, so all four options can be read as MM assumptions; the item is arguable."
+},
+{
+"id": "ugc-2013-12-p2-008-q032",
+"number": 32,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The most suitable coverage ratio for deciding the debt capacity of a firm is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Interest Coverage Ratio"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Cash Flow Coverage Ratio"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Debt Service Coverage Ratio"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Fixed Assets Coverage Ratio"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Debt capacity depends on the cash a firm can generate to meet all fixed charges, so the cash flow coverage ratio (cash flows relative to interest plus principal repayments) is considered most suitable. Interest coverage ignores principal repayments.",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q033",
+"number": 33,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which one of the following is the most popular method for estimating the cost of equity ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Capital asset pricing model"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Dividend yield method"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Gordon’s dividend discount model"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Earnings yield method"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The capital asset pricing model (Ke = Rf + β(Rm − Rf)) is the most widely used method of estimating the cost of equity in practice, because it does not depend on dividend forecasts.",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q034",
+"number": 34,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which one of the following is not the internal factor affecting the weighted average cost of capital of a firm ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Investment policy of the firm"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Capital structure of the firm"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Dividend policy followed"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Market risk premium for the firm"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Investment policy, capital structure and dividend policy are decisions the firm controls, so they are internal factors. The market risk premium is set by the capital market, so it is an external factor.",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q035",
+"number": 35,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Most common approach for analysing the capital structure of a firm is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Ratio Analysis"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Cash Flow Analysis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Comparative Analysis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Leverage Analysis"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key is (C). Capital structure is usually analysed by comparing a firm's leverage and financing mix with those of similar firms and industry norms, so comparative analysis is treated as the most common approach.",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q036",
+"number": 36,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Who propounded “Theory Z” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "William Ouchi"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Peter F. Drucker"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Joseph H. Jurau"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Douglas McGregor"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Theory Z (1981), which describes the Japanese style of management (lifetime employment, collective decision-making), was propounded by William Ouchi. McGregor proposed Theories X and Y.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q037",
+"number": 37,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Another name for MATRIX organisation is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Flexible organisation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Geographic organisation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Project organisation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A matrix organisation superimposes project teams on a functional structure, so it is also called a project (or grid) organisation.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser scrambled the word order of the stem; fixed from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q038",
+"number": 38,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following are methods of on-the-job training ?\n(i) Coaching\n(ii) Vestibule training\n(iii) Demonstration\n(iv) Role-playing\n(v) Apprenticeship training\nSelect the right answer from the following codes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii), (iii), (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i), (iii), (v)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii), (iii), (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i), (ii), (iii), (iv), (v)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Coaching, demonstration and apprenticeship training happen at the workplace, so they are on-the-job methods. Vestibule training (a simulated workshop) and role-playing are off-the-job methods.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q039",
+"number": 39,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The idea that a manager tends to be promoted to the level of his incompetence is referred to as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The advancement principle"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Parkinson’s law"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Peter principle"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The job design principle"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Peter Principle (Laurence J. Peter) says that in a hierarchy every employee tends to rise to his level of incompetence. Parkinson's law says that work expands to fill the time available.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q040",
+"number": 40,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "assertion-reason",
+"text": "Assertion (A) : The emphasis in industrial psychology has shifted from the studies of the isolated individual and the physical environment to the consideration of motivation and morale.\nReason (R) : A motivated employee with a high morale will always give high productivity.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are correct, and (R) is the right explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is correct, but (R) is not correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both (A) and (R) are incorrect."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (R) are correct, but (R) is not the right explanation of (A)."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Since the Hawthorne studies, industrial psychology has moved from the isolated worker and physical conditions to motivation and morale, so (A) is correct. (R) is incorrect because high morale does not always lead to high productivity; other factors such as ability, methods and supervision also matter.",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser merged option (A) into the stem; fixed from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q041",
+"number": 41,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the following items of List – I and List – II in terms of functions of commercial banks :\nList – I\n(a) Letter of reference\n(b) Sale of gold coins\n(c) Recurring Account\n(d) Overdrafts\nList – II\n(i) Advancing loans\n(ii) Receiving deposits\n(iii) Non-banking function\n(iv) Agency function\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iv) (ii) (iii) (i)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i) (iii) (ii) (iv)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Per the official key (B): issuing letters of reference is treated as an agency/utility service, sale of gold coins as a non-banking function, a recurring account as receiving deposits, and overdrafts as a form of advancing loans. So (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i).",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q042",
+"number": 42,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following are included under representation functions of a bank ?\n(i) Payment of cheques and bills\n(ii) Providing remittance facilities\n(iii) Underwriting of securities\n(iv) Advancing clean credit\n(v) Allowing overdrafts on current account\n(vi) Purchase and sale of securities\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii), (iii) and (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iii), (iv), (v) and (vi)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i), (ii), (iii) and (vi)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii), (iii), (v) and (vi)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Representation (agency) functions are those a bank performs on behalf of customers: paying cheques and bills, providing remittance facilities, underwriting securities and buying and selling securities for them. Clean credit and overdrafts are lending functions.",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q043",
+"number": 43,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Call money rate is applicable for a very short period to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Inter bank advances"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Bank to Reserve Bank advances"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Reserve Bank to Bank advances"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Commercial Banks to Industrial Banks advances"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Call money is very short-term (overnight to 14-day) lending and borrowing among banks in the inter-bank money market. The call money rate therefore applies to inter-bank advances.",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q044",
+"number": 44,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the following List – I with List – II :\nList – I (Name of Securities)\n(a) Bonds of Land Development Banks\n(b) Treasury Bills\n(c) Shares of a Public Ltd. Co.\nList – II (Type of Securities)\n(i) Semi-Government Securities\n(ii) First Order Securities\n(iii) Personal Securities\nCodes :\n(a) (b) (c)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) (ii) (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(ii) (i) (iii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iii) (ii) (i)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i) (iii) (ii)"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Land development bank bonds are semi-government securities; Treasury Bills, being government-issued, are first-order (gilt-edged) securities; shares of a company are personal securities. So (a)-(i), (b)-(ii), (c)-(iii).",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q045",
+"number": 45,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Reserve Bank of India controls the activities of some of the following banks in India :\n(i) Commercial Banks\n(ii) Cooperative Banks\n(iii) Foreign Banks\n(iv) Rural Banks\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii) and (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i), (iii) and (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii), (iii) and (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i), (ii), (iii) and (iv)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under the Banking Regulation Act and the RBI Act, the Reserve Bank regulates commercial banks, cooperative banks, foreign banks operating in India and regional rural banks, so all four are covered.",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q046",
+"number": 46,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "match",
+"text": "Match the following List – I with List – II and select the correct answer :\nList – I\n(a) Comparative Cost Theory of International Trade\n(b) International Trade Theory of Opportunity Cost\n(c) Factor Endowment Theory of International Trade\n(d) Doctrine of Reciprocal Demand\nList – II\n(i) Gottfried Haberler\n(ii) J.S. Mill\n(iii) David Ricardo\n(iv) Hecksher-Ohlin\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(iii) (ii) (iv) (i)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i) (iii) (ii) (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iii) (i) (iv) (ii)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii) (i) (iv) (iii)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Ricardo gave the comparative cost theory, Haberler restated trade theory in terms of opportunity cost, Heckscher and Ohlin gave the factor endowment theory, and J.S. Mill formulated the doctrine of reciprocal demand. So (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii).",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser scrambled the list and the code options; rebuilt from page image."
+},
+{
+"id": "ugc-2013-12-p2-008-q047",
+"number": 47,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Identify the one, from the following, which is not a type of disequilibrium in the balance of payments of a country :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Cyclical disequilibrium"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Secular disequilibrium"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Structural disequilibrium"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sectoral disequilibrium"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Balance of payments disequilibrium is classified as cyclical, secular (long-run), structural and temporary/fundamental. 'Sectoral disequilibrium' is not one of the standard types.",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q048",
+"number": 48,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The participants who take advantage of different exchange rates in different markets are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Speculators"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Arbitrageurs"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hedgers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Investors"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Arbitrageurs profit from price differences of the same currency in different markets by buying where it is cheap and selling where it is dear at the same time. Speculators take open positions on expected future rates, and hedgers reduce risk.",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q049",
+"number": 49,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "assertion-reason",
+"text": "Assertion (A) : The liability of the option buyer is limited in the currency options market.\nReason (R) : Option buyer need not exercise the option if the exchange rate is not favourable for him.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(R) is correct and (A) is wrong."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is correct and (R) is wrong."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both (A) and (R) are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (R) are wrong."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "An option buyer's maximum loss is limited to the premium paid, so (A) is correct. (R) is also correct: the buyer has a right, not an obligation, and can let the option lapse if the exchange rate is unfavourable. The codes for this item do not distinguish whether (R) explains (A).",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p2-008-q050",
+"number": 50,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2013-12-p2-008",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "An MNC that maintains a balance between the home market and host market oriented policies is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Ethnocentric firm"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Polycentric firm"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Geocentric firm"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper II (Commerce), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-II/D-08-13-II.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Perlmutter's EPRG framework, a geocentric firm takes a world-oriented view that balances home-country and host-country orientations. Ethnocentric firms are home-oriented and polycentric firms host-oriented.",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2013-12-p2-008-key",
+"paperId": "ugc-2013-12-p2-008",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/SC08_II.pdf",
+"answers": {
+"1": "C",
+"2": "B",
+"3": "C",
+"4": "C",
+"5": "D",
+"6": "A",
+"7": "D",
+"8": "*",
+"9": "A",
+"10": "D",
+"11": "C",
+"12": "D",
+"13": "B",
+"14": "C",
+"15": "A",
+"16": "B",
+"17": "B",
+"18": "B",
+"19": "C",
+"20": "A",
+"21": "B",
+"22": "C",
+"23": "C",
+"24": "B",
+"25": "C",
+"26": "C",
+"27": "D",
+"28": "C",
+"29": "B",
+"30": "A",
+"31": "C",
+"32": "B",
+"33": "A",
+"34": "D",
+"35": "C",
+"36": "A",
+"37": "C",
+"38": "B",
+"39": "C",
+"40": "B",
+"41": "B",
+"42": "C",
+"43": "A",
+"44": "A",
+"45": "D",
+"46": "C",
+"47": "D",
+"48": "B",
+"49": "C",
+"50": "C"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-14",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

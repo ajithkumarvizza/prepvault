@@ -1,0 +1,22 @@
+{
+  "name": "PrepVault — UGC NET & RBI Grade B",
+  "short_name": "PrepVault",
+  "description": "Offline-first preparation for UGC NET and RBI Grade B. Personal data stays on this device.",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1530",
+  "theme_color": "#0b1530",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Mock tests", "url": "./index.html#/mocks" },
+    { "name": "Revision centre", "url": "./index.html#/revision" }
+  ]
+}

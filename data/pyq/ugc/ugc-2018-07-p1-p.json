@@ -1,0 +1,2951 @@
+{
+"paperId": "ugc-2018-07-p1-p",
+"catalog": {
+"id": "ugc-2018-07-p1-p",
+"examId": "ugc-net",
+"cycleId": "ugc-2018-07",
+"cycle": "July 2018",
+"year": 2018,
+"month": 7,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "P",
+"otherSets": [
+"Q",
+"R",
+"S"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_july2018.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 60
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2018-07-p1-p-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following set of statements best describes the nature and objectives of teaching ? Indicate your answer by selecting from the code.\n(a) Teaching and learning are integrally related.\n(b) There is no difference between teaching and training.\n(c) Concern of all teaching is to ensure some kind of transformation in students.\n(d) All good teaching is formal in nature.\n(e) A teacher is a senior person.\n(f) Teaching is a social act whereas learning is a personal act.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (e)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (f)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(d), (e) and (f)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.1",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Teaching and learning are integrally related (a), teaching aims at some transformation in students (c), and teaching is a social act while learning is personal (f). Teaching is broader than training (b is false), good teaching can be informal (d is false), and seniority is not what defines a teacher (e).",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following learner characteristics is highly related to effectiveness of teaching ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Prior experience of the learner"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Educational status of the parents of the learner"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Peer groups of the learner"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Family size from which the learner comes."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.2",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A learner's prior experience (previous knowledge and skills) directly shapes how new content is understood, so it is closely tied to teaching effectiveness. Parents' education, peer groups and family size are background factors with only indirect influence.",
+"topicId": "ugc-p1-u01-c02-t02",
+"chapterId": "ugc-p1-u01-c02",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "In the two sets given below Set - I indicates methods of teaching while Set - II provides the basic requirements for success/effectiveness. Match the two sets and indicate your answer by choosing from the code :\nSet - I (Method of teaching) | Set - II (Basic requirements for success/effectiveness)\n(a) Lecturing | (i) Small step presentation with feedback provided\n(b) Discussion in groups | (ii) Production of large number of ideas\n(c) Brainstorming | (iii) Content delivery in a lucid language\n(d) Programmed Instructional procedure | (iv) Use of teaching-aids\n | (v) Theme based interaction among participants\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(ii) (iii) (iv) (v)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii) (v) (ii) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iv) (ii) (i) (iii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.3",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A lecture succeeds when content is delivered in lucid language (a–iii); group discussion needs theme-based interaction among participants (b–v); brainstorming aims at producing a large number of ideas (c–ii); programmed instruction uses small steps with immediate feedback (d–i).",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q004",
+"number": 4,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "From the list of evaluation procedures given below identify those which will be called ‘formative evaluation’. Indicate your answer by choosing from the code :\n(a) A teacher awards grades to students after having transacted the course work.\n(b) During interaction with students in the classroom, the teacher provides corrective feedback.\n(c) The teacher gives marks to students on a unit test.\n(d) The teacher clarifies the doubts of students in the class itself.\n(e) The overall performance of a students is reported to parents at every three months interval.\n(f) The learner’s motivation is raised by the teacher through a question-answer session.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (e)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b), (d) and (f)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.4",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Formative evaluation happens during instruction to improve learning: corrective feedback in class (b), clearing doubts on the spot (d) and raising motivation through question-answer sessions (f). Final grades, unit-test marks and quarterly reports to parents are summative judgements.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q005",
+"number": 5,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : All teaching should aim at ensuring learning.\nReason (R) : All learning results from teaching.\nChoose the correct answer from the following code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.5",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Teaching should always aim at learning, so A is true. R is false because much learning happens without teaching, through experience, self-study, peers and the environment.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q006",
+"number": 6,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "There are two sets given below. Set - I specifies the types of research, while Set - II indicates their characteristics. Match the two and give your answer by selecting the appropriate code.\nSet - I (Research types) | Set - II (Characteristics)\n(a) Fundamental research | (i) Finding out the extent of perceived impact of an intervention\n(b) Applied research | (ii) Developing an effective explanation through theory building\n(c) Action research | (iii) Improving an existing situation through use of interventions\n(d) Evaluative research | (iv) Exploring the possibility of a theory for use in various situations\n | (v) Enriching technological resources\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (iv) (iii) (i)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(v) (iv) (iii) (ii)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(ii) (iii) (iv) (v)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.6",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Fundamental research builds theory and explanation (ii); applied research explores the use of a theory in various situations (iv); action research improves an existing situation through interventions (iii); evaluative research measures the perceived impact of an intervention (i).",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q007",
+"number": 7,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "sequence",
+"text": "Which of the sets of activities best indicate the cyclic nature of action research strategy ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Reflect, Observe, Plan, Act"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Observe, Act, Reflect, Plan"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Act, Plan, Observe, Reflect"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Plan, Act, Observe, Reflect"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.7",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The action research spiral (Kemmis and McTaggart) is Plan → Act → Observe → Reflect, after which a revised plan begins the next cycle. You cannot observe or reflect on an action before it has been planned and carried out.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q008",
+"number": 8,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "sequence",
+"text": "Which of the following sequences of research steps is nearer to scientific method ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Suggested solution of the problem, Deducing the consequences of the solution, Perceiving the problem situation, Location of the difficulty and testing the solutions."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Perceiving the problem situation, Locating the actual problem and its definition, Hypothesizing, Deducing the consequences of the suggested solution and Testing the hypothesis in action."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Defining a problem, Identifying the causes of the problem, Defining a population, Drawing a sample, Collecting data and Analysing results."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Identifying the causal factors, Defining the problem, Developing a hypothesis, Selecting a sample, Collecting data and arriving at generalizations and Conclusions."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.8",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Option (2) follows Dewey's steps of reflective thinking, the basis of the scientific method: sense the problem, locate and define it, hypothesise, deduce the consequences and test the hypothesis. Other options start with a solution or with causes before the problem is defined, or omit hypothesis testing.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q009",
+"number": 9,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The problem of ‘research ethics’ is concerned with which aspect of research activities ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Following the prescribed format of a thesis"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Data analysis through qualitative or quantitative techniques"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Defining the population of research"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Evidence based research reporting"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.9",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Research ethics is centrally about honesty and integrity, i.e. reporting findings faithfully on the basis of evidence, without fabrication, falsification or plagiarism. Thesis format, choice of analysis technique and defining the population are methodological or technical matters.",
+"topicId": "ugc-p1-u02-c06-t01",
+"chapterId": "ugc-p1-u02-c06",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q010",
+"number": 10,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "In which of the following activities, potential for nurturing creative and critical thinking is relatively greater ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Preparing research summary"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Presenting a seminar paper"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Participation in research conference"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Participation in a workshop"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.10",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Preparing and presenting a seminar paper requires the researcher to frame an original argument and defend it under questioning, which strongly develops creative and critical thinking. Preparing a summary is largely reproductive, and attending a conference or workshop is often more passive or skill-oriented. This is a judgment-based item, so the suggested answer is not certain.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2018-07-p1-p-q011",
+"number": 11,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "comprehension",
+"text": "According to the above passage, which of the following are indicative of the fourth dimension ?\n(a) Aspirations of people\n(b) Modern day dynamism\n(c) Economy in the global context\n(d) Strategic interests\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (c) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b) and (d) only"
+}
+],
+"passage": "Read the following passage carefully and answer questions from 11 to 15 :\nIf India has to develop her internal strengths, the nation has to focus on the technological imperatives, keeping in mind three dynamic dimensions : the people, the overall economy and the strategic interests. These technological imperatives also take into account a ‘fourth’ dimension, time, an offshoot of modern day dynamism in business, trade, and technology that leads to continually shifting targets. We believe that technological strengths are especially crucial in dealing with this fourth dimension underlying continuous change in the aspirations of the people, the economy in the global context, and the strategic interests. The progress of technology lies at the heart of human history. Technological strengths are the key to creating more productive employment in an increasingly competitive market place and to continually upgrade human skills. Without a pervasive use of technologies, we cannot achieve overall development of our people in the years to come. The direct linkages of technology to the nation’s strategic strengths are becoming more and more clear, especially since 1990s. India’s own strength in a number of core areas still puts it in a position of reasonable strength in geo-political context. Any nation aspiring to become a developed one needs to have strengths in various strategic technologies and also the ability to continually upgrade them through its own creative strengths. For people-oriented actions as well, whether for the creation of large scale productive employment or for ensuring nutritional and health security for people, or for better living conditions, technology is the only vital input. The absence of greater technological impetus could lead to lower productivity and wastage of precious natural resources. Activities with low productivity or low value addition, in the final analysis hurt the poorest most. The technological imperatives to lift our people to a new life, and to a life they are entitled to is important. India, aspiring to become a major economic power in terms of trade and increase in GDP, cannot succeed on the strength of turnkey projects designed and built abroad or only through large-scale imports of plant machinery, equipment and know how. Even while being alive to the short-term realities, medium and long-term strategies to develop core technological strengths within our industry are vital for envisioning a developed India.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.11",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says technology is crucial for the fourth dimension (time), which underlies 'continuous change in the aspirations of the people, the economy in the global context, and the strategic interests', i.e. (a), (c) and (d). 'Modern day dynamism' is what time is an offshoot of, not one of the changing elements it indicates.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q012",
+"number": 12,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "comprehension",
+"text": "More productive employment demands :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Pervasive use of technology"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Limiting competitive market place"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Geo-political considerations"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Large industries"
+}
+],
+"passage": "Read the following passage carefully and answer questions from 11 to 15 :\nIf India has to develop her internal strengths, the nation has to focus on the technological imperatives, keeping in mind three dynamic dimensions : the people, the overall economy and the strategic interests. These technological imperatives also take into account a ‘fourth’ dimension, time, an offshoot of modern day dynamism in business, trade, and technology that leads to continually shifting targets. We believe that technological strengths are especially crucial in dealing with this fourth dimension underlying continuous change in the aspirations of the people, the economy in the global context, and the strategic interests. The progress of technology lies at the heart of human history. Technological strengths are the key to creating more productive employment in an increasingly competitive market place and to continually upgrade human skills. Without a pervasive use of technologies, we cannot achieve overall development of our people in the years to come. The direct linkages of technology to the nation’s strategic strengths are becoming more and more clear, especially since 1990s. India’s own strength in a number of core areas still puts it in a position of reasonable strength in geo-political context. Any nation aspiring to become a developed one needs to have strengths in various strategic technologies and also the ability to continually upgrade them through its own creative strengths. For people-oriented actions as well, whether for the creation of large scale productive employment or for ensuring nutritional and health security for people, or for better living conditions, technology is the only vital input. The absence of greater technological impetus could lead to lower productivity and wastage of precious natural resources. Activities with low productivity or low value addition, in the final analysis hurt the poorest most. The technological imperatives to lift our people to a new life, and to a life they are entitled to is important. India, aspiring to become a major economic power in terms of trade and increase in GDP, cannot succeed on the strength of turnkey projects designed and built abroad or only through large-scale imports of plant machinery, equipment and know how. Even while being alive to the short-term realities, medium and long-term strategies to develop core technological strengths within our industry are vital for envisioning a developed India.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.12",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says technological strengths are key to more productive employment and that without pervasive use of technologies overall development cannot be achieved. It does not call for limiting the market or depending on large industries.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q013",
+"number": 13,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "comprehension",
+"text": "Absence of technology would lead to :\n(a) Less pollution\n(b) Wastage of precious natural resources\n(c) Low value addition\n(d) Hurting the poorest most\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (c) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (c) and (d) only"
+}
+],
+"passage": "Read the following passage carefully and answer questions from 11 to 15 :\nIf India has to develop her internal strengths, the nation has to focus on the technological imperatives, keeping in mind three dynamic dimensions : the people, the overall economy and the strategic interests. These technological imperatives also take into account a ‘fourth’ dimension, time, an offshoot of modern day dynamism in business, trade, and technology that leads to continually shifting targets. We believe that technological strengths are especially crucial in dealing with this fourth dimension underlying continuous change in the aspirations of the people, the economy in the global context, and the strategic interests. The progress of technology lies at the heart of human history. Technological strengths are the key to creating more productive employment in an increasingly competitive market place and to continually upgrade human skills. Without a pervasive use of technologies, we cannot achieve overall development of our people in the years to come. The direct linkages of technology to the nation’s strategic strengths are becoming more and more clear, especially since 1990s. India’s own strength in a number of core areas still puts it in a position of reasonable strength in geo-political context. Any nation aspiring to become a developed one needs to have strengths in various strategic technologies and also the ability to continually upgrade them through its own creative strengths. For people-oriented actions as well, whether for the creation of large scale productive employment or for ensuring nutritional and health security for people, or for better living conditions, technology is the only vital input. The absence of greater technological impetus could lead to lower productivity and wastage of precious natural resources. Activities with low productivity or low value addition, in the final analysis hurt the poorest most. The technological imperatives to lift our people to a new life, and to a life they are entitled to is important. India, aspiring to become a major economic power in terms of trade and increase in GDP, cannot succeed on the strength of turnkey projects designed and built abroad or only through large-scale imports of plant machinery, equipment and know how. Even while being alive to the short-term realities, medium and long-term strategies to develop core technological strengths within our industry are vital for envisioning a developed India.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.13",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says that a lack of technological impetus leads to lower productivity and wastage of natural resources, and that low-productivity, low value-addition activities hurt the poorest most. 'Less pollution' is never claimed.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q014",
+"number": 14,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "comprehension",
+"text": "The advantage of technological inputs would result in :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Unbridled technological growth"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Importing plant machinery"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Sidelining environmental issues"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Lifting our people to a life of dignity"
+}
+],
+"passage": "Read the following passage carefully and answer questions from 11 to 15 :\nIf India has to develop her internal strengths, the nation has to focus on the technological imperatives, keeping in mind three dynamic dimensions : the people, the overall economy and the strategic interests. These technological imperatives also take into account a ‘fourth’ dimension, time, an offshoot of modern day dynamism in business, trade, and technology that leads to continually shifting targets. We believe that technological strengths are especially crucial in dealing with this fourth dimension underlying continuous change in the aspirations of the people, the economy in the global context, and the strategic interests. The progress of technology lies at the heart of human history. Technological strengths are the key to creating more productive employment in an increasingly competitive market place and to continually upgrade human skills. Without a pervasive use of technologies, we cannot achieve overall development of our people in the years to come. The direct linkages of technology to the nation’s strategic strengths are becoming more and more clear, especially since 1990s. India’s own strength in a number of core areas still puts it in a position of reasonable strength in geo-political context. Any nation aspiring to become a developed one needs to have strengths in various strategic technologies and also the ability to continually upgrade them through its own creative strengths. For people-oriented actions as well, whether for the creation of large scale productive employment or for ensuring nutritional and health security for people, or for better living conditions, technology is the only vital input. The absence of greater technological impetus could lead to lower productivity and wastage of precious natural resources. Activities with low productivity or low value addition, in the final analysis hurt the poorest most. The technological imperatives to lift our people to a new life, and to a life they are entitled to is important. India, aspiring to become a major economic power in terms of trade and increase in GDP, cannot succeed on the strength of turnkey projects designed and built abroad or only through large-scale imports of plant machinery, equipment and know how. Even while being alive to the short-term realities, medium and long-term strategies to develop core technological strengths within our industry are vital for envisioning a developed India.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.14",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage speaks of 'technological imperatives to lift our people to a new life, and to a life they are entitled to'. It warns against relying on imported plant machinery, and says nothing in favour of unbridled growth or sidelining environmental issues.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q015",
+"number": 15,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "comprehension",
+"text": "Envisioning a developed India requires :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Aspiration to become a major economic player"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Dependence upon projects designed abroad"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Focus on short-term projects"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Development of core technological strengths"
+}
+],
+"passage": "Read the following passage carefully and answer questions from 11 to 15 :\nIf India has to develop her internal strengths, the nation has to focus on the technological imperatives, keeping in mind three dynamic dimensions : the people, the overall economy and the strategic interests. These technological imperatives also take into account a ‘fourth’ dimension, time, an offshoot of modern day dynamism in business, trade, and technology that leads to continually shifting targets. We believe that technological strengths are especially crucial in dealing with this fourth dimension underlying continuous change in the aspirations of the people, the economy in the global context, and the strategic interests. The progress of technology lies at the heart of human history. Technological strengths are the key to creating more productive employment in an increasingly competitive market place and to continually upgrade human skills. Without a pervasive use of technologies, we cannot achieve overall development of our people in the years to come. The direct linkages of technology to the nation’s strategic strengths are becoming more and more clear, especially since 1990s. India’s own strength in a number of core areas still puts it in a position of reasonable strength in geo-political context. Any nation aspiring to become a developed one needs to have strengths in various strategic technologies and also the ability to continually upgrade them through its own creative strengths. For people-oriented actions as well, whether for the creation of large scale productive employment or for ensuring nutritional and health security for people, or for better living conditions, technology is the only vital input. The absence of greater technological impetus could lead to lower productivity and wastage of precious natural resources. Activities with low productivity or low value addition, in the final analysis hurt the poorest most. The technological imperatives to lift our people to a new life, and to a life they are entitled to is important. India, aspiring to become a major economic power in terms of trade and increase in GDP, cannot succeed on the strength of turnkey projects designed and built abroad or only through large-scale imports of plant machinery, equipment and know how. Even while being alive to the short-term realities, medium and long-term strategies to develop core technological strengths within our industry are vital for envisioning a developed India.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.15",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The last sentence says medium- and long-term strategies to develop core technological strengths within industry are vital for envisioning a developed India. Dependence on projects designed abroad is explicitly rejected.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q016",
+"number": 16,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Differentiation between acceptance and non-acceptance of certain stimuli in classroom communication is the basis of :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "selective expectation of performance"
+},
+{
+"id": "B",
+"label": "2",
+"text": "selective affiliation to peer groups"
+},
+{
+"id": "C",
+"label": "3",
+"text": "selective attention"
+},
+{
+"id": "D",
+"label": "4",
+"text": "selective morality"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.16",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Learners accept some stimuli and ignore others; this filtering is selective attention, a key idea in communication and perception. Selective expectation or affiliation are unrelated to filtering incoming stimuli.",
+"topicId": "ugc-p1-u04-c03-t01",
+"chapterId": "ugc-p1-u04-c03",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q017",
+"number": 17,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : The initial messages to students in the classroom by a teacher need not be critical to establish interactions later.\nReason (R) : More control over the communication process means more control over what the students are learning.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.17",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "First impressions and initial messages from a teacher are critical in setting the tone for later interaction, so A is false. Greater control over the communication process does give the teacher more control over what students learn, so R is true.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q018",
+"number": 18,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : To communicate well in the classroom is a natural ability.\nReason (R) : Effective teaching in the classroom demands knowledge of the communication process.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.18",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Good classroom communication is largely a learnt skill, not merely a natural gift, so A is false. Effective teaching does require knowledge of the communication process, so R is true.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q019",
+"number": 19,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : Classroom communication is a transactional process.\nReason (R) : A teacher does not operate under the assumption that students’ responses are purposive.\nSelect the correct code for your answer :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.19",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Classroom communication is transactional because teacher and students send and receive messages at the same time and shape each other. In such a process the teacher treats students' responses as purposive (meaningful), so R, which denies this, is false.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q020",
+"number": 20,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following set of statements is correct for describing the human communication process ?\n(a) Non-verbal communication can stimulate ideas.\n(b) Communication is a learnt ability.\n(c) Communication is not a universal panacea.\n(d) Communication cannot break-down.\n(e) More communication means more effective learning by students.\n(f) Value of what is learnt through classroom communication is not an issue for students.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (c), (e) and (f)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (d), (e) and (f)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (d), (e) and (f)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.20",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Non-verbal cues can stimulate ideas (a), communication is a learnt ability (b), and it is not a cure-all (c). Statements (e) and (f) are clearly false: more communication does not automatically mean more learning, and the value of what is learnt matters to students. Statement (d) is also doubtful, but code (3) is the only one free of (e) and (f).",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q021",
+"number": 21,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The next term in the series\n−1, 5, 15, 29, ?, ...\nis :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "36"
+},
+{
+"id": "B",
+"label": "2",
+"text": "47"
+},
+{
+"id": "C",
+"label": "3",
+"text": "59"
+},
+{
+"id": "D",
+"label": "4",
+"text": "63"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.21",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Differences are 6, 10, 14, increasing by 4, so the next difference is 18 and the next term is 29 + 18 = 47.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q022",
+"number": 22,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The next term in the series\nABD, DGK, HMS, MTB, SBL, ?, ...\nis :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "ZKU"
+},
+{
+"id": "B",
+"label": "2",
+"text": "ZCA"
+},
+{
+"id": "C",
+"label": "3",
+"text": "ZKW"
+},
+{
+"id": "D",
+"label": "4",
+"text": "KZU"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.22",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "First letters A, D, H, M, S increase by 3, 4, 5, 6, so next is +7 = Z. Second letters B, G, M, T, B increase by 5, 6, 7, 8, so next is +9 = K. Third letters D, K, S, B, L increase by 7, 8, 9, 10, so next is +11 = W. The term is ZKW.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q023",
+"number": 23,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "If VARANASI is coded as WCUESGZQ, then the code of KOLKATA will be :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "LOQOZEH"
+},
+{
+"id": "B",
+"label": "2",
+"text": "HLZEOOQ"
+},
+{
+"id": "C",
+"label": "3",
+"text": "ZELHOQO"
+},
+{
+"id": "D",
+"label": "4",
+"text": "LQOOFZH"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.23",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Each letter of VARANASI is shifted by +1, +2, +3, ... in order (V→W, A→C, R→U, A→E, N→S, A→G, S→Z, I→Q). Applying +1 to +7 to KOLKATA gives L, Q, O, O, F, Z, H = LQOOFZH.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q024",
+"number": 24,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Introducing Rakesh to her husband a women said, “His brother’s father is the only son of my grandfather”. The woman is related to Rakesh as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Aunt"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Mother"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Sister"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Daughter"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.24",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The only son of the woman's grandfather is her father. Rakesh's brother's father is Rakesh's father, so Rakesh and the woman share the same father, which makes the woman Rakesh's sister.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q025",
+"number": 25,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Two numbers are in the ratio 2 : 5. If 16 is added to both the numbers, their ratio becomes 1 : 2. The numbers are :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "16, 40"
+},
+{
+"id": "B",
+"label": "2",
+"text": "20, 50"
+},
+{
+"id": "C",
+"label": "3",
+"text": "28, 70"
+},
+{
+"id": "D",
+"label": "4",
+"text": "32, 80"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.25",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Let the numbers be 2x and 5x. (2x + 16)/(5x + 16) = 1/2 gives 4x + 32 = 5x + 16, so x = 16 and the numbers are 32 and 80. Check: 48/96 = 1/2.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q026",
+"number": 26,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Superiority of intellect depends upon its power of concentration on one theme in the same way as a concave mirror collects all the rays that strike upon it into one point.\nWhat type of reasoning is entailed in the above statement ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Mathematical"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Psychological"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Analogical"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Deductive"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.26",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The statement compares the intellect concentrating on one theme with a concave mirror focusing rays at one point ('in the same way as'), so the reasoning is by analogy. Nothing in it is a deductive proof or a mathematical calculation.",
+"topicId": "ugc-p1-u06-c03-t01",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q027",
+"number": 27,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Given below are two premises (A and B). Four conclusions are drawn from them. Select the code that states validly drawn conclusion(s) (taking the premises individually or jointly).\nPremises :\n(A) Most of the dancers are physically fit.\n(B) Most of the singers are dancers.\nConclusions :\n(a) Most of the singers are physically fit.\n(b) Most of the dancers are singers.\n(c) Most of the physically fit persons are dancers.\n(d) Most of the physically fit persons are singers.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(d) and (a)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.27",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "With 'most' premises, no conclusion follows with certainty: most singers may be among the dancers who are not fit, so (a) is not guaranteed, and 'most' statements cannot be converted, so (b), (c) and (d) do not follow either. None of the four codes is strictly valid, and no official key is available to show which option the examiners intended, so no answer is suggested.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial"
+},
+{
+"id": "ugc-2018-07-p1-p-q028",
+"number": 28,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one among the following is a presupposition in inductive reasoning ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Law of identity"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Unchangeability in nature"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Harmony in nature"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Uniformity of nature"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.28",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Inductive generalisation assumes the uniformity of nature: the same causes produce the same effects, so what held in observed cases will hold in unobserved ones. The law of identity is a principle of deductive logic, not the presupposition of induction.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q029",
+"number": 29,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "If the proposition ‘domestic animals are hardly ferocious’ is taken to be false, which of the following proposition/propositions can be claimed to be certainly true ? Select the correct code :\nPropositions :\n(a) All domestic animals are ferocious.\n(b) Most of the domestic animals are ferocious.\n(c) No domestic animal is ferocious.\n(d) Some domestic animals are non-ferocious.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b) only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.29",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "'Domestic animals are hardly ferocious' is treated as a particular negative (O): 'Some domestic animals are not ferocious'. If it is false, its contradictory A, 'All domestic animals are ferocious', is true, and then 'Most domestic animals are ferocious' is also true. (c) and (d) would both be false.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q030",
+"number": 30,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following statements is not correct in the context of Venn diagram method ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "It is a method of testing the validity of arguments."
+},
+{
+"id": "B",
+"label": "2",
+"text": "It represents both the premises of a syllogism in one diagram."
+},
+{
+"id": "C",
+"label": "3",
+"text": "It requires two overlapping circles for the two premises of a standard-form categorical syllogism."
+},
+{
+"id": "D",
+"label": "4",
+"text": "It can be used to represent classes as well as propositions."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.30",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Testing a standard-form categorical syllogism needs three overlapping circles, one for each term (major, minor and middle), not two. The other statements correctly describe the Venn diagram method.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q031",
+"number": 31,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "di",
+"text": "The percentage increase in the consumption of rice over the previous year was the highest in which year ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "2013"
+},
+{
+"id": "B",
+"label": "2",
+"text": "2014"
+},
+{
+"id": "C",
+"label": "3",
+"text": "2015"
+},
+{
+"id": "D",
+"label": "4",
+"text": "2016"
+}
+],
+"passage": "The table below embodies data on the production, exports and per capita consumption of rice in country P for the five years from 2012 to 2016. Answer questions 31 - 35 based on the data contained in the table.\nYear-wise Production, Exports and Per Capita Consumption of Rice\nYear | Production (in million kg) | Exports (in million kg) | Per Capita Consumption (in kg)\n2012 | 186.5 | 114 | 36.25\n2013 | 202 | 114 | 35.2\n2014 | 238 | 130 | 38.7\n2015 | 221 | 116 | 40.5\n2016 | 215 | 88 | 42\nWhere, Per Capita Consumption = (Consumption in million kg) ÷ (Population in million) and consumption (in million kg) = Production − Exports.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.31",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Consumption = production − exports: 72.5, 88, 108, 105 and 127 million kg for 2012-16. Year-on-year increases are 21.4% (2013), 22.7% (2014), −2.9% (2015) and 21.0% (2016), so 2014 is highest.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q032",
+"number": 32,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "di",
+"text": "What is the population of the country in the year 2014 (in million) ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "2.64"
+},
+{
+"id": "B",
+"label": "2",
+"text": "2.72"
+},
+{
+"id": "C",
+"label": "3",
+"text": "2.79"
+},
+{
+"id": "D",
+"label": "4",
+"text": "2.85"
+}
+],
+"passage": "The table below embodies data on the production, exports and per capita consumption of rice in country P for the five years from 2012 to 2016. Answer questions 31 - 35 based on the data contained in the table.\nYear-wise Production, Exports and Per Capita Consumption of Rice\nYear | Production (in million kg) | Exports (in million kg) | Per Capita Consumption (in kg)\n2012 | 186.5 | 114 | 36.25\n2013 | 202 | 114 | 35.2\n2014 | 238 | 130 | 38.7\n2015 | 221 | 116 | 40.5\n2016 | 215 | 88 | 42\nWhere, Per Capita Consumption = (Consumption in million kg) ÷ (Population in million) and consumption (in million kg) = Production − Exports.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.32",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Population = consumption ÷ per capita consumption. In 2014 consumption is 238 − 130 = 108 million kg, so population = 108/38.7 ≈ 2.79 million.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q033",
+"number": 33,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "di",
+"text": "The ratio of exports to consumption in the given period was the highest in the year :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "2012"
+},
+{
+"id": "B",
+"label": "2",
+"text": "2013"
+},
+{
+"id": "C",
+"label": "3",
+"text": "2014"
+},
+{
+"id": "D",
+"label": "4",
+"text": "2015"
+}
+],
+"passage": "The table below embodies data on the production, exports and per capita consumption of rice in country P for the five years from 2012 to 2016. Answer questions 31 - 35 based on the data contained in the table.\nYear-wise Production, Exports and Per Capita Consumption of Rice\nYear | Production (in million kg) | Exports (in million kg) | Per Capita Consumption (in kg)\n2012 | 186.5 | 114 | 36.25\n2013 | 202 | 114 | 35.2\n2014 | 238 | 130 | 38.7\n2015 | 221 | 116 | 40.5\n2016 | 215 | 88 | 42\nWhere, Per Capita Consumption = (Consumption in million kg) ÷ (Population in million) and consumption (in million kg) = Production − Exports.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.33",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Exports/consumption: 2012 = 114/72.5 ≈ 1.57, 2013 ≈ 1.30, 2014 ≈ 1.20, 2015 ≈ 1.10 (2016 ≈ 0.69). The ratio is highest in 2012.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q034",
+"number": 34,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "di",
+"text": "In which year, the population of country was the highest ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "2013"
+},
+{
+"id": "B",
+"label": "2",
+"text": "2014"
+},
+{
+"id": "C",
+"label": "3",
+"text": "2015"
+},
+{
+"id": "D",
+"label": "4",
+"text": "2016"
+}
+],
+"passage": "The table below embodies data on the production, exports and per capita consumption of rice in country P for the five years from 2012 to 2016. Answer questions 31 - 35 based on the data contained in the table.\nYear-wise Production, Exports and Per Capita Consumption of Rice\nYear | Production (in million kg) | Exports (in million kg) | Per Capita Consumption (in kg)\n2012 | 186.5 | 114 | 36.25\n2013 | 202 | 114 | 35.2\n2014 | 238 | 130 | 38.7\n2015 | 221 | 116 | 40.5\n2016 | 215 | 88 | 42\nWhere, Per Capita Consumption = (Consumption in million kg) ÷ (Population in million) and consumption (in million kg) = Production − Exports.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.34",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Populations (consumption ÷ per capita) are 2.0, 2.5, 2.79, 2.59 and 3.02 million for 2012-16, so 2016 is highest.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q035",
+"number": 35,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "di",
+"text": "What is the average consumption of rice (in million kg) over the years 2012-2016 ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "104"
+},
+{
+"id": "B",
+"label": "2",
+"text": "102.1"
+},
+{
+"id": "C",
+"label": "3",
+"text": "108"
+},
+{
+"id": "D",
+"label": "4",
+"text": "100.1"
+}
+],
+"passage": "The table below embodies data on the production, exports and per capita consumption of rice in country P for the five years from 2012 to 2016. Answer questions 31 - 35 based on the data contained in the table.\nYear-wise Production, Exports and Per Capita Consumption of Rice\nYear | Production (in million kg) | Exports (in million kg) | Per Capita Consumption (in kg)\n2012 | 186.5 | 114 | 36.25\n2013 | 202 | 114 | 35.2\n2014 | 238 | 130 | 38.7\n2015 | 221 | 116 | 40.5\n2016 | 215 | 88 | 42\nWhere, Per Capita Consumption = (Consumption in million kg) ÷ (Population in million) and consumption (in million kg) = Production − Exports.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.35",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Total consumption = 72.5 + 88 + 108 + 105 + 127 = 500.5 million kg. The average over 5 years is 100.1 million kg.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q036",
+"number": 36,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following statements, regarding the term ICT is/are TRUE ?\nP : ICT is an acronym that stands for Indian Classical Technology.\nQ : Converging technologies that exemplify ICT include the merging of audio-visual, telephone and computer networks through a common cabling system.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "P only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Q only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "P and Q"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Neither P nor Q"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.36",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "ICT stands for Information and Communication Technology, so P is false. Convergence of audio-visual, telephone and computer networks over a common cabling or networking system is a standard example of ICT, so Q is true.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q037",
+"number": 37,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "A new Laptop has been produced that weighs less, is smaller and uses less power than previous Laptop models.\nWhich of the following technologies has been used to accomplish this ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Universal Serial Bus Mouse"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Faster Random Access Memory"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Blu Ray Drive"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Solid State Hard Drive"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.37",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A solid state drive has no moving parts, so it is lighter, smaller and uses less power than a mechanical hard disk. A USB mouse, faster RAM or a Blu-ray drive does not reduce a laptop's size and power consumption in this way.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q038",
+"number": 38,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Given the following email fields, which of the email addresses will ‘swami’ be able to see when he receives the message ?\nTo… | ram@test.com\nCc… | raj@test.com; ravi@test.com\nBcc… | swami@test.com; rama@test.com",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "ram@test.com"
+},
+{
+"id": "B",
+"label": "2",
+"text": "ram@test.com; raj@test.com; ravi@test.com"
+},
+{
+"id": "C",
+"label": "3",
+"text": "ram@test.com; rama@test.com"
+},
+{
+"id": "D",
+"label": "4",
+"text": "ram@test.com; rama@test.com; raj@test.com; ravi@test.com"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.38",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Every recipient can see the To and Cc addresses, but Bcc addresses are hidden from all others. So swami sees ram, raj and ravi, but not rama (the other Bcc recipient).",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q039",
+"number": 39,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "sequence",
+"text": "Put the following units of storage into the correct order, starting with the smallest unit first and going down to the largest unit :\n(a) Kilobyte\n(b) Byte\n(c) Megabyte\n(d) Terabyte\n(e) Gigabyte\n(f) Bit\nGive your answer from the following code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(f), (b), (a), (c), (d), (e)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(f), (b), (a), (d), (e), (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(f), (b), (a), (c), (e), (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(f), (b), (a), (d), (c), (e)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.39",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "From smallest to largest: bit → byte → kilobyte → megabyte → gigabyte → terabyte, i.e. (f), (b), (a), (c), (e), (d). The other codes place terabyte before gigabyte or megabyte.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q040",
+"number": 40,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "With regard to computer memory, which of the following statement(s) is/are TRUE ?\nP : Read Only Memory (ROM) is ‘volatile’ memory.\nQ : Random Access Memory (RAM) is ‘volatile’ memory.\nR : Secondary Memory is ‘volatile’ memory.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "P only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Q only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "P and Q only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "P and R only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.40",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "RAM is volatile: its contents are lost when power is switched off. ROM and secondary memory (hard disk, SSD) are non-volatile, so P and R are false.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q041",
+"number": 41,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "‘Fly ash’ produced in thermal power plants is an ecofriendly resource for use in :\n(a) agriculture as micro-nutrient\n(b) wasteland development\n(c) dam and water holding structures\n(d) brick industry\nChoose the correct answer from the code given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (d) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.41",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Fly ash is used in agriculture as a soil amendment supplying micro-nutrients, in reclaiming wasteland, in dams, embankments and other fill structures, and widely in fly-ash bricks. All four uses are promoted under India's fly ash utilisation notifications.",
+"topicId": "ugc-p1-u09-c03-t02",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q042",
+"number": 42,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following types of natural disasters has no definite beginning and end ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Earthquakes"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Landslides"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Hurricanes"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Droughts"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.42",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Droughts are 'creeping' or slow-onset disasters that build up gradually and fade gradually, so they have no definite beginning or end. Earthquakes, landslides and hurricanes are sudden-onset events with clear start and end points.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q043",
+"number": 43,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : Indoor air pollution is a serious health hazard.\nReason (R) : The dispersal of air pollutants is rather limited in indoor environment.\nChoose the correct answer from the code given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true and (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both (A) and (R) are false."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.43",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Indoor air pollution (e.g. smoke from burning solid fuels in kitchens) is a major health hazard. It is serious largely because pollutants disperse poorly in enclosed spaces, so their concentrations build up. R therefore explains A.",
+"topicId": "ugc-p1-u09-c03-t03",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q044",
+"number": 44,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "sequence",
+"text": "In terms of their contribution to the total power generation in India, identify the correct sequence of energy sources - Thermal Power Plants (TPP), Large Hydropower Projects (LHP), Nuclear Energy (NE) and Renewable Energy (RE) which includes solar energy, wind energy, biomass and small hydropower projects.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "TPP > RE > LHP > NE"
+},
+{
+"id": "B",
+"label": "2",
+"text": "TPP > LHP > RE > NE"
+},
+{
+"id": "C",
+"label": "3",
+"text": "LHP > TPP > RE > NE"
+},
+{
+"id": "D",
+"label": "4",
+"text": "LHP > TPP > NE > RE"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.44",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Around 2017-18, thermal plants produced about three-quarters of India's electricity, followed by large hydro (about 10%), other renewables (about 8%) and nuclear (about 3%). Renewable generation grew quickly and overtook large hydro in later years, so the order reflects the position at the time of the exam.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q045",
+"number": 45,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following is considered as major source of pollution in rivers of India ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Unregulated small scale industry"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Untreated sewage"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Agricultural run-off"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Thermal power plants"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.45",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "CPCB assessments show that untreated domestic sewage from towns and cities is the largest source of river pollution in India. Industrial effluents and agricultural run-off contribute, but less than sewage.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q046",
+"number": 46,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "India has the largest Higher Education System in the World after :\n(a) The United States of America\n(b) Australia\n(c) China\n(d) United Kingdom (U.K.)\nSelect the correct answer from the code given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a) and (c) only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.46",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "By enrolment, India's higher education system was the third largest in the world, after China and the USA. Australia and the UK have far smaller systems.",
+"topicId": "ugc-p1-u10-c02-t01",
+"chapterId": "ugc-p1-u10-c02",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q047",
+"number": 47,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Prime Minister Research Fellowship is for students pursuing Ph.D programme in :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "State and Central Universities"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Central Universities, IISc, IITs, NITs, IISERs and IIITs"
+},
+{
+"id": "C",
+"label": "3",
+"text": "IISc, IITs, NITs, IISERs, IIITs, State and Central Universities"
+},
+{
+"id": "D",
+"label": "4",
+"text": "IITs and IISc"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.47",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "When the Prime Minister's Research Fellowship was launched in 2018, it was for PhD programmes in the IITs and IISc (with candidates drawn from IITs, IISc, IISERs, NITs and IIITs). It was extended to more institutions in later years, so the answer reflects the scheme at the time of the exam.",
+"topicId": "ugc-p1-u10-c02-t01",
+"chapterId": "ugc-p1-u10-c02",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q048",
+"number": 48,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Leader of the Opposition is a member of committees which select :\n(a) the Central Information Commissioner\n(b) the Central Vigilance Commissioner\n(c) the Chairperson of National Human Rights Commission\n(d) the Chairperson of National Commission for Women\nSelect the correct answer from the code given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b) and (d) only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.48",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Leader of the Opposition in the Lok Sabha is a member of the committees that recommend the Chief Information Commissioner, the Central Vigilance Commissioner and the NHRC Chairperson. The NCW Chairperson is nominated by the Central Government without such a committee.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p1-p-q049",
+"number": 49,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following statements are correct about gender budgeting ?\n(a) It is a separate budget addressing the specific needs of women.\n(b) It assesses the impact of government budget on women.\n(c) It is an accounting exercise.\n(d) It is another budgeting innovation.\nSelect the correct answer from the code given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(b) and (d) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a) and (d) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b), (c) and (d) only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.49",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Gender budgeting is not a separate budget for women; it analyses the whole government budget for its impact on women (b) and is a budgeting innovation (d). It is described as more than an accounting exercise, being a continuous process of planning and review.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p1-p-q050",
+"number": 50,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2018-07-p1-p",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following are the barriers to citizen-centric administration in India ?\n(a) Wooden and inflexible attitude of the civil servants\n(b) Ineffective implementation of laws and rules\n(c) Awareness of rights and duties of citizens\n(d) Lack of job opportunities for the youth\nSelect the correct answer from the code given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b) and (d) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a) and (b) only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper I, Set P, Q.50",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Rigid, inflexible attitudes of civil servants and poor implementation of laws and rules are standard barriers to citizen-centric administration (2nd ARC). Citizen awareness of rights and duties is an enabler, and youth unemployment is an economic issue, not an administrative barrier.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-24 (English pages, even-numbered)",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 49
+}
+}

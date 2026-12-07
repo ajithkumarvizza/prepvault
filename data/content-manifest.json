@@ -1,0 +1,86 @@
+{
+  "version": "2026.12.07-2",
+  "files": [
+    {
+      "path": "data/exam-config/exams.json",
+      "kind": "exams",
+      "version": "1"
+    },
+    {
+      "path": "data/syllabus/ugc-p1.json",
+      "kind": "syllabus",
+      "version": "1"
+    },
+    {
+      "path": "data/syllabus/ugc-p2.json",
+      "kind": "syllabus",
+      "version": "1"
+    },
+    {
+      "path": "data/syllabus/rbi-general.json",
+      "kind": "syllabus",
+      "version": "1"
+    },
+    {
+      "path": "data/materials/ugc-p1-a.json",
+      "kind": "materials",
+      "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/materials/ugc-p1-b.json",
+      "kind": "materials",
+      "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/materials/rbi-general.json",
+      "kind": "materials",
+      "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/ugc-p1-practice.json",
+      "kind": "questions",
+      "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/ugc-p2-practice.json",
+      "kind": "questions",
+      "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/rbi-general-practice.json",
+      "kind": "questions",
+      "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/catalog/pyq-catalog.json",
+      "kind": "catalog",
+      "version": "89c4dc8e1956"
+    },
+    {
+      "path": "data/catalog/ugc-official-catalog.json",
+      "kind": "catalog",
+      "version": "e34bc922dc28"
+    },
+    {
+      "path": "data/pyq/index.json",
+      "kind": "pyq-index",
+      "version": "f317247b6c5f"
+    },
+    {
+      "path": "data/content/formulas.json",
+      "kind": "formulas",
+      "version": "1",
+      "optional": true
+    }
+  ],
+  "static": [
+    "data/content/interview.json",
+    "data/content/descriptive-prompts.json"
+  ]
+}

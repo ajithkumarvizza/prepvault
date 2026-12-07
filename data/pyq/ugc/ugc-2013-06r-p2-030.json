@@ -1,0 +1,2818 @@
+{
+"paperId": "ugc-2013-06r-p2-030",
+"catalog": {
+"id": "ugc-2013-06r-p2-030",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-06r",
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"year": 2013,
+"month": 9,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "30",
+"subjectName": "English",
+"subjectId": "ugc-p2-030",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2013_reconducted_08092013.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2013_0809.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2013-06r-p2-030-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In the following cluster of poems by Shelley, which one has the voyage motif ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "“Adonais”"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Revolt of Islam"
+},
+{
+"id": "C",
+"label": "C",
+"text": "“Ode to the West Wind”"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Alastor"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Shelley's Alastor, or The Spirit of Solitude (1816) follows a Poet who sets out on a long, solitary voyage by boat in search of an ideal vision, so the voyage motif is central to it. Adonais is a pastoral elegy, and the other two poems lack a voyage structure.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In Sydney’s sonnet sequence, Astrophil and Stella, the final sonnet (#108)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "brings no resolution"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ends in joy"
+},
+{
+"id": "C",
+"label": "C",
+"text": "brings a definite resolution"
+},
+{
+"id": "D",
+"label": "D",
+"text": "promises another sonnet sequence"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Sonnet 108, the last of Sidney's Astrophil and Stella, ends with Astrophil still caught between joy and grief over Stella: the sequence closes without resolving his frustrated desire.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who among the following English writers opposed the Licensing Act of 1643 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "John Milton"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Thomas Browne"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Andrew Marvell"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Abraham Cowley"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "John Milton attacked Parliament's Licensing Order of 1643 (pre-publication censorship of printing) in Areopagitica (1644), his celebrated defence of the freedom of the press.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who claimed : “I have not published a single paper that is not written in a spirit of benevolence and with a love of mankind” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Pope"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Dryden"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Swift"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Addison"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Joseph Addison made this claim about his periodical essays in The Spectator, which aimed to improve manners and morals in a benevolent, good-humoured spirit.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "A protagonist writes a letter of confession, but it gets lost under the carpet only to be found on the wedding day. Who is the protagonist ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Bathsheba"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Lucetta"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sue"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Tess"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Hardy's Tess of the d'Urbervilles, Tess slips a letter confessing her past under Angel Clare's door, but it goes under the carpet; she finds it unread on the wedding day.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In an age of pressurized happiness, we sometimes grow insensitive to subtle joys. The italicised words are an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a transferred epithet"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a simile"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a metaphor"
+},
+{
+"id": "D",
+"label": "D",
+"text": "a hyperbaton"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In a transferred epithet (hypallage) an adjective is shifted from the thing it properly qualifies to another word: 'pressurized' really describes the people or the age, not the happiness itself.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In Graham Greene’s Brighton Rock, Hale is murdered with the help of ‘brighton rock’ which is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a kind of sugar-candy"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a form of grenade"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a baton"
+},
+{
+"id": "D",
+"label": "D",
+"text": "a kind of rock"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Brighton rock is the hard stick of sugar candy sold at the seaside resort. In Greene's novel a stick of rock is linked to Hale's murder, and the candy, with its lettering running all through, becomes a symbol of unchanging nature.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q008",
+"number": 8,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which poet among this group does not belong to the ‘Auden Generation’ group of poets ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Stephen Spender"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Alun Lewis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Cecil Day Lewis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Louis Macneice"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The 'Auden Generation' (the 'Pylon poets' or MacSpaunday) were W. H. Auden, Stephen Spender, Cecil Day Lewis and Louis MacNeice. Alun Lewis was a Welsh poet of the Second World War and not part of this group.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q009",
+"number": 9,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In Lord of the Flies which character comes to realize that the ‘beast’ is actually the evil inside the boys themselves and it is that which is breaking things up ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Jack"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Simon"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Roger"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Ralph"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Golding's Lord of the Flies, Simon realises (in his encounter with the Lord of the Flies) that the 'beast' is not an external creature but the evil within the boys themselves.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q010",
+"number": 10,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which text exemplifies the anti-Victorian feeling prevalent in the early twentieth century ?\nCode :\nI. Eminent Victorians\nII. Jungle Book\nIII. Philistine Victorians\nIV. The Way of All Flesh\nThe correct combination according to the code is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "II and IV are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I and IV are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "III and IV are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "II and III are correct."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Lytton Strachey's Eminent Victorians (1918) debunked Victorian heroes, and Samuel Butler's The Way of All Flesh (published 1903) attacked Victorian family life and religious hypocrisy. Both express the early twentieth-century reaction against Victorianism; Kipling's Jungle Book does not.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "What event allowed mainstream British theatre companies to commission and perform work that was politically, socially and sexually controversial without fear of censorship ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The abolition of the Lord Chamberlain’s office in 1968."
+},
+{
+"id": "B",
+"label": "B",
+"text": "The illegal performance of works by Howard Brenton and Edward Bond."
+},
+{
+"id": "C",
+"label": "C",
+"text": "The collapse of liberal humanist consensus in the late 1960s."
+},
+{
+"id": "D",
+"label": "D",
+"text": "A combined appeal to the Queen by a group of London dramatists."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Theatres Act 1968 abolished the Lord Chamberlain's power to license plays. This ended stage censorship in Britain and allowed companies to stage politically and sexually controversial work.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q012",
+"number": 12,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The Wife of Bath’s philosophy of marriage shows that she",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "is a strong person with keen awareness of her own rights."
+},
+{
+"id": "B",
+"label": "B",
+"text": "tends to say one thing and do the opposite."
+},
+{
+"id": "C",
+"label": "C",
+"text": "cares only for pleasure, not for right and wrong."
+},
+{
+"id": "D",
+"label": "D",
+"text": "trusts thought too much instead of feeling."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In her Prologue the Wife of Bath argues from experience for female 'maistrie' (sovereignty) in marriage, showing herself to be a strong person keenly aware of her own rights.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q013",
+"number": 13,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which of the following characters is killed in Achebe’s Things Fall Apart in conformity with an African tribal custom ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Okonkwo"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Obierika"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ikemefuna"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Nwoye"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Things Fall Apart the Oracle of the Hills and Caves decrees that Ikemefuna, the boy given to Umuofia as compensation, must be killed, and Okonkwo himself strikes the fatal blow.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q014",
+"number": 14,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "“We will do it, I tell you; we will do it.” The repetition of a phrase is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Antiphrasis"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Diacope"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Aposiopesis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Enumeratio"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Diacope is the repetition of a word or phrase with one or more intervening words, as in 'we will do it, I tell you; we will do it'. Antiphrasis is ironic use of a word in the opposite sense, and aposiopesis is breaking off mid-sentence.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q015",
+"number": 15,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Find the poet who is the odd one in the group :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Wallace Stevens"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Robert Lowell"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sylvia Plath"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Anne Sexton"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Robert Lowell, Sylvia Plath and Anne Sexton are the leading American Confessional poets. Wallace Stevens, an earlier modernist poet of imagination and abstraction, is the odd one out.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q016",
+"number": 16,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which one of the following characters in Shakespeare’s Tempest is associated with the Earth ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Ferdinand"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ariel"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Caliban"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Prospero"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Caliban, the 'thing of darkness' whom Prospero addresses as 'Thou earth', is associated with the element of earth, while Ariel is associated with air (and fire).",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q017",
+"number": 17,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In the Advancement of Learning Bacon attempted a preliminary survey of the entire field of learning, by analyzing the principal obstacles to its advancement. Identify from among the following choices the one that he did not mention as an obstacle :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Rhetoric"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Medieval scholasticism"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Inductive method"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Pseudo sciences"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In The Advancement of Learning Bacon criticises the 'distempers' of learning, such as excessive concern with rhetoric and words, scholastic disputation and pseudo-sciences. The inductive method is what he himself advocated, so he did not treat it as an obstacle.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q018",
+"number": 18,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who among this group of young male characters in Jane Austen’s novels is not sent to the University for education ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Tom Bertram"
+},
+{
+"id": "B",
+"label": "B",
+"text": "John Thorpe"
+},
+{
+"id": "C",
+"label": "C",
+"text": "James Morland"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Henry Tilney"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key gives Henry Tilney of Northanger Abbey. John Thorpe and James Morland are presented as Oxford friends in the same novel, and Tom Bertram is the heir in Mansfield Park; the key treats Henry Tilney as the one not sent to university.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Could not independently confirm from the novels which character is never described as attending university; explanation follows the official key."
+},
+{
+"id": "ugc-2013-06r-p2-030-q019",
+"number": 19,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Charles Dickens caricatured utilitarian thinking with telling directness in his portrayal of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Paul Dombey"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Thomas Gradgrind"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Philip Pirrip"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Harold Skimpole"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Thomas Gradgrind in Hard Times, with his insistence on 'Facts' and calculation, is Dickens's caricature of utilitarian thinking.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q020",
+"number": 20,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which one of the following playwrights will not be covered under the category / term ‘Theatre of the Absurd’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Jean Genet"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Jean Giraudoux"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Samuel Beckett"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Eugene Ionesco"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Martin Esslin's 'Theatre of the Absurd' covers Beckett, Ionesco, Genet, Adamov and others. Jean Giraudoux was an earlier French dramatist of a more poetic, classical style and is not classed among the absurdists.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q021",
+"number": 21,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "match",
+"text": "The following are two lists of lines from poems and their titles. Match them :\nList – I (Lines from poems)\nI. “The squat pen rests as snug as a gun.”\nII. “A serious house on serious earth it is.”\nIII. “Time held me green and dying.”\nIV. “I hold creation in my foot.”\nList – II (Titles of poems)\n1. “Church Going”\n2. “Hawk-Roosting”\n3. “Digging”\n4. “Fern Hill”\nWhich is the correct combination according to the above code ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-4, II-1, III-2, IV-3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-2, II-3, III-4, IV-1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-1, II-2, III-3, IV-4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-3, II-1, III-4, IV-2"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'The squat pen rests; snug as a gun' is from Heaney's 'Digging'; 'A serious house on serious earth it is' from Larkin's 'Church Going'; 'Time held me green and dying' from Dylan Thomas's 'Fern Hill'; and 'I hold Creation in my foot' from Ted Hughes's 'Hawk Roosting', giving 3, 1, 4, 2.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Lists and code table rebuilt from the page image (the parser lost one value from each code); codes written as pairings."
+},
+{
+"id": "ugc-2013-06r-p2-030-q022",
+"number": 22,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "_________ is the use of words whose pronunciation imitates the sound the word describes.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Alliteration"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Onomatopoeia"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Oxymoron"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Enthymeme"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Onomatopoeia is the use of words whose sound imitates what they denote (buzz, hiss, murmur). Alliteration is repetition of initial consonants, oxymoron joins contradictory terms, and enthymeme is a syllogism with a suppressed premise.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q023",
+"number": 23,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "sequence",
+"text": "Arrange the following books in the order in which they appeared. Use the code given below :\nI. The Dictionary of the English Language\nII. The History of Rasselas\nIII. The Vanity of Human Wishes\nIV. Lives of the English Poets\nWhich is the correct combination according to the above code ?\nCode :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "III, I, II, IV"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, II, III, IV"
+},
+{
+"id": "C",
+"label": "C",
+"text": "IV, III, II, I"
+},
+{
+"id": "D",
+"label": "D",
+"text": "II, III, I, IV"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Samuel Johnson's works appeared as The Vanity of Human Wishes (1749), A Dictionary of the English Language (1755), Rasselas (1759) and Lives of the English Poets (1779–81), i.e. III, I, II, IV.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q024",
+"number": 24,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "sequence",
+"text": "Arrange the following forms in the order in which they appeared. Use the code given below :\nI. commedia dell’arte\nII. confessional poetry\nIII. agitprop\nIV. picaresque novel\nThe correct combination is :\nCode :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "IV, I, II, III"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, IV, III, II"
+},
+{
+"id": "C",
+"label": "C",
+"text": "II, IV, I, III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, III, IV, II"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Commedia dell'arte arose in sixteenth-century Italy, the picaresque novel began with Lazarillo de Tormes (1554), agitprop theatre emerged in Soviet Russia in the 1920s, and confessional poetry belongs to late-1950s America, giving I, IV, III, II.",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q025",
+"number": 25,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which of the following poems deals with neighbourly relations ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "“Birches”"
+},
+{
+"id": "B",
+"label": "B",
+"text": "“Home Burial”"
+},
+{
+"id": "C",
+"label": "C",
+"text": "“Mending Wall”"
+},
+{
+"id": "D",
+"label": "D",
+"text": "“Stopping by Woods on a Snowy Evening”"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Robert Frost's 'Mending Wall' describes two neighbours repairing the wall between their farms and questions the saying 'Good fences make good neighbors'.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q026",
+"number": 26,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "match",
+"text": "The following are two lists of writers and their works. Match them :\nList – I (Writers)\nI. Katherine Susannah Prichard\nII. Colin Johnson\nIII. Sally Morgan\nIV. Jack Davis\nList – II (Works)\n1. Barungin\n2. My Place\n3. Wild Cat Falling\n4. Coonardoo\nWhich is the correct combination according to the above code ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-3, II-2, III-1, IV-4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-4, II-3, III-2, IV-1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-2, II-1, III-4, IV-3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-1, II-4, III-3, IV-2"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Katharine Susannah Prichard wrote Coonardoo (1929); Colin Johnson (Mudrooroo) wrote Wild Cat Falling (1965); Sally Morgan wrote the memoir My Place (1987); and Jack Davis wrote the play Barungin (1988), giving 4, 3, 2, 1.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Lists and code table rebuilt from the page image (the parser lost values from the codes); codes written as pairings."
+},
+{
+"id": "ugc-2013-06r-p2-030-q027",
+"number": 27,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "How does John Stuart Mill define ‘happiness’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Doing what one wants to do"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Leading a fulfilling life"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Pleasure and the absence of pain"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Virtuous activity"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Utilitarianism Mill defines happiness as 'pleasure, and the absence of pain', and unhappiness as pain and the privation of pleasure.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q028",
+"number": 28,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "“Had we but world enough, and time,\nThis coyness, lady, were no crime …\nBut at my back I always hear\nTime’s winged chariot hurrying near.”\nAndrew Marvell in these lines emphasizes the theme of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "love"
+},
+{
+"id": "B",
+"label": "B",
+"text": "love and transience"
+},
+{
+"id": "C",
+"label": "C",
+"text": "love and political passion"
+},
+{
+"id": "D",
+"label": "D",
+"text": "love and flattery"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In 'To His Coy Mistress' the speaker woos the lady (love) while stressing that life is short and 'Time's winged chariot' is approaching (transience), the carpe diem theme.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q029",
+"number": 29,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "match",
+"text": "The following are two lists of dramatists and their plays. Match them :\nList – I (Dramatists)\nI. George Etheredge\nII. William Wycherley\nIII. John Vanbrugh\nIV. William Congreve\nList – II (Plays)\n1. The Country Wife\n2. The Man of Mode\n3. The Double Dealer\n4. The Provok’d Wife\nThe correct combination is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-2, II-3, III-4, IV-1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-3, II-2, III-1, IV-4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-4, II-3, III-2, IV-1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-2, II-1, III-4, IV-3"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Restoration comedies: Etherege's The Man of Mode (1676), Wycherley's The Country Wife (1675), Vanbrugh's The Provok'd Wife (1697) and Congreve's The Double Dealer (1693), giving 2, 1, 4, 3.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Lists and code table rebuilt from the page image (the parser scrambled the codes); codes written as pairings."
+},
+{
+"id": "ugc-2013-06r-p2-030-q030",
+"number": 30,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "match",
+"text": "The following are two lists of writers and their works. Match them :\nList – I (Writers)\nI. Uma Parameswaran\nII. Bharati Mukherjee\nIII. Michael Ondaatje\nIV. Cyril Dabydeen\nList – II (Works)\n1. Drums of My Flesh\n2. Trishanku\n3. Jasmine\n4. Anil’s Ghost\nWhich is the correct combination according to the above code ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-1, II-3, III-2, IV-4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-3, II-4, III-1, IV-2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-2, II-3, III-4, IV-1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-4, II-1, III-3, IV-2"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Uma Parameswaran wrote Trishanku; Bharati Mukherjee wrote Jasmine (1989); Michael Ondaatje wrote Anil's Ghost (2000); and Cyril Dabydeen wrote Drums of My Flesh (2005), giving 2, 3, 4, 1.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Lists and code table rebuilt from the page image (the parser lost values from the codes); codes written as pairings."
+},
+{
+"id": "ugc-2013-06r-p2-030-q031",
+"number": 31,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Dryden’s dramatization of Paradise Lost is entitled",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "All for Love"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The State of Innocence"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Annus Mirabilis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Religio Medici"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Dryden adapted Paradise Lost as a rhymed opera, The State of Innocence, and Fall of Man (1677). All for Love is his version of Antony and Cleopatra, and Religio Medici is by Sir Thomas Browne.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q032",
+"number": 32,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Two pioneering feminist tracts, Kate Millet’s Sexual Politics and Germaine Greer’s The Female Eunuch were published in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1969"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1968"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1970"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1967"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Kate Millett's Sexual Politics and Germaine Greer's The Female Eunuch were both published in 1970 and became foundational texts of second-wave feminism.",
+"unitId": "ugc-p2-030-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q033",
+"number": 33,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who defined poetry as ‘the best words in the best order’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Wordsworth"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Coleridge"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Keats"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Shelley"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Coleridge, in his Table Talk (1827), contrasted prose as 'words in their best order' with poetry as 'the best words in the best order'.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q034",
+"number": 34,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "What did Thomas Carlyle mean by “Close thy Byron; open thy Goethe” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Britain’s pre-eminence as a global power will depend on mastery of foreign languages."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Abandon the introspection of the Romantics and turn to the higher moral purpose found in Goethe."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Even a foreign author is better than a home-grown scoundrel."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Leave England and emigrate to Germany."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In Sartor Resartus Carlyle urged readers to turn from Byronic self-absorbed Romantic despair to Goethe's ideal of renunciation, work and higher moral purpose.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q035",
+"number": 35,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Conrad’s Heart of Darkness presents two conflicting discourses present in his own culture. Identify the two discourses from the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Modernism and anti-colonialism"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Modernism and structuralism"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Anti-colonialism and Eurocentricism"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Material culturalism and tribalism"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Heart of Darkness exposes the brutality of Belgian imperialism (an anti-colonial strand) while still representing Africa and Africans through a Eurocentric lens, as Achebe famously argued. The text thus holds both discourses in tension.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q036",
+"number": 36,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who among the following poets defined free verse as playing tennis without a net ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Robert Frost"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ezra Pound"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Philip Larkin"
+},
+{
+"id": "D",
+"label": "D",
+"text": "William Carlos Williams"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Robert Frost famously remarked that writing free verse is like 'playing tennis without a net', expressing his preference for metre and form.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q037",
+"number": 37,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Christopher Marlowe wrote all the following plays except",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Tamburlaine the Great"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Jew of Malta"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Richard III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Edward II"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Tamburlaine the Great, The Jew of Malta and Edward II are by Christopher Marlowe, whereas Richard III is by Shakespeare.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q038",
+"number": 38,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "According to Barthes, a text which draws attention to its artifice, to the ways in which it is structured, is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "writerly text"
+},
+{
+"id": "B",
+"label": "B",
+"text": "aesthetic text"
+},
+{
+"id": "C",
+"label": "C",
+"text": "readerly text"
+},
+{
+"id": "D",
+"label": "D",
+"text": "formal text"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In S/Z Barthes distinguishes the 'readerly' (lisible) text, which is consumed passively, from the 'writerly' (scriptible) text, which foregrounds its own construction and invites the reader to produce meaning. The official key treats the text that draws attention to its own artifice as writerly.",
+"unitId": "ugc-p2-030-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q039",
+"number": 39,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which of the following descriptions is not applicable to Pope’s The Rape of the Lock ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A mock heroic poem"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Written in heroic couplets"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Pope’s tribute to Queen Anne"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Produced in two versions, consisting of 2 and 5 cantos"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Rape of the Lock is a mock-heroic poem in heroic couplets, first published in two cantos (1712) and then expanded to five (1714). It was written to reconcile two families after the Petre–Fermor quarrel, not as a tribute to Queen Anne.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q040",
+"number": 40,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "From the following list, choose the work which is not written by E.M. Forster :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Where Angels Fear to Tread"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Maurice"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A Room of One’s Own"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Longest Journey"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Where Angels Fear to Tread, Maurice and The Longest Journey are novels by E. M. Forster. A Room of One's Own (1929) is Virginia Woolf's feminist essay.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q041",
+"number": 41,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The ‘Vulgate Bible’ was prepared to make the Bible available to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the ecclesiastics"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the elite class"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the courtiers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "the common men"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "St Jerome's Latin translation of the Bible (late 4th century) was called the Vulgate (versio vulgata, the 'common version') because it rendered scripture in the common Latin of the time, making it accessible to ordinary people.",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q042",
+"number": 42,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Literary works such as Charles Dickens’s David Copperfield, Samuel Butler’s The Way of All Flesh and James Joyce’s A Portrait of the Artist as a Young Man provide examples of which following novelistic form ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Nouveau roman or new novel"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Epistolary novel"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Bildugsroman"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Historical novel"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "David Copperfield, The Way of All Flesh and A Portrait of the Artist as a Young Man trace a protagonist's growth from childhood to maturity. That makes them examples of the Bildungsroman, the novel of formation.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'Bildugsroman' in option (C) is a misprint for Bildungsroman; kept as printed."
+},
+{
+"id": "ugc-2013-06r-p2-030-q043",
+"number": 43,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "“I fall upon the thorns of life ! I bleed !” expresses a pathetic cry of a wounded heart from “Ode to the West Wind” by Shelley. The poem consists of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "fourteen line terza rima stanzas"
+},
+{
+"id": "B",
+"label": "B",
+"text": "four-lined stanza characterized by swift action"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a particular rhyme scheme in a villanelle"
+},
+{
+"id": "D",
+"label": "D",
+"text": "an unstressed syllable followed by a stressed one"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Ode to the West Wind' consists of five fourteen-line sections, each made of four terza rima tercets (aba bcb cdc ded) and a closing couplet.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q044",
+"number": 44,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In the Fall of Hyperion Keats’s Muse figure is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Thea"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Moneta"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lamia"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Calliope"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In The Fall of Hyperion: A Dream, the poet-dreamer is tested and guided by Moneta, the veiled priestess who acts as Keats's Muse figure (identified with Mnemosyne).",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q045",
+"number": 45,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "What literary work best captures a sense of the political turmoil particularly regarding the issue of religion just after the Restoration ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Gay’s Beggar’s Opera"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Butler’s Hudibras"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Pope’s Dunciad"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Dryden’s Absalom and Achitophel"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives Dryden's Absalom and Achitophel (1681). It allegorises the Exclusion Crisis and the Popish Plot, the political–religious turmoil over a Catholic succession after the Restoration.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Butler's Hudibras (1663–78), a satire on Puritan religious zeal written immediately after the Restoration, arguably fits 'just after the Restoration ... the issue of religion' better than Absalom and Achitophel (1681); the key is debatable."
+},
+{
+"id": "ugc-2013-06r-p2-030-q046",
+"number": 46,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who among the Victorian authors has described himself/herself as an agnostic ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Matthew Arnold"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Charles Dickens"
+},
+{
+"id": "C",
+"label": "C",
+"text": "George Eliot"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Thomas Hardy"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "George Eliot, who translated Strauss and Feuerbach and lost her Christian faith early, described herself as an agnostic, in keeping with the Victorian crisis of faith.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q047",
+"number": 47,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Preface to Frantz Fanon’s The Wretched of the Earth was written by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Aime Cesaire"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ania Loomba"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Jean Paul Sartre"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Edward Said"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Jean-Paul Sartre wrote the famous preface to Frantz Fanon's The Wretched of the Earth (Les Damnés de la Terre, 1961).",
+"unitId": "ugc-p2-030-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q048",
+"number": 48,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who among the following theorists formulated the concept of the utile dulci, profit combined with delight ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Plato"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Aristotle"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Horace"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Longinus"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the Ars Poetica Horace says the poet who mixes the useful with the sweet (utile dulci) wins every vote, delighting the reader while instructing.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q049",
+"number": 49,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Out of the four humours of the body, the Jacobeans thought of themselves as specially prone to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "choler"
+},
+{
+"id": "B",
+"label": "B",
+"text": "blood"
+},
+{
+"id": "C",
+"label": "C",
+"text": "phlegm"
+},
+{
+"id": "D",
+"label": "D",
+"text": "melancholy"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Jacobean England was preoccupied with melancholy (black bile), the humour most associated with scholars, malcontents and wits, as seen in Hamlet, the malcontent figures of revenge tragedy and Burton's Anatomy of Melancholy (1621).",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-030-q050",
+"number": 50,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06r-p2-030",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Who among the following Romantic poets ended his life, lauded and respected as ‘The Sage of Highgate’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "William Blake"
+},
+{
+"id": "B",
+"label": "B",
+"text": "S.T. Coleridge"
+},
+{
+"id": "C",
+"label": "C",
+"text": "P.B. Shelley"
+},
+{
+"id": "D",
+"label": "D",
+"text": "William Wordsworth"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (English), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In his last years Coleridge lived at Highgate with Dr James Gillman, where admirers visited him as 'the Sage of Highgate'.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2013-06r-p2-030-key",
+"paperId": "ugc-2013-06r-p2-030",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2013_0809_updatekeys/SC030_II.pdf",
+"answers": {
+"1": "D",
+"2": "A",
+"3": "A",
+"4": "D",
+"5": "D",
+"6": "A",
+"7": "A",
+"8": "B",
+"9": "B",
+"10": "B",
+"11": "A",
+"12": "A",
+"13": "C",
+"14": "B",
+"15": "A",
+"16": "C",
+"17": "C",
+"18": "D",
+"19": "B",
+"20": "B",
+"21": "D",
+"22": "B",
+"23": "A",
+"24": "B",
+"25": "C",
+"26": "B",
+"27": "C",
+"28": "B",
+"29": "D",
+"30": "C",
+"31": "B",
+"32": "C",
+"33": "B",
+"34": "B",
+"35": "C",
+"36": "A",
+"37": "C",
+"38": "A",
+"39": "C",
+"40": "C",
+"41": "D",
+"42": "C",
+"43": "A",
+"44": "B",
+"45": "D",
+"46": "C",
+"47": "C",
+"48": "C",
+"49": "D",
+"50": "B"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-7",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

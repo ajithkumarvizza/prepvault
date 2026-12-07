@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · PrepVault</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <script>
+    // GitHub Pages serves this page for any missing path, at any depth, so relative links would be
+    // wrong here. Find where the app lives by probing each parent folder for its service-worker
+    // file (works for USER.github.io/REPO/, USER.github.io/ and custom domains alike), then open the
+    // app, keeping a deep link such as /REPO/history as #/history.
+    (async function () {
+      var parts = location.pathname.split('/').filter(Boolean);
+      for (var i = parts.length; i >= 0; i--) {
+        var base = '/' + parts.slice(0, i).join('/') + (i ? '/' : '');
+        try {
+          var res = await fetch(base + 'sw-precache.js', { method: 'HEAD', cache: 'no-store' });
+          if (!res.ok) continue;
+          var rest = parts.slice(i).join('/').replace(/index\.html$/, '');
+          var hash = location.hash.indexOf('#/') === 0 ? location.hash : (rest && /^[\w\-\/]+$/.test(rest) ? '#/' + rest : '#/dashboard');
+          location.replace(base + hash);
+          return;
+        } catch (e) { /* offline or blocked: try the next folder */ }
+      }
+      document.getElementById('home').hidden = false;
+    })();
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #0b1530; color: #e3e9f7; padding: 24px; box-sizing: border-box; }
+    main { max-width: 420px; text-align: center; }
+    a { display: inline-block; margin-top: 16px; padding: 12px 20px; border-radius: 10px; background: #0e958b; color: #fff; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>PrepVault pages live after the <code>#</code> in the address, for example <code>…/#/dashboard</code>. Taking you to the app…</p>
+    <a id="home" href="/" hidden>Open PrepVault</a>
+  </main>
+</body>
+</html>

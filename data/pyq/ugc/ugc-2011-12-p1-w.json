@@ -1,0 +1,3538 @@
+{
+"paperId": "ugc-2011-12-p1-w",
+"catalog": {
+"id": "ugc-2011-12-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2011-12",
+"cycle": "December 2011",
+"year": 2011,
+"month": 12,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_dec2011.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2011-12-p1-w-q001",
+"number": 1,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Photo bleeding means",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Photo cropping"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Photo placement"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Photo cutting"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Photo colour adjustment"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In print layout, a photo 'bleeds' when it runs beyond the trim edge of the page, so part of it is cut off when the page is trimmed and the picture reaches the very edge. Of the options this is closest to photo cutting. Cropping, by contrast, is the deliberate editorial trimming of a picture before placement. With no official key, this answer is uncertain.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2011-12-p1-w-q002",
+"number": 2,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "While designing communication strategy feed-forward studies are conducted by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Audience"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Communicator"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Satellite"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Media"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Feed-forward is information gathered before a message is sent, for example audience research or pre-testing, so that the message can be designed well. The communicator (sender) does these studies. Feedback, by contrast, comes from the audience after the message is received.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q003",
+"number": 3,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "In which language the newspapers have highest circulation ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "English"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hindi"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Bengali"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Tamil"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Around the time of this exam, Hindi newspapers had the largest circulation in India, according to Registrar of Newspapers for India (RNI) data, well ahead of English.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q004",
+"number": 4,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Aspect ratio of TV Screen is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "4 : 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 : 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2 : 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2 : 4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Aspect ratio is width : height. The standard (non-widescreen) television of that era was 4 : 3. HD widescreen uses 16 : 9, which is not among the options. 3 : 4 reverses the order.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q005",
+"number": 5,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Communication with oneself is known as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Organisational Communication"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Grapewine Communication"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Interpersonal Communication"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Intrapersonal Communication"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Intrapersonal communication takes place within one person, such as self-talk, thinking and reflection. Interpersonal communication takes place between two or more people.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q006",
+"number": 6,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "The term ‘SITE’ stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Satellite Indian Television Experiment"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Satellite International Television Experiment"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Satellite Instructional Television Experiment"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Satellite Instructional Teachers Education"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "SITE was the Satellite Instructional Television Experiment (1975–76). It used NASA's ATS-6 satellite to broadcast educational programmes to about 2,400 Indian villages.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q007",
+"number": 7,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "What is the number that comes next in the sequence ?\n2, 5, 9, 19, 37, ___",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "76"
+},
+{
+"id": "B",
+"label": "B",
+"text": "74"
+},
+{
+"id": "C",
+"label": "C",
+"text": "75"
+},
+{
+"id": "D",
+"label": "D",
+"text": "50"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Each term is double the previous one, alternately plus 1 and minus 1: 2×2+1 = 5, 5×2−1 = 9, 9×2+1 = 19, 19×2−1 = 37. The next term is therefore 37×2+1 = 75.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Find the next letter for the series MPSV..…",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "X"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Y"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Z"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each letter is three places after the previous one: M (13), P (16), S (19), V (22). The next is 25, which is Y.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "If ‘367’ means ‘I am happy’; ‘748’ means ‘you are sad’ and ‘469’ means ‘happy and sad’ in a given code, then which of the following represents ‘and’ in that code ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "6"
+},
+{
+"id": "C",
+"label": "C",
+"text": "9"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'happy' appears in the first and third codes, and the digit common to 367 and 469 is 6. 'sad' appears in the second and third, and the common digit of 748 and 469 is 4. The remaining digit of 469, which is 9, must mean 'and'.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "The basis of the following classification is ‘animal’, ‘man’, ‘house’, ‘book’, and ‘student’ :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Definite descriptions"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Proper names"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Descriptive phrases"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Common names"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each word is a common noun (general term) that can apply to any member of a class. A proper name refers to one particular individual, and a definite description is a phrase like 'the author of Gitanjali'.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "assertion-reason",
+"text": "Assertion (A) : The coin when flipped next time will come up tails.\nReason (R) : Because the coin was flipped five times in a row, and each time it came up heads.\nChoose the correct answer from below :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both (A) and (R) are false, and (R) is the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is doubtful, (R) is true, and (R) is not the correct explanation of (A)."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(A) is doubtful, (R) is false, and (R) is the correct explanation of (A)."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Coin flips are independent, so past results cannot guarantee the next outcome. The assertion is therefore only doubtful (tails has a 50% chance). R is a given fact, but using it to support A is the gambler's fallacy, so R does not explain A.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "The relation ‘is a sister of’ is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "non-symmetrical"
+},
+{
+"id": "B",
+"label": "B",
+"text": "symmetrical"
+},
+{
+"id": "C",
+"label": "C",
+"text": "asymmetrical"
+},
+{
+"id": "D",
+"label": "D",
+"text": "transitive"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "If A is a sister of B, B may or may not be a sister of A (B could be her brother). A relation that sometimes holds in reverse and sometimes does not is non-symmetrical. It is not symmetrical (that would require it always to hold in reverse) or asymmetrical (never). It is not strictly transitive either, because A sister of B and B sister of A does not make A a sister of herself.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q013",
+"number": 13,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "If the proposition “Vegetarians are not meat eaters” is false, then which of the following inferences is correct ? Choose from the codes given below :\n1. “Some vegetarians are meat eaters” is true.\n2. “All vegetarians are meat eaters” is doubtful.\n3. “Some vegetarians are not meat eaters” is true.\n4. “Some vegetarians are not meat eaters” is doubtful.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1, 2 and 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2, 3 and 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1, 3 and 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1, 2 and 4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Vegetarians are not meat eaters' is an E proposition (No V is M). If E is false, its contradictory I ('Some V are M') is true, while the A and O propositions cannot be determined, so they are doubtful. That makes 1, 2 and 4 correct, and 3 wrong.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q014",
+"number": 14,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Determine the nature of the following definition :\n‘Poor’ means having an annual income of ₹ 10,000.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "persuasive"
+},
+{
+"id": "B",
+"label": "B",
+"text": "precising"
+},
+{
+"id": "C",
+"label": "C",
+"text": "lexical"
+},
+{
+"id": "D",
+"label": "D",
+"text": "stipulative"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "A precising definition reduces the vagueness of a word already in use by setting a precise boundary, such as an income cut-off for 'poor'. A stipulative definition gives meaning to a new or newly coined term, and a lexical definition reports ordinary dictionary usage.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q015",
+"number": 15,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which one of the following is not an argument ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "If today is Tuesday, tomorrow will be Wednesday."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Since today is Tuesday, tomorrow will be Wednesday."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ram insulted me so I punched him in the nose."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Ram is not at home, so he must have gone to town."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A conditional ('If p then q') asserts only a link between two statements. It does not claim that the premise is true, so it is not an argument. (B) and (D) state a premise and draw a conclusion from it. Note that (C) is better read as an explanation of an action than as an argument, so the item is debatable. (A) is the textbook example of a non-argument.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2011-12-p1-w-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Venn diagram is a kind of diagram to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "represent and assess the truth of elementary inferences with the help of Boolean Algebra of classes."
+},
+{
+"id": "B",
+"label": "B",
+"text": "represent and assess the validity of elementary inferences with the help of Boolean Algebra of classes."
+},
+{
+"id": "C",
+"label": "C",
+"text": "represent but not assess the validity of elementary inferences with the help of Boolean Algebra of classes."
+},
+{
+"id": "D",
+"label": "D",
+"text": "assess but not represent the validity of elementary inferences with the help of Boolean Algebra of classes."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Venn diagrams represent categorical propositions as relations between classes and are used to test whether syllogisms are valid. Logic assesses validity (the form of an argument), not the factual truth of its statements.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Inductive logic studies the way in which a premise may",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "support and entail a conclusion"
+},
+{
+"id": "B",
+"label": "B",
+"text": "not support but entail a conclusion"
+},
+{
+"id": "C",
+"label": "C",
+"text": "neither support nor entail a conclusion"
+},
+{
+"id": "D",
+"label": "D",
+"text": "support a conclusion without entailing it"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In an inductive argument the premises make the conclusion probable but do not guarantee it: they support it without entailing it. Entailment, where true premises make the conclusion certain, is the mark of valid deduction.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following statements are true ? Choose from the codes given below.\n1. Some arguments, while not completely valid, are almost valid.\n2. A sound argument may be invalid.\n3. A cogent argument may have a probably false conclusion.\n4. A statement may be true or false.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 and 2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1, 3 and 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4 alone"
+},
+{
+"id": "D",
+"label": "D",
+"text": "3 and 4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Validity has no degrees, so 1 is false. A sound argument is by definition valid with true premises, so 2 is false. A cogent argument is strong with all premises true, so its conclusion is probably true, which makes 3 false. Only 4 is true: statements, not arguments, are true or false.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q019",
+"number": 19,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "If the side of the square increases by 40%, then the area of the square increases by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "60 %"
+},
+{
+"id": "B",
+"label": "B",
+"text": "40 %"
+},
+{
+"id": "C",
+"label": "C",
+"text": "196 %"
+},
+{
+"id": "D",
+"label": "D",
+"text": "96 %"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The new side is 1.4 times the old, so the new area is 1.4² = 1.96 times the old. That is an increase of 96%. 196% is the new area as a percentage of the old, not the increase.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q020",
+"number": 20,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "There are 10 lamps in a hall. Each one of them can be switched on independently. The number of ways in which hall can be illuminated is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "10^2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1023"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2^10"
+},
+{
+"id": "D",
+"label": "D",
+"text": "10 !"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Each lamp is either on or off, giving 2^10 = 1024 combinations. The single case with all lamps off does not light the hall, so 1024 − 1 = 1023 ways. 2^10 wrongly includes the all-off case.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q021",
+"number": 21,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "How many numbers between 100 and 300 begin or end with 2 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "100"
+},
+{
+"id": "B",
+"label": "B",
+"text": "110"
+},
+{
+"id": "C",
+"label": "C",
+"text": "120"
+},
+{
+"id": "D",
+"label": "D",
+"text": "180"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Numbers from 200 to 299 begin with 2, which gives 100 numbers (those ending in 2 are already counted among them). From 100 to 199, those ending in 2 are 102, 112, …, 192, which gives 10. Total = 110.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q022",
+"number": 22,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "In a college having 300 students, every student reads 5 newspapers and every newspaper is read by 60 students. The number of newspapers required is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "at least 30"
+},
+{
+"id": "B",
+"label": "B",
+"text": "at most 20"
+},
+{
+"id": "C",
+"label": "C",
+"text": "exactly 25"
+},
+{
+"id": "D",
+"label": "D",
+"text": "exactly 5"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Total student-newspaper readings = 300 × 5 = 1500. Each newspaper accounts for 60 readings, so 1500 ÷ 60 = exactly 25 newspapers.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q023",
+"number": 23,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "di",
+"text": "What is the absolute CO2 emission from domestic sector ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1.5 mmt"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2.5 mmt"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1.75 mmt"
+},
+{
+"id": "D",
+"label": "D",
+"text": "0.75 mmt"
+}
+],
+"passage": "The total CO2 emissions from various sectors are 5 mmt. In the Pie Chart given below, the percentage contribution to CO2 emissions from various sectors is indicated.\nSector | Percentage contribution\nThermal power sector | 35%\nTransport sector | 30%\nCommercial sector | 20%\nDomestic sector | 15%",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The domestic sector contributes 15% of 5 mmt: 0.15 × 5 = 0.75 mmt. 1.5 mmt would be 30%, which is the transport sector's share.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints alternative Q23–24 'For Blind Students Only' (page 8: measures of central tendency; normal distribution); this entry uses the standard pie-chart version."
+},
+{
+"id": "ugc-2011-12-p1-w-q024",
+"number": 24,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "di",
+"text": "What is the absolute CO2 emission for combined thermal power and transport sectors ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3.25 mmt"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1.5 mmt"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2.5 mmt"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4 mmt"
+}
+],
+"passage": "The total CO2 emissions from various sectors are 5 mmt. In the Pie Chart given below, the percentage contribution to CO2 emissions from various sectors is indicated.\nSector | Percentage contribution\nThermal power sector | 35%\nTransport sector | 30%\nCommercial sector | 20%\nDomestic sector | 15%",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Thermal power (35%) plus transport (30%) = 65% of 5 mmt = 0.65 × 5 = 3.25 mmt.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints alternative Q23–24 'For Blind Students Only' (page 8: measures of central tendency; normal distribution); this entry uses the standard pie-chart version."
+},
+{
+"id": "ugc-2011-12-p1-w-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following operating system is used on mobile phones ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Windows Vista"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Android"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Windows XP"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Android, developed by Google, is a mobile operating system. Windows Vista and Windows XP are desktop operating systems.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q026",
+"number": 26,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "If (y)x represents a number y in base x, then which of the following numbers is smallest of all ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(1111)2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(1111)8"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(1111)10"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(1111)16"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The same digits have a smaller value in a smaller base. (1111)2 = 8+4+2+1 = 15, while (1111)8 = 585, (1111)10 = 1111 and (1111)16 = 4369.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q027",
+"number": 27,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "High level programming language can be converted to machine language using which of the following ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Oracle"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Compiler"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Mat lab"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Assembler"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A compiler (or interpreter) translates a high-level language into machine code. An assembler translates assembly language, a low-level language. Oracle is a database and MATLAB is a computing environment.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q028",
+"number": 28,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "HTML is used to create",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "machine language program"
+},
+{
+"id": "B",
+"label": "B",
+"text": "high level program"
+},
+{
+"id": "C",
+"label": "C",
+"text": "web page"
+},
+{
+"id": "D",
+"label": "D",
+"text": "web server"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "HTML (HyperText Markup Language) is a markup language that describes the structure and content of web pages. It is not a programming language and does not build servers.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q029",
+"number": 29,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "The term DNS stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Domain Name System"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Defense Nuclear System"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Downloadable New Software"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Dependent Name Server"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "DNS is the Domain Name System, which translates human-readable domain names into numeric IP addresses.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q030",
+"number": 30,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "IPv4 and IPv6 are addresses used to identify computers on the internet. Find the correct statement out of the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Number of bits required for IPv4 address is more than number of bits required for IPv6 address."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Number of bits required for IPv4 address is same as number of bits required for IPv6 address."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Number of bits required for IPv4 address is less than number of bits required for IPv6 address."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Number of bits required for IPv4 address is 64."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An IPv4 address has 32 bits and an IPv6 address has 128 bits, so IPv4 needs fewer bits. Option (D) is wrong because IPv4 is 32 bits, not 64.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q031",
+"number": 31,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following pollutants affects the respiratory tract in humans ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Carbon monoxide"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Nitric oxide"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sulphur di-oxide"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Aerosols"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Sulphur dioxide is a water-soluble irritant gas that acts directly on the upper respiratory tract, causing bronchitis and worsening asthma. Carbon monoxide mainly harms the body by binding to haemoglobin in the blood. Aerosols and nitrogen oxides can also affect the lungs, so (C) is the best rather than the only possible answer.",
+"topicId": "ugc-p1-u09-c03-t03",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q032",
+"number": 32,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following pollutants is not emitted from the transport sector ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Oxides of nitrogen"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Chlorofluorocarbons"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Carbon monoxide"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Poly aromatic hydrocarbons"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Vehicle exhaust contains NOx, CO and polycyclic aromatic hydrocarbons from burning fuel. CFCs come from refrigerants, aerosol propellants and foams, not from fuel combustion.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q033",
+"number": 33,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following sources of energy has the maximum potential in India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Solar energy"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Wind energy"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ocean thermal energy"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Tidal energy"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "India gets about 300 sunny days a year and very large solar radiation, so solar energy has by far the largest renewable potential, much more than wind, tidal or ocean thermal energy.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q034",
+"number": 34,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following is not a source of pollution in soil ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Transport sector"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Agriculture sector"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Thermal power plants"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Hydropower plants"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Soil is polluted by vehicle emissions and fuel spills (transport), fertilisers and pesticides (agriculture), and fly ash and deposited pollutants (thermal plants). Hydropower involves no combustion or chemical inputs, so it is not a significant source of soil pollution.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q035",
+"number": 35,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following is not a natural hazard ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Earthquake"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Tsunami"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Flash floods"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Nuclear accident"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A nuclear accident is a man-made (technological) hazard. Earthquakes, tsunamis and flash floods arise from natural processes.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q036",
+"number": 36,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Ecological footprint represents",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "area of productive land and water to meet the resources requirement"
+},
+{
+"id": "B",
+"label": "B",
+"text": "energy consumption"
+},
+{
+"id": "C",
+"label": "C",
+"text": "CO2 emissions per person"
+},
+{
+"id": "D",
+"label": "D",
+"text": "forest cover"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The ecological footprint measures the biologically productive land and water area needed to supply the resources a person or population uses and to absorb its wastes. CO2 emissions per person is the related but narrower 'carbon footprint'.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q037",
+"number": 37,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "The aim of value education to inculcate in students is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the moral values"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the social values"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the political values"
+},
+{
+"id": "D",
+"label": "D",
+"text": "the economic values"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Value education aims mainly at developing moral values such as honesty, compassion and responsibility, which guide right conduct. Social and other values are included too, but the core aim is moral development.",
+"topicId": "ugc-p1-u10-c04-t01",
+"chapterId": "ugc-p1-u10-c04",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q038",
+"number": 38,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Indicate the number of Regional Offices of University Grants Commission of India.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "10"
+},
+{
+"id": "B",
+"label": "B",
+"text": "07"
+},
+{
+"id": "C",
+"label": "C",
+"text": "08"
+},
+{
+"id": "D",
+"label": "D",
+"text": "09"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "At the time of this exam the UGC had seven regional offices (at Pune, Bhopal, Kolkata, Hyderabad, Guwahati, Bengaluru, and the Northern Regional Office at Ghaziabad/New Delhi). This number may have changed since then.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q039",
+"number": 39,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "One-rupee currency note in India bears the signature of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The President of India"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Finance Minister of India"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Governor, Reserve Bank of India"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Finance Secretary of Government of India"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The one-rupee note is issued by the Government of India, not the RBI, so it is signed by the Finance Secretary. All other denominations are RBI notes and carry the RBI Governor's signature.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q040",
+"number": 40,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "match",
+"text": "Match the List – I with the List – II and select the correct answer from the codes given below :\nList – I (Commissions and Committees) | List – II (Year)\n(a) First Administrative Reforms Commission | (i) 2005\n(b) Paul H. Appleby Committee I | (ii) 1962\n(c) K. Santhanam Committee | (iii) 1966\n(d) Second Administrative Reforms Commission | (iv) 1953\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) (iii) (ii) (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iii) (iv) (ii) (i)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iv) (ii) (iii) (i)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii) (i) (iv) (iii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The First ARC was set up in 1966, Appleby's first report on Indian public administration came in 1953, the K. Santhanam Committee on prevention of corruption was formed in 1962, and the Second ARC in 2005. That gives (iii), (iv), (ii), (i).",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q041",
+"number": 41,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Constitutionally the registration and recognition of political parties is the function performed by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The State Election Commission of respective States"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Law Ministry of Government of India"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Election Commission of India"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Election Department of the State Governments"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Election Commission of India registers political parties under Section 29A of the Representation of the People Act, 1951 and recognises them as national or state parties under the Election Symbols Order, 1968. State Election Commissions only conduct local body elections.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q042",
+"number": 42,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "The members of Gram Sabha are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Sarpanch, Upsarpanch and all elected Panchas"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sarpanch, Upsarpanch and Village level worker"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sarpanch, Gram Sevak and elected Panchas"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Registered voters of Village Panchayat"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under Article 243(b), the Gram Sabha consists of all persons registered in the electoral rolls of the village panchayat area. The Sarpanch and Panchas form the Gram Panchayat, the elected executive body.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q043",
+"number": 43,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "By which of the following methods the true evaluation of the students is possible ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Evaluation at the end of the course."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Evaluation twice in a year."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Continuous evaluation."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Formative evaluation."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Continuous (and comprehensive) evaluation assesses students throughout the course in many ways, so it gives the truest picture of their progress. One-time or twice-yearly tests capture performance only at a few points. Formative evaluation is part of continuous evaluation.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q044",
+"number": 44,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Suppose a student wants to share his problems with his teacher and he visits the teacher’s house for the purpose, the teacher should",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "contact the student’s parents and solve his problem."
+},
+{
+"id": "B",
+"label": "B",
+"text": "suggest him that he should never visit his house."
+},
+{
+"id": "C",
+"label": "C",
+"text": "suggest him to meet the principal and solve the problem."
+},
+{
+"id": "D",
+"label": "D",
+"text": "extend reasonable help and boost his morale."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A good teacher is approachable and supportive, giving reasonable help and building the student's confidence. Turning the student away or passing him on to others breaks his trust.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q045",
+"number": 45,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "When some students are deliberately attempting to disturb the discipline of the class by making mischief, what will be your role as a teacher ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Expelling those students."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Isolate those students."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Reform the group with your authority."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Giving them an opportunity for introspection and improve their behaviour."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Constructive discipline aims at self-correction: helping students reflect on and improve their behaviour builds lasting self-discipline. Expelling, isolating or using authority alone are punitive and often counter-productive.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q046",
+"number": 46,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following belongs to a projected aid ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Blackboard"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Diorama"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Epidiascope"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Globe"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An epidiascope projects images of opaque and transparent material onto a screen, so it is a projected aid. Blackboards, dioramas and globes are non-projected aids.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q047",
+"number": 47,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "A teacher is said to be fluent in asking questions, if he can ask",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "meaningful questions"
+},
+{
+"id": "B",
+"label": "B",
+"text": "as many questions as possible"
+},
+{
+"id": "C",
+"label": "C",
+"text": "maximum number of questions in a fixed time"
+},
+{
+"id": "D",
+"label": "D",
+"text": "many meaningful questions in a fixed time"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In micro-teaching, 'fluency in questioning' means asking a large number of relevant, meaningful questions within a given time. Quantity alone (B or C) is not enough without quality.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q048",
+"number": 48,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which of the following qualities is most essential for a teacher ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "He should be a learned person."
+},
+{
+"id": "B",
+"label": "B",
+"text": "He should be a well dressed person."
+},
+{
+"id": "C",
+"label": "C",
+"text": "He should have patience."
+},
+{
+"id": "D",
+"label": "D",
+"text": "He should be an expert in his subject."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Patience lets a teacher handle individual differences, repeated doubts and slow learners calmly, which effective teaching depends on. Subject expertise also matters, but without patience knowledge is not passed on well. This item is opinion-based, and the intended answer is patience.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q049",
+"number": 49,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "A hypothesis is a",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "law"
+},
+{
+"id": "B",
+"label": "B",
+"text": "canon"
+},
+{
+"id": "C",
+"label": "C",
+"text": "postulate"
+},
+{
+"id": "D",
+"label": "D",
+"text": "supposition"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A hypothesis is a tentative supposition or proposed explanation that is to be tested. A law is an established generalisation, and a postulate is assumed true without testing.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q050",
+"number": 50,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Suppose you want to investigate the working efficiency of nationalised bank in India, which one of the following would you follow ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Area Sampling"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Multi-stage Sampling"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sequential Sampling"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Quota Sampling"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Nationalised banks have a large, geographically spread, hierarchical network (banks → regions → branches → employees). Multi-stage sampling, which selects units in successive stages, suits such a population best. Quota sampling is non-probability sampling and would give less representative results.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q051",
+"number": 51,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Controlled group condition is applied in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Survey Research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Historical Research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Experimental Research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Descriptive Research"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Experimental research compares an experimental group with a control group to isolate the effect of the independent variable. Surveys, historical and descriptive studies do not manipulate variables or use control groups.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q052",
+"number": 52,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Workshops are meant for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "giving lectures"
+},
+{
+"id": "B",
+"label": "B",
+"text": "multiple target groups"
+},
+{
+"id": "C",
+"label": "C",
+"text": "showcase new theories"
+},
+{
+"id": "D",
+"label": "D",
+"text": "hands on training/experience"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A workshop is a practical, participatory session where participants learn by doing, so it gives hands-on training. Lectures and presenting new theories fit seminars and conferences.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q053",
+"number": 53,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Which one of the following is a research tool ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Graph"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Illustration"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Questionnaire"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Diagram"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A questionnaire is a tool for collecting data. Graphs, illustrations and diagrams are ways of presenting data, not tools for collecting it.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q054",
+"number": 54,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "mcq",
+"text": "Research is not considered ethical if it",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "tries to prove a particular point."
+},
+{
+"id": "B",
+"label": "B",
+"text": "does not ensure privacy and anonymity of the respondent."
+},
+{
+"id": "C",
+"label": "C",
+"text": "does not investigate the data scientifically."
+},
+{
+"id": "D",
+"label": "D",
+"text": "is not of a very high standard."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Protecting respondents' privacy, confidentiality and anonymity is a basic ethical duty in research. Low quality or a weak method is a methodological flaw, not in itself an ethical violation.",
+"topicId": "ugc-p1-u02-c06-t01",
+"chapterId": "ugc-p1-u02-c06",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q055",
+"number": 55,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "comprehension",
+"text": "The problem raised in the passage reflects overall on",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Consumerism"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Materialism"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Spiritual devaluation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Inordinate development"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The passage opens with 'uncontrollable development' and calls it 'this inordinate development', which leads to the call to harmonise rationalism with the sacred. Consumerism, materialism and spiritual devaluation are listed as parts or results of this development. Because these options overlap, the suggested answer has low confidence.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2011-12-p1-w-q056",
+"number": 56,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "comprehension",
+"text": "The ‘de facto’ values in the passage means",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "What is"
+},
+{
+"id": "B",
+"label": "B",
+"text": "What ought to be"
+},
+{
+"id": "C",
+"label": "C",
+"text": "What can be"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Where it is"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says de facto values 'describe what we are, they portray the is of our ethic' (est values). 'What ought to be' describes the ideal (esto) values.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q057",
+"number": 57,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "comprehension",
+"text": "According to the passage, the ‘first reality’ constitutes",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Economic prosperity"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Political development"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sacred perception of life"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Enlightened rationalism"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage refers to \"the 'first reality' of enlightened rationalism\". Sacred perception is the 'second reality'.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2011-12-p1-w-q058",
+"number": 58,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "comprehension",
+"text": "Encounter of the ‘two cultures’, the scientific and the human implies",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Restoration of normal vision"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Universe is both material and non-material"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Man is superior to nature"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Co-existence of quantity and quality in nature"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says the encounter of the two cultures 'will restore the normal vision'. The coexistence of quantity and quality is a further consequence ('It will give new meaning to...'), not the direct implication of the encounter.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q059",
+"number": 59,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "comprehension",
+"text": "The contents of the passage are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Descriptive"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Prescriptive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Axiomatic"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Optional"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says what ought to be done: the two realities 'have to be harmonised', both values 'have to be' in consciousness, and human endeavours 'cannot afford' to be irresponsible. Such normative content is prescriptive rather than merely descriptive.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2011-12-p1-w-q060",
+"number": 60,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2011-12-p1-w",
+"year": 2011,
+"cycle": "December 2011",
+"type": "comprehension",
+"text": "The passage indicates that science has proved that",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "universe is material"
+},
+{
+"id": "B",
+"label": "B",
+"text": "matter is energy"
+},
+{
+"id": "C",
+"label": "C",
+"text": "nature has abundance"
+},
+{
+"id": "D",
+"label": "D",
+"text": "humans are irresponsible"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2011, Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/question_papers/Dec2011_paper-I/Paper-I%20%28SET-W%29.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage states: 'Science itself has proved that matter is energy'. It also says science affirmed the non-materiality of the universe, so (A) is the opposite of the passage.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "3-16",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 60
+}
+}

@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2015-12-p1-p",
+ "reviewedPages": "2-22 (English pages)",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Greater the handicap of the students coming to the educational institutions, greater the demand on the :",
+   "options": [
+    "Family",
+    "Society",
+    "Teacher",
+    "State"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "The more handicapped or disadvantaged the students entering an institution are, the more effort, patience and adaptation is demanded of the teacher, who deals with them directly in the classroom. Family, society and the State have roles, but the question is about demands within the educational institution.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "What are the characteristics of Continuous and Comprehensive Evaluation ?\n(a) It increases the workload on students by taking multiple tests.\n(b) It replaces marks with grades.\n(c) It evaluates every aspect of the student.\n(d) It helps in reducing examination phobia.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(b) and (d)",
+    "(a), (b) and (c)",
+    "(b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "medium",
+   "explanation": "CCE, as introduced in Indian schools, used grades instead of marks, evaluated scholastic and co-scholastic aspects of the student, and aimed to reduce examination stress and phobia, so (b), (c) and (d) are its characteristics. Increasing student workload through multiple tests is not an intended characteristic, so codes containing (a) are wrong.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Which of the following attributes denote great strengths of a teacher ?\n(a) Full-time active involvement in the institutional management\n(b) Setting examples\n(c) Willingness to put assumptions to the test\n(d) Acknowledging mistakes\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b) and (d)",
+    "(b), (c) and (d)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "Setting an example, being willing to test one's own assumptions and acknowledging mistakes are marks of a strong, reflective teacher. Full-time involvement in institutional management takes a teacher away from teaching and is not regarded as a core strength, so codes containing (a) are excluded.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "Which one of the following statements is correct in the context of multiple - choice type questions ?",
+   "options": [
+    "They are more objective than true-false type questions.",
+    "They are less objective than essay type questions.",
+    "They are more subjective than short-answer type questions.",
+    "They are more subjective than true-false type questions."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "medium",
+   "explanation": "Multiple-choice questions are objective-type items like true-false items, but because they offer several options they reduce the effect of guessing and are considered more objective and reliable than true-false questions. They are more, not less, objective than essay questions, so options (2), (3) and (4) are incorrect.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "As Chairman of an independent commission on education, Jacques Delors report to UNESCO was titled :",
+   "options": [
+    "International Commission on Education Report",
+    "Millennium Development Report",
+    "Learning : The Treasure Within",
+    "World Declaration on Education for All"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "The 1996 report of the International Commission on Education for the Twenty-first Century, chaired by Jacques Delors, was titled 'Learning: The Treasure Within'. It proposed the four pillars of learning: to know, to do, to live together and to be.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "What are required for good teaching ?\n(a) Diagnosis\n(b) Remedy\n(c) Direction\n(d) Feedback\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a) and (b)",
+    "(b), (c) and (d)",
+    "(c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "Good teaching involves diagnosing learners' difficulties, providing remedies, giving direction or guidance, and offering feedback on progress. All four elements contribute, so the code with (a), (b), (c) and (d) is suggested.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "Which of the following statements is not true in the context of participatory research ?",
+   "options": [
+    "It recognizes knowledge as power.",
+    "It emphasises on people as experts.",
+    "It is a collective process of enquiry.",
+    "Its sole purpose is production of knowledge."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Participatory research is a collective enquiry that treats people as experts on their own situation and sees knowledge as a source of power for social change. Its purpose goes beyond producing knowledge to action and empowerment, so saying its 'sole purpose is production of knowledge' is not true.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "Which of the following statements is true in the context of the testing of a hypothesis ?",
+   "options": [
+    "It is only the alternative hypothesis, that can be tested.",
+    "It is only the null hypothesis, that can be tested.",
+    "Both, the alternative and the null hypotheses can be tested.",
+    "Both, the alternative and the null hypotheses cannot be tested."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "In statistical hypothesis testing it is the null hypothesis that is directly tested: we decide whether to reject or not reject it. The alternative hypothesis is accepted only indirectly when the null is rejected.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "Which of the following are the basic rules of APA style of referencing format ?\n(a) Italicize titles of shorter works such as journal articles or essays\n(b) Invert authors' names (last name first)\n(c) Italicize titles of longer works such as books and journals\n(d) Alphabetically index reference list\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a) and (b)",
+    "(b), (c) and (d)",
+    "(c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "easy",
+   "explanation": "APA style lists authors surname first, italicises titles of longer works such as books and journals, and arranges the reference list alphabetically. Titles of shorter works such as articles are not italicised, so statement (a) is wrong.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "Which of the following are the characteristics of a seminar ?\n(a) It is a form of academic instruction.\n(b) It involves questioning, discussion and debates.\n(c) It involves large groups of individuals.\n(d) It needs involvement of skilled persons.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(b) and (c)",
+    "(b) and (d)",
+    "(b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "medium",
+   "explanation": "A seminar is a form of academic instruction that involves questioning, discussion and debate, and needs skilled or knowledgeable participants to lead and contribute. Seminars are usually held with small groups, so statement (c) about large groups is incorrect.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "A researcher is interested in studying the prospects of a particular political party in an urban\narea. What tool should he prefer for the study ?",
+   "options": [
+    "Rating scale",
+    "Interview",
+    "Questionnaire",
+    "Schedule"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "In an urban area most respondents are literate and widely spread, so a questionnaire that they fill in themselves is an efficient way to gauge opinion on a party's prospects. A schedule (filled in by the researcher) or interviews are better suited to illiterate respondents or in-depth study. Some sources prefer 'schedule' here, so this suggested answer is uncertain.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Ethical norms in research do not involve guidelines for :",
+   "options": [
+    "Thesis format",
+    "Copyright",
+    "Patenting policy",
+    "Data sharing policies"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c06-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c06",
+   "difficulty": "easy",
+   "explanation": "Research ethics covers copyright, patenting policy, data sharing, plagiarism, consent and similar issues of honesty and fairness. Thesis format is a matter of presentation style set by institutions, not an ethical norm.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "When confronted with signing a big card, the author felt like \"a rabbit in the headlight\". What does this phrase mean ?",
+   "options": [
+    "A state of confusion",
+    "A state of pleasure",
+    "A state of anxiety",
+    "A state of pain"
+   ],
+   "passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "A 'rabbit in the headlights' is someone so startled that they freeze and cannot decide what to do. In the passage the author is 'torn between' several options and 'overwhelmed by the myriad options', which points to confusion. Anxiety is also part of the feeling, but the passage stresses being unable to choose.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "According to the author, which one is not the most creative outlet of pursuit ?",
+   "options": [
+    "Handwriting",
+    "Photography",
+    "Sketching",
+    "Reading"
+   ],
+   "passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The last paragraph names handwriting as one of the most creative outlets, comparable to sketching, painting and photography. Reading is not mentioned, so it is the one that is not described as a creative outlet.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "The entire existence of the author revolves round :\n(a) Computer\n(b) Mobile phone\n(c) Typewriter\nIdentify the correct answer from the codes given below :",
+   "options": [
+    "(b) only",
+    "(a) and (b) only",
+    "(a), (b) and (c)",
+    "(b) and (c) only"
+   ],
+   "passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The author says his entire existence is 'tap letters into computer' and his shopping lists are kept on his phone, so his life revolves around the computer and the mobile phone. A typewriter is not mentioned anywhere in the passage.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "How many teens, as per the Bic survey, do not own a pen ?",
+   "options": [
+    "800",
+    "560",
+    "500",
+    "100"
+   ],
+   "passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The Bic poll covered 1,000 teens and found that one in 10 do not own a pen. One-tenth of 1,000 is 100. The figures 800 and 560 come from other statistics in the passage.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "What is the main concern of the author ?",
+   "options": [
+    "That the teens use social networks for communication.",
+    "That the teens use mobile phones.",
+    "That the teens use computer.",
+    "That the teens have forgotten the art of handwriting."
+   ],
+   "passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The author's main worry is the loss of handwriting: he himself has forgotten how to write, the survey shows teens rarely use pens, and he ends by calling handwriting a creative art form that deserves importance. The use of phones, computers and social networks is the cause he describes, not the concern itself.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "The main objectives of student evaluation of teachers are :\n(a) To gather information about student weaknesses.\n(b) To make teachers take teaching seriously.\n(c) To help teachers adopt innovative methods of teaching.\n(d) To identify the areas of further improvement in teacher traits.\nIdentify the correct answer from the codes given below :",
+   "options": [
+    "(a) and (b) only",
+    "(b), (c) and (d) only",
+    "(a), (b) and (c) only",
+    "(a) only"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "easy",
+   "explanation": "Student evaluation of teachers gives feedback on teaching, so its aims are to make teachers take teaching seriously, encourage innovative methods and identify areas where teachers can improve. Gathering information about student weaknesses is not the purpose of students evaluating their teachers.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "Using the central point of the classroom communication as the beginning of a dynamic pattern of ideas is referred to as :",
+   "options": [
+    "Systemisation",
+    "Problem - orientation",
+    "Idea protocol",
+    "Mind mapping"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Mind mapping starts from a central idea and branches out into related ideas in a dynamic, radiating pattern. Systemisation and problem orientation do not describe this technique, and 'idea protocol' is not a standard term.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "Aspects of the voice, other than the speech are known as :",
+   "options": [
+    "Physical language",
+    "Personal language",
+    "Para language",
+    "Delivery language"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Paralanguage refers to vocal features beyond the words themselves, such as pitch, tone, volume, pace and pauses. The other options are not standard terms for these vocal cues.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "Every type of communication is affected by its :",
+   "options": [
+    "Reception",
+    "Transmission",
+    "Non-regulation",
+    "Context"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "All communication takes place in a context (physical, social, cultural and psychological) that shapes how messages are sent and understood. Reception and transmission are stages of the process rather than what affects every type of communication.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "Attitudes, actions and appearances in the context of classroom communication are considered as :",
+   "options": [
+    "Verbal",
+    "Non-verbal",
+    "Impersonal",
+    "Irrational"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Attitudes, actions and appearance communicate meaning without words, so they belong to non-verbal communication. Verbal communication uses spoken or written words.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "Most often, the teacher - student communication is :",
+   "options": [
+    "Spurious",
+    "Critical",
+    "Utilitarian",
+    "Confrontational"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Most teacher-student communication serves a practical, purposeful end such as explaining content, giving instructions or checking learning, so it is described as utilitarian. It is not normally spurious or confrontational, and 'critical' describes only some exchanges.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "In a classroom, a communicator's trust level is determined by :",
+   "options": [
+    "the use of hyperbole",
+    "the change of voice level",
+    "the use of abstract concepts",
+    "eye contact"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Eye contact signals honesty, confidence and attention, so it strongly affects how far listeners trust a speaker. Hyperbole and abstract concepts tend to reduce credibility or clarity.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "The next term in the series\n2, 5, 10, 17, 26, 37, ___?___ is :",
+   "options": [
+    "50",
+    "57",
+    "62",
+    "72 1 rd"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The terms are n^2 + 1 for n = 1, 2, 3, ...: 1+1, 4+1, 9+1, 16+1, 25+1, 36+1. The next term is 49+1 = 50 (the differences 3, 5, 7, 9, 11 continue with 13).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "A group of 210 students appeared in some test. The mean of 1/3rd of students is found to be 60. The mean of the remaining students is found to be 78. The mean of the whole group will be :",
+   "options": [
+    "80",
+    "76",
+    "74",
+    "72"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t03",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "One-third of 210 is 70 students with mean 60 (total 4200), and the remaining 140 have mean 78 (total 10920). The overall mean is (4200 + 10920)/210 = 15120/210 = 72.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "Anil after travelling 6 km towards East from his house realized that he has travelled in a wrong direction. He turned and travelled 12 km towards West, turned right and travelled 8 km to reach his office. The straight distance of the office from his house is :",
+   "options": [
+    "20 km",
+    "14 km",
+    "12 km",
+    "10 km"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t03",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "After 6 km east and 12 km west, Anil is 6 km west of his house. Turning right while facing west means heading north, so he goes 8 km north. The straight-line distance is the square root of (6^2 + 8^2) = 10 km.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "The next term in the series :\nB2E, D5H, F12K, H27N, ___?___ is :",
+   "options": [
+    "J56I",
+    "I62Q",
+    "Q62J",
+    "J58Q"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "First letters go B, D, F, H, J (+2) and last letters E, H, K, N, Q (+3). The numbers follow 2x2+1=5, 5x2+2=12, 12x2+3=27, so next is 27x2+4=58. The term is J58Q.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "A party was held in which a grandmother, father, mother, four sons, their wives and one son and two daughters to each of the sons were present. The number of females present in the party is :",
+   "options": [
+    "12",
+    "14",
+    "18",
+    "24"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "The females are the grandmother (1), the mother (1), the four sons' wives (4) and two daughters for each of the four sons (8). Total = 1 + 1 + 4 + 8 = 14.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "P and Q are brothers. R and S are sisters. The son of P is brother of S. Q is related to R as :",
+   "options": [
+    "Son",
+    "Brother",
+    "Uncle",
+    "Father"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Since P's son is the brother of S, the sisters R and S are P's daughters. Q is P's brother, so Q is R's uncle.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "Consider the argument given below :\n'Pre - employment testing of teachers is quite fair because doctors, architects and engineers who are now employed had to face such a testing.'\nWhat type of argument it is ?",
+   "options": [
+    "Deductive",
+    "Analogical",
+    "Psychological",
+    "Biological"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "The argument concludes that testing teachers is fair because similar professions are tested; reasoning from similarity between cases is argument by analogy. It is not deductive, because the conclusion does not follow necessarily from the premises.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "Among the following propositions two are related in such a way that they can both be true although they cannot both be false. Which are those propositions ?\nSelect the correct code. Propositions :\n(a) Some priests are cunning.\n(b) No priest is cunning.\n(c) All priests are cunning.\n(d) Some priests are not cunning.\nCodes :",
+   "options": [
+    "(a) and (b)",
+    "(c) and (d)",
+    "(a) and (c)",
+    "(a) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "Subcontrary propositions (I and O) can both be true but cannot both be false. 'Some priests are cunning' (I) and 'Some priests are not cunning' (O) are subcontraries. (b) and (c) are contraries, which cannot both be true.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "A Cluster of propositions with a structure that exhibits some inference is called :",
+   "options": [
+    "An inference",
+    "An argument",
+    "An explanation",
+    "A valid argument"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "An argument is a group of propositions in which one (the conclusion) is claimed to follow from the others (the premises), i.e. it exhibits an inference. An inference is the reasoning process itself, and a valid argument is only one kind of argument.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Consider the following assertion (A) and reason (R) and select the correct code given below :\n(A) : No man is perfect.\n(R) : Some men are not perfect.",
+   "options": [
+    "Both (A) and (R) are true but (R) does not provide sufficient reason for (A).",
+    "Both (A) and (R) are true and (R) provides sufficient reason for (A).",
+    "(A) is true but (R) is false.",
+    "(A) is false but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "Both statements are taken as true. By the square of opposition, the O proposition 'Some men are not perfect' follows from the E proposition 'No man is perfect', but not the other way round, so (R) cannot be sufficient reason for (A). Hence both are true but (R) does not provide sufficient reason for (A).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "A definition that has a meaning that is deliberately assigned to some symbol is called :",
+   "options": [
+    "Lexical",
+    "Precising",
+    "Stipulative",
+    "Persuasive"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "A stipulative definition deliberately assigns a meaning to a new or existing symbol. A lexical definition reports existing usage, and a precising definition reduces the vagueness of a term.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "If the proposition 'No men are honest' is taken to be false which of the following proposition/ propositions can be claimed certainly to be true ?\nPropositions :",
+   "options": [
+    "All men are honest",
+    "Some men are honest",
+    "Some men are not honest",
+    "No honest person is man"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'No men are honest' is an E proposition; its contradictory is the I proposition 'Some men are honest'. If E is false, its contradictory must be true. The truth of the A and O propositions remains undetermined, and option (4) is equivalent to the false E proposition.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "Which decade registered the maximum growth rate (%) of population ?",
+   "options": [
+    "1961-71",
+    "1971-81",
+    "1991-2001",
+    "2001-2011"
+   ],
+   "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Decadal growth rates are 1951-61: 5%, 1961-71: 14.29%, 1971-81: 12.5%, 1981-91: 11.11%, 1991-2001: 6.67% and 2001-11: 9.38%. The highest is 1961-71.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "Average decadal growth rate (%) of population is :",
+   "options": [
+    "~ 12.21%",
+    "~ 9.82%",
+    "~ 6.73%",
+    "~ 5%"
+   ],
+   "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "The six decadal growth rates (5, 14.29, 12.5, 11.11, 6.67 and 9.38%) add up to about 58.94%, so their average is about 9.82%.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "Based on the average decadal growth rate, what will be the population in the year 2021 ?",
+   "options": [
+    "40.34 million",
+    "38.49 million",
+    "37.28 million",
+    "36.62 million"
+   ],
+   "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Applying the average decadal growth of about 9.82% to the 2011 population of 35 million gives 35 x 1.0982 = about 38.44 million. The nearest option is 38.49 million; the others are clearly further away.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "In the year 1951, what was the power availability per person ?",
+   "options": [
+    "100 W",
+    "200 W",
+    "400 W",
+    "500 W"
+   ],
+   "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "In 1951 power production was 10 GW = 10,000 million watt and population was 20 million. Per person availability = 10,000/20 = 500 W.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "In which decade, the average power availability per person was maximum ?",
+   "options": [
+    "1981-1991",
+    "1991-2001",
+    "2001-2011",
+    "1971-1981"
+   ],
+   "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Per person availability rises every decade: about 1481 W in 1981, 1667 W in 1991, 2500 W in 2001 and 2857 W in 2011. So the decade 2001-2011 has the highest average availability per person.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "By what percentage (%) the power production increased from 1951 to 2011 ?",
+   "options": [
+    "100%",
+    "300%",
+    "600%",
+    "900%"
+   ],
+   "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Production rose from 10 GW to 100 GW, an increase of 90 GW. As a percentage of the 1951 level this is 90/10 x 100 = 900%. 1000% would be the 2011 level as a percentage of 1951, not the increase.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "NMEICT stands for :",
+   "options": [
+    "National Mission on Education through ICT",
+    "National Mission on E-governance through ICT",
+    "National Mission on E-commerce through ICT",
+    "National Mission on E-learning through ICT"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c03-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c03",
+   "difficulty": "easy",
+   "explanation": "NMEICT is the National Mission on Education through Information and Communication Technology, an MHRD scheme launched in 2009 to use ICT in higher education. It supported initiatives such as e-content development and campus connectivity.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Which of the following is an instant messaging application ?\n(a) WhatsApp\n(b) Google Talk\n(c) Viber\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a) and (b) only",
+    "(b) and (c) only",
+    "(a) only",
+    "(a), (b) and (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "WhatsApp, Google Talk and Viber all let users exchange messages in real time over the internet, so all three are instant messaging applications.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "In a Computer a byte generally consists of :",
+   "options": [
+    "4 bits",
+    "8 bits",
+    "16 bits",
+    "10 bits"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "A byte is a group of 8 bits; 4 bits form a nibble. One byte usually stores one character.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Which of the following is not an input device ?",
+   "options": [
+    "Microphone",
+    "Keyboard",
+    "Joystick",
+    "Monitor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "A monitor displays output from the computer. Microphones, keyboards and joysticks send data into the computer, so they are input devices.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Which of the following is an open source software ?",
+   "options": [
+    "MS Word",
+    "Windows",
+    "Mozilla Firefox",
+    "Acrobat Reader"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Mozilla Firefox is released under an open source licence. MS Word, Windows and Acrobat Reader are proprietary products (Acrobat Reader is free to use but not open source).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which of the following enables us to send the same letter to different persons in MS Word ?",
+   "options": [
+    "Mail join",
+    "Mail copy",
+    "Mail insert",
+    "Mail merge"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Mail Merge in MS Word combines one standard letter with a list of names and addresses to produce personalised copies for many recipients. The other options are not MS Word features.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "Inside rural homes, the source/sources of Nitrogen Oxide Pollution may be :\n(a) Unvented gas stoves\n(b) Wood stoves\n(c) Kerosene heaters\nChoose the correct code :",
+   "options": [
+    "(a) and (b) only",
+    "(b) and (c) only",
+    "(b) only",
+    "(a), (b) and (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Nitrogen oxides form during high-temperature combustion, so unvented gas stoves, wood stoves and kerosene heaters can all release NOx indoors. All three are possible sources.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Which of the following pollutants can cause cancer in humans ?",
+   "options": [
+    "Pesticides",
+    "Mercury",
+    "Lead",
+    "Ozone"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Many pesticides (for example some organochlorines) are known or suspected human carcinogens. Mercury and lead are mainly known as neurotoxins, and ozone mainly harms the respiratory system, so pesticides are the best answer.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "Assertion (A) : People population control measures do not necessarily help in checking environmental degradation.\nReason (R) : The relationship between population growth and environmental degradation is rather complex.\nChoose the correct answer from the following :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "(A) is true but (R) is false.",
+    "(A) is false but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u09-c02-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c02",
+   "difficulty": "medium",
+   "explanation": "Environmental degradation depends not only on population but also on consumption levels (affluence) and technology, so controlling population alone does not necessarily check it. This is so precisely because the link between population growth and degradation is complex, so (R) explains (A).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "Which of the following phenomena is not a natural hazard ?",
+   "options": [
+    "Wildfire",
+    "Lightning",
+    "Landslide",
+    "Chemical contamination"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "easy",
+   "explanation": "Wildfires, lightning and landslides arise from natural processes and are natural hazards (wildfires can also be human-caused). Chemical contamination is caused by human activity, so it is a man-made (technological) hazard.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "As part of National Climate Change Policy, Indian government is planning to raise the installed capacity of renewable energy by the year 2030 to :",
+   "options": [
+    "175 GW",
+    "200 GW",
+    "250 GW",
+    "350 GW"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c06-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c06",
+   "difficulty": "hard",
+   "explanation": "In 2015 India announced a target of 175 GW of renewable energy capacity, the figure usually linked with this question, so 175 GW is suggested. That target was actually for 2022; for 2030 India pledged a 40% non-fossil share of capacity in its 2015 climate commitment (INDC). The year in the question therefore makes it unclear.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "At present, in terms of per capita energy consumption (kWh/year), identify the correct sequence.",
+   "options": [
+    "Brazil > Russia > China > India",
+    "Russia > China > India > Brazil",
+    "Russia > China > Brazil > India",
+    "China > Russia > Brazil > India"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "Around the time of the exam, per capita energy (electricity) use was highest in Russia, then China, then Brazil, with India far lower. So Russia > China > Brazil > India. India had the lowest figure, which rules out option (2).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "Which of the following are the objectives of Rashtriya Uchchatar Shiksha Abhiyan (RUSA) ?\n(a) To improve the overall quality of state institutions.\n(b) To ensure adequate availability of quality faculty.\n(c) To create new institutions through upgradation of existing autonomous colleges.\n(d) To downgrade universities with poor infrastructure into autonomous colleges.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(a), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "RUSA (2013) aims to improve the overall quality of state institutions, ensure enough quality faculty and create new institutions, including by upgrading autonomous colleges into universities. Downgrading universities is not one of its objectives, so (d) is wrong.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "The grounds on which discrimination in admission to educational institutions is constitutionally prohibited are :\n(a) Religion\n(b) Sex\n(c) Place of birth\n(d) Nationality\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(a), (b) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Articles 15 and 29(2) prohibit discrimination on grounds such as religion, race, caste, sex, language and place of birth. Nationality is not one of the prohibited grounds, so (a), (b) and (c) is the suggested code.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "Which of the following statements are correct about Lok Sabha ?\n(a) The Constitution puts a limit on the size of the Lok Sabha.\n(b) The size and shape of the Parliamentary Constituencies is determined by the Election Commission.\n(c) First - past - the Post electoral system is followed.\n(d) The Speaker of Lok Sabha does not have a casting vote in case of an equality of votes.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a) and (c)",
+    "(a), (b) and (c)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "The Constitution (Article 81) fixes the maximum strength of the Lok Sabha, and elections use the first-past-the-post system, so (a) and (c) are correct. Constituencies are drawn by the Delimitation Commission, not the Election Commission, and the Speaker does have a casting vote when votes are tied, so (b) and (d) are false.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "Public Order as an item in the Constitution figures in :",
+   "options": [
+    "the Union List",
+    "the State List",
+    "the Concurrent List",
+    "the Residuary Powers"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "'Public order' is Entry 1 of the State List in the Seventh Schedule, so it is a state subject. Police is also in the State List.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "The term of office of the Advocate General of a State is :",
+   "options": [
+    "4 years",
+    "5 years",
+    "6 years or 65 years of age whichever is earlier",
+    "not fixed"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Under Article 165 the Advocate General holds office during the pleasure of the Governor. The Constitution fixes no term, so the tenure is not fixed.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "Which among the following States has the highest number of seats in the Lok Sabha ?",
+   "options": [
+    "Maharashtra",
+    "Rajasthan",
+    "Tamil Nadu",
+    "West Bengal"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Maharashtra has 48 Lok Sabha seats, second only to Uttar Pradesh. West Bengal has 42, Tamil Nadu 39 and Rajasthan 25.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

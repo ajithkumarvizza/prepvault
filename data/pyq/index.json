@@ -1,0 +1,269 @@
+{
+ "version": "f317247b6c5f",
+ "papers": [
+  {
+   "id": "ugc-2009-06-p1-m",
+   "path": "data/pyq/ugc/ugc-2009-06-p1-m.json",
+   "hash": "d70110b080da",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2009-12-p1-w",
+   "path": "data/pyq/ugc/ugc-2009-12-p1-w.json",
+   "hash": "59a05175d656",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2010-06-p1-w",
+   "path": "data/pyq/ugc/ugc-2010-06-p1-w.json",
+   "hash": "62af95dc4fb3",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2011-06-p1-w",
+   "path": "data/pyq/ugc/ugc-2011-06-p1-w.json",
+   "hash": "edcbc6c42ace",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2011-12-p1-w",
+   "path": "data/pyq/ugc/ugc-2011-12-p1-w.json",
+   "hash": "e55b019e4d91",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2012-06-p1-w",
+   "path": "data/pyq/ugc/ugc-2012-06-p1-w.json",
+   "hash": "edab22bae7a5",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 60
+  },
+  {
+   "id": "ugc-2012-06-p2-030",
+   "path": "data/pyq/ugc/ugc-2012-06-p2-030.json",
+   "hash": "eecb7f8052ea",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2012-12-p1-w",
+   "path": "data/pyq/ugc/ugc-2012-12-p1-w.json",
+   "hash": "178cf747e26c",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 60
+  },
+  {
+   "id": "ugc-2012-12-p2-030",
+   "path": "data/pyq/ugc/ugc-2012-12-p2-030.json",
+   "hash": "4df4aaadeac8",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2012-12-p2-087",
+   "path": "data/pyq/ugc/ugc-2012-12-p2-087.json",
+   "hash": "131704bc3e9e",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06-p1-w",
+   "path": "data/pyq/ugc/ugc-2013-06-p1-w.json",
+   "hash": "b8651da4662e",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 60
+  },
+  {
+   "id": "ugc-2013-06-p2-001",
+   "path": "data/pyq/ugc/ugc-2013-06-p2-001.json",
+   "hash": "94342e462949",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06-p2-030",
+   "path": "data/pyq/ugc/ugc-2013-06-p2-030.json",
+   "hash": "7e3f95a42d78",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06-p2-087",
+   "path": "data/pyq/ugc/ugc-2013-06-p2-087.json",
+   "hash": "4083337b1f29",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06-p3-087",
+   "path": "data/pyq/ugc/ugc-2013-06-p3-087.json",
+   "hash": "d8e4090b7ff1",
+   "questions": 75,
+   "verified": 75,
+   "keyed": 75
+  },
+  {
+   "id": "ugc-2013-06r-p1-w",
+   "path": "data/pyq/ugc/ugc-2013-06r-p1-w.json",
+   "hash": "bf32524540e0",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 60
+  },
+  {
+   "id": "ugc-2013-06r-p2-008",
+   "path": "data/pyq/ugc/ugc-2013-06r-p2-008.json",
+   "hash": "f11e6b1a8410",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06r-p2-030",
+   "path": "data/pyq/ugc/ugc-2013-06r-p2-030.json",
+   "hash": "bdf49a5c1751",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06r-p2-087",
+   "path": "data/pyq/ugc/ugc-2013-06r-p2-087.json",
+   "hash": "2d901fca48d4",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2013-06r-p3-001",
+   "path": "data/pyq/ugc/ugc-2013-06r-p3-001.json",
+   "hash": "7c1d53653e98",
+   "questions": 75,
+   "verified": 75,
+   "keyed": 75
+  },
+  {
+   "id": "ugc-2013-12-p1-w",
+   "path": "data/pyq/ugc/ugc-2013-12-p1-w.json",
+   "hash": "4cb52587c149",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 60
+  },
+  {
+   "id": "ugc-2013-12-p2-008",
+   "path": "data/pyq/ugc/ugc-2013-12-p2-008.json",
+   "hash": "8c25f2243aba",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2014-06-p1-w",
+   "path": "data/pyq/ugc/ugc-2014-06-p1-w.json",
+   "hash": "67e71ef82528",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 60
+  },
+  {
+   "id": "ugc-2014-06-p2-001",
+   "path": "data/pyq/ugc/ugc-2014-06-p2-001.json",
+   "hash": "47fdfa4a2da9",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2014-06-p2-008",
+   "path": "data/pyq/ugc/ugc-2014-06-p2-008.json",
+   "hash": "68d7c9353ad2",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 50
+  },
+  {
+   "id": "ugc-2014-06-p3-001",
+   "path": "data/pyq/ugc/ugc-2014-06-p3-001.json",
+   "hash": "95720cc1bf4a",
+   "questions": 75,
+   "verified": 75,
+   "keyed": 75
+  },
+  {
+   "id": "ugc-2014-12-p1-w",
+   "path": "data/pyq/ugc/ugc-2014-12-p1-w.json",
+   "hash": "8396a63d17f1",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2015-06-p1-a",
+   "path": "data/pyq/ugc/ugc-2015-06-p1-a.json",
+   "hash": "8e7e1f36c228",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2015-12-p1-p",
+   "path": "data/pyq/ugc/ugc-2015-12-p1-p.json",
+   "hash": "990a98810f1e",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2016-07-p1-a",
+   "path": "data/pyq/ugc/ugc-2016-07-p1-a.json",
+   "hash": "4254ae6ca0b6",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2017-01-p1-w",
+   "path": "data/pyq/ugc/ugc-2017-01-p1-w.json",
+   "hash": "7d2f533d9aec",
+   "questions": 60,
+   "verified": 60,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2017-11-p1-a",
+   "path": "data/pyq/ugc/ugc-2017-11-p1-a.json",
+   "hash": "bf32e79d62fe",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2018-07-p1-p",
+   "path": "data/pyq/ugc/ugc-2018-07-p1-p.json",
+   "hash": "d492315e0be9",
+   "questions": 50,
+   "verified": 50,
+   "keyed": 0
+  }
+ ]
+}

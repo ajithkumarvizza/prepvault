@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2011-06-p1-w",
+ "reviewedPages": "1-20",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "A research paper is a brief report of research work based on",
+   "options": [
+    "Primary Data only",
+    "Secondary Data only",
+    "Both Primary and Secondary Data",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "easy",
+   "explanation": "A research paper reports a piece of research that may draw on data the researcher collected first-hand (primary) as well as data already available from other sources (secondary). Limiting it to only one kind of data is too narrow, so 'both primary and secondary data' is the best answer.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "Newton gave three basic laws of motion. This research is categorized as",
+   "options": [
+    "Descriptive Research",
+    "Sample Survey",
+    "Fundamental Research",
+    "Applied Research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Newton's laws are universal principles that add to basic theoretical knowledge, which is the hallmark of fundamental (pure/basic) research. Applied research aims to solve an immediate practical problem, and descriptive research or surveys only describe existing conditions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "A group of experts in a specific area of knowledge assembled at a place and prepared a syllabus for a new course. The process may be termed as",
+   "options": [
+    "Seminar",
+    "Workshop",
+    "Conference",
+    "Symposium"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "easy",
+   "explanation": "A workshop is a working session in which participants jointly produce a concrete output, such as a syllabus. Seminars, conferences and symposia are mainly forums for presenting and discussing papers or views rather than producing a product together.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "In the process of conducting research ‘Formulation of Hypothesis” is followed by",
+   "options": [
+    "Statement of Objectives",
+    "Analysis of Data",
+    "Selection of Research Tools",
+    "Collection of Data"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "In the usual sequence, the problem and objectives are stated, hypotheses are formulated, then the research design and tools are selected, after which data are collected and analysed. Statement of objectives comes before the hypothesis, and data collection comes only after the tools are chosen.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "An intellectual historian aims to fully understand",
+   "options": [
+    "the chosen texts of his own",
+    "political actions",
+    "historical trends",
+    "his enquiries"
+   ],
+   "passage": "Read the following passage carefully and answer questions 5 to 10 :\nAll historians are interpreters of text if they be private letters, Government records or parish birthlists or whatever. For most kinds of historians, these are only the necessary means to understanding something other than the texts themselves, such as a political action or a historical trend, whereas for the intellectual historian, a full understanding of his chosen texts is itself the aim of his enquiries. Of course, the intellectual history is particularly prone to draw on the focus of other disciplines that are habitually interpreting texts for purposes of their own, probing the reasoning that ostensibly connects premises and conclusions. Furthermore, the boundaries with adjacent subdisciplines are shifting and indistinct : the history of art and the history of science both claim a certain autonomy, partly just because they require specialised technical skills, but both can also be seen as part of a wider intellectual history, as is evident when one considers, for example, the common stock of knowledge about cosmological beliefs or moral ideals of a period.\nLike all historians, the intellectual historian is a consumer rather than a producer of ‘methods’. His distinctiveness lies in which aspect of the past he is trying to illuminate, not in having exclusive possession of either a corpus of evidence or a body of techniques. That being said, it does seem that the label ‘intellectual history’ attracts a disproportionate share of misunderstanding.\nIt is alleged that intellectual history is the history of something that never really mattered. The long dominance of the historical profession by political historians bred a kind of philistinism, an unspoken belief that power and its exercise was ‘what mattered’. The prejudice was reinforced by the assertion that political action was never really the outcome of principles or ideas that were ‘more flapdoodle’. The legacy of this precept is still discernible in the tendency to require ideas to have ‘licensed’ the political class before they can be deemed worthy of intellectual attention, as if there were some reasons why the history of art or science, of philosophy or literature, were somehow of interest and significance than the history of Parties or Parliaments. Perhaps in recent years the mirror-image of this philistinism has been more common in the claim that ideas of any one is of systematic expression or sophistication do not matter, as if they were only held by a minority.\nAnswer the following questions :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states that for the intellectual historian 'a full understanding of his chosen texts is itself the aim of his enquiries'. Political actions and historical trends are what other historians use texts to understand.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "Intellectual historians do not claim exclusive possession of",
+   "options": [
+    "conclusions",
+    "any corpus of evidence",
+    "distinctiveness",
+    "habitual interpretation"
+   ],
+   "passage": "Read the following passage carefully and answer questions 5 to 10 :\nAll historians are interpreters of text if they be private letters, Government records or parish birthlists or whatever. For most kinds of historians, these are only the necessary means to understanding something other than the texts themselves, such as a political action or a historical trend, whereas for the intellectual historian, a full understanding of his chosen texts is itself the aim of his enquiries. Of course, the intellectual history is particularly prone to draw on the focus of other disciplines that are habitually interpreting texts for purposes of their own, probing the reasoning that ostensibly connects premises and conclusions. Furthermore, the boundaries with adjacent subdisciplines are shifting and indistinct : the history of art and the history of science both claim a certain autonomy, partly just because they require specialised technical skills, but both can also be seen as part of a wider intellectual history, as is evident when one considers, for example, the common stock of knowledge about cosmological beliefs or moral ideals of a period.\nLike all historians, the intellectual historian is a consumer rather than a producer of ‘methods’. His distinctiveness lies in which aspect of the past he is trying to illuminate, not in having exclusive possession of either a corpus of evidence or a body of techniques. That being said, it does seem that the label ‘intellectual history’ attracts a disproportionate share of misunderstanding.\nIt is alleged that intellectual history is the history of something that never really mattered. The long dominance of the historical profession by political historians bred a kind of philistinism, an unspoken belief that power and its exercise was ‘what mattered’. The prejudice was reinforced by the assertion that political action was never really the outcome of principles or ideas that were ‘more flapdoodle’. The legacy of this precept is still discernible in the tendency to require ideas to have ‘licensed’ the political class before they can be deemed worthy of intellectual attention, as if there were some reasons why the history of art or science, of philosophy or literature, were somehow of interest and significance than the history of Parties or Parliaments. Perhaps in recent years the mirror-image of this philistinism has been more common in the claim that ideas of any one is of systematic expression or sophistication do not matter, as if they were only held by a minority.\nAnswer the following questions :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says the intellectual historian's distinctiveness lies in the aspect of the past he illuminates, 'not in having exclusive possession of either a corpus of evidence or a body of techniques'. Distinctiveness is something he does have, so (C) is wrong.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "The misconceptions about intellectual history stem from",
+   "options": [
+    "a body of techniques",
+    "the common stock of knowledge",
+    "the dominance of political historians",
+    "cosmological beliefs"
+   ],
+   "passage": "Read the following passage carefully and answer questions 5 to 10 :\nAll historians are interpreters of text if they be private letters, Government records or parish birthlists or whatever. For most kinds of historians, these are only the necessary means to understanding something other than the texts themselves, such as a political action or a historical trend, whereas for the intellectual historian, a full understanding of his chosen texts is itself the aim of his enquiries. Of course, the intellectual history is particularly prone to draw on the focus of other disciplines that are habitually interpreting texts for purposes of their own, probing the reasoning that ostensibly connects premises and conclusions. Furthermore, the boundaries with adjacent subdisciplines are shifting and indistinct : the history of art and the history of science both claim a certain autonomy, partly just because they require specialised technical skills, but both can also be seen as part of a wider intellectual history, as is evident when one considers, for example, the common stock of knowledge about cosmological beliefs or moral ideals of a period.\nLike all historians, the intellectual historian is a consumer rather than a producer of ‘methods’. His distinctiveness lies in which aspect of the past he is trying to illuminate, not in having exclusive possession of either a corpus of evidence or a body of techniques. That being said, it does seem that the label ‘intellectual history’ attracts a disproportionate share of misunderstanding.\nIt is alleged that intellectual history is the history of something that never really mattered. The long dominance of the historical profession by political historians bred a kind of philistinism, an unspoken belief that power and its exercise was ‘what mattered’. The prejudice was reinforced by the assertion that political action was never really the outcome of principles or ideas that were ‘more flapdoodle’. The legacy of this precept is still discernible in the tendency to require ideas to have ‘licensed’ the political class before they can be deemed worthy of intellectual attention, as if there were some reasons why the history of art or science, of philosophy or literature, were somehow of interest and significance than the history of Parties or Parliaments. Perhaps in recent years the mirror-image of this philistinism has been more common in the claim that ideas of any one is of systematic expression or sophistication do not matter, as if they were only held by a minority.\nAnswer the following questions :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The third paragraph explains the misunderstanding: the long dominance of the historical profession by political historians bred a belief that only power mattered. The other options are mentioned in the passage but not as causes of the misconception.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "What is philistinism ?",
+   "options": [
+    "Reinforcement of prejudice",
+    "Fabrication of reasons",
+    "The hold of land-owning classes",
+    "Belief that power and its exercise matter"
+   ],
+   "passage": "Read the following passage carefully and answer questions 5 to 10 :\nAll historians are interpreters of text if they be private letters, Government records or parish birthlists or whatever. For most kinds of historians, these are only the necessary means to understanding something other than the texts themselves, such as a political action or a historical trend, whereas for the intellectual historian, a full understanding of his chosen texts is itself the aim of his enquiries. Of course, the intellectual history is particularly prone to draw on the focus of other disciplines that are habitually interpreting texts for purposes of their own, probing the reasoning that ostensibly connects premises and conclusions. Furthermore, the boundaries with adjacent subdisciplines are shifting and indistinct : the history of art and the history of science both claim a certain autonomy, partly just because they require specialised technical skills, but both can also be seen as part of a wider intellectual history, as is evident when one considers, for example, the common stock of knowledge about cosmological beliefs or moral ideals of a period.\nLike all historians, the intellectual historian is a consumer rather than a producer of ‘methods’. His distinctiveness lies in which aspect of the past he is trying to illuminate, not in having exclusive possession of either a corpus of evidence or a body of techniques. That being said, it does seem that the label ‘intellectual history’ attracts a disproportionate share of misunderstanding.\nIt is alleged that intellectual history is the history of something that never really mattered. The long dominance of the historical profession by political historians bred a kind of philistinism, an unspoken belief that power and its exercise was ‘what mattered’. The prejudice was reinforced by the assertion that political action was never really the outcome of principles or ideas that were ‘more flapdoodle’. The legacy of this precept is still discernible in the tendency to require ideas to have ‘licensed’ the political class before they can be deemed worthy of intellectual attention, as if there were some reasons why the history of art or science, of philosophy or literature, were somehow of interest and significance than the history of Parties or Parliaments. Perhaps in recent years the mirror-image of this philistinism has been more common in the claim that ideas of any one is of systematic expression or sophistication do not matter, as if they were only held by a minority.\nAnswer the following questions :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage defines the philistinism as 'an unspoken belief that power and its exercise was what mattered'. Reinforcement of prejudice is described as something that happened to this belief afterwards, not the belief itself.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "Knowledge of cosmological beliefs or moral ideas of a period can be drawn as part of",
+   "options": [
+    "literary criticism",
+    "history of science",
+    "history of philosophy",
+    "intellectual history"
+   ],
+   "passage": "Read the following passage carefully and answer questions 5 to 10 :\nAll historians are interpreters of text if they be private letters, Government records or parish birthlists or whatever. For most kinds of historians, these are only the necessary means to understanding something other than the texts themselves, such as a political action or a historical trend, whereas for the intellectual historian, a full understanding of his chosen texts is itself the aim of his enquiries. Of course, the intellectual history is particularly prone to draw on the focus of other disciplines that are habitually interpreting texts for purposes of their own, probing the reasoning that ostensibly connects premises and conclusions. Furthermore, the boundaries with adjacent subdisciplines are shifting and indistinct : the history of art and the history of science both claim a certain autonomy, partly just because they require specialised technical skills, but both can also be seen as part of a wider intellectual history, as is evident when one considers, for example, the common stock of knowledge about cosmological beliefs or moral ideals of a period.\nLike all historians, the intellectual historian is a consumer rather than a producer of ‘methods’. His distinctiveness lies in which aspect of the past he is trying to illuminate, not in having exclusive possession of either a corpus of evidence or a body of techniques. That being said, it does seem that the label ‘intellectual history’ attracts a disproportionate share of misunderstanding.\nIt is alleged that intellectual history is the history of something that never really mattered. The long dominance of the historical profession by political historians bred a kind of philistinism, an unspoken belief that power and its exercise was ‘what mattered’. The prejudice was reinforced by the assertion that political action was never really the outcome of principles or ideas that were ‘more flapdoodle’. The legacy of this precept is still discernible in the tendency to require ideas to have ‘licensed’ the political class before they can be deemed worthy of intellectual attention, as if there were some reasons why the history of art or science, of philosophy or literature, were somehow of interest and significance than the history of Parties or Parliaments. Perhaps in recent years the mirror-image of this philistinism has been more common in the claim that ideas of any one is of systematic expression or sophistication do not matter, as if they were only held by a minority.\nAnswer the following questions :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says art and science can be seen as part of a wider intellectual history, 'as is evident when one considers ... the common stock of knowledge about cosmological beliefs or moral ideals of a period'. So such knowledge belongs to intellectual history, not just to the history of science.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "The claim that ideas of any one is of systematic expression do not matter, as if they were held by a minority, is",
+   "options": [
+    "to have a licensed political class",
+    "a political action",
+    "a philosophy of literature",
+    "the mirror-image of philistinism"
+   ],
+   "passage": "Read the following passage carefully and answer questions 5 to 10 :\nAll historians are interpreters of text if they be private letters, Government records or parish birthlists or whatever. For most kinds of historians, these are only the necessary means to understanding something other than the texts themselves, such as a political action or a historical trend, whereas for the intellectual historian, a full understanding of his chosen texts is itself the aim of his enquiries. Of course, the intellectual history is particularly prone to draw on the focus of other disciplines that are habitually interpreting texts for purposes of their own, probing the reasoning that ostensibly connects premises and conclusions. Furthermore, the boundaries with adjacent subdisciplines are shifting and indistinct : the history of art and the history of science both claim a certain autonomy, partly just because they require specialised technical skills, but both can also be seen as part of a wider intellectual history, as is evident when one considers, for example, the common stock of knowledge about cosmological beliefs or moral ideals of a period.\nLike all historians, the intellectual historian is a consumer rather than a producer of ‘methods’. His distinctiveness lies in which aspect of the past he is trying to illuminate, not in having exclusive possession of either a corpus of evidence or a body of techniques. That being said, it does seem that the label ‘intellectual history’ attracts a disproportionate share of misunderstanding.\nIt is alleged that intellectual history is the history of something that never really mattered. The long dominance of the historical profession by political historians bred a kind of philistinism, an unspoken belief that power and its exercise was ‘what mattered’. The prejudice was reinforced by the assertion that political action was never really the outcome of principles or ideas that were ‘more flapdoodle’. The legacy of this precept is still discernible in the tendency to require ideas to have ‘licensed’ the political class before they can be deemed worthy of intellectual attention, as if there were some reasons why the history of art or science, of philosophy or literature, were somehow of interest and significance than the history of Parties or Parliaments. Perhaps in recent years the mirror-image of this philistinism has been more common in the claim that ideas of any one is of systematic expression or sophistication do not matter, as if they were only held by a minority.\nAnswer the following questions :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The last sentence of the passage says this claim is 'the mirror-image of this philistinism'. The other options use words from the passage but do not describe the claim.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "Public communication tends to occur within a more",
+   "options": [
+    "complex structure",
+    "political structure",
+    "convenient structure",
+    "formal structure"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "medium",
+   "explanation": "Public communication (one speaker addressing a large audience) is more structured and formal than interpersonal or small-group communication, with planned messages, set roles and limited feedback. It is not by nature 'political' or 'convenient'.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Transforming thoughts, ideas and messages into verbal and non-verbal signs is referred to as",
+   "options": [
+    "channelisation",
+    "mediation",
+    "encoding",
+    "decoding"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "Encoding is the sender's act of converting ideas into verbal and non-verbal symbols. Decoding is the reverse: the receiver interprets those symbols back into meaning.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "Effective communication needs a supportive",
+   "options": [
+    "economic environment",
+    "political environment",
+    "social environment",
+    "multi-cultural environment"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Communication is a social process, so it works best in a supportive social environment of trust, openness and shared norms. Economic or political conditions matter only indirectly, and a multi-cultural setting can actually add barriers.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "A major barrier in the transmission of cognitive data in the process of communication is an individual’s",
+   "options": [
+    "personality",
+    "expectation",
+    "social status",
+    "coding ability"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c03-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c03",
+   "difficulty": "hard",
+   "explanation": "Cognitive data (information and ideas) passes between people only if the sender can encode it and the receiver can decode it. Weak coding ability therefore directly blocks cognitive transmission. Personality and expectation affect communication too, but they work more through attitudes and emotions, so this suggested answer is uncertain.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "When communicated, institutionalised stereotypes become",
+   "options": [
+    "myths",
+    "reasons",
+    "experiences",
+    "convictions"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "hard",
+   "explanation": "Stereotypes that become institutionalised and are repeatedly communicated (for example through media) turn into widely shared, unexamined beliefs, that is, myths. 'Convictions' is the closest distractor, but convictions are personal firm beliefs rather than shared cultural narratives. No official key is available, so treat this answer with caution.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "In mass communication, selective perception is dependent on the receiver’s",
+   "options": [
+    "competence",
+    "pre-disposition",
+    "receptivity",
+    "ethnicity"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "medium",
+   "explanation": "Selective perception means people interpret media messages in line with their existing attitudes, beliefs and values, that is, their predispositions. Competence or receptivity affect how much is received, not the biased way it is interpreted.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "Determine the relationship between the pair of words NUMERATOR : DENOMINATOR and then select the pair of words from the following which have a similar relationship :",
+   "options": [
+    "fraction : decimal",
+    "divisor : quotient",
+    "top : bottom",
+    "dividend : divisor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "In a fraction the numerator is divided by the denominator, just as in a division the dividend is divided by the divisor. 'Top : bottom' only describes the position, not the mathematical relationship.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "Find the wrong number in the sequence\n125, 127, 130, 135, 142, 153, 165",
+   "options": [
+    "130",
+    "142",
+    "153",
+    "165"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "The differences are 2, 3, 5, 7, 11, which are consecutive prime numbers. The next difference should be 13, giving 153 + 13 = 166, so 165 is the wrong number.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "If HOBBY is coded as IOBY and LOBBY is coded as MOBY; then BOBBY is coded as",
+   "options": [
+    "BOBY",
+    "COBY",
+    "DOBY",
+    "OOBY"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The first letter moves one step forward (H→I, L→M) and the double B is reduced to one B, giving OBY. So BOBBY becomes C + OBY = COBY.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "The letters in the first set have certain relationship. On the basis of this relationship, make the right choice for the second set :\nK/T : 11/20 :: J/R : ?",
+   "options": [
+    "10/8",
+    "10/18",
+    "11/19",
+    "10/19"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Each letter is replaced by its position in the alphabet: K = 11, T = 20. Likewise J = 10 and R = 18, giving 10/18.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "If A = 5, B = 6, C = 7, D = 8 and so on, what do the following numbers stand for ?\n17, 19, 20, 9, 8",
+   "options": [
+    "Plane",
+    "Moped",
+    "Motor",
+    "Tonga"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Each code equals the letter's alphabet position plus 4. Subtracting 4 gives 13, 15, 16, 5, 4, which are M, O, P, E, D, spelling MOPED.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "The price of oil is increased by 25%. If the expenditure is not allowed to increase, the ratio between the reduction in consumption and the original consumption is",
+   "options": [
+    "1 : 3",
+    "1 : 4",
+    "1 : 5",
+    "1 : 6"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "To keep spending the same, consumption must fall to 100/125 = 4/5 of the original, a reduction of 1/5. So reduction : original consumption = 1 : 5. The common mistake is to answer 1 : 4 by using 25% of the original directly.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "How many 8’s are there in the following sequence which are preceded by 5 but not immediately followed by 3 ?\n5 8 3 7 5 8 6 3 8 5 4 5 8 4 7 6\n5 5 8 3 5 8 7 5 8 2 8 5",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "The 8s preceded by 5 appear in 5-8-3, 5-8-6, 5-8-4, 5-8-3, 5-8-7 and 5-8-2. Leaving out the two followed by 3 gives 4 such 8s.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "If a rectangle were called a circle, a circle a point, a point a triangle and a triangle a square, the shape of a wheel is",
+   "options": [
+    "Rectangle",
+    "Circle",
+    "Point",
+    "Triangle"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "A wheel is actually circular, and under the given naming a circle is called a 'point'. So the answer is Point, not Circle.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "Which one of the following methods is best suited for mapping the distribution of different crops as provided in the standard classification of crops in India ?",
+   "options": [
+    "Pie diagram",
+    "Chorochromatic technique",
+    "Isopleth technique",
+    "Dot method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c02-t01",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "The chorochromatic technique uses different colours or shades to show the areas covered by different qualitative categories, such as different crops. The dot method shows the quantity of one item, and isopleths join points of equal value of a continuous variable.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "Which one of the following does not come under the methods of data classification ?",
+   "options": [
+    "Qualitative",
+    "Normative",
+    "Spatial",
+    "Quantitative"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t01",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "medium",
+   "explanation": "Data are usually classified as qualitative (by attributes), quantitative (by size), spatial or geographical (by place) and chronological (by time). 'Normative' refers to value judgements and is not a basis of data classification.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "Which one of the following is not a source of data ?",
+   "options": [
+    "Administrative records",
+    "Population census",
+    "GIS",
+    "Sample survey"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t01",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "medium",
+   "explanation": "Administrative records, the census and sample surveys all generate data. A GIS (Geographic Information System) is a tool for storing, analysing and displaying spatial data that come from other sources, so it is not itself a primary source of data.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "If the statement ‘some men are cruel’ is false, which of the following statements/statement are/is true ?\n(i) All men are cruel.\n(ii) No men are cruel.\n(iii) Some men are not cruel.",
+   "options": [
+    "(i) and (iii)",
+    "(i) and (ii)",
+    "(ii) and (iii)",
+    "(iii) only"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'Some men are cruel' (I) contradicts 'No men are cruel' (E), so if I is false, E is true. If no men are cruel, 'All men are cruel' (A) is false and 'Some men are not cruel' (O) is true. So (ii) and (iii) are true.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "The octal number system consists of the following symbols :",
+   "options": [
+    "0 – 7",
+    "0 – 9",
+    "0 – 9, A – F",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Octal is base 8, so it uses the eight digits 0 to 7. 0–9 is decimal, and 0–9 with A–F is hexadecimal.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "The binary equivalent of (–19)10 in signed magnitude system is",
+   "options": [
+    "11101100",
+    "11101101",
+    "10010011",
+    "None of these"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "medium",
+   "explanation": "19 in 7-bit binary is 0010011. In signed-magnitude form the leftmost bit is 1 for a negative number, giving 10010011. Option (B), 11101101, is the 2's complement form, not signed magnitude.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "DNS in internet technology stands for",
+   "options": [
+    "Dynamic Name System",
+    "Domain Name System",
+    "Distributed Name System",
+    "None of these"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "DNS is the Domain Name System, which translates domain names (like ugc.ac.in) into IP addresses. DNS is a distributed database, but its name is not 'Distributed Name System'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "HTML stands for",
+   "options": [
+    "Hyper Text Markup Language",
+    "Hyper Text Manipulation Language",
+    "Hyper Text Managing Links",
+    "Hyper Text Manipulating Links"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "HTML is HyperText Markup Language, the standard markup language for web pages. The other expansions are made up.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "Which of the following is type of LAN ?",
+   "options": [
+    "Ethernet",
+    "Token Ring",
+    "FDDI",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "Ethernet, Token Ring and FDDI (Fiber Distributed Data Interface) are all LAN technologies or standards, so 'All of the above' is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Which of the following statements is true ?",
+   "options": [
+    "Smart cards do not require an operating system.",
+    "Smart cards and PCs use some operating system.",
+    "COS is smart card operating system.",
+    "The communication between reader and card is in full duplex mode."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "hard",
+   "explanation": "A smart card's chip runs its own small operating system, called a Card Operating System (COS). So (A) is false, smart cards do not use the same OS as PCs, and the standard card-reader link (ISO 7816) is half duplex, not full duplex.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "The Ganga Action Plan was initiated during the year",
+   "options": [
+    "1986",
+    "1988",
+    "1990",
+    "1992"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c06-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c06",
+   "difficulty": "easy",
+   "explanation": "The Ganga Action Plan (Phase I) was launched in 1986 (formally in June 1986 at Varanasi) to reduce pollution in the Ganga. The later years are not its starting year.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "Identify the correct sequence of energy sources in order of their share in the power sector in India :",
+   "options": [
+    "Thermal > nuclear > hydro > wind",
+    "Thermal > hydro > nuclear > wind",
+    "Hydro > nuclear > thermal > wind",
+    "Nuclear > hydro > wind > thermal"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "Around 2011, thermal (coal, gas, oil) power had by far the largest share of India's electricity, followed by hydro, with nuclear and wind much smaller. So option (B) is the intended order. Note that by installed capacity wind had already overtaken nuclear by then, so the nuclear > wind order holds only for electricity generated.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "Chromium as a contaminant in drinking water in excess of permissible levels, causes",
+   "options": [
+    "Skeletal damage",
+    "Gastrointestinal problem",
+    "Dermal and nervous problems",
+    "Liver/Kidney problems"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "hard",
+   "explanation": "Chromium, especially the hexavalent form Cr(VI), is toxic, and long-term intake above permissible limits is linked with liver and kidney damage (it is also a carcinogen). Skeletal damage is typical of excess fluoride. Chromium can also cause skin (dermal) problems on contact and stomach upsets, so other keys are possible and this answer has low confidence.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "The main precursors of winter smog are",
+   "options": [
+    "N2O and hydrocarbons",
+    "NOx and hydrocarbons",
+    "SO2 and hydrocarbons",
+    "SO2 and ozone"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "hard",
+   "explanation": "Winter smog (the 'London-type' or sulphurous smog) forms from sulphur dioxide and smoke or particulates from burning coal and other fuels in cold, humid, stagnant air. NOx and hydrocarbons are the precursors of summer photochemical smog. Of the options, SO2 and hydrocarbons fits winter smog best.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "Flash floods are caused when",
+   "options": [
+    "the atmosphere is convectively unstable and there is considerable vertical wind shear",
+    "the atmosphere is stable",
+    "the atmosphere is convectively unstable with no vertical windshear",
+    "winds are catabatic"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "hard",
+   "explanation": "Flash floods come from intense, short-duration rainfall produced by deep convective thunderstorms. These need an unstable atmosphere, and vertical wind shear helps organise long-lived, severe storm systems. A stable atmosphere suppresses convection, and katabatic winds are downslope drainage winds. This suggested answer has low confidence.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "In mega cities of India, the dominant source of air pollution is",
+   "options": [
+    "transport sector",
+    "thermal power",
+    "municipal waste",
+    "commercial sector"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "In large Indian cities, vehicle exhaust from the transport sector is the leading source of urban air pollutants such as NOx, CO and fine particulates. Thermal power plants are major regional polluters but are usually outside city centres.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "The first Open University in India was set up in the State of",
+   "options": [
+    "Andhra Pradesh",
+    "Delhi",
+    "Himachal Pradesh",
+    "Tamil Nadu"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c03-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c03",
+   "difficulty": "easy",
+   "explanation": "India's first open university, Andhra Pradesh Open University (now Dr. B.R. Ambedkar Open University, Hyderabad), was set up in 1982. IGNOU in Delhi, the national open university, came later in 1985.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "Most of the Universities in India are funded by",
+   "options": [
+    "the Central Government",
+    "the State Governments",
+    "the University Grants Commission",
+    "Private bodies and Individuals"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "State universities make up the large majority of Indian universities, and their maintenance funding comes mainly from the State Governments. The UGC gives development grants, but these form a small share of most universities' budgets.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Which of the following organizations looks after the quality of Technical and Management education in India ?",
+   "options": [
+    "NCTE",
+    "MCI",
+    "AICTE",
+    "CSIR"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "The All India Council for Technical Education (AICTE) regulates technical and management education. NCTE regulates teacher education, MCI regulated medical education, and CSIR is a research organisation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Consider the following statements :\nIdentify the statement which implies natural justice.",
+   "options": [
+    "The principle of natural justice is followed by the Courts.",
+    "Justice delayed is justice denied.",
+    "Natural justice is an inalienable right of a citizen",
+    "A reasonable opportunity of being heard must be given."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "A core principle of natural justice is audi alteram partem, 'hear the other side': no one should be condemned unheard. The other statements mention natural justice or justice in general but do not state what it requires.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "The President of India is",
+   "options": [
+    "the Head of State",
+    "the Head of Government",
+    "both Head of the State and the Head of the Government",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Under India's parliamentary system the President is the constitutional Head of State. The Prime Minister heads the Government (the Council of Ministers). Being both is a feature of presidential systems such as the USA.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Who among the following holds office during the pleasure of the President of India ?",
+   "options": [
+    "Chief Election Commissioner",
+    "Comptroller and Auditor General of India",
+    "Chairman of the Union Public Service Commission",
+    "Governor of a State"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Under Article 156, a Governor holds office during the pleasure of the President. The CEC, CAG and UPSC Chairman have security of tenure and can be removed only by the special procedures laid down in the Constitution.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "The region which represents artists who are neither sportsmen nor professors.",
+   "options": [
+    "d",
+    "e",
+    "b",
+    "g"
+   ],
+   "passage": "Not for Visually Handicapped Candidates\nQuestions 47 to 49 are based upon the following diagram in which there are three interlocking circles A, P and S where A stands for Artists, circle P for Professors and circle S for Sportspersons.\nDifferent regions in the figure are lettered from a to f :\n[Venn diagram of three interlocking circles A, P and S with regions lettered — see original page]",
+   "figure": true,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "In the diagram, e is the part of circle A that does not overlap P or S, so it shows artists only. d lies only in S (sportspersons), b is A∩S, and g is A∩P.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints an alternative passage-based Q47–52 'For Visually Handicapped Candidates only' (page 16); this entry uses the standard (diagram/data) version."
+  },
+  {
+   "number": 48,
+   "text": "The region which represents professors, who are both artists and sportspersons.",
+   "options": [
+    "a",
+    "c",
+    "d",
+    "g"
+   ],
+   "passage": "Not for Visually Handicapped Candidates\nQuestions 47 to 49 are based upon the following diagram in which there are three interlocking circles A, P and S where A stands for Artists, circle P for Professors and circle S for Sportspersons.\nDifferent regions in the figure are lettered from a to f :\n[Venn diagram of three interlocking circles A, P and S with regions lettered — see original page]",
+   "figure": true,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Professors who are both artists and sportspersons lie in all three circles at once, which is the central region a. g is artists and professors who are not sportspersons.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints an alternative passage-based Q47–52 'For Visually Handicapped Candidates only' (page 16); this entry uses the standard (diagram/data) version."
+  },
+  {
+   "number": 49,
+   "text": "The region which represents professors, who are also sportspersons, but not artists.",
+   "options": [
+    "e",
+    "f",
+    "c",
+    "g"
+   ],
+   "passage": "Not for Visually Handicapped Candidates\nQuestions 47 to 49 are based upon the following diagram in which there are three interlocking circles A, P and S where A stands for Artists, circle P for Professors and circle S for Sportspersons.\nDifferent regions in the figure are lettered from a to f :\n[Venn diagram of three interlocking circles A, P and S with regions lettered — see original page]",
+   "figure": true,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Region c is the overlap of P and S that lies outside A. f is professors only, and g is professors who are artists.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints an alternative passage-based Q47–52 'For Visually Handicapped Candidates only' (page 16); this entry uses the standard (diagram/data) version."
+  },
+  {
+   "number": 50,
+   "text": "The value of X, which is exceeded 10% of the time in the duration of measurement, is",
+   "options": [
+    "69",
+    "68",
+    "67",
+    "66"
+   ],
+   "passage": "Questions 50 to 52 are based on the following data :\nMeasurements of some variable X were made at an interval of 1 minute from 10 A.M. to 10:20 A.M. The data, thus, obtained is as follows :\nX : 60, 62, 65, 64, 63, 61, 66, 65, 70, 68\n63, 62, 64, 69, 65, 64, 66, 67, 66, 64",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "Sorted, the 20 readings are 60, 61, 62, 62, 63, 63, 64, 64, 64, 64, 65, 65, 65, 66, 66, 66, 67, 68, 69, 70. 10% of 20 readings is 2, and only 69 and 70 lie above 68. So 68 is exceeded 10% of the time.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints an alternative passage-based Q47–52 'For Visually Handicapped Candidates only' (page 16); this entry uses the standard (diagram/data) version."
+  },
+  {
+   "number": 51,
+   "text": "The value of X, which is exceeded 90% of the time in the duration of measurement, is",
+   "options": [
+    "63",
+    "62",
+    "61",
+    "60"
+   ],
+   "passage": "Questions 50 to 52 are based on the following data :\nMeasurements of some variable X were made at an interval of 1 minute from 10 A.M. to 10:20 A.M. The data, thus, obtained is as follows :\nX : 60, 62, 65, 64, 63, 61, 66, 65, 70, 68\n63, 62, 64, 69, 65, 64, 66, 67, 66, 64",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "90% of 20 readings is 18. Only 60 and 61 are at or below 61, so 18 readings are greater than 61. 62 is exceeded by only 16 readings (80%).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints an alternative passage-based Q47–52 'For Visually Handicapped Candidates only' (page 16); this entry uses the standard (diagram/data) version."
+  },
+  {
+   "number": 52,
+   "text": "The value of X, which is exceeded 50% of the time in the duration of measurement, is",
+   "options": [
+    "66",
+    "65",
+    "64",
+    "63"
+   ],
+   "passage": "Questions 50 to 52 are based on the following data :\nMeasurements of some variable X were made at an interval of 1 minute from 10 A.M. to 10:20 A.M. The data, thus, obtained is as follows :\nX : 60, 62, 65, 64, 63, 61, 66, 65, 70, 68\n63, 62, 64, 69, 65, 64, 66, 67, 66, 64",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "Half of 20 readings is 10. The values above 64 are 65, 65, 65, 66, 66, 66, 67, 68, 69, 70, exactly 10 readings, so 64 is exceeded 50% of the time. 65 is exceeded by only 7 readings.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints an alternative passage-based Q47–52 'For Visually Handicapped Candidates only' (page 16); this entry uses the standard (diagram/data) version."
+  },
+  {
+   "number": 53,
+   "text": "For maintaining an effective discipline in the class, the teacher should",
+   "options": [
+    "Allow students to do what they like.",
+    "Deal with the students strictly.",
+    "Give the students some problem to solve.",
+    "Deal with them politely and firmly."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Good classroom discipline comes from a balance of respect (politeness) and consistency (firmness). Too much permissiveness leads to chaos, and strictness alone creates fear and resentment.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "An effective teaching aid is one which",
+   "options": [
+    "is colourful and good looking",
+    "activates all faculties",
+    "is visible to all students",
+    "easy to prepare and use"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "easy",
+   "explanation": "A teaching aid is effective when it engages as many senses and mental faculties of learners as possible and so improves learning. Being colourful, visible or easy to make helps, but these are secondary features.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "Those teachers are popular among students who",
+   "options": [
+    "develop intimacy with them",
+    "help them solve their problems",
+    "award good grades",
+    "take classes on extra tuition fee"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Students value teachers who genuinely help them with academic and personal difficulties. Intimacy or lenient grading may win short-term favour but is not professionally appropriate.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "The essence of an effective classroom environment is",
+   "options": [
+    "a variety of teaching aids",
+    "lively student-teacher interaction",
+    "pin-drop silence",
+    "strict discipline"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "An effective classroom is interactive: students and teacher take part actively in discussion and questioning. Pin-drop silence and strict discipline suggest passive learning, and teaching aids are only supports.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "On the first day of his class, if a teacher is asked by the students to introduce himself, he should",
+   "options": [
+    "ask them to meet after the class",
+    "tell them about himself in brief",
+    "ignore the demand and start teaching",
+    "scold the student for this unwanted demand"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "A brief self-introduction builds rapport and trust at the start of a course. Ignoring or scolding students damages the teacher-student relationship.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "Moral values can be effectively inculcated among the students when the teacher",
+   "options": [
+    "frequently talks about values",
+    "himself practices them",
+    "tells stories of great persons",
+    "talks of Gods and Goddesses"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c04-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c04",
+   "difficulty": "easy",
+   "explanation": "Students learn values mainly by observing and imitating role models, so a teacher who practises values sets the most powerful example. Talking about values or telling stories helps less if the teacher's own conduct contradicts them.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "The essential qualities of a researcher are",
+   "options": [
+    "spirit of free enquiry",
+    "reliance on observation and evidence",
+    "systematization or theorizing of knowledge",
+    "all the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "A good researcher needs an open, questioning mind, must base conclusions on observation and evidence, and must organise findings into systematic knowledge or theory. All three are essential, so 'all the above' is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "Research is conducted to\nI. Generate new knowledge\nII. Not to develop a theory\nIII. Obtain research degree\nIV. Reinterpret existing knowledge\nWhich of the above are correct ?",
+   "options": [
+    "I, III & II",
+    "III, II & IV",
+    "II, I & III",
+    "I, III & IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Research generates new knowledge, reinterprets existing knowledge, and is also undertaken to earn research degrees. Statement II is wrong because developing theory is a major aim of research, so every option containing II is eliminated, leaving I, III & IV.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

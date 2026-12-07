@@ -1,0 +1,1305 @@
+{
+ "paperId": "ugc-2013-06-p2-030",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-7",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "In Pinter’s Birthday Party, Stanley is given a birthday present. What is it ?",
+   "options": [
+    "A toy",
+    "A piano",
+    "A drum",
+    "A violin"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Act One of The Birthday Party, Meg gives Stanley a toy drum as his birthday present. He beats it wildly at the end of the act, signalling his breakdown.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "How does Lord Jim end ?",
+   "options": [
+    "Jim is shot through the chest by Doramin.",
+    "Jim kills himself with a last unflinching glance.",
+    "Jim answers “the call of exalted egoism” and betrays Jewel.",
+    "Jim surrenders himself to Doramin."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "After Dain Waris is killed through Gentleman Brown's treachery, Jim goes to Doramin to take responsibility. Doramin shoots him through the chest, and Jim dies with a 'proud and unflinching glance'. The novel ends with his death by Doramin's shot.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": "Option D (Jim surrenders himself to Doramin) is also literally true of the ending, since Jim gives himself up before he is shot. The key's choice of A, the final event, is defensible.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "“Where I lacked a political purpose, I wrote lifeless books.” To which of the following authors can we attribute the above admission ?",
+   "options": [
+    "Graham Greene",
+    "George Orwell",
+    "Charles Morgan",
+    "Evelyn Waugh"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The sentence comes from George Orwell's essay 'Why I Write' (1946). There he says that when he lacked a political purpose he wrote 'lifeless books' and was betrayed into purple passages.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Modernism has been described as being concerned with “disenchantment of our culture with culture itself”. Who is the critic ?",
+   "options": [
+    "Stephen Spender",
+    "Malcolm Bradbury",
+    "Lionel Trilling",
+    "Joseph Frank"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Lionel Trilling, in 'On the Teaching of Modern Literature' (collected in Beyond Culture), described modern literature as expressing 'the disenchantment of our culture with culture itself'. He saw this as the defining adversarial impulse of modernism.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "“Only that film, which fluttered on the grate,\nStill flutters there, the sole unquiet thing.”\nThe above lines are quoted from",
+   "options": [
+    "“Tintern Abbey Revisited”",
+    "“Michael”",
+    "“Frost at Midnight”",
+    "“This Lime-Tree Bower, My Prison”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Coleridge's 'Frost at Midnight' the poet sits by the fire, and the 'film' (a flake of soot) fluttering on the grate is the only moving thing in the silent cottage. Coleridge calls it a 'companionable form'.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Which one of the following modern poems employs ottava rima ?",
+   "options": [
+    "“Among School Children”",
+    "“In Praise of Limestone”",
+    "“The Wild Swans at Coole”",
+    "“The Shield of Achilles”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Yeats's 'Among School Children' is written in eight-line stanzas rhyming abababcc, which is ottava rima. Yeats used the form in several late poems, such as 'Sailing to Byzantium'. The other poems use different stanza forms.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "text": "John Dryden in his heroic tragedy All for Love takes the story of Shakespeare’s",
+   "options": [
+    "Troilus and Cressida",
+    "The Merchant of Venice",
+    "Antony and Cleopatra",
+    "Measure for Measure"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Dryden's All for Love, or the World Well Lost (1677) retells the story of Antony and Cleopatra. It reshapes the material to follow the neoclassical unities, setting the whole action in Alexandria on the last day of the lovers' lives.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 2,
+   "text": "Arrange the following works in the order in which they appear. Identify the correct code :\nI. No Longer at Ease\nII. Things Fall apart\nIII. A Man of the People\nIV. Arrow of God\nThe correct combination according to the code is :\nCode :",
+   "options": [
+    "III, IV, II, I",
+    "IV, III, I, II",
+    "II, I, IV, III",
+    "I, II, III, IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Achebe's novels appeared in this order: Things Fall Apart (1958), No Longer at Ease (1960), Arrow of God (1964) and A Man of the People (1966). This gives II, I, IV, III.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 3,
+   "text": "Samuel Pepys kept his diary from",
+   "options": [
+    "1660 to 1669",
+    "1649 to 1660",
+    "1662 to 1689",
+    "1660 to 1689"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Pepys began his diary on 1 January 1660 and gave it up on 31 May 1669, because he feared his eyesight was failing.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 3,
+   "text": "In the Defence of Poetry, what did Sydney attribute to poetry ?",
+   "options": [
+    "A magical power whereby poetry plays tricks on the reader.",
+    "A divine power whereby poetry transmits a message from God to the reader.",
+    "A moral power whereby poetry encourages the reader to evaluate virtuous models.",
+    "A realistic power that cannot be made to seem like mere illusion and trickery."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Sidney argues that poetry teaches and delights. By presenting 'speaking pictures' of virtue and vice, it moves readers to admire and imitate virtuous models, which makes the poet superior to the philosopher and the historian. This is a moral power.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Printed 'Sydney' (for Sidney) is kept as in the PDF."
+  },
+  {
+   "number": 11,
+   "page": 3,
+   "text": "An Epistle to Dr. Arbuthnot presents portraits of the following contemporary individuals :",
+   "options": [
+    "Addison and Lord Hervey",
+    "Dryden and Rochester",
+    "Swift and Steele",
+    "Smollett and Defoe"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Pope's Epistle to Dr Arbuthnot (1735) contains two famous satiric portraits. 'Atticus' is Joseph Addison and 'Sporus' is Lord John Hervey.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 3,
+   "text": "Match the following authors with their works :\nList – A (Authors) / List – B (Works)\nI. Alice Walker — 1. Invisible Man\nII. Ralph Ellison — 2. The Color Purple\nIII. Richard Wright — 3. Their Eyes Were Watching God\nIV. Zora Neale Hurston — 4. Native Son\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+   "options": [
+    "2  1  3  4",
+    "3  4  2  1",
+    "4  3  1  2",
+    "1  2  4  3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "This question was dropped in the official key. The correct matching is Walker – The Color Purple (2), Ellison – Invisible Man (1), Wright – Native Son (4) and Hurston – Their Eyes Were Watching God (3), which gives 2 1 4 3. That combination is not among the printed options.",
+   "suggestedAnswer": [],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Dropped in the official key: none of the printed codes matches the correct answer (2 1 4 3)."
+  },
+  {
+   "number": 13,
+   "page": 3,
+   "text": "Which of these plays by Shakespeare does not use ‘cross-dressing’ as a device ?",
+   "options": [
+    "As You Like It",
+    "Julius Caeser",
+    "Cymbeline",
+    "Two Gentlemen of Verona"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Rosalind (As You Like It), Imogen (Cymbeline) and Julia (The Two Gentlemen of Verona) all disguise themselves as young men. Julius Caesar has no such disguise.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'Julius Caeser' spelling is kept as printed."
+  },
+  {
+   "number": 14,
+   "page": 3,
+   "text": "Which of the following works cannot be categorised under postcolonial theory ?",
+   "options": [
+    "Nation and Narration",
+    "Orientalism",
+    "Discipline and Punish",
+    "White Mythologies"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Discipline and Punish (1975) is Michel Foucault's study of the prison and disciplinary power, not a postcolonial text. Nation and Narration (Bhabha), Orientalism (Said) and White Mythologies (Robert Young) are core postcolonial works.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 3,
+   "text": "Locke’s Essay Concerning Human Understanding is a classic statement of _________ Philosophy.",
+   "options": [
+    "Aesthetic",
+    "Empiricist",
+    "Nationalist",
+    "Realist"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Locke's Essay (1690) rejects innate ideas. It holds that all knowledge comes from experience through sensation and reflection, with the mind starting as a 'tabula rasa'. This is the classic statement of British empiricism.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 3,
+   "text": "“Power circulates in all directions, to and from all social levels, at all times.” Who said this ?",
+   "options": [
+    "Edward Said",
+    "Michel Foucault",
+    "Jacques Derrida",
+    "Roland Barthes"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The idea that power is not held from above but circulates through the whole social body, as a net-like, capillary force, is Michel Foucault's. It appears in works such as Power/Knowledge and The History of Sexuality.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 3,
+   "text": "Which one of the following is not written by an Australian Aboriginal writer ?",
+   "options": [
+    "Kath Walker",
+    "Peter Carey",
+    "Robert Bropho",
+    "Jack Davis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Peter Carey, author of Oscar and Lucinda and True History of the Kelly Gang, is a white Australian novelist. Kath Walker (Oodgeroo Noonuccal), Robert Bropho and Jack Davis are Aboriginal writers.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 4,
+   "text": "Sir Thomas Wyatt and the Earl of Surrey jointly brought out Tottel’s Miscellany during the Renaissance. Identify the name of the Earl of Surrey from the following :",
+   "options": [
+    "Thomas Lodge",
+    "Thomas Nashe",
+    "Thomas Sackville",
+    "Henry Howard"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Earl of Surrey was Henry Howard (c. 1517–1547). His poems and Wyatt's were printed in Richard Tottel's Songes and Sonettes (Tottel's Miscellany, 1557).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The stem says Wyatt and Surrey 'jointly brought out' the Miscellany; in fact the printer Richard Tottel published it after their deaths. This does not affect the answer."
+  },
+  {
+   "number": 19,
+   "page": 4,
+   "text": "Match the following lists :\nList – I (Novelists) / List – I (Novels)\nI. Margaret Laurence — 1. Surfacing\nII. Margaret Atwood — 2. The Stone Angel\nIII. Sinclair Ross — 3. Medicine River\nIV. Thomas King — 4. As for Me and My House\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+   "options": [
+    "1  4  3  2",
+    "3  2  1  4",
+    "4  3  2  1",
+    "2  1  4  3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The correct matches are Margaret Laurence – The Stone Angel (2), Margaret Atwood – Surfacing (1), Sinclair Ross – As for Me and My House (4) and Thomas King – Medicine River (3). This gives 2 1 4 3.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The second list heading is printed as 'List – I' (sic)."
+  },
+  {
+   "number": 20,
+   "page": 4,
+   "text": "The dramatic structure of Restoration comedies combines in it the features of\nI. The Elizabethan Theatre\nII. The Neoclassical Theatre of Italy and France\nIII. The Irish Theatre\nIV. The Greek Theatre\nThe correct combination according to the code is :\nCode :",
+   "options": [
+    "I and IV are correct.",
+    "III and IV are correct.",
+    "II and III are correct.",
+    "I and II are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Restoration comedy built on native Elizabethan and Jacobean comedy, especially Jonson's comedy of humours and Fletcher's comedy. It also absorbed neoclassical influences from French (Molière) and Italian theatre that came in with the returning court. Irish and Greek theatre were not formative.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 4,
+   "text": "Which American poet wrote : “I sound my barbaric yawp over the roofs of the world” ?",
+   "options": [
+    "Robert Lowell",
+    "Walt Whitman",
+    "Wallace Stevens",
+    "Langston Hughes"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The line comes from section 52 of Walt Whitman's 'Song of Myself' in Leaves of Grass.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "page": 4,
+   "text": "The etymological meaning of the word “trope” is",
+   "options": [
+    "gesture",
+    "turning",
+    "mirror",
+    "desire"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "'Trope' comes from the Greek tropos, meaning 'a turn' or 'turning'. A trope is a figure that turns a word away from its literal meaning.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 4,
+   "text": "Who among the following English poets defined poetic imagination as “a repetition in the finite mind of the eternal act of creation in the infinite ‘I AM’ ” ?",
+   "options": [
+    "Blake",
+    "Wordsworth",
+    "Coleridge",
+    "Shelley"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In chapter XIII of Biographia Literaria (1817), Coleridge defines the primary imagination as 'a repetition in the finite mind of the eternal act of creation in the infinite I AM'.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "page": 4,
+   "text": "Little Nell is a character in Dickens’",
+   "options": [
+    "David Copperfield",
+    "The Old Curiosity Shop",
+    "Bleak House",
+    "Great Expectations"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Little Nell Trent is the heroine of The Old Curiosity Shop (1840–41). Her death was one of the most famous scenes in Victorian fiction.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 4,
+   "text": "Match the following :\nList – A (Schools/Concept of Criticism) / List – B (Critics)\nI. Formalism — 1. John Crow Ransom\nII. New Critics — 2. The Jungians\nIII. Psychological Theory of the Value of Literature — 3. Victor Shklovsky\nIV. Literary art as archetypal image — 4. I.A. Richards\nThe correct combination according to the code is :\nCode :\n      I  II  III  IV",
+   "options": [
+    "3  1  4  2",
+    "2  4  1  3",
+    "4  1  2  3",
+    "3  2  1  4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Victor Shklovsky is a leading Russian Formalist (3). John Crowe Ransom named and led the New Criticism (1). I.A. Richards proposed a psychological theory of value in Principles of Literary Criticism (4). Archetypal criticism grows out of Jungian psychology (2). This gives 3 1 4 2.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'John Crow Ransom' (for John Crowe Ransom) is kept as printed."
+  },
+  {
+   "number": 26,
+   "page": 5,
+   "text": "In the late seventeenth century a “Battle of Books” erupted between which two groups ?",
+   "options": [
+    "Cavaliers and Roundheads",
+    "Abolitionists and Enthusiasts for slaves",
+    "Champions of Ancient and Modern Learning",
+    "The Welsh and the Scots"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The 'Battle of the Books' was the English phase of the Quarrel of the Ancients and the Moderns. Sir William Temple championed ancient learning, and William Wotton and Richard Bentley defended the moderns. Swift satirised the quarrel in The Battle of the Books (1704).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 5,
+   "text": "“Everything that man esteems\nEndures a moment or a day\nLove’s pleasure drives his love away…”\nIn the above quote the last line is an example of",
+   "options": [
+    "allusion",
+    "pleonasm",
+    "paradox",
+    "zeugma"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The lines are from Yeats's 'Two Songs from a Play'. The statement that love's own pleasure destroys love is a seemingly self-contradictory truth, which is a paradox.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 5,
+   "text": "Match the author with the work :\nList – I (Authors) / List – II (Works)\nI. Kingsely Amis — 1. Saturday and Sunday Morning\nII. Allan Silletoe — 2. The Golden Note Book\nIII. Doris Lessing — 3. The Left Bank\nIV. Jean Rhys — 4. Lucky Jim\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+   "options": [
+    "3  4  1  2",
+    "4  1  2  3",
+    "2  3  1  4",
+    "1  2  3  4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The correct matches are Kingsley Amis – Lucky Jim (4), Alan Sillitoe – Saturday Night and Sunday Morning (1), Doris Lessing – The Golden Notebook (2) and Jean Rhys – The Left Bank and Other Stories (3). This gives 4 1 2 3.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Spellings 'Kingsely Amis', 'Allan Silletoe' and the title 'Saturday and Sunday Morning' (for Saturday Night and Sunday Morning) are kept as printed."
+  },
+  {
+   "number": 29,
+   "page": 5,
+   "text": "In which of Hardy’s novels does the character Abel Whittle appear ?",
+   "options": [
+    "Far from the Madding Crowd",
+    "The Return of the Native",
+    "A Pair of Blue Eyes",
+    "The Mayor of Casterbridge"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Abel Whittle is the labourer in The Mayor of Casterbridge whom Henchard humiliates. He later looks after the dying Henchard and reports his death and his will.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 5,
+   "text": "The phrase “dark Satanic mills” has become the most famous description of the force at the centre of the industrial revolution. The phrase was used by",
+   "options": [
+    "William Wordsworth",
+    "William Blake",
+    "Thomas Carlyle",
+    "John Ruskin"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "'Among these dark Satanic Mills' is a line from the preface poem to William Blake's Milton, a Poem, the lyric now known as 'Jerusalem'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 5,
+   "text": "“Five miles meandering with a mazy motion\nThrough wood and dale the scared river ran.”\nWhere does this ‘sacred river’ directly run to ?",
+   "options": [
+    "A lifeless ocean",
+    "The caverns measureless",
+    "A fountain",
+    "The waves"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In Coleridge's 'Kubla Khan', the river Alph meanders five miles and 'Then reached the caverns measureless to man, / And sank in tumult to a lifeless ocean'. The river runs directly to the measureless caverns, and only through them to the lifeless ocean. There is no official key for this question, so this is a suggested answer.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "No official key in the data. 'scared river' (for 'sacred river') is a misprint in the PDF and is kept as printed."
+  },
+  {
+   "number": 32,
+   "page": 5,
+   "text": "Who is the twentieth century poet, a winner of the Nobel Prize for literature who rejected the label “British” though he has always written in English rather than his regional language ?",
+   "options": [
+    "Douglas Dunn",
+    "Seamus Heaney",
+    "Geoffrey Hill",
+    "Philip Larkin"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Seamus Heaney, Nobel laureate in 1995, objected to being included in The Penguin Book of Contemporary British Poetry. In 'An Open Letter' (1983) he wrote that 'my passport's green'. He wrote in English, not Irish.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 5,
+   "text": "Which of the following statements best describes Sir Thomas Browne’s Religio Medici ?",
+   "options": [
+    "It is a story of conversion or providential experiences.",
+    "It emphasizes Browne’s love of mystery and wonder.",
+    "It is full of angst, melancholy and dread of death.",
+    "It reports the facts of Browne’s life."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Religio Medici (1643) is a meditative statement of a physician's faith rather than a conversion narrative or an autobiography. Browne delights in religious mystery: 'I love to lose myself in a mystery, to pursue my reason to an O altitudo!'. There is no official key for this question, so this is a suggested answer.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "No official key in the data."
+  },
+  {
+   "number": 34,
+   "page": 6,
+   "text": "Which of the following characters from Eliot’s Waste Land is not correctly mentioned ?",
+   "options": [
+    "The typist",
+    "Madam Sosostris",
+    "The Merchant from Eugenides",
+    "The Young Man Carbuncular"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In The Waste Land the character is 'Mr. Eugenides, the Smyrna merchant'. 'The Merchant from Eugenides' is therefore wrongly given. The typist, Madame Sosostris and the young man carbuncular are named correctly in substance.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'Madam Sosostris' is printed for Madame Sosostris."
+  },
+  {
+   "number": 35,
+   "page": 6,
+   "text": "Which one of the following best describes the general feeling expressed in literature during the last decade of the Victorian era ?",
+   "options": [
+    "Studied melancholy and aestheticism",
+    "The triumph of science and morbidity",
+    "Sincere earnestness and Protestant zeal",
+    "Raucous celebration combined with paranoid interpretation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The 1890s ('the yellow nineties') were dominated by Aestheticism and Decadence: Wilde, Pater's influence, Dowson, Lionel Johnson and The Yellow Book. Their characteristic mood is a cultivated, studied melancholy and art-for-art's-sake aestheticism.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 6,
+   "text": "Which poem by Shelley bears the alternative title, “The Spirit of Solitude” ?",
+   "options": [
+    "Mont Blanc",
+    "“Hymn to Intellectual Beauty”",
+    "“Adonais”",
+    "Alastor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Shelley's poem of 1816 is titled Alastor; or, The Spirit of Solitude.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 6,
+   "text": "Which tale in The Canterbury Tales uses the tradition of the Beast Fable ?",
+   "options": [
+    "The Knight’s Tale",
+    "The Monk’s Tale",
+    "The Nun’s Priest’s Tale",
+    "The Miller’s Tale"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Nun's Priest's Tale, the story of Chauntecleer, Pertelote and the fox, is a mock-heroic beast fable drawn from the Reynard tradition.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 6,
+   "text": "At the end of Sons and Lovers Paul Morel",
+   "options": [
+    "sets off in quest of life away from his mother.",
+    "considers the option of committing suicide.",
+    "joins his elder brother William in London.",
+    "embraces a Schopenhauer – like nihilism."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "After his mother's death, Paul is tempted to follow her into darkness. In the final paragraph he turns away and walks 'towards the faintly humming, glowing town', choosing life away from her. William had already died earlier in the novel.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 6,
+   "text": "When you say “I love her eyes, her hair, her nose, her cheeks, her lips” you are using a rhetorical device of",
+   "options": [
+    "Enumeration",
+    "Antanagoge",
+    "Parataxis",
+    "Hypotaxis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Listing the parts or details of a subject one after another is enumeration. Antanagoge balances a negative with a positive. Parataxis and hypotaxis describe how clauses are joined.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 6,
+   "text": "The following are two lists of plays and characters. Match them.\nList – I (Plays) / List – II (Characters)\nI. Women Beware Women — 1. Malevole\nII. The Malcontent — 2. Beatrice\nIII. The City Madam — 3. Bianca\nIV. The Changeling — 4. Doll Tearsheet\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+   "options": [
+    "3  1  4  2",
+    "2  1  2  4",
+    "1  2  3  4",
+    "4  3  2  1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Bianca is the heroine of Middleton's Women Beware Women (3). Malevole is Marston's Malcontent (1). Beatrice-Joanna is the heroine of Middleton and Rowley's The Changeling (2). The only remaining pairing is The City Madam with item 4, giving 3 1 4 2.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Doll Tearsheet is actually a character in Shakespeare's Henry IV, Part 2, not in Massinger's The City Madam, so item III–4 is flawed. Option A is still the only code consistent with the other three matches."
+  },
+  {
+   "number": 41,
+   "page": 6,
+   "text": "With Bacon the essay form is",
+   "options": [
+    "an intimate, personal confession",
+    "witty and boldly imagistic",
+    "the aphoristic expression of accumulated public wisdom",
+    "homely and vulgar"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Unlike Montaigne's personal essays, Bacon's Essays are terse, impersonal and aphoristic. They condense worldly and civic wisdom into memorable maxims.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 7,
+   "text": "Evelyn Waugh’s Trilogy published together as Sword of Honour is about",
+   "options": [
+    "The English at War",
+    "The English Aristocracy",
+    "The Irish question",
+    "Scottish nationalism"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Sword of Honour combines Men at Arms, Officers and Gentlemen and Unconditional Surrender. It follows Guy Crouchback through the Second World War, so it is about the English at war.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 7,
+   "text": "Who coined the phrase “The Two Nations” to describe the disparity in Britain between the rich and the poor ?",
+   "options": [
+    "Charles Dickens",
+    "Thomas Carlyle",
+    "Benjamin Disraeli",
+    "Frederick Engels"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Benjamin Disraeli's novel Sybil, or The Two Nations (1845) describes the rich and the poor as two nations with no intercourse or sympathy between them.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 7,
+   "text": "Milton introduces Satan and the fallen angels in the Book I of Paradise Lost. Two of the chief devils reappear in Book II. They are\nI. Moloch\nII. Clemos\nIII. Belial\nIV. Thamuz\nThe correct combination according to the code is\nCode :",
+   "options": [
+    "I and IV are correct.",
+    "I and III are correct.",
+    "I and II are correct.",
+    "II and III are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In the infernal council of Book II, Moloch argues for open war and Belial for ignoble ease, followed by Mammon and Beelzebub. Chemos and Thammuz are named only in the catalogue of devils in Book I.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'Clemos' (for Chemos) is kept as printed."
+  },
+  {
+   "number": 45,
+   "page": 7,
+   "text": "When Chaucer describes the Friar as a “noble pillar of order”, he is using",
+   "options": [
+    "irony",
+    "simile",
+    "understatement",
+    "personification"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In the General Prologue, Huberd the Friar is corrupt: he arranges marriages for women he has seduced and flatters the rich. Calling him 'a noble post' or pillar of his order is therefore ironic.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 7,
+   "text": "John Osborne’s Look Back in Anger is an example of",
+   "options": [
+    "drawing room comedy",
+    "kitchen-sink drama",
+    "absurd drama",
+    "melodrama"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Look Back in Anger (1956) is set in a shabby Midlands flat and gives voice to Jimmy Porter's working-class frustration. It is the founding work of 'kitchen-sink' realism and the 'Angry Young Men' movement.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "page": 7,
+   "text": "Which character in Jane Eyre uses religion to justify cruelty ?",
+   "options": [
+    "Blanche Ingram",
+    "Mr. Brocklehurst",
+    "Sir John Rivers",
+    "Eliza Reed"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Mr. Brocklehurst, the hypocritical treasurer of Lowood School, starves and humiliates the girls in the name of Christian mortification while his own family lives in luxury.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 7,
+   "text": "Which Romantic poet defined a slave as ‘a person perverted into a thing’ ?",
+   "options": [
+    "Blake",
+    "Coleridge",
+    "Keats",
+    "Shelley"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Coleridge, who wrote and lectured against the slave trade, described a slave as 'a person perverted into a thing'. The phrase is in keeping with his distinction between persons and things.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 7,
+   "text": "John Suckling belongs to the group of",
+   "options": [
+    "Metaphysical poets",
+    "Cavalier poets",
+    "Neo-classical poets",
+    "Religious poets"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Sir John Suckling was a courtier of Charles I. He is grouped with Lovelace, Carew and Herrick as one of the Cavalier poets.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 7,
+   "text": "Sir Thomas More creates the character of a traveller into whose mouth the account of Utopia is put. His name is",
+   "options": [
+    "Michael",
+    "Raphael",
+    "Henry",
+    "Thomas"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Utopia (1516) the description of the island is given by the traveller Raphael Hythloday, whose surname means roughly 'speaker of nonsense'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

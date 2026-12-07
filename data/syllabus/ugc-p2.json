@@ -1,0 +1,1742 @@
+{
+ "subjects": [
+  {
+   "id": "ugc-p2-001",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "01",
+   "name": "Economics",
+   "shortName": "Economics",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "official-unit-titles-transcribed-needs-verification",
+   "syllabusStatus": "units-only",
+   "units": [
+    {
+     "id": "ugc-p2-001-u01",
+     "number": 1,
+     "name": "Micro Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u02",
+     "number": 2,
+     "name": "Macro Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u03",
+     "number": 3,
+     "name": "Statistics and Econometrics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u04",
+     "number": 4,
+     "name": "Mathematical Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u05",
+     "number": 5,
+     "name": "International Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u06",
+     "number": 6,
+     "name": "Public Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u07",
+     "number": 7,
+     "name": "Money and Banking",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u08",
+     "number": 8,
+     "name": "Growth and Development Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u09",
+     "number": 9,
+     "name": "Environmental Economics and Demography",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-001-u10",
+     "number": 10,
+     "name": "Indian Economy",
+     "chapters": []
+    }
+   ]
+  },
+  {
+   "id": "ugc-p2-002",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "02",
+   "name": "Political Science",
+   "shortName": "Political Science",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-003",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "03",
+   "name": "Philosophy",
+   "shortName": "Philosophy",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-004",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "04",
+   "name": "Psychology",
+   "shortName": "Psychology",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-005",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "05",
+   "name": "Sociology",
+   "shortName": "Sociology",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-006",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "06",
+   "name": "History",
+   "shortName": "History",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-007",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "07",
+   "name": "Anthropology",
+   "shortName": "Anthropology",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-008",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "08",
+   "name": "Commerce",
+   "shortName": "Commerce",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "official-unit-titles-transcribed-needs-verification",
+   "syllabusStatus": "units-only",
+   "units": [
+    {
+     "id": "ugc-p2-008-u01",
+     "number": 1,
+     "name": "Business Environment and International Business",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u02",
+     "number": 2,
+     "name": "Accounting and Auditing",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u03",
+     "number": 3,
+     "name": "Business Economics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u04",
+     "number": 4,
+     "name": "Business Finance",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u05",
+     "number": 5,
+     "name": "Business Statistics and Research Methods",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u06",
+     "number": 6,
+     "name": "Business Management and Human Resource Management",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u07",
+     "number": 7,
+     "name": "Banking and Financial Institutions",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u08",
+     "number": 8,
+     "name": "Marketing Management",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u09",
+     "number": 9,
+     "name": "Legal Aspects of Business",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-008-u10",
+     "number": 10,
+     "name": "Income-tax and Corporate Tax Planning",
+     "chapters": []
+    }
+   ]
+  },
+  {
+   "id": "ugc-p2-009",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "09",
+   "name": "Education",
+   "shortName": "Education",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-010",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "10",
+   "name": "Social Work",
+   "shortName": "Social Work",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-011",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "11",
+   "name": "Defence and Strategic Studies",
+   "shortName": "Defence and Strategic Studies",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-012",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "12",
+   "name": "Home Science",
+   "shortName": "Home Science",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-014",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "14",
+   "name": "Public Administration",
+   "shortName": "Public Administration",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-015",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "15",
+   "name": "Population Studies",
+   "shortName": "Population Studies",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-016",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "16",
+   "name": "Music",
+   "shortName": "Music",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-017",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "17",
+   "name": "Management",
+   "shortName": "Management",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-018",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "18",
+   "name": "Maithili",
+   "shortName": "Maithili",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-019",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "19",
+   "name": "Bengali",
+   "shortName": "Bengali",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-020",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "20",
+   "name": "Hindi",
+   "shortName": "Hindi",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-021",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "21",
+   "name": "Kannada",
+   "shortName": "Kannada",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-022",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "22",
+   "name": "Malayalam",
+   "shortName": "Malayalam",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-023",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "23",
+   "name": "Odia",
+   "shortName": "Odia",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-024",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "24",
+   "name": "Punjabi",
+   "shortName": "Punjabi",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-025",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "25",
+   "name": "Sanskrit",
+   "shortName": "Sanskrit",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-026",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "26",
+   "name": "Tamil",
+   "shortName": "Tamil",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-027",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "27",
+   "name": "Telugu",
+   "shortName": "Telugu",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-028",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "28",
+   "name": "Urdu",
+   "shortName": "Urdu",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-029",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "29",
+   "name": "Arabic",
+   "shortName": "Arabic",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-030",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "30",
+   "name": "English",
+   "shortName": "English",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "official-unit-titles-transcribed-needs-verification",
+   "syllabusStatus": "units-only",
+   "units": [
+    {
+     "id": "ugc-p2-030-u01",
+     "number": 1,
+     "name": "Drama",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u02",
+     "number": 2,
+     "name": "Poetry",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u03",
+     "number": 3,
+     "name": "Fiction, Short Story",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u04",
+     "number": 4,
+     "name": "Non-Fictional Prose",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u05",
+     "number": 5,
+     "name": "Language: Basic Concepts, Theories and Pedagogy; English in Use",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u06",
+     "number": 6,
+     "name": "English in India: History, Evolution and Futures",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u07",
+     "number": 7,
+     "name": "Cultural Studies",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u08",
+     "number": 8,
+     "name": "Literary Criticism",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u09",
+     "number": 9,
+     "name": "Literary Theory post World War II",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-030-u10",
+     "number": 10,
+     "name": "Research Methods and Materials in English",
+     "chapters": []
+    }
+   ]
+  },
+  {
+   "id": "ugc-p2-031",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "31",
+   "name": "Linguistics",
+   "shortName": "Linguistics",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-032",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "32",
+   "name": "Chinese",
+   "shortName": "Chinese",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-033",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "33",
+   "name": "Dogri",
+   "shortName": "Dogri",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-034",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "34",
+   "name": "Nepali",
+   "shortName": "Nepali",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-035",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "35",
+   "name": "Manipuri",
+   "shortName": "Manipuri",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-036",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "36",
+   "name": "Assamese",
+   "shortName": "Assamese",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-037",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "37",
+   "name": "Gujarati",
+   "shortName": "Gujarati",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-038",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "38",
+   "name": "Marathi",
+   "shortName": "Marathi",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-039",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "39",
+   "name": "French",
+   "shortName": "French",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-040",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "40",
+   "name": "Spanish",
+   "shortName": "Spanish",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-041",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "41",
+   "name": "Russian",
+   "shortName": "Russian",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-042",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "42",
+   "name": "Persian",
+   "shortName": "Persian",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-043",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "43",
+   "name": "Rajasthani",
+   "shortName": "Rajasthani",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-044",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "44",
+   "name": "German",
+   "shortName": "German",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-045",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "45",
+   "name": "Japanese",
+   "shortName": "Japanese",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-046",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "46",
+   "name": "Adult Education / Continuing Education / Andragogy / Non-Formal Education",
+   "shortName": "Adult Education",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-047",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "47",
+   "name": "Physical Education",
+   "shortName": "Physical Education",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-049",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "49",
+   "name": "Arab Culture and Islamic Studies",
+   "shortName": "Arab Culture and Islamic Studies",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-050",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "50",
+   "name": "Indian Culture",
+   "shortName": "Indian Culture",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-055",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "55",
+   "name": "Labour Welfare / Personnel Management / Industrial Relations / Labour and Social Welfare / Human Resource Management",
+   "shortName": "Labour Welfare",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-058",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "58",
+   "name": "Law",
+   "shortName": "Law",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-059",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "59",
+   "name": "Library and Information Science",
+   "shortName": "Library and Information Science",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-060",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "60",
+   "name": "Buddhist, Jaina, Gandhian and Peace Studies",
+   "shortName": "Buddhist, Jaina, Gandhian and Peace Studies",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-062",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "62",
+   "name": "Comparative Study of Religions",
+   "shortName": "Comparative Study of Religions",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-063",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "63",
+   "name": "Mass Communication and Journalism",
+   "shortName": "Mass Communication and Journalism",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-065",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "65",
+   "name": "Performing Art – Dance / Drama / Theatre",
+   "shortName": "Performing Art – Dance",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-066",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "66",
+   "name": "Museology and Conservation",
+   "shortName": "Museology and Conservation",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-067",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "67",
+   "name": "Archaeology",
+   "shortName": "Archaeology",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-068",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "68",
+   "name": "Criminology",
+   "shortName": "Criminology",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-070",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "70",
+   "name": "Tribal and Regional Language / Literature",
+   "shortName": "Tribal and Regional Language",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-071",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "71",
+   "name": "Folk Literature",
+   "shortName": "Folk Literature",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-072",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "72",
+   "name": "Comparative Literature",
+   "shortName": "Comparative Literature",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-073",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "73",
+   "name": "Sanskrit Traditional Subjects",
+   "shortName": "Sanskrit Traditional Subjects",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-074",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "74",
+   "name": "Women Studies",
+   "shortName": "Women Studies",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-079",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "79",
+   "name": "Visual Art",
+   "shortName": "Visual Art",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-080",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "80",
+   "name": "Geography",
+   "shortName": "Geography",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-081",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "81",
+   "name": "Social Medicine and Community Health",
+   "shortName": "Social Medicine and Community Health",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-082",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "82",
+   "name": "Forensic Science",
+   "shortName": "Forensic Science",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-083",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "83",
+   "name": "Pali",
+   "shortName": "Pali",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-084",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "84",
+   "name": "Kashmiri",
+   "shortName": "Kashmiri",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-085",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "85",
+   "name": "Konkani",
+   "shortName": "Konkani",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-087",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "87",
+   "name": "Computer Science and Applications",
+   "shortName": "Computer Science and Applications",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "official-unit-titles-transcribed-needs-verification",
+   "syllabusStatus": "units-only",
+   "units": [
+    {
+     "id": "ugc-p2-087-u01",
+     "number": 1,
+     "name": "Discrete Structures and Optimization",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u02",
+     "number": 2,
+     "name": "Computer System Architecture",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u03",
+     "number": 3,
+     "name": "Programming Languages and Computer Graphics",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u04",
+     "number": 4,
+     "name": "Database Management Systems",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u05",
+     "number": 5,
+     "name": "System Software and Operating System",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u06",
+     "number": 6,
+     "name": "Software Engineering",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u07",
+     "number": 7,
+     "name": "Data Structures and Algorithms",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u08",
+     "number": 8,
+     "name": "Theory of Computation and Compilers",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u09",
+     "number": 9,
+     "name": "Data Communication and Computer Networks",
+     "chapters": []
+    },
+    {
+     "id": "ugc-p2-087-u10",
+     "number": 10,
+     "name": "Artificial Intelligence (AI)",
+     "chapters": []
+    }
+   ]
+  },
+  {
+   "id": "ugc-p2-088",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "88",
+   "name": "Electronic Science",
+   "shortName": "Electronic Science",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-089",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "89",
+   "name": "Environmental Sciences",
+   "shortName": "Environmental Sciences",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-090",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "90",
+   "name": "Politics including International Relations / International Studies",
+   "shortName": "Politics including International Relations",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-091",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "91",
+   "name": "Prakrit",
+   "shortName": "Prakrit",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-092",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "92",
+   "name": "Human Rights and Duties",
+   "shortName": "Human Rights and Duties",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-093",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "93",
+   "name": "Tourism Administration and Management",
+   "shortName": "Tourism Administration and Management",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-094",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "94",
+   "name": "Bodo",
+   "shortName": "Bodo",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-095",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "95",
+   "name": "Santali",
+   "shortName": "Santali",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-100",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "100",
+   "name": "Yoga",
+   "shortName": "Yoga",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-101",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "101",
+   "name": "Sindhi",
+   "shortName": "Sindhi",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-102",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "102",
+   "name": "Ayurveda Biology",
+   "shortName": "Ayurveda Biology",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  },
+  {
+   "id": "ugc-p2-103",
+   "examId": "ugc-net",
+   "paper": "Paper 2",
+   "code": "103",
+   "name": "Hindu Studies",
+   "shortName": "Hindu Studies",
+   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "source": {
+    "type": "official-subject-list",
+    "authority": "National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+   },
+   "verification": "syllabus-not-imported",
+   "syllabusStatus": "not-imported",
+   "units": []
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+/* Accent themes (Settings → Appearance). Each overrides the primary action colour. */
+[data-accent="ocean"]  { --primary: #2f6fdb; --primary-strong: #2459b5; --primary-soft: #e0ebff; --focus: 0 0 0 3px rgba(47,111,219,.35); }
+[data-accent="violet"] { --primary: #6d4ae0; --primary-strong: #5737c2; --primary-soft: #ece6ff; --focus: 0 0 0 3px rgba(109,74,224,.35); }
+[data-accent="emerald"]{ --primary: #14935a; --primary-strong: #0f7748; --primary-soft: #dcf5e8; --focus: 0 0 0 3px rgba(20,147,90,.35); }
+[data-accent="saffron"]{ --primary: #c7650a; --primary-strong: #a35207; --primary-soft: #fdebd6; --focus: 0 0 0 3px rgba(199,101,10,.35); }
+[data-theme="dark"][data-accent="ocean"]  { --primary: #5b8ff0; --primary-soft: rgba(91,143,240,.18); }
+[data-theme="dark"][data-accent="violet"] { --primary: #8b6cf0; --primary-soft: rgba(139,108,240,.18); }
+[data-theme="dark"][data-accent="emerald"]{ --primary: #2fbf7c; --primary-soft: rgba(47,191,124,.18); }
+[data-theme="dark"][data-accent="saffron"]{ --primary: #e9893a; --primary-soft: rgba(233,137,58,.18); }
+
+[data-density="compact"] { --space-4: 12px; --space-5: 16px; --space-6: 18px; }
+[data-motion="reduced"] *, [data-motion="reduced"] *::before, [data-motion="reduced"] *::after { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}

@@ -1,0 +1,1307 @@
+{
+ "paperId": "ugc-2014-06-p2-001",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-14",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "Who distinguished between value in use and value in exchange and gave the famous example of diamonds and water ?",
+   "options": [
+    "Adam Smith",
+    "David Ricardo",
+    "Alfred Marshall",
+    "Karl Marx"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Adam Smith, in The Wealth of Nations (1776), distinguished value in use from value in exchange and illustrated the paradox with water (great use, little exchange value) and diamonds (little use, great exchange value).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "In an economy of two individuals A and B and two commodities X and Y, general equilibrium of production and exchange occurs when",
+   "options": [
+    "MRT_XY = (P_X / P_Y)",
+    "MRS_XY for A and B = (P_X / P_Y)",
+    "MRS^A_XY = MRS^B_XY",
+    "MRT_XY = MRS^A_XY = MRS^B_XY"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Exchange efficiency requires the two consumers' marginal rates of substitution to be equal, and overall (top-level) Pareto efficiency in production and exchange requires that common MRS to equal the marginal rate of transformation. Hence MRT_XY = MRS^A_XY = MRS^B_XY.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "When income effect becomes stronger than substitution effect, the labour supply curve will",
+   "options": [
+    "Slope positively",
+    "Negatively sloped",
+    "Bend backward",
+    "Slope upwards"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "When wages rise, the substitution effect favours more work while the income effect favours more leisure. If the income effect dominates, hours supplied fall as the wage rises, so the labour supply curve bends backward.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Assertion (A) : The concept of supply curve is meaningless for the monopolist.\nReason (R) : Monopolists are price setters; it does not make reuse to ask what output they will produce at various prices.",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "(A) is correct, but (R) is not correct.",
+    "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+    "(R) is correct, but (A) is incorrect."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A supply curve maps each given market price to a quantity supplied, which presumes price-taking. A monopolist chooses price and output together from the demand curve, so there is no unique price-quantity supply relation; the Reason (price setting) explains the Assertion. ('reuse' is printed as such; 'sense' is evidently meant.)",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "Predatory pricing policy is designed to",
+   "options": [
+    "drive competitors out of business",
+    "maximise profits",
+    "encourage entrants into the market",
+    "attain least cost output"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Predatory pricing means deliberately setting price below cost for a period to drive rivals out of the market (and deter entry), with the aim of recouping losses through monopoly pricing later.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Match items in List – I with items in List – II and select the correct answer from the code given below :\nList – I | List – II\na. The Screening Hypothesis | 1. George A. Akerlof\nb. Job Market Signalling | 2. K.J. Arrow\nc. The problem of moral hazard in the case of medical insurance | 3. M. Spencer\nd. The market for lemons | 4. Paul W. Miller and Paul A. Volcker\nCodes :\n    a b c d",
+   "options": [
+    "3 2 4 1",
+    "2 3 4 1",
+    "4 3 2 1",
+    "2 4 3 1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Job market signalling is Michael Spence's model (b–3); moral hazard in medical insurance was analysed by K.J. Arrow (1963) (c–2); 'The Market for Lemons' is Akerlof's 1970 paper (d–1). That leaves the screening hypothesis with Miller and Volcker (a–4), giving code (C).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "List-II item 3 is printed as 'M. Spencer' (Michael Spence)."
+  },
+  {
+   "number": 7,
+   "page": 4,
+   "text": "An industry whose long run supply curve is horizontal is called",
+   "options": [
+    "Constant cost industry",
+    "Increasing Cost Industry",
+    "Decreasing Cost Industry",
+    "Efficient Industry"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In a constant cost industry, expansion of the industry does not change input prices, so firms' minimum average cost and hence the long-run price stay the same; the long-run industry supply curve is horizontal.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 4,
+   "text": "The practice of charging each consumer the reservation price is called",
+   "options": [
+    "Peak load pricing",
+    "Inter-temporal discrimination price",
+    "First degree price discrimination",
+    "Third degree price discrimination"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Charging each consumer exactly his reservation price (the maximum he is willing to pay) extracts the entire consumer surplus; this is first degree (perfect) price discrimination.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 4,
+   "text": "Frictional unemployment is also known as",
+   "options": [
+    "Disguised unemployment",
+    "Turnover unemployment",
+    "Cyclical unemployment",
+    "Structural unemployment"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Frictional unemployment arises from labour turnover, as workers move between jobs and take time to search; hence it is also called turnover (or search) unemployment.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 4,
+   "text": "Arrange in ascending chronological order the following consumption hypotheses in which they appeared in the economics literature :\n(1) Absolute increase hypothesis\n(2) Permanent increase hypothesis\n(3) Life cycle hypothesis\n(4) Relative increase hypothesis\nCodes :",
+   "options": [
+    "1, 3, 4, 2",
+    "1, 2, 4, 3",
+    "1, 4, 3, 2",
+    "1, 3, 2, 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The absolute income hypothesis is Keynes's (1936), the relative income hypothesis Duesenberry's (1949), the life cycle hypothesis Modigliani–Brumberg (1954) and the permanent income hypothesis Friedman's (1957). The order is therefore 1, 4, 3, 2. (The booklet prints 'increase' where 'income' is meant.)",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "page": 4,
+   "text": "Assume a model of income determination of the following type :\nC = a + b · Yᵈ\nYᵈ = Y – T\nT = T₀ + t₁ · Y\nI = Ī\nG = Ḡ\nY = C + I + G\nWhere C = Consumption expenditure; Y = income; Yᵈ = disposable income; T = taxes; T₀ = Tan, when Y = 0; t₁ = marginal tax rate; I = investment expenditure; G = Government expenditure; and bar '–' as the variable indicates that these autonomous variables. Then the tax multiples with respect to T₀ is :",
+   "options": [
+    "1 / (1 – b + bt₁)",
+    "– b / (1 – b + bt₁)",
+    "(1 – b) / (1 – b – bt₁)",
+    "1 / (1 – b – bt₁)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Substituting, Y = a + b(Y – T₀ – t₁Y) + Ī + Ḡ, so Y = (a – bT₀ + Ī + Ḡ)/(1 – b + bt₁). Differentiating with respect to T₀ gives the tax multiplier dY/dT₀ = –b/(1 – b + bt₁).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 4,
+   "text": "Which of the following components of aggregate demand is selfterminating and self-financing ?",
+   "options": [
+    "Investment expenditure",
+    "Durable consumption expenditure",
+    "Non-durable consumption expenditure",
+    "Government expenditure"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The official key gives durable consumption expenditure. Purchases of consumer durables come in bursts: once households have acquired the desired stock the spending stops on its own (self-terminating), and it is paid for out of households' own income and savings or credit repaid from income (self-financing), unlike investment or government spending.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 4,
+   "text": "Arrange all the four concepts of money supply M₁, M₂, M₃ and M₄ in the ascending order in terms of their liquidity :",
+   "options": [
+    "M₃, M₂, M₁ and M₄",
+    "M₁, M₂, M₃ and M₄",
+    "M₄, M₂, M₃ and M₁",
+    "M₄, M₃, M₂ and M₁"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "M₁ (currency plus demand deposits) is the most liquid measure; adding post office savings deposits (M₂), bank time deposits (M₃) and total post office deposits (M₄) makes each successive aggregate less liquid. In ascending order of liquidity: M₄, M₃, M₂, M₁.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "page": 6,
+   "text": "Who amongst the following economists imparted money demand of a portfolio theory approach ?\n(1) J.M. Keynes\n(2) Baumol\n(3) James Tobin\n(4) Milton Friedman\nCodes :",
+   "options": [
+    "1, 2",
+    "3, 4",
+    "1, 2, 3",
+    "2, 3, 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "James Tobin (1958) explained the speculative demand for money as portfolio choice between money and bonds under risk, and Milton Friedman treated money as one asset in a wealth portfolio. Baumol's model is an inventory (transactions) approach and Keynes's is liquidity preference, so the answer is 3, 4.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 6,
+   "text": "Which of the following is not a characteristic feature of the Phillips curve ?",
+   "options": [
+    "The Price expectations are adaptive",
+    "The unemployment rate, when money wage stabilises, is 5½ percent",
+    "The price expectations are static",
+    "there is a loop around Phillips curve"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Phillips's original (1958) curve was an empirical relation between money wage changes and unemployment: wages were stable at about 5½ per cent unemployment, the data showed loops around the curve, and price expectations were implicitly static. Adaptive expectations were added later by Friedman and Phelps, so they are not a feature of the Phillips curve.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 6,
+   "text": "The crowding out effect is zero when",
+   "options": [
+    "there is liquidity trap, or investment is perfectly interest inelastic",
+    "money demand is perfectly interest inelastic, or investment is perfectly interest elastic",
+    "IS curve is falling and LM curve is rising",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Crowding out occurs when fiscal expansion raises interest rates and reduces private investment. In a liquidity trap the interest rate does not rise, and if investment is perfectly interest-inelastic a rise in rates does not cut investment; in either case crowding out is zero.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 6,
+   "text": "Meeting the needs of present generation without compromising the needs of future generation is",
+   "options": [
+    "Economic Development",
+    "Social Development",
+    "Sustainable Development",
+    "Economic Growth"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Brundtland Commission (1987) defined sustainable development as development that meets the needs of the present generation without compromising the ability of future generations to meet their own needs.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 6,
+   "text": "The full capacity growth rate in Harrod-Domar Model is also known as",
+   "options": [
+    "Actual growth rate",
+    "Warranted growth rate",
+    "Natural growth rate",
+    "Expected growth rate"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In the Harrod–Domar model the warranted growth rate (s/v) is the rate at which full use of capacity is maintained, so that entrepreneurs are satisfied with the investment they have made; it is therefore called the full-capacity growth rate.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "page": 6,
+   "text": "Inventors of HDI are\nI. Harris-Todaro\nII. Megnad Desai\nIII. Robert Solow\nIV. Amartya Sen\nCodes :",
+   "options": [
+    "I and II are correct.",
+    "I and III are correct.",
+    "III and IV are correct.",
+    "II and IV are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "This question was dropped in the official key, so every candidate was given credit. The HDI was devised in 1990 for UNDP by Mahbub ul Haq with Amartya Sen; Meghnad Desai also helped design it. None of the options names Mahbub ul Haq, which probably explains the drop.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 6,
+   "text": "Components of PQLI\nI. Morbidity\nII. Infant mortality\nIII. Life expectancy at age one\nIV. Basic literacy at age 15\nCodes :",
+   "options": [
+    "I, III and IV are correct.",
+    "III, II and IV are correct.",
+    "I, II and III are correct.",
+    "IV, I and II are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Morris D. Morris's Physical Quality of Life Index (1979) is the simple average of three indicators: infant mortality, life expectancy at age one, and basic literacy at age 15. Morbidity is not included.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 8,
+   "text": "Assertion (A) : All historical events are the results of continuous economic struggle between different classes and groups in society.\nReason (R) : The main cause of this struggle is the conflict between the 'mode of production' and the 'relations of production'.\nCodes :",
+   "options": [
+    "(A) is correct, but (R) is wrong.",
+    "(A) is wrong, but (R) is correct.",
+    "Both (A) and (R) are wrong.",
+    "Both (A) and (R) are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In Marx's materialist interpretation of history, history is the history of class struggle. This struggle arises because the developing forces (mode) of production come into conflict with the existing relations of production. Both statements are correct in Marxian terms.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "page": 8,
+   "text": "Match the items given in List – I with those in List – II :\nList – I | List – II\na. Swarm-like-clusters | 1. Brundtland Report\nb. Organic composition of capital | 2. Ragner Nurkse\nc. Sustainable Development | 3. Schumpeter\nd. Vicious circle of poverty | 4. Karl Marx\nCodes :\n    a b c d",
+   "options": [
+    "4 2 3 1",
+    "3 4 1 2",
+    "1 3 2 4",
+    "2 1 4 3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Schumpeter described innovations as appearing in swarm-like clusters (a–3); the organic composition of capital is Marx's concept (b–4); sustainable development was defined in the Brundtland Report (c–1); and the vicious circle of poverty is Nurkse's (d–2). Code (B) is 3, 4, 1, 2.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 8,
+   "text": "Match the items given in List – I with those in List – II :\nList – I | List - II\na. Low level equilibrium trap | 1. Simon Kuznets\nb. Inverted 'V' shaped income distribution hypothesis | 2. Nelson\nc. Endogenous growth theory | 3. Arthur Lewis\nd. Unlimited supplies of labour | 4. Robert Solow\nCodes :\n    a b c d",
+   "options": [
+    "2 1 4 3",
+    "3 2 1 4",
+    "4 3 2 1",
+    "1 4 3 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The low level equilibrium trap is R.R. Nelson's (a–2); the inverted-U income distribution hypothesis is Kuznets's (b–1); Arthur Lewis wrote on development with unlimited supplies of labour (d–3). The official key matches endogenous growth with Robert Solow (c–4), giving code (A).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet prints 'Inverted 'V' shaped' for the Kuznets inverted-U hypothesis. Endogenous growth theory is usually credited to Romer and Lucas, not Solow (whose model is exogenous), but no other code fits the remaining correct pairs, so the flaw is in the question rather than the key."
+  },
+  {
+   "number": 24,
+   "page": 8,
+   "text": "Which of the following is correct about the ‘Hindu Growth Rate’ ?",
+   "options": [
+    "This is about economic growth of the Hindu population.",
+    "Shows economic disparities among different social groups in India.",
+    "Reflects low growth performance of the Indian economy during 1950-80.",
+    "Hints at accelerated growth in India since 1980"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Raj Krishna coined the term 'Hindu rate of growth' for the low, roughly 3.5 per cent a year GDP growth of the Indian economy from the 1950s to about 1980. It has nothing to do with religion.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 8,
+   "text": "Find out the incorrect statement about the success of economic reforms in India.",
+   "options": [
+    "Benefits of demographic dividends",
+    "Increased share of the corporate sector in Gross Domestic Savings",
+    "Narrowing down of the current account deficit",
+    "Slow down of population growth rate"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Demographic dividend benefits, a higher corporate share in gross domestic savings and a narrower current account deficit were cited as results of the post-1991 reforms. A slowdown in population growth is a demographic trend, not an outcome of economic reforms, so the official key treats it as the incorrect statement.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 8,
+   "text": "Single out the activity that is not included in the Industrial Production Index of India :",
+   "options": [
+    "Manufacturing",
+    "Construction",
+    "Mining",
+    "Electricity"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "India's Index of Industrial Production covers three sectors: mining, manufacturing and electricity. Construction is not included.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 8,
+   "text": "High growth of which industry provides a positive signal for industrial growth in future ?",
+   "options": [
+    "Capital goods industries",
+    "Basic goods industries",
+    "Durable consumer goods industries",
+    "Intermediate goods industries"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Capital goods are used to produce other goods, so rapid growth in capital goods output signals rising investment and future productive capacity. It is therefore read as a leading indicator of future industrial growth.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 8,
+   "text": "Identify the method not being used for unemployment estimation by the NSSO in India.",
+   "options": [
+    "Current monthly status",
+    "Current daily status",
+    "Current weekly status",
+    "Usual principal and subsidiary status"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The NSSO measures employment and unemployment by usual principal and subsidiary status, current weekly status and current daily status. There is no 'current monthly status' approach.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 10,
+   "text": "The process of budget making after reevaluating every item of expenditure in every financial year is known as",
+   "options": [
+    "Performance Budgeting",
+    "Fresh Budgeting",
+    "Debit Budgeting",
+    "Zero Based Budgeting"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Zero-based budgeting requires every item of expenditure to be justified afresh from zero in each budget cycle, instead of being taken incrementally from the previous year's allocation.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 10,
+   "text": "Rank the states in terms of ascending Human Development Index (HDI) as per India Human Development Report 2011 :\nI. Bihar\nII. Gujarat\nIII. Odisha\nIV. Tamil Nadu\nCodes :",
+   "options": [
+    "I, II, III, IV",
+    "III, I, II, IV",
+    "I, III, IV, II",
+    "III, II, I, IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The India Human Development Report 2011 gives HDI values (2007-08) of about 0.362 for Odisha, 0.367 for Bihar, 0.527 for Gujarat and 0.570 for Tamil Nadu. Ascending order is therefore Odisha, Bihar, Gujarat, Tamil Nadu (III, I, II, IV).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 10,
+   "text": "A difference in relative commodity prices between two nations can be based upon a difference in",
+   "options": [
+    "factor endowment",
+    "technology",
+    "tastes",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Pre-trade relative commodity prices can differ between nations because of differences in factor endowments (Heckscher–Ohlin), in technology (Ricardo) or in tastes (demand conditions). Any of these can give rise to comparative advantage.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 10,
+   "text": "Which type of trade is not explained by the Heckscher-Ohlin model ?",
+   "options": [
+    "Trade based on economies of scale",
+    "Intra industry trade",
+    "Trade based on imitation gaps and product cycles",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The Heckscher–Ohlin model assumes constant returns, identical technology and homogeneous products. It therefore cannot explain trade based on economies of scale, intra-industry trade in differentiated products, or technological-gap and product-cycle trade.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 10,
+   "text": "An example of a Euro currency is",
+   "options": [
+    "a dollar deposit outside the\nU.S.",
+    "a pound sterling deposit within UK",
+    "a mark deposit with Germany",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A Eurocurrency is a deposit held in a bank outside the country whose currency it is, for example a US dollar deposit held in London (a Eurodollar). Deposits held in the currency's home country are not Eurocurrency.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "page": 10,
+   "text": "A deficit or surplus in the India’s balance of payments is measured by the net balance of",
+   "options": [
+    "the current account",
+    "the capital account",
+    "allocation of SDRs and the statistical discrepancy",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "India's overall balance of payments position (change in reserves) is the net of the current account, the capital account, and SDR allocations plus errors and omissions (statistical discrepancy). All three components together measure the deficit or surplus.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "page": 10,
+   "text": "If the demand of the domestic consumers is infinitely elastic and the supply of the foreign producer is perfectly inelastic, then the whole of the tariff will",
+   "options": [
+    "be paid by the domestic consumers",
+    "be paid by the foreign producer",
+    "be equally shared by the domestic consumers and the foreign producer",
+    "yield neither revenue nor protection to either of them"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Tariff incidence falls on the less elastic side of the market. With infinitely elastic domestic demand the domestic price cannot rise, and with perfectly inelastic foreign supply the exporter must absorb the whole duty. The entire tariff is therefore borne by the foreign producer.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 10,
+   "text": "The RBI made Indian Rupee fully convertible in current account transactions related to goods and services in the year",
+   "options": [
+    "1985",
+    "2002",
+    "1994",
+    "2011"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "India accepted IMF Article VIII obligations in August 1994, making the rupee fully convertible on the current account. Capital account convertibility remains partial.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 10,
+   "text": "According to the monetary approach, a revaluation of a nation's currency",
+   "options": [
+    "increases the nation's demand for money",
+    "increases the nation's supply of money",
+    "reduces the nation's demand for money",
+    "reduces the nation's supply of money"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Under the monetary approach, revaluation lowers domestic prices (law of one price), and so reduces the nation's demand for nominal money balances. The resulting excess supply of money is then eliminated through a balance of payments deficit.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 12,
+   "text": "Arrange the following in chronological order :\nI. Sarkar Award\nII. Niemeyer Award\nIII. Deshmukh Award\nIV. Meston Award\nCodes :",
+   "options": [
+    "II, IV, III, I",
+    "IV, III, II, I",
+    "III, II, IV, I",
+    "IV, II, I, III"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The Meston Award (1920) came under the Montford reforms and the Niemeyer Award (1936) under the Government of India Act 1935. The N.R. Sarkar Committee report (1949) and C.D. Deshmukh's award (1950) followed, giving the order IV, II, I, III.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 12,
+   "text": "In which of the following, Zero Based Budgeting is difficult to introduce ?\nI. Establishment charges\nII. Public works\nIII. Irrigation Projects\nIV. Federal fiscal transfers\nCodes :",
+   "options": [
+    "I, III and IV are correct.",
+    "II, III and IV are correct.",
+    "I and IV are correct.",
+    "II and III are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Zero-based budgeting suits discretionary programmes, such as public works and irrigation projects, that can be re-evaluated and ranked each year. Establishment (salary) charges and federal fiscal transfers are committed or statutory, so they cannot be justified afresh from zero. The official key therefore gives I and IV.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 12,
+   "text": "Match the items given in List – I with those in List – II :\nList – I | List – II\na. Theory of Clubs | 1. Anthony Downs\nb. Impossibility theorem | 2. Charles Tiebout\nc. Political of Decision Making Model | 3. James Buchanan\nd. Optimum provision of local public goods | 4. Kenneth Arrow\nCodes :\n    a b c d",
+   "options": [
+    "3 1 2 4",
+    "3 4 2 1",
+    "2 3 4 1",
+    "3 4 1 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Buchanan developed the economic theory of clubs (a–3) and Arrow the impossibility theorem (b–4). Anthony Downs gave the economic model of political decision making (c–1), and Tiebout's 'voting with the feet' model concerns local public goods (d–2). The code is 3, 4, 1, 2.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 12,
+   "text": "Which of the following tax has ‘announcement effect’ ?",
+   "options": [
+    "Income tax",
+    "Property tax",
+    "Excise Duties",
+    "Capital gains taxation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The announcement effect is the change in economic behaviour that occurs as soon as a tax is announced, before it is collected. Excise duties are typical: an announced duty raises prices and prompts stocking or hoarding at once, so the official key gives excise duties.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 12,
+   "text": "Which of the following tax is within the jurisdiction of Union or Central Government as enumerated in\nList – I of Schedule VII of the India Constitution ?",
+   "options": [
+    "Taxes on the consumption and sale of electricity.",
+    "Taxes on goods and passengers carried by road.",
+    "Taxes on luxuries, including entertainments.",
+    "Taxes on Sales and purchase of newspapers and on advertisement therein."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Taxes on the sale or purchase of newspapers and on advertisements published in them are in the Union List (Entry 92, List I, Seventh Schedule). Taxes on electricity, on goods and passengers carried by road, and on luxuries and entertainments are State List subjects.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 12,
+   "text": "A tax imposed on a commodity according to its weight, size or measurement is called",
+   "options": [
+    "Advalorem tax",
+    "Specific tax",
+    "Single tax",
+    "Double taxation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A specific tax is levied per physical unit of the commodity (weight, size, number or volume). An ad valorem tax is levied as a percentage of value.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 12,
+   "text": "Which of the following is Musgrave’s views on incidence of taxation ?",
+   "options": [
+    "Settlement of tax on ultimate tax payer.",
+    "Formal and effective incidence of taxation.",
+    "Changes in the distribution of income for private use arising from changes in budget policy.",
+    "The final direct money burden of a tax."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Musgrave defined incidence as the change in the distribution of income available for private use that results from a change in budget policy. He rejected the older view of incidence as the final resting place of the money burden of a tax.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "page": 14,
+   "text": "Given arithmetic mean = 45, mode = 48, then median =",
+   "options": [
+    "46",
+    "45",
+    "48",
+    "49"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Using the empirical relation Mode = 3 Median – 2 Mean: 48 = 3 Median – 90, so Median = 138/3 = 46.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 14,
+   "text": "If two events A and B are mutually inclusive, then P(A or B) is\n(A) P(A) + P(B) – P(AB)\n(B) P",
+   "options": [
+    "P(A) + P(B) – P(AB)",
+    "P(A) + P(B) + P(AB)",
+    "P(A) + P(B)",
+    "P(A) P(B)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "This question was dropped in the official key, so every candidate was given credit. For events that are not mutually exclusive (that is, they can occur together), the addition theorem gives P(A or B) = P(A) + P(B) – P(AB). The term 'mutually inclusive' is non-standard, which is probably why the question was dropped.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "page": 14,
+   "text": "The analysis of variance is carried out by using",
+   "options": [
+    "t-test",
+    "Z-test",
+    "χ²-test",
+    "F-test"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Analysis of variance compares the between-group variance with the within-group variance; the ratio follows the F distribution, so ANOVA uses the F-test.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 14,
+   "text": "Systematic sampling implies that the first item is selected randomly and",
+   "options": [
+    "the other items are selected by lottery method",
+    "the other items are selected purposively",
+    "then every kth item is selected",
+    "the other items are selected at the will of the investigator"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In systematic sampling the first unit is chosen at random from the first k units, and then every kth unit in the list is taken, where k is the sampling interval N/n.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 14,
+   "text": "Given the following information match the item in List – I with List – II :\nList – I | List – II\na. Rejecting H₀, if it is true | 1. β error\nb. Accepting H₀, if it is false | 2. Standard error\nc. Probability of rejecting H₀, when it is false | 3. α error\nd. Measuring sampling variability due to random force | 4. 1 – β error\nCodes :\n    a b c d",
+   "options": [
+    "3 1 2 4",
+    "2 1 4 3",
+    "2 4 1 3",
+    "3 1 4 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Rejecting a true H₀ is a Type I (α) error (a–3) and accepting a false H₀ is a Type II (β) error (b–1). The probability of rejecting a false H₀ is the power, 1 – β (c–4), and the standard error measures sampling variability (d–2). The code is 3, 1, 4, 2.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 14,
+   "text": "Assertion (A) : Geometric mean is theoretically considered as the best average to construct index numbers.\nReason (R) : Geometric mean is used if the range of observations is extremely large.\nCodes :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The geometric mean is regarded as the theoretically best average for index numbers: it gives equal weight to equal relative changes, is less affected by extreme values, and satisfies the time-reversal test. It is also suited to data with a very wide range, because it dampens extreme ratios. The official key treats this as the reason for (A), giving (A).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Missed by the parser (it was merged into Q49); transcribed from page 14."
+  }
+ ]
+}

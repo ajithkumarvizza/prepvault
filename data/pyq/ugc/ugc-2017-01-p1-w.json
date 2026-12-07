@@ -1,0 +1,3536 @@
+{
+"paperId": "ugc-2017-01-p1-w",
+"catalog": {
+"id": "ugc-2017-01-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2017-01",
+"cycle": "January 2017",
+"year": 2017,
+"month": 1,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_jan2017.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2017-01-p1-w-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The principal of a school conducts an interview session of teachers and students with a view to explore the possibility of their enhanced participation in school programmes. This endeavour may be related to which type of research ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Evaluation Research"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Fundamental Research"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Action Research"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Applied Research"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Action research is undertaken by practitioners (here, the principal) to study and improve a problem in their own institution, such as increasing teacher and student participation in school programmes. Fundamental research aims at theory building, and applied or evaluation research would test a solution or judge a programme rather than explore local improvement.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "sequence",
+"text": "In doing action research what is the usual sequence of steps ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Reflect, observe, plan, act"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Plan, act, observe, reflect"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Plan, reflect, observe, act"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Act, observe, plan, reflect"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The action research cycle (Kemmis and McTaggart) runs plan → act → observe → reflect, after which the cycle repeats with a revised plan. Options starting with reflection or action reverse this logic: you cannot observe the effect of an action before planning and carrying it out.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "sequence",
+"text": "Which sequence of research steps is logical in the list given below ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Problem formulation, Analysis, Development of Research design, Hypothesis making, Collection of data, Arriving at generalizations and conclusions."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Development of Research design, Hypothesis making, Problem formulation, Data analysis, Arriving at conclusions and data collection."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Problem formulation, Hypothesis making, Development of a Research design, Collection of data, Data analysis and formulation of generalizations and conclusions."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Problem formulation, Deciding about the sample and data collection tools, Formulation of hypothesis, Collection and interpretation of research evidence."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The standard research process is: formulate the problem, frame hypotheses, develop the research design, collect data, analyse the data and draw generalisations/conclusions. Other options put analysis before data collection or design before the problem, which is illogical.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "match",
+"text": "Below are given two sets – research methods (Set-I) and data collection tools (Set-II). Match the two sets and indicate your answer by selecting the correct code :\nSet – I (Research Methods) | Set – II (Data Collection Tools)\na. Experimental method | i. Using primary and secondary sources\nb. Ex post-facto method | ii. Questionnaire\nc. Descriptive survey method | iii. Standardized tests\nd. Historical method | iv. Typical characteristic tests\nCodes :\na b c d",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "ii i iii iv"
+},
+{
+"id": "B",
+"label": "2",
+"text": "iii iv ii i"
+},
+{
+"id": "C",
+"label": "3",
+"text": "ii iii i iv"
+},
+{
+"id": "D",
+"label": "4",
+"text": "ii iv iii i"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Experimental studies typically measure outcomes with standardized tests (a–iii); ex post-facto studies look for typical characteristics already present in groups (b–iv); descriptive surveys rely on questionnaires (c–ii); historical research uses primary and secondary sources (d–i). This gives iii, iv, ii, i.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The issue of ‘research ethics’ may be considered pertinent at which stage of research ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "At the stage of problem formulation and its definition"
+},
+{
+"id": "B",
+"label": "2",
+"text": "At the stage of defining the population of research"
+},
+{
+"id": "C",
+"label": "3",
+"text": "At the stage of data collection and interpretation"
+},
+{
+"id": "D",
+"label": "4",
+"text": "At the stage of reporting the findings."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Ethical issues such as informed consent, confidentiality, honest recording and unbiased interpretation arise most directly when data are collected and interpreted. Ethics actually matters at every stage, so this question is somewhat ambiguous; data collection and interpretation is the most commonly accepted answer.",
+"topicId": "ugc-p1-u02-c06-t01",
+"chapterId": "ugc-p1-u02-c06",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2017-01-p1-w-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "In which of the following, reporting format is formally prescribed ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Doctoral level thesis"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Conference of researchers"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Workshops and seminars"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Symposia"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A doctoral thesis must follow a formally prescribed format (chapters, references, declaration, etc.) laid down by the university. Conferences, workshops, seminars and symposia have looser presentation formats that vary from event to event.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "comprehension",
+"text": "What was the impact of the last great war on Indian literature ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "It had no impact."
+},
+{
+"id": "B",
+"label": "2",
+"text": "It aggravated popular revulsion against violence."
+},
+{
+"id": "C",
+"label": "3",
+"text": "It shook the foundations of literature."
+},
+{
+"id": "D",
+"label": "4",
+"text": "It offered eloquent support to the Western World."
+}
+],
+"passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says the war had little impact on Indian literature 'beyond aggravating the popular revulsion against violence'. Option 'It had no impact' is too strong, since the passage says 'little', not 'no', impact.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "comprehension",
+"text": "What did Tagore articulate in his last testament ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Offered support to Subhas Bose."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Exposed the humane pretensions of the Western World."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Expressed loyalty to England."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Encouraged the liberation of countries."
+}
+],
+"passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says the disillusionment with the 'humane pretensions' of the Western World was eloquently voiced in Tagore's later poems and his last testament, Crisis in Civilisation. There is no mention of Tagore supporting Subhas Bose or expressing loyalty to England.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "comprehension",
+"text": "What was the stance of Indian intelligentsia during the period of great war ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Indifference to Russia’s plight."
+},
+{
+"id": "B",
+"label": "2",
+"text": "They favoured Japanese militarism."
+},
+{
+"id": "C",
+"label": "3",
+"text": "They prompted creativity out of confused loyalties."
+},
+{
+"id": "D",
+"label": "4",
+"text": "They expressed sympathy for England’s dogged courage."
+}
+],
+"passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The intelligentsia 'could not help sympathising with England's dogged courage in the hour of peril'. The passage says no creative impulse could come from the confused loyalties, so 'prompted creativity' is the opposite of what it says.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "comprehension",
+"text": "Identify the factor responsible for the submergence of creative energy in Indian literature.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Military occupation of one’s own soil."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Resistance to colonial occupation."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Great agony of partition."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Victory of Allies."
+}
+],
+"passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The upsurge of creative energy after independence 'was soon submerged in the great agony of partition'. Military occupation is mentioned in the wartime context, not as the cause of the submergence after 1947.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "comprehension",
+"text": "What was the aftermath that survived tragedies in Kashmir and Bangladesh ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Suspicion of other countries"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Continuance of rivalry"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Menace of war"
+},
+{
+"id": "D",
+"label": "4",
+"text": "National reconstruction"
+}
+],
+"passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage states that what enthusiasm and confidence survived these disasters was 'mainly absorbed in the task of national reconstruction and economic development'. Rivalry, suspicion or war are not described as the aftermath.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "comprehension",
+"text": "The passage has the message that",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Disasters are inevitable."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Great literature emerges out of chains of convulsions."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Indian literature does not have a marked landscape."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Literature has no relation with war and independence."
+}
+],
+"passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage sums up its view in the line 'Great literature has always emerged out of chains of convulsions'. The other options are either never stated or contradict the passage, which links literature to war and independence.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q013",
+"number": 13,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Effective communication pre-supposes",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Non-alignment"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Domination"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Passivity"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Understanding"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Communication is effective only when the receiver understands the message as the sender intended, so mutual understanding is presupposed. Domination or passivity block two-way exchange.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q014",
+"number": 14,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "When verbal and non-verbal messages are contradictory, it is said that most people believe in",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "indeterminate messages"
+},
+{
+"id": "B",
+"label": "2",
+"text": "verbal messages"
+},
+{
+"id": "C",
+"label": "3",
+"text": "non-verbal messages"
+},
+{
+"id": "D",
+"label": "4",
+"text": "aggressive messages"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "When words and body language conflict, people generally trust the non-verbal cues (tone, facial expression, gestures) because these are seen as harder to fake. Verbal messages are the ones usually doubted in such cases.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q015",
+"number": 15,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The typical feature of an information-rich classroom lecture is in the nature of being",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Sedentary"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Staggered"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Factual"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Sectoral"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "An information-rich lecture is mainly about facts, data and content, so it is factual in nature. 'Sedentary', 'staggered' and 'sectoral' describe posture, timing or scope, not the nature of information-rich content.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Expressive communication is driven by",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Passive aggression"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Encoder’s personality characteristics"
+},
+{
+"id": "C",
+"label": "3",
+"text": "External clues"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Encoder-decoder contract"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Expressive communication expresses the sender's own feelings, attitudes and emotions, so it is driven by the encoder's personality characteristics. External clues or an encoder-decoder contract relate more to instrumental or contextual communication.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Positive classroom communication leads to",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Coercion"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Submission"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Confrontation"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Persuasion"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Positive classroom communication builds trust and two-way dialogue, so students are persuaded rather than forced. Coercion, submission and confrontation are outcomes of negative or authoritarian communication.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Classroom communication is the basis of",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Social identity"
+},
+{
+"id": "B",
+"label": "2",
+"text": "External inanities"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Biased passivity"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Group aggression"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Through regular classroom interaction, learners develop a sense of belonging to the group and a shared social identity. The other options are negative or meaningless outcomes ('inanities', 'biased passivity', 'group aggression').",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q019",
+"number": 19,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The missing term in the series 1, 4, 27, 16, ?, 36, 343, … is",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "30"
+},
+{
+"id": "B",
+"label": "2",
+"text": "49"
+},
+{
+"id": "C",
+"label": "3",
+"text": "125"
+},
+{
+"id": "D",
+"label": "4",
+"text": "81"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The terms are 1¹, 2², 3³, 4², ?, 6², 7³: even positions are squares (4, 16, 36) and odd positions are cubes (1, 27, ?, 343). The missing fifth term is 5³ = 125; 49 or 81 do not fit the cube pattern.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q020",
+"number": 20,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The next term in the following series\nYEB, WFD, UHG, SKI, ? will be",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "TLO"
+},
+{
+"id": "B",
+"label": "2",
+"text": "QOL"
+},
+{
+"id": "C",
+"label": "3",
+"text": "QLO"
+},
+{
+"id": "D",
+"label": "4",
+"text": "GQP"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "First letters go Y, W, U, S, Q (−2 each). Second letters go E, F, H, K, O (+1, +2, +3, +4). Third letters go B, D, G, I, L (+2, +3, +2, +3). The next term is QOL.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q021",
+"number": 21,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "If A is coded as C, M as I, N as P, S as O, I as A, P as N, E as M, O as E and C as S, then the code of COMPANIES will be",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "SPEINMOAC"
+},
+{
+"id": "B",
+"label": "2",
+"text": "NCPSEIOMA"
+},
+{
+"id": "C",
+"label": "3",
+"text": "SMOPIEACN"
+},
+{
+"id": "D",
+"label": "4",
+"text": "SEINCPAMO"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Substitute letter by letter: C→S, O→E, M→I, P→N, A→C, N→P, I→A, E→M, S→O, giving SEINCPAMO. The other options scramble the order of the substituted letters.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q022",
+"number": 22,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Among the following, identify the continuous type of data :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Number of languages a person speaks"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Number of children in a household"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Population of cities"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Weight of students in a class"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Continuous data can take any value within a range, like weight (e.g. 52.35 kg). The number of languages, number of children and population are counts, so they are discrete.",
+"topicId": "ugc-p1-u07-c01-t02",
+"chapterId": "ugc-p1-u07-c01",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q023",
+"number": 23,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Ali buys a glass, a pencil box and a cup and pays ₹ 21 to the shopkeeper. Rakesh buys a cup, two pencil boxes and a glass and pays ₹ 28 to the shopkeeper. Preeti buys two glasses, a cup and two pencil boxes and pays ₹ 35 to the shopkeeper. The cost of 10 cups will be",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "₹ 40"
+},
+{
+"id": "B",
+"label": "2",
+"text": "₹ 60"
+},
+{
+"id": "C",
+"label": "3",
+"text": "₹ 80"
+},
+{
+"id": "D",
+"label": "4",
+"text": "₹ 70"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Let g, p, c be the prices. g + p + c = 21 and g + 2p + c = 28 give p = 7. 2g + 2p + c = 35 minus the second equation gives g = 7, so c = 21 − 14 = 7. Ten cups cost ₹ 70.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q024",
+"number": 24,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Out of four cities given below three are alike in some manner while the fourth one is different. Identify the odd one",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Lucknow"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Rishikesh"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Allahabad"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Patna"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Rishikesh, Allahabad (Prayagraj) and Patna all lie on the Ganga, while Lucknow lies on the Gomti. So Lucknow is the odd one out.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Given below are some characteristics of reasoning. Select the code that states a characteristic which is not of deductive reasoning :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "The conclusion must be based on observation and experiment."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The conclusion should be supported by the premise/premises."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The conclusion must follow from the premise/premises necessarily."
+},
+{
+"id": "D",
+"label": "4",
+"text": "The argument may be valid or invalid."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Basing a conclusion on observation and experiment is typical of inductive (empirical) reasoning. In deduction the conclusion follows necessarily from the premises, and arguments are judged as valid or invalid.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q026",
+"number": 26,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "If two standard form categorical propositions with the same subject and predicate are related in such a manner that if one is undetermined the other must be undetermined, what is their relation ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Contrary"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Subcontrary"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Contradictory"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Sub-altern"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the square of opposition, contradictories (A–O, E–I) always have opposite truth values, so the truth value of one is fixed exactly by the other: if one is undetermined, the other must be undetermined too. For contraries, subcontraries and subalterns, knowing one value often leaves the other undetermined even when the first is known.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q027",
+"number": 27,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Men and woman may have different reproductive strategies but neither can be considered inferior or superior to the other, any more than a bird’s wings can be considered superior or inferior to a fish’s fins. What type of argument it is ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Biological"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Physiological"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Analogical"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Hypothetical"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The argument compares men and women's reproductive strategies with a bird's wings and a fish's fins, so it reasons by likeness, i.e. by analogy. The subject matter is biological, but the form of the argument is analogical.",
+"topicId": "ugc-p1-u06-c03-t01",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q028",
+"number": 28,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Among the following propositions two are related in such a way that they cannot both be true but can both be false. Select the code that states those two propositions.\nPropositions :\n(a) Every student is attentive.\n(b) Some students are attentive.\n(c) Students are never attentive.\n(d) Some students are not attentive.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b) and (c)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Every student is attentive' (A) and 'Students are never attentive' (E) are contraries: they cannot both be true but can both be false. (b) and (c) are contradictories, and (b)–(d) are subcontraries (they can both be true).",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q029",
+"number": 29,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Given below are two premises ((a) and (b)). From those two premises four conclusions (i), (ii), (iii) & (iv) are drawn. Select the code that states the conclusions validly drawn from the premises (taking singly or jointly.)\nPremises :\n(a) Untouchability is a curse.\n(b) All hot pans are untouchable.\nConclusions :\n(i) All hot pans are curse.\n(ii) Some untouchable things are hot pans.\n(iii) All curses are untouchability.\n(iv) Some curses are untouchability.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) and (ii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(ii) and (iii)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii) and (iv)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(ii) and (iv)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "(ii) is the converse by limitation of 'All hot pans are untouchable', and (iv) is the converse by limitation of 'Untouchability is a curse', so both are valid. (i) does not follow because 'untouchable' (cannot be touched) and 'untouchability' (the social practice) are different terms, so there is no common middle term. (iii) is an illegitimate simple conversion of an A proposition.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q030",
+"number": 30,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "If the statement ‘None but the brave wins the race’ is false which of the following statements can be claimed to be true ?\nSelect the correct code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "All brave persons win the race."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Some persons who win the race are not brave."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Some persons who win the race are brave."
+},
+{
+"id": "D",
+"label": "4",
+"text": "No person who wins the race is brave."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'None but the brave wins the race' means 'All who win the race are brave' (an A proposition). If it is false, its contradictory O proposition, 'Some persons who win the race are not brave', must be true. The other options are not guaranteed.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q031",
+"number": 31,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "di",
+"text": "In 2015, approximately what percent of total revenue came from books ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "45%"
+},
+{
+"id": "B",
+"label": "2",
+"text": "55%"
+},
+{
+"id": "C",
+"label": "3",
+"text": "35%"
+},
+{
+"id": "D",
+"label": "4",
+"text": "25%"
+}
+],
+"passage": "The table below embodies data on the sales revenue (₹ in lakh) generated by a publishing house during the years 2012-15 while selling books, magazines and journals as three categories of items. Answer questions 31 – 33 based on the data contained in the table.\nSales Revenue (₹ in lakh)\nItems ↓ / Year → | 2012 | 2013 | 2014 | 2015\nJournals | 46 | 47 | 45 | 44\nMagazines | 31 | 39 | 46 | 51\nBooks | 73 | 77 | 78 | 78\nTotal |  |  |  | ",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Total revenue in 2015 = 44 + 51 + 78 = 173 lakh. Books = 78, and 78/173 ≈ 45%.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q032",
+"number": 32,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "di",
+"text": "The number of years in which there was an increase in revenue from at least two categories of items, is",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "0"
+},
+{
+"id": "B",
+"label": "2",
+"text": "1"
+},
+{
+"id": "C",
+"label": "3",
+"text": "2"
+},
+{
+"id": "D",
+"label": "4",
+"text": "3"
+}
+],
+"passage": "The table below embodies data on the sales revenue (₹ in lakh) generated by a publishing house during the years 2012-15 while selling books, magazines and journals as three categories of items. Answer questions 31 – 33 based on the data contained in the table.\nSales Revenue (₹ in lakh)\nItems ↓ / Year → | 2012 | 2013 | 2014 | 2015\nJournals | 46 | 47 | 45 | 44\nMagazines | 31 | 39 | 46 | 51\nBooks | 73 | 77 | 78 | 78\nTotal |  |  |  | ",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "2013: all three categories rose. 2014: magazines (39→46) and books (77→78) rose. 2015: only magazines rose (books stayed at 78, journals fell). So two years (2013 and 2014) qualify.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q033",
+"number": 33,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "di",
+"text": "If the year 2016 were to show the same growth in terms of total sales revenue as the year 2015 over the year 2014, then the revenue in the year 2016 must be approximately :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "₹ 194 lakh"
+},
+{
+"id": "B",
+"label": "2",
+"text": "₹ 187 lakh"
+},
+{
+"id": "C",
+"label": "3",
+"text": "₹ 172 lakh"
+},
+{
+"id": "D",
+"label": "4",
+"text": "₹ 177 lakh"
+}
+],
+"passage": "The table below embodies data on the sales revenue (₹ in lakh) generated by a publishing house during the years 2012-15 while selling books, magazines and journals as three categories of items. Answer questions 31 – 33 based on the data contained in the table.\nSales Revenue (₹ in lakh)\nItems ↓ / Year → | 2012 | 2013 | 2014 | 2015\nJournals | 46 | 47 | 45 | 44\nMagazines | 31 | 39 | 46 | 51\nBooks | 73 | 77 | 78 | 78\nTotal |  |  |  | ",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Totals: 2014 = 169, 2015 = 173. Applying the same growth (173/169 ≈ 1.024, or +4 lakh) to 2015 gives about 173 × 1.024 ≈ 177 lakh for 2016.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q034",
+"number": 34,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "di",
+"text": "How many female students are excellent ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "0"
+},
+{
+"id": "B",
+"label": "2",
+"text": "8"
+},
+{
+"id": "C",
+"label": "3",
+"text": "16"
+},
+{
+"id": "D",
+"label": "4",
+"text": "32"
+}
+],
+"passage": "A University professor maintains data on MCA students tabulated by performance and gender of the students. The data is kept on a computer hard disk, but accidently some of it is lost because of a computer virus. Only the following could be recovered :\nNumber of MCA Students\nGender ↓ / Performance → | Average | Good | Excellent | Total\nMale |  |  | 10 | \nFemale |  |  |  | 32\nTotal |  | 30 |  | \nPanic buttons were pressed but to no avail. An expert committee was formed, which decided that the following facts were self evident :\n(a) Half the students were either excellent or good.\n(b) 40% of the students were females.\n(c) One-third of the male students were average.\nAnswer questions 34 – 36 based on the data given above :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Female total 32 is 40%, so there are 80 students and 48 males. Half (40) are good or excellent; good total = 30, so excellent total = 10. All 10 excellent students are male, so 0 females are excellent.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q035",
+"number": 35,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "di",
+"text": "What proportion of female students are good ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "0"
+},
+{
+"id": "B",
+"label": "2",
+"text": "0.25"
+},
+{
+"id": "C",
+"label": "3",
+"text": "0.50"
+},
+{
+"id": "D",
+"label": "4",
+"text": "0.75"
+}
+],
+"passage": "A University professor maintains data on MCA students tabulated by performance and gender of the students. The data is kept on a computer hard disk, but accidently some of it is lost because of a computer virus. Only the following could be recovered :\nNumber of MCA Students\nGender ↓ / Performance → | Average | Good | Excellent | Total\nMale |  |  | 10 | \nFemale |  |  |  | 32\nTotal |  | 30 |  | \nPanic buttons were pressed but to no avail. An expert committee was formed, which decided that the following facts were self evident :\n(a) Half the students were either excellent or good.\n(b) 40% of the students were females.\n(c) One-third of the male students were average.\nAnswer questions 34 – 36 based on the data given above :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Male average = 48/3 = 16, so female average = 40 − 16 = 24. Females who are good or excellent = 32 − 24 = 8, and none are excellent, so 8 are good. 8/32 = 0.25.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q036",
+"number": 36,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "di",
+"text": "Approximately, what proportion of good students are male ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "0"
+},
+{
+"id": "B",
+"label": "2",
+"text": "0.73"
+},
+{
+"id": "C",
+"label": "3",
+"text": "0.43"
+},
+{
+"id": "D",
+"label": "4",
+"text": "0.27"
+}
+],
+"passage": "A University professor maintains data on MCA students tabulated by performance and gender of the students. The data is kept on a computer hard disk, but accidently some of it is lost because of a computer virus. Only the following could be recovered :\nNumber of MCA Students\nGender ↓ / Performance → | Average | Good | Excellent | Total\nMale |  |  | 10 | \nFemale |  |  |  | 32\nTotal |  | 30 |  | \nPanic buttons were pressed but to no avail. An expert committee was formed, which decided that the following facts were self evident :\n(a) Half the students were either excellent or good.\n(b) 40% of the students were females.\n(c) One-third of the male students were average.\nAnswer questions 34 – 36 based on the data given above :",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Good students total 30, of whom 8 are female, so 22 are male. 22/30 ≈ 0.73.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q037",
+"number": 37,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following statement(s) is/are TRUE ?\nS1 : The decimal number 11 is larger than the hexadecimal number 11.\nS2 : In the binary number 1110.101, the fractional part has the decimal value as 0.625.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "S1 only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "S2 only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both S1 and S2"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Neither S1 nor S2"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Hexadecimal 11 = 1×16 + 1 = 17 in decimal, which is larger than decimal 11, so S1 is false. In binary, .101 = 1/2 + 0/4 + 1/8 = 0.625, so S2 is true.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q038",
+"number": 38,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Read the following two statements :\nI : Information and Communication Technology (ICT) is considered a subset of Information Technology (IT).\nII : The ‘right to use’ a piece of software is termed as copyright.\nWhich of the above statement(s) is/are CORRECT ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both I and II"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Neither I nor II"
+},
+{
+"id": "C",
+"label": "3",
+"text": "II only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "I only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "ICT is usually treated as an extension of IT that adds communication technologies, so it is not a subset of IT; statement I is false. The 'right to use' a piece of software is granted by a licence; copyright is the creator's ownership right. So neither statement is correct.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q039",
+"number": 39,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "sequence",
+"text": "Which of the following correctly lists computer memory types from highest to lowest speed ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Secondary Storage; Main Memory (RAM); Cache Memory; CPU Registers"
+},
+{
+"id": "B",
+"label": "2",
+"text": "CPU Registers; Cache Memory; Secondary Storage; Main Memory (RAM)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "CPU Registers; Cache Memory; Main Memory (RAM); Secondary Storage"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Cache Memory; CPU Registers; Main Memory (RAM); Secondary Storage"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Speed falls as you move away from the CPU: registers (inside the CPU) are fastest, then cache, then main memory (RAM), and secondary storage (disk) is slowest. The other options misplace cache or secondary storage.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q040",
+"number": 40,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following is a characteristic of Web2.0 applications ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Multiple users schedule their time to use Web2.0 applications one by one."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Web2.0 applications are focused on the ability for people to collaborate and share information online."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Web2.0 applications provide users with content rather than facilitating users to create it."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Web2.0 applications use only static pages."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Web 2.0 refers to the interactive, participatory web (blogs, wikis, social media), where users collaborate and create and share content. Static pages and one-way content delivery describe Web 1.0.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q041",
+"number": 41,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "With regard to a word processing software, the process of combining static information in a publication together with variable information in a data source to create one merged publication is called",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Electronic mail"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Data sourcing"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Mail merge"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Spam mail"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Mail merge combines a standard document (static text) with a data source (names, addresses) to produce personalised copies. Electronic mail and spam are messaging terms, not word-processing features.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q042",
+"number": 42,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "DVD technology uses an optical media to store the digital data. DVD is an acronym for",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Digital Vector Disc"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Digital Volume Disc"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Digital Versatile Disc"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Digital Visualization Disc"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "DVD stands for Digital Versatile Disc (originally also expanded as Digital Video Disc). 'Vector', 'Volume' and 'Visualization' are not standard expansions.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q043",
+"number": 43,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "assertion-reason",
+"text": "Assertion (A) : Sustainable development is critical to well being of human society.\nReason (R) : Environmentally sound policies do not harm the environment or deplete the natural resources.\nChoose the correct code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are correct, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true and (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false and (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Both statements are true: sustainable development is essential for human well-being, and environmentally sound policies by definition avoid harming the environment or depleting resources. Because such policies keep resources available for present and future generations, R can be read as explaining A. Some keys treat R as a mere definition (option B), so this answer is not certain.",
+"topicId": "ugc-p1-u09-c01-t01",
+"chapterId": "ugc-p1-u09-c01",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2017-01-p1-w-q044",
+"number": 44,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The dominant source of pollution due to oxides of nitrogen (NOx) in urban areas is",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "road transport"
+},
+{
+"id": "B",
+"label": "2",
+"text": "commercial sector"
+},
+{
+"id": "C",
+"label": "3",
+"text": "energy use in industry"
+},
+{
+"id": "D",
+"label": "4",
+"text": "power plants"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Indian cities, vehicle exhaust from road transport is the largest source of NOx emissions at ground level. Power plants emit a lot of NOx overall but are usually located away from urban centres.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q045",
+"number": 45,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following is not a water-brone disease ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Typhoid"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Hepatitis"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Cholera"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Dengue"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Dengue is a vector-borne disease spread by the Aedes mosquito. Typhoid, cholera and hepatitis (A and E) spread through contaminated water.",
+"topicId": "ugc-p1-u09-c03-t03",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q046",
+"number": 46,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Indian government’s target for power production from small hydro projects by the year 2022 is",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "1 Giga-Watt"
+},
+{
+"id": "B",
+"label": "2",
+"text": "5 Giga-Watt"
+},
+{
+"id": "C",
+"label": "3",
+"text": "10 Giga-Watt"
+},
+{
+"id": "D",
+"label": "4",
+"text": "15 Giga-Watt"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "India's 175 GW renewable target for 2022 consisted of 100 GW solar, 60 GW wind, 10 GW bio-power and 5 GW small hydro. So the small hydro target was 5 GW.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q047",
+"number": 47,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "In which country, the recent international agreement on phasing out Hydro Fluoro Carbons (HFCs) was signed ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Rwanda"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Morocco"
+},
+{
+"id": "C",
+"label": "3",
+"text": "South Africa"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Algeria"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Kigali Amendment to the Montreal Protocol, which phases down HFCs, was adopted in Kigali, Rwanda in October 2016, shortly before this exam. Marrakech, Morocco hosted the UNFCCC COP22 in November 2016, which is the main distractor.",
+"topicId": "ugc-p1-u09-c06-t02",
+"chapterId": "ugc-p1-u09-c06",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q048",
+"number": 48,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following natural hazards is not hydro-meteorological ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Snow avalanche"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Sea erosion"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Tropical cyclone"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Tsunami"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A tsunami is a geophysical hazard caused by undersea earthquakes, landslides or volcanic eruptions. Snow avalanches, sea erosion and tropical cyclones are driven by weather and water processes, i.e. hydro-meteorological.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q049",
+"number": 49,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following are the demerits of globalisation of higher education ?\n(a) Exposure to global curriculum\n(b) Promotion of elitism in education\n(c) Commodification of higher education\n(d) Increase in the cost of education\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (c) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Elitism, commodification and rising costs are the usual criticisms of globalised higher education. Exposure to a global curriculum is considered a benefit, so any code that includes (a) is wrong.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q050",
+"number": 50,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following statements are correct about deemed universities ?\n(a) The Governor of the State is the chancellor of deemed universities.\n(b) They can design their own syllabus and course work.\n(c) They can frame their own guidelines regarding admission and fees.\n(d) They can grant degrees.\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Deemed-to-be universities under Section 3 of the UGC Act have academic autonomy: they design their own courses, set admission and fee guidelines (within regulations) and award degrees. The Governor is the chancellor of state universities, not of deemed universities, so (a) is false.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q051",
+"number": 51,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "The purpose of value education is best served by focussing on",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Cultural practices prevailing in the society."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Norms of conduct laid down by a social group."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Concern for human values."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Religious and moral practices and instructions."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Value education is meant to develop concern for universal human values such as truth, compassion and respect. Prevailing cultural practices, group norms or religious instructions are narrower and may not reflect universal values.",
+"topicId": "ugc-p1-u10-c04-t01",
+"chapterId": "ugc-p1-u10-c04",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q052",
+"number": 52,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following statements are correct ?\n(a) Rajya Sabha is a permanent House which can be dissolved only during national emergency.\n(b) Rajya Sabha does not represent the local interests of the States.\n(c) Members of the Rajya Sabha are not bound to vote at the dictates of the states they represent.\n(d) No Union territory has a representative in the Rajya Sabha.\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "(a) is false because the Rajya Sabha is a permanent House that is never dissolved. (d) is false because UTs such as Delhi and Puducherry (and, from 2019, Jammu and Kashmir) send members. Rajya Sabha members vote as individuals and are not bound by state instructions, and the House does not represent narrow local interests, so (b) and (c) is the accepted answer.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q053",
+"number": 53,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following are not necessarily the immediate consequences of the proclamation of the President’s Rule in a State ?\n(a) Dissolution of the State Assembly.\n(b) Removal of the Council of Ministers in the State.\n(c) Takeover of the State administration by the Union Government.\n(d) Appointment of a new Chief Secretary.\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b) and (c)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Under Article 356, the state council of ministers is dismissed and the Union takes over the executive, so (b) and (c) follow immediately. The Assembly may be dissolved or only kept in suspended animation, and a new Chief Secretary need not be appointed, so (a) and (d) are not necessary consequences.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q054",
+"number": 54,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Instead of holding the office during the pleasure of the President who among the following hold(s) office during good behaviour ?\n(a) Governor of a State\n(b) Attorney General of India\n(c) Judges of the High Court\n(d) Administrator of a Union Territory\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(c) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a) and (c)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "High Court judges can be removed only on proven misbehaviour or incapacity through the impeachment process, so in effect they hold office during good behaviour. The Governor, Attorney General and UT administrators all hold office during the pleasure of the President.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q055",
+"number": 55,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Which of the following set of statements represents acceptable propositions in respect of teaching-learning relationships ? Choose the correct code to indicate your answer.\n(i) When students fail in a test, it is the teacher who fails.\n(ii) Every teaching must aim at ensuring learning.\n(iii) There can be teaching without learning taking place.\n(iv) There can be no learning without teaching.\n(v) A teacher teaches but learns also.\n(vi) Real learning implies rote learning.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii), (iii), (iv) and (v)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(i), (ii), (iii) and (v)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii), (iv), (v) and (vi)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(i), (ii), (v) and (vi)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Teaching should aim at learning (ii); teaching can happen without learning (iii); teachers also learn (v); and failure of students reflects on the teacher (i). (iv) is wrong because people can learn without being taught, and (vi) is wrong because real learning means understanding, not rote memorisation.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q056",
+"number": 56,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "assertion-reason",
+"text": "Assertion (A) : Learning is a life long process.\nReason (R) : Learning to be useful must be linked with life processes.\nChoose the correct answer from the following code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Learning continues throughout life, and it stays useful when it is tied to real-life processes and needs, so learning goes on as long as life goes on. On this reading R explains A. Some keys mark option B instead, so treat this as a judgment call.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2017-01-p1-w-q057",
+"number": 57,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "Effectiveness of teaching has to be judged in terms of",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Course coverage"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Students’ interest"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Learning outcomes of students"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Use of teaching aids in the classroom"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Teaching is effective only if students actually learn, so it is judged by learning outcomes. Covering the syllabus, holding interest or using teaching aids are means, not proof of effectiveness.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2017-01-p1-w-q058",
+"number": 58,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "In which teaching method learner’s participation is made optimal and proactive ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Discussion method"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Buzz session method"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Brainstorming session method"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Project method"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In the project method, learners plan and carry out a real-life task themselves, so their participation is fullest and self-directed (proactive). Discussion, buzz sessions and brainstorming also involve learners, but within a shorter, teacher-structured activity.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2017-01-p1-w-q059",
+"number": 59,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "mcq",
+"text": "One of the most powerful factors affecting teaching effectiveness is related to the",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Social system of the country"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Economic status of the society"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Prevailing political system"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Educational system"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Teaching effectiveness depends heavily on the educational system: curriculum, institutional facilities, evaluation practices and teacher preparation. Social, economic and political systems act more indirectly, through the educational system.",
+"topicId": "ugc-p1-u01-c03-t02",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2017-01-p1-w-q060",
+"number": 60,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2017-01-p1-w",
+"year": 2017,
+"cycle": "January 2017",
+"type": "assertion-reason",
+"text": "Assertion (A) : Formative evaluation tends to accelerate the pace of learning.\nReason (R) : As against summative evaluation, formative evaluation is highly reliable.\nChoose the correct answer from the following code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET January 2017, Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Formative evaluation gives continuous feedback during instruction, which helps correct errors and speeds up learning, so A is true. Formative evaluation is not more reliable than summative evaluation; it is usually informal and less standardised, so R is false.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-24 (English pages, even-numbered)",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 60
+}
+}

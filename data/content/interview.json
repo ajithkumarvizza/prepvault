@@ -1,0 +1,987 @@
+{
+ "categories": [
+  {
+   "id": "int-rbi-personal",
+   "name": "Personal background",
+   "examId": "rbi-grade-b",
+   "questions": [
+    {
+     "id": "int-rbi-personal-q01",
+     "question": "Tell us about yourself.",
+     "whyAsked": "Opens the interview, tests clarity, confidence and how you connect your background to the role.",
+     "answerFramework": [
+      "Brief introduction: name, hometown, education",
+      "One or two achievements relevant to the role",
+      "Current occupation or preparation",
+      "Why this background suits a central bank career"
+     ],
+     "pitfalls": [
+      "Reciting the CV verbatim",
+      "Talking for more than two minutes",
+      "Mentioning hobbies you cannot discuss in depth"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-personal-q02",
+     "question": "Explain the meaning or significance of your name or your hometown.",
+     "whyAsked": "A warm-up that checks composure and general awareness about your own place.",
+     "answerFramework": [
+      "Short factual answer",
+      "One notable economic or cultural feature of your hometown",
+      "Any connection to banking or development if natural"
+     ],
+     "pitfalls": [
+      "Inventing facts",
+      "Over-elaborating"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-personal-q03",
+     "question": "Your graduation subject seems unrelated to banking. Why the shift?",
+     "whyAsked": "Probes consistency of career choice and motivation.",
+     "answerFramework": [
+      "Acknowledge the difference honestly",
+      "Show transferable skills: analysis, problem solving, discipline",
+      "Explain what drew you to economics and finance",
+      "Show the preparation you have done"
+     ],
+     "pitfalls": [
+      "Speaking negatively about your earlier field",
+      "Giving a purely salary or security based answer"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-personal-q04",
+     "question": "What are your strengths and weaknesses?",
+     "whyAsked": "Tests self-awareness and honesty.",
+     "answerFramework": [
+      "Two strengths with brief evidence",
+      "One genuine weakness",
+      "Steps you are taking to improve it"
+     ],
+     "pitfalls": [
+      "Disguised strengths presented as weaknesses",
+      "Weaknesses that are critical for the job, such as poor integrity"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-personal-q05",
+     "question": "Your hobby is listed as reading. What did you read recently and what did you learn?",
+     "whyAsked": "Hobbies are verified; tests depth and honesty of your profile.",
+     "answerFramework": [
+      "Name a specific book or article",
+      "Summarise its central idea in two sentences",
+      "State a lesson or opinion"
+     ],
+     "pitfalls": [
+      "Listing hobbies you do not actually pursue",
+      "Unable to recall details"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-personal-q06",
+     "question": "Why did you leave your previous job, or what are you doing currently?",
+     "whyAsked": "Checks stability, commitment and use of time.",
+     "answerFramework": [
+      "Give a factual, positive reason",
+      "Mention skills gained",
+      "Link to the aspiration for a role at RBI"
+     ],
+     "pitfalls": [
+      "Criticising a former employer",
+      "Appearing directionless"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-personal-q07",
+     "question": "Where do you see yourself in ten years?",
+     "whyAsked": "Assesses long-term commitment and realistic ambition.",
+     "answerFramework": [
+      "Growth within the institution",
+      "Areas you wish to specialise in, for example regulation, monetary policy or research",
+      "Contribution to public policy"
+     ],
+     "pitfalls": [
+      "Mentioning plans to leave soon for another career",
+      "Unrealistic answers about rank"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "int-rbi-why",
+   "name": "Why RBI and the role",
+   "examId": "rbi-grade-b",
+   "questions": [
+    {
+     "id": "int-rbi-why-q01",
+     "question": "Why do you want to join the Reserve Bank of India?",
+     "whyAsked": "Core motivation question for every candidate.",
+     "answerFramework": [
+      "Public service and policy impact",
+      "Nature of work: regulation, supervision, monetary policy, research",
+      "Learning and professional growth",
+      "Fit with your background and interests"
+     ],
+     "pitfalls": [
+      "Only citing salary, perks or job security",
+      "Generic answers that could apply to any organisation"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-why-q02",
+     "question": "What are the main functions of the RBI?",
+     "whyAsked": "Basic awareness of the institution you are joining.",
+     "answerFramework": [
+      "Monetary authority",
+      "Regulator and supervisor of the financial system",
+      "Manager of foreign exchange",
+      "Issuer of currency",
+      "Banker to the government and to banks",
+      "Payment and settlement systems oversight",
+      "Developmental role such as financial inclusion and literacy"
+     ],
+     "pitfalls": [
+      "Missing major functions",
+      "Confusing the roles of RBI and government ministries"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-why-q03",
+     "question": "What does a Grade B officer do?",
+     "whyAsked": "Checks whether you understand the job realistically.",
+     "answerFramework": [
+      "Work in regional offices and central office departments",
+      "Supervision, regulation, currency management, foreign exchange, issue and banking operations, research",
+      "Rotational postings and transfers"
+     ],
+     "pitfalls": [
+      "Overstating policy-making power at entry level",
+      "Showing reluctance to transfers"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-why-q04",
+     "question": "If you are not selected this year, what will you do?",
+     "whyAsked": "Tests resilience and maturity.",
+     "answerFramework": [
+      "Accept the outcome calmly",
+      "Reflect and improve",
+      "Continue to build relevant knowledge and skills",
+      "Try again or pursue a related career"
+     ],
+     "pitfalls": [
+      "Appearing desperate or bitter"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-why-q05",
+     "question": "How is a central bank different from a commercial bank?",
+     "whyAsked": "Tests conceptual clarity.",
+     "answerFramework": [
+      "Objective: public policy versus profit",
+      "Lender of last resort",
+      "Issuer of currency and regulator",
+      "Does not deal with the general public for deposits and loans"
+     ],
+     "pitfalls": [
+      "Listing only superficial differences"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-why-q06",
+     "question": "Why not join a public sector bank or a financial regulator other than RBI?",
+     "whyAsked": "Tests whether your preference is informed.",
+     "answerFramework": [
+      "Respect for other institutions",
+      "Specific features of RBI work that interest you",
+      "Breadth of exposure across the financial system"
+     ],
+     "pitfalls": [
+      "Disparaging other organisations"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "int-rbi-banking",
+   "name": "Banking and economy awareness",
+   "examId": "rbi-grade-b",
+   "questions": [
+    {
+     "id": "int-rbi-banking-q01",
+     "question": "Explain how a change in the policy repo rate affects inflation and growth.",
+     "whyAsked": "Core conceptual question on monetary policy.",
+     "answerFramework": [
+      "Definition of the repo rate",
+      "Transmission to bank lending and deposit rates",
+      "Effects on consumption and investment demand",
+      "Effect on inflation with a lag",
+      "Trade-off with growth"
+     ],
+     "pitfalls": [
+      "Quoting a current rate figure incorrectly",
+      "Ignoring transmission lags"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q02",
+     "question": "What is the difference between CRR and SLR?",
+     "whyAsked": "Basic instruments every candidate must know.",
+     "answerFramework": [
+      "CRR: cash maintained with RBI as a share of NDTL, earns no interest",
+      "SLR: liquid assets such as government securities held by the bank itself",
+      "Purposes: liquidity control and solvency"
+     ],
+     "pitfalls": [
+      "Confusing which asset is held where",
+      "Quoting outdated rates with certainty"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q03",
+     "question": "What are non-performing assets and how are they classified?",
+     "whyAsked": "Checks knowledge of asset quality.",
+     "answerFramework": [
+      "Definition: interest or principal overdue for more than 90 days for term loans",
+      "Categories: substandard, doubtful, loss",
+      "Provisioning",
+      "Why NPAs matter for bank capital"
+     ],
+     "pitfalls": [
+      "Imprecise definitions"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q04",
+     "question": "What is inflation targeting and why does India follow it?",
+     "whyAsked": "Tests understanding of the monetary policy framework.",
+     "answerFramework": [
+      "Statutory mandate under the RBI Act after amendment",
+      "CPI-based target with a tolerance band",
+      "Monetary Policy Committee",
+      "Benefits: anchoring expectations"
+     ],
+     "pitfalls": [
+      "Mixing up CPI and WPI roles",
+      "Stating figures you are unsure about"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q05",
+     "question": "What are the challenges facing the Indian banking sector today?",
+     "whyAsked": "Tests ability to synthesise current issues.",
+     "answerFramework": [
+      "Asset quality and credit risk",
+      "Cyber security and digital fraud",
+      "Deposit mobilisation and competition",
+      "Climate-related financial risk",
+      "Governance and customer protection"
+     ],
+     "pitfalls": [
+      "Giving a one-sided or alarmist view",
+      "Not suggesting any solutions"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q06",
+     "question": "How does digital public infrastructure help financial inclusion?",
+     "whyAsked": "Tests awareness of digital finance.",
+     "answerFramework": [
+      "Identity, payments and data-sharing layers",
+      "Lower transaction costs",
+      "Access for unbanked and rural populations",
+      "Risks: fraud, data privacy, digital literacy"
+     ],
+     "pitfalls": [
+      "Ignoring risks and exclusion of those without access"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q07",
+     "question": "Explain the difference between fiscal policy and monetary policy.",
+     "whyAsked": "Basic macro question.",
+     "answerFramework": [
+      "Fiscal: government taxation and spending",
+      "Monetary: central bank control of interest rates and liquidity",
+      "Coordination between the two",
+      "Examples of each"
+     ],
+     "pitfalls": [
+      "Treating them as substitutes in every situation"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-banking-q08",
+     "question": "What is the current account deficit and why does it matter?",
+     "whyAsked": "Checks external sector knowledge.",
+     "answerFramework": [
+      "Definition: trade balance plus net services, income and transfers",
+      "Financing through capital flows",
+      "Vulnerability if financed by volatile flows",
+      "Link to exchange rate"
+     ],
+     "pitfalls": [
+      "Confusing current account with fiscal deficit"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "int-rbi-situational",
+   "name": "Situational and HR",
+   "examId": "rbi-grade-b",
+   "questions": [
+    {
+     "id": "int-rbi-situational-q01",
+     "question": "You discover that a senior colleague has made an error in a report sent to headquarters. What will you do?",
+     "whyAsked": "Tests integrity and tact.",
+     "answerFramework": [
+      "Verify the error",
+      "Inform the colleague privately and respectfully",
+      "Ensure correction through proper channels",
+      "Escalate only if not addressed"
+     ],
+     "pitfalls": [
+      "Ignoring the error",
+      "Publicly embarrassing the colleague"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-situational-q02",
+     "question": "You are posted to a remote office far from your family. How will you handle it?",
+     "whyAsked": "Tests adaptability.",
+     "answerFramework": [
+      "Accept postings as part of the role",
+      "See it as learning opportunity",
+      "Practical steps to manage personal life"
+     ],
+     "pitfalls": [
+      "Showing unwillingness to relocate"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-situational-q03",
+     "question": "A bank under your supervision repeatedly fails to comply with instructions. How would you approach this?",
+     "whyAsked": "Tests judgment and regulatory mindset.",
+     "answerFramework": [
+      "Understand root causes",
+      "Document and communicate clearly",
+      "Follow the escalation framework and supervisory tools",
+      "Remain fair and consistent"
+     ],
+     "pitfalls": [
+      "Taking unilateral or arbitrary action",
+      "Being lenient due to personal acquaintance"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-situational-q04",
+     "question": "Someone offers you a favour in return for confidential information. What do you do?",
+     "whyAsked": "Tests ethics.",
+     "answerFramework": [
+      "Refuse clearly",
+      "Report as per the code of conduct",
+      "Maintain confidentiality"
+     ],
+     "pitfalls": [
+      "Hesitating or treating it lightly"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-situational-q05",
+     "question": "Describe a time you worked in a team with conflict. How did you resolve it?",
+     "whyAsked": "Behavioural question on teamwork.",
+     "answerFramework": [
+      "Use the situation, task, action, result structure",
+      "Focus on your actions and listening",
+      "Positive outcome or lesson"
+     ],
+     "pitfalls": [
+      "Blaming others",
+      "Choosing an example with no resolution"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-situational-q06",
+     "question": "You have two urgent tasks with the same deadline. How will you prioritise?",
+     "whyAsked": "Tests time management.",
+     "answerFramework": [
+      "Assess impact and dependencies",
+      "Communicate with supervisor",
+      "Seek help or negotiate timelines",
+      "Deliver quality on the critical task first"
+     ],
+     "pitfalls": [
+      "Saying you will simply work longer without planning"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-situational-q07",
+     "question": "A member of the public is angry about a problem with a bank. How would you respond?",
+     "whyAsked": "Tests public dealing and empathy.",
+     "answerFramework": [
+      "Listen patiently",
+      "Explain the grievance redress process",
+      "Guide to the right forum",
+      "Follow up where within your role"
+     ],
+     "pitfalls": [
+      "Dismissing the complaint",
+      "Making promises beyond your authority"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "int-rbi-current",
+   "name": "Current affairs framework questions",
+   "examId": "rbi-grade-b",
+   "questions": [
+    {
+     "id": "int-rbi-current-q01",
+     "question": "What is your view on the most recent monetary policy decision?",
+     "whyAsked": "Tests whether you follow policy and can analyse it.",
+     "answerFramework": [
+      "State the decision factually",
+      "Identify the reasons: inflation, growth, global factors",
+      "Give a balanced view",
+      "Note what to watch next"
+     ],
+     "pitfalls": [
+      "Guessing numbers",
+      "Strong partisan opinions"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-current-q02",
+     "question": "What are the key highlights of the latest Union Budget relevant to the financial sector?",
+     "whyAsked": "Tests awareness of fiscal policy.",
+     "answerFramework": [
+      "Fiscal deficit target and borrowing",
+      "Measures for banks, insurance, capital markets",
+      "Infrastructure and capital expenditure",
+      "Implications for inflation and interest rates"
+     ],
+     "pitfalls": [
+      "Listing items without analysis"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-current-q03",
+     "question": "How do global developments such as changes in major central bank rates affect India?",
+     "whyAsked": "Tests understanding of global linkages.",
+     "answerFramework": [
+      "Capital flows and exchange rate",
+      "Imported inflation",
+      "Effect on domestic policy space",
+      "Buffers such as forex reserves"
+     ],
+     "pitfalls": [
+      "Ignoring transmission channels"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-current-q04",
+     "question": "What is your opinion on a recent regulatory measure in the area of digital lending or fintech?",
+     "whyAsked": "Tests ability to evaluate regulation.",
+     "answerFramework": [
+      "Describe the problem the measure addresses",
+      "Explain the main features",
+      "Assess benefits and costs",
+      "Suggest refinements"
+     ],
+     "pitfalls": [
+      "Not knowing any recent measure; prepare at least two"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-current-q05",
+     "question": "Talk about a recent development in your home state's economy.",
+     "whyAsked": "Tests local awareness.",
+     "answerFramework": [
+      "Key sectors and recent trends",
+      "Government initiatives",
+      "Banking and credit penetration"
+     ],
+     "pitfalls": [
+      "Lack of awareness of your own state"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-rbi-current-q06",
+     "question": "How does climate change matter for a central bank?",
+     "whyAsked": "Tests awareness of emerging issues.",
+     "answerFramework": [
+      "Physical and transition risks",
+      "Effect on financial stability and inflation",
+      "Disclosure and stress testing",
+      "Green finance"
+     ],
+     "pitfalls": [
+      "Saying it is irrelevant to central banking"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "int-ugc-research",
+   "name": "Research proposal discussion (JRF and PhD admission)",
+   "examId": "ugc-net",
+   "questions": [
+    {
+     "id": "int-ugc-research-q01",
+     "question": "Explain your proposed research topic in two minutes.",
+     "whyAsked": "Tests clarity of research focus.",
+     "answerFramework": [
+      "Problem statement",
+      "Research gap",
+      "Objectives and research questions",
+      "Proposed method",
+      "Expected contribution"
+     ],
+     "pitfalls": [
+      "Overly broad topic",
+      "Jargon without clarity"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-research-q02",
+     "question": "What is the research gap you are addressing?",
+     "whyAsked": "Tests literature review depth.",
+     "answerFramework": [
+      "Summarise key existing studies",
+      "Point out what is missing",
+      "Show how your study fills it"
+     ],
+     "pitfalls": [
+      "Claiming no prior work exists"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-research-q03",
+     "question": "What methodology will you use and why?",
+     "whyAsked": "Tests methodological understanding.",
+     "answerFramework": [
+      "Research design: qualitative, quantitative or mixed",
+      "Sampling and data sources",
+      "Tools of analysis",
+      "Justify fit with the research questions"
+     ],
+     "pitfalls": [
+      "Choosing methods without justification"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-research-q04",
+     "question": "What are the ethical issues in your research?",
+     "whyAsked": "Tests research ethics awareness.",
+     "answerFramework": [
+      "Informed consent",
+      "Confidentiality and data protection",
+      "Avoiding plagiarism",
+      "Institutional ethics approval where needed"
+     ],
+     "pitfalls": [
+      "Saying there are no ethical issues"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-research-q05",
+     "question": "How will you ensure the reliability and validity of your findings?",
+     "whyAsked": "Tests rigour.",
+     "answerFramework": [
+      "Pilot study",
+      "Standard instruments",
+      "Triangulation",
+      "Statistical tests or peer debriefing"
+     ],
+     "pitfalls": [
+      "Confusing reliability with validity"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-research-q06",
+     "question": "What are the limitations of your study?",
+     "whyAsked": "Tests honesty and critical thinking.",
+     "answerFramework": [
+      "Scope, sample and time limitations",
+      "Generalisability",
+      "Plans to minimise them"
+     ],
+     "pitfalls": [
+      "Listing so many limitations that the study seems unviable"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "int-ugc-teaching",
+   "name": "Teaching philosophy (Assistant Professor)",
+   "examId": "ugc-net",
+   "questions": [
+    {
+     "id": "int-ugc-teaching-q01",
+     "question": "What is your teaching philosophy?",
+     "whyAsked": "Core question for teaching posts.",
+     "answerFramework": [
+      "Learner-centred approach",
+      "Active and participatory methods",
+      "Link between theory and practice",
+      "Assessment for learning"
+     ],
+     "pitfalls": [
+      "Vague statements without examples"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-teaching-q02",
+     "question": "How would you teach a difficult concept to a class with mixed abilities?",
+     "whyAsked": "Tests pedagogical skill.",
+     "answerFramework": [
+      "Diagnose prior knowledge",
+      "Use examples and analogies",
+      "Differentiated tasks",
+      "Formative assessment and feedback"
+     ],
+     "pitfalls": [
+      "Assuming a single method works for all"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-teaching-q03",
+     "question": "How will you use technology in your teaching?",
+     "whyAsked": "Tests ICT integration.",
+     "answerFramework": [
+      "Blended learning",
+      "Use of open educational resources and learning platforms",
+      "Interactive tools",
+      "Balance with face-to-face interaction"
+     ],
+     "pitfalls": [
+      "Using technology for its own sake"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-teaching-q04",
+     "question": "How would you handle a student who is disruptive in class?",
+     "whyAsked": "Tests classroom management.",
+     "answerFramework": [
+      "Stay calm",
+      "Understand the reasons",
+      "Private conversation",
+      "Clear norms and positive reinforcement"
+     ],
+     "pitfalls": [
+      "Public humiliation",
+      "Ignoring the behaviour"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-teaching-q05",
+     "question": "How do you balance teaching and research?",
+     "whyAsked": "Tests academic career planning.",
+     "answerFramework": [
+      "Research informs teaching",
+      "Time management",
+      "Involving students in research",
+      "Institutional support"
+     ],
+     "pitfalls": [
+      "Neglecting either role"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    },
+    {
+     "id": "int-ugc-teaching-q06",
+     "question": "What do you know about the National Education Policy 2020 and its implications for higher education?",
+     "whyAsked": "Tests awareness of policy.",
+     "answerFramework": [
+      "Multidisciplinary education",
+      "Academic Bank of Credits and flexible entry and exit",
+      "Emphasis on research",
+      "Implications for teachers"
+     ],
+     "pitfalls": [
+      "Stating details you are unsure about"
+     ],
+     "source": {
+      "type": "ai-authored",
+      "author": "Claude (AI)",
+      "reviewStatus": "pending-expert-review",
+      "createdOn": "2026-12-07"
+     }
+    }
+   ]
+  }
+ ]
+}

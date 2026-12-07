@@ -1,0 +1,2833 @@
+{
+"paperId": "ugc-2013-06r-p2-087",
+"catalog": {
+"id": "ugc-2013-06r-p2-087",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-06r",
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"year": 2013,
+"month": 9,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "87",
+"subjectName": "Computer Science and Applications",
+"subjectId": "ugc-p2-087",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2013_reconducted_08092013.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2013_0809.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [
+"parsed 49 of 50 questions"
+],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2013-06r-p2-087-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "A file is downloaded in a home computer using a 56 kbps MODEM connected to an Internet Service Provider. If the download of file completes in 2 minutes, what is the maximum size of data downloaded ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "112 Mbits"
+},
+{
+"id": "B",
+"label": "B",
+"text": "6.72 Mbits"
+},
+{
+"id": "C",
+"label": "C",
+"text": "67.20 Mbits"
+},
+{
+"id": "D",
+"label": "D",
+"text": "672 Mbits"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Maximum data = bit rate × time = 56 kbps × 120 s = 6,720 kbits = 6.72 Mbits, which is option (B).",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In ______ CSMA protocol, after the station finds the line idle, it sends or refrains from sending based on the outcome of a random number generator.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Non-persistent"
+},
+{
+"id": "B",
+"label": "B",
+"text": "0-persistent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1-persistent"
+},
+{
+"id": "D",
+"label": "D",
+"text": "p-persistent"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In p-persistent CSMA (used on slotted channels), a station that senses the line idle transmits with probability p and defers with probability 1 − p, a decision made with a random number generator. Non-persistent and 1-persistent CSMA do not use such a probabilistic decision once the line is idle.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which of the following substitution technique have the relationship between a character in the plaintext and a character in the ciphertext as one-to-many ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Monoalphabetic"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Polyalphabetic"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Transpositional"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In a polyalphabetic substitution cipher the same plaintext character can be encrypted to different ciphertext characters depending on its position, so the relation is one-to-many. A monoalphabetic cipher is one-to-one, and a transposition cipher only reorders characters.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "What is the maximum length of CAT-5 UTP cable in Fast Ethernet network ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "100 meters"
+},
+{
+"id": "B",
+"label": "B",
+"text": "200 meters"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1000 meters"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2000 meters"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Fast Ethernet 100BASE-TX over Category 5 unshielded twisted pair allows a maximum segment length of 100 metres between a station and the hub/switch.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The ______ is a set of standards that defines how a dynamic web document should be written, how input data should be supplied to the program, and how the output result should be used.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hyper Text Markup Language"
+},
+{
+"id": "B",
+"label": "B",
+"text": "File Transfer Protocol"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hyper Text Transfer Protocol"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Common Gateway Interface"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Common Gateway Interface (CGI) is the standard that specifies how a dynamic (server-generated) web document is written, how input is passed to the program and how its output is returned to the web server. HTML, FTP and HTTP do not define server-side program interfaces.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The count-to-infinity problem is associated with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Flooding algorithm"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hierarchical routing algorithm"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Distance vector routing algorithm"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Link state routing algorithm"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The count-to-infinity problem arises in distance vector routing: after a link failure, routers keep learning stale routes from each other and the distance metric increases slowly towards infinity. Link state routing floods full topology information and does not suffer from it.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The IEEE single-precision and double-precision format to represent floating-point numbers, has a length of ______ and ______ respectively.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "8 bits and 16 bits"
+},
+{
+"id": "B",
+"label": "B",
+"text": "16 bits and 32 bits"
+},
+{
+"id": "C",
+"label": "C",
+"text": "32 bits and 64 bits"
+},
+{
+"id": "D",
+"label": "D",
+"text": "64 bits and 128 bits"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "IEEE 754 single-precision numbers occupy 32 bits (1 sign, 8 exponent, 23 fraction) and double-precision numbers occupy 64 bits (1 sign, 11 exponent, 52 fraction).",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q008",
+"number": 8,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Consider an undirected graph G with 100 nodes. The maximum number of edges to be included in G so that the graph is not connected is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2451"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4950"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4851"
+},
+{
+"id": "D",
+"label": "D",
+"text": "9900"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A graph on 100 vertices is disconnected with the most edges when one vertex is isolated and the other 99 form a complete graph. That gives C(99, 2) = 99 × 98 / 2 = 4851 edges; one more edge would force the graph to be connected.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q009",
+"number": 9,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The amortized time complexity to perform ______ operation(s) in Splay trees is O(lg n).",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Search"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Search and Insert"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Search and Delete"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Search, Insert and Delete"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In a splay tree every access (search, insert or delete) splays the accessed node to the root, and the amortized cost of each of these operations is O(lg n) by the potential-function analysis of Sleator and Tarjan.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The booklet prints the base-2 logarithm as \"Ig n\" (a typesetting error for lg n); transcribed here as lg n."
+},
+{
+"id": "ugc-2013-06r-p2-087-q010",
+"number": 10,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Suppose that the splits at every level of Quicksort are in proportion 1-β to β, where 0 < β ≤ 0.5 is a constant. The number of elements in an array is n. The maximum depth is approximately",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "0.5 β lg n"
+},
+{
+"id": "B",
+"label": "B",
+"text": "0.5 (1 – β) lg n"
+},
+{
+"id": "C",
+"label": "C",
+"text": "– (lg n)/(lg β)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "– (lg n)/lg (1 – β)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The deepest path follows the larger part, of fraction (1 − β), at every level. Recursion stops when n(1 − β)^d = 1, i.e. d = −lg n / lg(1 − β). The minimum depth (following the β part) would be −lg n / lg β.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The booklet prints the base-2 logarithm as \"Ig n\" (a typesetting error for lg n); transcribed here as lg n."
+},
+{
+"id": "ugc-2013-06r-p2-087-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The minimum number of nodes in a binary tree of depth d (root is at level 0) is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2ᵈ – 1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2ᵈ⁺¹ – 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "d + 1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "d"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A binary tree of depth d with the fewest nodes is a single chain from the root (level 0) to level d, i.e. one node per level, so it has d + 1 nodes. 2ᵈ⁺¹ − 1 is the maximum number of nodes.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Superscripts in options (A) and (B) restored from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q012",
+"number": 12,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The efficient data structure to insert/delete a number in a stored set of numbers is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Queue"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Linked list"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Doubly linked list"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Binary tree"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives a doubly linked list: once the position is known, a node can be inserted or deleted in O(1) time by adjusting the previous and next pointers, without shifting elements as in an array or queue.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q013",
+"number": 13,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The number of states in a minimal deterministic finite automaton corresponding to the language L = { aⁿ | n≥4 } is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "5"
+},
+{
+"id": "D",
+"label": "D",
+"text": "6"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Over the alphabet {a}, the DFA must count 0, 1, 2, 3 and 'at least 4' a's, giving states q0–q4 with q4 accepting and looping on a. No dead state is needed, so the minimal DFA has 5 states.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Superscript restored from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q014",
+"number": 14,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Regular expression for the language L = { w ∈ {0, 1}* | w has no pair of consecutive zeros} is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(1 + 010)*"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(01 + 10)*"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(1 + 010)* (0 + λ)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(1 + 01)* (0 + λ)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In (1 + 01)*, every 0 is immediately followed by a 1, so no two zeros can be adjacent; the optional trailing (0 + λ) allows the string to end in a single 0. Option (A) cannot generate strings such as 01, and (B) cannot generate 1 or 11, so (D) is the correct expression.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q015",
+"number": 15,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Consider the following two languages :\nL₁ = {aⁿ bˡ aᵏ | n + l + k > 5 }\nL₂ = {aⁿ bˡ aᵏ | n > 5, l > 3, k ≤ l }\nWhich of the following is true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "L₁ is regular language and L₂ is not regular language."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both L₁ and L₂ are regular languages."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both L₁ and L₂ are not regular languages."
+},
+{
+"id": "D",
+"label": "D",
+"text": "L₁ is not regular language and L₂ is regular language."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "L₁ only requires the total length of a*b*a* strings to exceed 5, which a finite automaton can check by counting up to 6, so it is regular. L₂ requires k ≤ l, comparing two unbounded counts, which needs memory (a stack), so it is context-free but not regular.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Superscripts/subscripts restored from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q016",
+"number": 16,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "LL grammar for the language L = {aⁿ bᵐ cⁿ⁺ᵐ | m≥0, n≥0} is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "S → aSc | S₁ ; S₁ → bS₁c | λ"
+},
+{
+"id": "B",
+"label": "B",
+"text": "S → aSc | S₁| λ ; S₁ → bS₁c"
+},
+{
+"id": "C",
+"label": "C",
+"text": "S → aSc | S₁| λ ; S₁ → bS₁c| λ"
+},
+{
+"id": "D",
+"label": "D",
+"text": "S → aSc | λ ; S₁ → bS₁c| λ"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives (C). S → aSc generates matching a's and c's, then S₁ → bS₁c generates matching b's and c's, and λ allows either count to be zero, which yields aⁿ bᵐ cⁿ⁺ᵐ. Option (D) never derives S₁, and (B) gives S₁ no terminating production.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser missed all four options; transcribed from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q017",
+"number": 17,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Assume the statements S₁ and S₂ given as :\nS₁ : Given a context free grammar G, there exists an algorithm for determining whether L(G) is infinite.\nS₂ : There exists an algorithm to determine whether two context free grammars generate the same language.\nWhich of the following is true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "S₁ is correct and S₂ is not correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both S₁ and S₂ are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both S₁ and S₂ are not correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "S₁ is not correct and S₂ is correct."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Finiteness/infiniteness of a context-free language is decidable (check the simplified grammar's dependency graph for cycles). Equivalence of two context-free grammars is undecidable, so S₁ is correct and S₂ is not.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q018",
+"number": 18,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The number of eight-bit strings beginning with either 111 or 101 is ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "64"
+},
+{
+"id": "B",
+"label": "B",
+"text": "128"
+},
+{
+"id": "C",
+"label": "C",
+"text": "265"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Strings beginning with 111 have the remaining 5 bits free: 2⁵ = 32; the same holds for 101. The two cases are disjoint, so the total is 32 + 32 = 64.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q019",
+"number": 19,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Find the number of ways to paint 12 offices so that 3 of them will be green, 2 of them pink, 2 of them yellow and the rest ones white.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "55,440"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1,66,320"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4.790E+08"
+},
+{
+"id": "D",
+"label": "D",
+"text": "39,91,680"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This is a multinomial count: 12! / (3! · 2! · 2! · 5!) = 479001600 / 2880 = 166,320, i.e. 1,66,320 in Indian notation.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q020",
+"number": 20,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Consider the following statements :\n(i) A graph in which there is a unique path between every pair of vertices is a tree.\n(ii) A connected graph with e = v – 1 is a tree.\n(iii) A graph with e = v – 1 that has no circuit is a tree.\nWhich of the above statements is/are true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) & (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(ii) & (iii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i) & (ii)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "All three are standard characterisations of a tree: unique paths between all vertex pairs; connected with v − 1 edges; and acyclic with v − 1 edges (an acyclic graph with v − 1 edges must be connected).",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q021",
+"number": 21,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Consider the In-order and Post-order traversals of a tree as given below :\nIn-order : j e n k o p b f a c l g m d h i\nPost-order : j n o p k e f b c l m g h i d a\nThe Pre-order traversal of the tree shall be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a b f e j k n o p c d g l m h i"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a b c d e f j k n o p g l m h i"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a b e j k n o p f c d g l m h i"
+},
+{
+"id": "D",
+"label": "D",
+"text": "j e n o p k f b c l m g h i d a"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key gives (C). The last post-order symbol, a, is the root; it splits the in-order sequence into the left part j e n k o p b f (subtree rooted at b) and the right part c l g m d h i (subtree rooted at d), and repeating this split recursively rebuilds the tree whose pre-order is read off.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Reconstructing the binary tree strictly from the given in-order and post-order gives the pre-order a b e j k n p o f d g l c m i h, which matches none of the four options exactly; (C) is only the closest. The question appears to be flawed."
+},
+{
+"id": "ugc-2013-06r-p2-087-q022",
+"number": 22,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "A simple graph G with n-vertices is connected if the graph has",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(n – 1) (n – 2)/2 edges"
+},
+{
+"id": "B",
+"label": "B",
+"text": "more than (n – 1) (n – 2)/2 edges"
+},
+{
+"id": "C",
+"label": "C",
+"text": "less than (n – 1) (n – 2)/2 edges"
+},
+{
+"id": "D",
+"label": "D",
+"text": "∑ᵢ₌₁ᵏ C(nᵢ, 2) edges"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The largest disconnected simple graph on n vertices is K(n−1) plus an isolated vertex, which has (n − 1)(n − 2)/2 edges. Hence any simple graph with more than (n − 1)(n − 2)/2 edges must be connected.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Option (D) summation limits restored from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q023",
+"number": 23,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which one of the following set of gates is best suited for ‘parity’ checking and ‘parity’ generation ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "AND, OR, NOT"
+},
+{
+"id": "B",
+"label": "B",
+"text": "NAND, NOR"
+},
+{
+"id": "C",
+"label": "C",
+"text": "EX-OR, EX-NOR"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The parity of a set of bits is their XOR, so parity generators and checkers are built from XOR gates (EX-OR for even parity, EX-NOR for odd parity).",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q024",
+"number": 24,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The quantification ∃!x P(x) denotes the proposition “There exists a unique x such that P(x) is true”, express the quantification using universal and existential quantifications and logical operators :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "∃x P(x) ∨ ∀x∀y ((P(x) ∨ P(y)) → x = y)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "∀ x P(x) ∧ ∀x∀y ((P(x) ∨ P(y)) → x = y)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "∃x P(x) ∧ ∀x∀y ((P(x) ∧ P(y)) → x = y)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "∃x P(x) ∧ ∃x∃y ((P(x) ∨ P(y)) → x = y)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Exactly one x' means at least one x satisfies P (∃x P(x)) and any two elements that both satisfy P are equal (∀x∀y ((P(x) ∧ P(y)) → x = y)). The conjunction of these two parts is option (C).",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser missed the options; transcribed from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q025",
+"number": 25,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "If F and G are Boolean functions of degree n. Then, which of the following is true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "F ≤ F + G and F G ≤ F"
+},
+{
+"id": "B",
+"label": "B",
+"text": "G ≤ F + G and F G ≥ G"
+},
+{
+"id": "C",
+"label": "C",
+"text": "F ≥ F + G and F G ≤ F"
+},
+{
+"id": "D",
+"label": "D",
+"text": "G ≥ F + G and F G ≤ F"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "With the ordering F ≤ G meaning G is 1 wherever F is 1, the OR F + G is 1 wherever F is, so F ≤ F + G, and the AND FG is 1 only where F is 1, so FG ≤ F.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser missed the options; transcribed from the page image."
+},
+{
+"id": "ugc-2013-06r-p2-087-q026",
+"number": 26,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "match",
+"text": "Match the following identities/laws to their corresponding name :\n(a) x + x = x ; x • x = x\n(b) x + 0 = x ; x • 1 = x\n(c) x + 1 = 1 ; x • 0 = 0\n(d) x • (x + y) = x\ni. Dominance\nii. Absorption\niii. Idempotent\niv. Identity",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(a)-iii, (b)-iv, (c)-i, (d)-ii"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(a)-iv, (b)-iii, (c)-i, (d)-ii"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(a)-iv, (b)-iii, (c)-ii, (d)-i"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(a)-iii, (b)-iv, (c)-ii, (d)-i"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "x + x = x is the idempotent law, x + 0 = x the identity law, x + 1 = 1 the dominance (null) law, and x(x + y) = x the absorption law, giving iii, iv, i, ii.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options printed as a codes table (a b c d); written here as pairings."
+},
+{
+"id": "ugc-2013-06r-p2-087-q027",
+"number": 27,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "In which one of the following, continuous process improvement is done ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "ISO9001"
+},
+{
+"id": "B",
+"label": "B",
+"text": "RMMM"
+},
+{
+"id": "C",
+"label": "C",
+"text": "CMM"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Capability Maturity Model (CMM) defines maturity levels culminating in the 'Optimizing' level, where continuous process improvement is carried out. RMMM is risk mitigation, monitoring and management, and ISO 9001 is a quality-system standard.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q028",
+"number": 28,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The ______ of a program or computing system is the structure or structures of the system, which comprise software components, the externally visible properties of these components, and the relationship among them.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "E-R diagram"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Data flow diagram"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Software architecture"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Software design"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "This is the standard definition of software architecture (Bass, Clements and Kazman): the structure(s) of a system comprising software components, their externally visible properties and the relationships among them.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q029",
+"number": 29,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Working software is not available until late in the process in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Waterfall model"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Prototyping model"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Incremental model"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Evolutionary Development model"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the waterfall model the phases are completed sequentially, so a working version of the software is available only late, after coding and testing. Prototyping, incremental and evolutionary models deliver working versions early.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q030",
+"number": 30,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Equivalence partitioning is a ______ testing method that divides the input domain of a program into classes of data from which test cases can be derived.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "White box"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Black box"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Regression"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Smoke"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Equivalence partitioning divides the input domain into classes whose members are expected to behave alike and derives test cases from each class. It is based only on the specification, so it is a black-box testing method.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q031",
+"number": 31,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Consider the following characteristics :\n(i) Correct and unambiguous\n(ii) Complete and consistent\n(iii) Ranked for importance and/or stability and verifiable\n(iv) Modifiable and Traceable\nWhich of the following is true for a good SRS ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii) and (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i), (iii) and (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii), (iii) and (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i), (ii), (iii) and (iv)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "IEEE 830 lists the characteristics of a good SRS as correct, unambiguous, complete, consistent, ranked for importance and/or stability, verifiable, modifiable and traceable, so all four are required.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q032",
+"number": 32,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Linked Lists are not suitable for _____.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Binary Search"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Polynomial Manipulation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Insertion"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Radix Sort"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Binary search needs constant-time access to the middle element, which a linked list does not provide (reaching it takes linear time). Polynomial manipulation, insertion and radix sort work well with linked lists.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q033",
+"number": 33,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "What is the size of the following Union ? Assume that the size of int = 2, size of float = 4, size of char = 1\nunion tag {\nint a;\nfloat b;\nchar c;\n};",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "7"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "All members of a union share the same storage, so its size is that of its largest member, here float with 4 bytes (no extra padding is needed in this case).",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q034",
+"number": 34,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "What is the output of the following program segment ?\nsum(n)\n{\nif ( n < 1 ) return n;\nelse return (n + sum(n–1));\n}\nmain()\n{\nprintf(“%d”, sum(5));\n}",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "10"
+},
+{
+"id": "B",
+"label": "B",
+"text": "16"
+},
+{
+"id": "C",
+"label": "C",
+"text": "15"
+},
+{
+"id": "D",
+"label": "D",
+"text": "14"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "sum(5) = 5 + 4 + 3 + 2 + 1 + sum(0), and sum(0) returns 0, so the program prints 15.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q035",
+"number": 35,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Assume that x and y are non-zero positive integers. What does the following program segment perform ?\nwhile (x!=0)\n{\nif (x>y)\nx = x-y\nelse\ny=y-x;\nprintf(“%d”,x);",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Computes LCM of two numbers"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Computes GCD of two numbers"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Divides large number with small number"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Subtracts smaller number from large number"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The segment is the subtraction form of Euclid's algorithm: repeatedly subtracting the smaller number from the larger leaves the GCD of x and y, so the intended answer is (B).",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "As printed, the code has no closing brace and no semicolon after x = x-y, and when x and y become equal y is set to 0 and the loop never ends. The intended meaning (subtraction form of Euclid's GCD algorithm) is clear; text kept as printed."
+},
+{
+"id": "ugc-2013-06r-p2-087-q036",
+"number": 36,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Consider the following program segment :\nd=0;\nfor(i=1; i<31, ++i)\nfor(j=1; j<31, ++j)\nfor(k=1; k<31, ++k)\nif ((i+j+k)%3)= = 0);\nd = d + 1;\nprintf(“%d”, d);\nThe output will be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "9000"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3000"
+},
+{
+"id": "C",
+"label": "C",
+"text": "90"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2700"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This question was dropped in the official key. As printed the code has syntax errors (commas instead of semicolons in the for headers, unbalanced parentheses and a stray semicolon after the if). If the intent was to count triples (i, j, k) from 1 to 30 with i + j + k divisible by 3, the count would be 30³ / 3 = 9000.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q037",
+"number": 37,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Usage of Preemption and Transaction Rollback prevents ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Unauthorised usage of data file"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Deadlock situation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Data manipulation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "File preemption"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Preempting resources and rolling back transactions break the 'no preemption' and hold-and-wait conditions, so they are used to prevent or recover from deadlock (for example, in the wait-die and wound-wait schemes).",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q038",
+"number": 38,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The _____ language was originally designed as the Transformation Language for Style Sheet facility.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "XSTL"
+},
+{
+"id": "B",
+"label": "B",
+"text": "XML"
+},
+{
+"id": "C",
+"label": "C",
+"text": "XQuery"
+},
+{
+"id": "D",
+"label": "D",
+"text": "XPath"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "XSLT (printed as 'XSTL') was designed as the transformation language of the XSL (Extensible Stylesheet Language) style sheet facility for XML documents. XPath and XQuery are query/addressing languages.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q039",
+"number": 39,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Views are useful for _____ unwanted information, and for collecting together information from more than one relation into a single view.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hiding"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Deleting"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Highlighting"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A view is a virtual relation defined by a query; it can hide attributes or tuples a user should not see and can combine data from several relations into a single virtual table.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q040",
+"number": 40,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The decision tree classifier is a widely used technique for ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Classification"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Association"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Partition"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Clustering"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A decision tree classifier assigns records to predefined classes by testing attribute values along a tree, so it is a classification technique in data mining.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q041",
+"number": 41,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Cross_tab displays permit users to view ______ of multidimensional data at a time.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "One dimension"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Two dimensions"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Three dimensions"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Multidimensions"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A cross-tab (cross-tabulation, pivot table) shows the values of one attribute as rows and another as columns, so it lets users view two dimensions of multidimensional data at a time.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q042",
+"number": 42,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "A method to provide secure transmission of email is called ____.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "TLS"
+},
+{
+"id": "B",
+"label": "B",
+"text": "SA"
+},
+{
+"id": "C",
+"label": "C",
+"text": "IPSec"
+},
+{
+"id": "D",
+"label": "D",
+"text": "PGP"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Pretty Good Privacy (PGP) provides confidentiality, authentication and integrity for e-mail. TLS secures transport connections, IPSec secures the network layer, and SA (security association) is an IPSec concept.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q043",
+"number": 43,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Thoma’s-write rule is ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Two phase locking protocol"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Timestamp ordering protocol"
+},
+{
+"id": "C",
+"label": "C",
+"text": "One phase locking protocol"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sliding window protocol"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Thomas' write rule is a modification of the basic timestamp-ordering protocol: an obsolete write (one with an older timestamp than the item's write timestamp) is ignored instead of rolling back the transaction.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q044",
+"number": 44,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "match",
+"text": "Match the following :\nList – I (Process state transition)\na. Ready → Running\nb. Blocked → Ready\nc. Running → Blocked\nd. Running → Ready\nList - II (Reason for transition)\ni. Request made by the process is satisfied or an event for which it was waiting occurs.\nii. Process wishes to wait for some action by another process.\niii. The process is dispatched.\niv. The process is preempted.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a-iii, b-i, c-ii, d-iv"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a-iv, b-i, c-iii, d-ii"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a-iv, b-iii, c-i, d-ii"
+},
+{
+"id": "D",
+"label": "D",
+"text": "a-iii, b-iii, c-ii, d-i"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Ready → Running happens when the process is dispatched (iii); Blocked → Ready when its request is satisfied or the awaited event occurs (i); Running → Blocked when it waits for some action (ii); Running → Ready when it is preempted (iv).",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options printed as a codes table (a b c d); written here as pairings. In the booklet the second entry of code (D) is printed in red as 'iii'."
+},
+{
+"id": "ugc-2013-06r-p2-087-q045",
+"number": 45,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "The hit ratio of a Translation Look Aside Buffer (TLAB) is 80%. It takes 20 nanoseconds (ns) to search TLAB and 100 ns to access main memory. The effective memory access time is ______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "36 ns"
+},
+{
+"id": "B",
+"label": "B",
+"text": "140 ns"
+},
+{
+"id": "C",
+"label": "C",
+"text": "122 ns"
+},
+{
+"id": "D",
+"label": "D",
+"text": "40 ns"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "On a hit (80%) the cost is 20 + 100 = 120 ns; on a miss (20%) the page table must also be read from memory, costing 20 + 100 + 100 = 220 ns. EMAT = 0.8 × 120 + 0.2 × 220 = 96 + 44 = 140 ns.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q046",
+"number": 46,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "di",
+"text": "Consider the input/output (I/O) requests made at different instants of time directed at a hypothetical disk having 200 tracks as given in the following table :\nAssume that :\nCurrent head position is at track no. 65\nDirection of last movement is towards higher numbered tracks\nCurrent clock time is 160 milliseconds\nHead movement time per track is 1 millisecond.\n“look” is a variant of “SCAN” disk-arm scheduling algorithm. In this algorithm, if no more I/O requests are left in current direction, the disk head reverses its direction. The seek times in Shortest Seek First (SSF) and “look” disk-arm scheduling algorithms respectively are :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "144 and 123 milliseconds"
+},
+{
+"id": "B",
+"label": "B",
+"text": "143 and 123 milliseconds"
+},
+{
+"id": "C",
+"label": "C",
+"text": "149 and 124 milliseconds"
+},
+{
+"id": "D",
+"label": "D",
+"text": "256 and 186 milliseconds"
+}
+],
+"passage": "Serial No. | 1 | 2 | 3 | 4 | 5\nTrack No. | 12 | 85 | 40 | 100 | 75\nTime of arrival | 65 | 80 | 110 | 100 | 175",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "At 160 ms requests 12, 85, 40 and 100 are pending; 75 arrives at 175 ms. SSF: 65→85 (20, now 180 ms, 75 has arrived) →75 (10) →100 (25) →40 (60) →12 (28) = 143 ms. LOOK, moving up: 65→85 (20) →100 (15), reverse →75 (25) →40 (35) →12 (28) = 123 ms.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Table rebuilt from the page image; the parser had dropped the starting track number (65)."
+},
+{
+"id": "ugc-2013-06r-p2-087-q047",
+"number": 47,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Assume that an implementation of Unix operating system uses i-nodes to keep track of data blocks allocated to a file. It supports 12 direct block addresses, one indirect block address and one double indirect block address. The file system has 256 bytes block size and 2 bytes for disk block address. The maximum possible size of a file in this system is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "16 MB"
+},
+{
+"id": "B",
+"label": "B",
+"text": "16 KB"
+},
+{
+"id": "C",
+"label": "C",
+"text": "70 KB"
+},
+{
+"id": "D",
+"label": "D",
+"text": "71 KB"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This question was dropped in the official key. With 256-byte blocks and 2-byte addresses a block holds 128 addresses, so the maximum file size is (12 + 128 + 128²) × 256 bytes = 4,230,144 bytes (about 4 MB), which matches none of the options.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q048",
+"number": 48,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"text": "Which of the following set of Unix commands will always display “WELCOME” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "export title=WELCOME; Echo $title"
+},
+{
+"id": "B",
+"label": "B",
+"text": "title = WELCOME; export $ title ; sh –c “echo $title”"
+},
+{
+"id": "C",
+"label": "C",
+"text": "title = WELCOME; export title ; sh –c “echo $title”"
+},
+{
+"id": "D",
+"label": "D",
+"text": "title = WELCOME; echo $title"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives (C): the variable is assigned and then exported, so a child shell started with sh -c inherits it and echo prints WELCOME. (A) uses 'Echo', which is not a command in a case-sensitive shell, and (B) exports '$ title' instead of the variable name.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06r-p2-087-q049",
+"number": 49,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "diagram",
+"text": "What type of logic circuit is represented by the figure shown below ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "XOR"
+},
+{
+"id": "B",
+"label": "B",
+"text": "XNOR"
+},
+{
+"id": "C",
+"label": "C",
+"text": "XAND"
+},
+{
+"id": "D",
+"label": "D",
+"text": "XNAND"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The circuit outputs X = A'B' + AB, which is 1 exactly when A and B are equal. That is the XNOR (equivalence) function.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Circuit figure: A and B are each inverted and ANDed (A'B'), A and B are also ANDed directly (AB), and the two AND outputs feed an OR gate giving X."
+},
+{
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06r-p2-087",
+"year": 2013,
+"cycle": "June 2013 (re-conducted 8 September 2013)",
+"type": "mcq",
+"id": "ugc-2013-06r-p2-087-q050",
+"number": 50,
+"page": 7,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"added-in-review"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (re-conducted 8 September 2013), Paper II (Computer Science and Applications), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II_08092013/S-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"text": "The speed up of a pipeline processing over an equivalent non-pipeline processing is defined by the ratio :\nWhere n → no. of tasks\ntₙ → time of completion of each task\nk → no. of segments of pipeline\ntₚ → clock cycle time\nS → speed up ratio",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "S = n tₙ / ((k + n – 1) tₚ)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "S = n tₙ / ((k + n + 1) tₚ)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "S = n tₙ / ((k – n + 1) tₚ)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "S = (k + n – 1) tₚ / (n tₙ)"
+}
+],
+"passage": null,
+"unitId": "ugc-p2-087-u02",
+"difficulty": "medium",
+"explanation": "A non-pipelined unit takes n·tₙ to finish n tasks. A k-segment pipeline needs k cycles for the first task and one cycle for each of the remaining n − 1, i.e. (k + n − 1)·tₚ. The speed-up is the ratio n tₙ / ((k + n − 1) tₚ).",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The parser merged this question into Q49; transcribed from the page image (fractions written inline).",
+"verification": "verified-against-pdf"
+}
+],
+"answerKey": {
+"id": "ugc-2013-06r-p2-087-key",
+"paperId": "ugc-2013-06r-p2-087",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2013_0809_updatekeys/SC087_II.pdf",
+"answers": {
+"1": "B",
+"2": "D",
+"3": "B",
+"4": "A",
+"5": "D",
+"6": "C",
+"7": "C",
+"8": "C",
+"9": "D",
+"10": "D",
+"11": "C",
+"12": "C",
+"13": "C",
+"14": "D",
+"15": "A",
+"16": "C",
+"17": "A",
+"18": "A",
+"19": "B",
+"20": "D",
+"21": "C",
+"22": "B",
+"23": "C",
+"24": "C",
+"25": "A",
+"26": "A",
+"27": "C",
+"28": "C",
+"29": "A",
+"30": "B",
+"31": "D",
+"32": "A",
+"33": "B",
+"34": "C",
+"35": "B",
+"36": "*",
+"37": "B",
+"38": "A",
+"39": "A",
+"40": "A",
+"41": "B",
+"42": "D",
+"43": "B",
+"44": "A",
+"45": "B",
+"46": "B",
+"47": "*",
+"48": "C",
+"49": "B",
+"50": "A"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-7",
+"reviewed": 50,
+"verified": 50,
+"added": 1,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

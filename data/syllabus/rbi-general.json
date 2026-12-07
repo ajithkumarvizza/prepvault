@@ -1,0 +1,199 @@
+{
+  "subjects": [
+    {
+      "id": "rbi-ga", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 1", "code": "GA",
+      "name": "General Awareness", "shortName": "General Awareness",
+      "syllabusVersion": "Section name per RBI Grade B (DR) General notification; topic breakdown compiled",
+      "source": { "type": "compiled", "authority": "Reserve Bank of India (section names)", "url": "https://opportunities.rbi.org.in/", "note": "RBI publishes section names for Phase 1, not a detailed topic list. Topics below are a compiled study map, not official text." },
+      "verification": "compiled-needs-verification",
+      "units": [
+        { "id": "rbi-ga-u01", "number": 1, "name": "Banking and Financial Awareness", "chapters": [
+          { "id": "rbi-ga-u01-c01", "name": "Reserve Bank of India", "topics": [
+            { "id": "rbi-ga-u01-c01-t01", "name": "RBI: history, structure and functions", "subtopics": ["RBI Act 1934", "Central Board", "Functions"] },
+            { "id": "rbi-ga-u01-c01-t02", "name": "Monetary policy framework and instruments", "subtopics": ["MPC", "Repo, SDF, MSF", "CRR, SLR", "OMO"] }
+          ]},
+          { "id": "rbi-ga-u01-c02", "name": "Banking Structure and Regulation", "topics": [
+            { "id": "rbi-ga-u01-c02-t01", "name": "Indian banking structure", "subtopics": ["Scheduled banks", "Small finance and payments banks", "Cooperative banks"] },
+            { "id": "rbi-ga-u01-c02-t02", "name": "Payment systems and digital banking", "subtopics": ["NEFT, RTGS, IMPS", "UPI", "CBDC"] }
+          ]}
+        ]},
+        { "id": "rbi-ga-u02", "number": 2, "name": "Economy, Budget and Schemes", "chapters": [
+          { "id": "rbi-ga-u02-c01", "name": "Indian Economy Current Affairs", "topics": [
+            { "id": "rbi-ga-u02-c01-t01", "name": "Union Budget and Economic Survey", "subtopics": ["Budget terms", "Fiscal indicators"] },
+            { "id": "rbi-ga-u02-c01-t02", "name": "Government schemes", "subtopics": ["Financial inclusion schemes", "Social security schemes"] }
+          ]}
+        ]},
+        { "id": "rbi-ga-u03", "number": 3, "name": "National and International Affairs", "chapters": [
+          { "id": "rbi-ga-u03-c01", "name": "Institutions, Reports and Indices", "topics": [
+            { "id": "rbi-ga-u03-c01-t01", "name": "International financial institutions", "subtopics": ["IMF", "World Bank", "BIS", "NDB", "AIIB"] },
+            { "id": "rbi-ga-u03-c01-t02", "name": "Reports and indices", "subtopics": ["Who publishes which report"] }
+          ]}
+        ]}
+      ]
+    },
+    {
+      "id": "rbi-eng", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 1", "code": "EL",
+      "name": "English Language", "shortName": "English",
+      "syllabusVersion": "Section name per RBI notification; topic breakdown compiled",
+      "source": { "type": "compiled", "authority": "Reserve Bank of India (section names)", "url": "https://opportunities.rbi.org.in/", "note": "Compiled study map of commonly tested areas." },
+      "verification": "compiled-needs-verification",
+      "units": [
+        { "id": "rbi-eng-u01", "number": 1, "name": "Reading Comprehension", "chapters": [
+          { "id": "rbi-eng-u01-c01", "name": "Reading Comprehension", "topics": [
+            { "id": "rbi-eng-u01-c01-t01", "name": "Passage-based questions", "subtopics": ["Inference", "Main idea", "Vocabulary"] }
+          ]}
+        ]},
+        { "id": "rbi-eng-u02", "number": 2, "name": "Grammar and Vocabulary", "chapters": [
+          { "id": "rbi-eng-u02-c01", "name": "Grammar", "topics": [
+            { "id": "rbi-eng-u02-c01-t01", "name": "Error detection and sentence improvement", "subtopics": ["Subject-verb agreement", "Tenses", "Prepositions"] },
+            { "id": "rbi-eng-u02-c01-t02", "name": "Fillers and cloze test", "subtopics": ["Single and double fillers", "Cloze"] }
+          ]},
+          { "id": "rbi-eng-u02-c02", "name": "Vocabulary and Arrangement", "topics": [
+            { "id": "rbi-eng-u02-c02-t01", "name": "Vocabulary", "subtopics": ["Synonyms and antonyms", "Word usage"] },
+            { "id": "rbi-eng-u02-c02-t02", "name": "Para jumbles", "subtopics": ["Sentence rearrangement"] }
+          ]}
+        ]}
+      ]
+    },
+    {
+      "id": "rbi-qa", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 1", "code": "QA",
+      "name": "Quantitative Aptitude", "shortName": "Quant",
+      "syllabusVersion": "Section name per RBI notification; topic breakdown compiled",
+      "source": { "type": "compiled", "authority": "Reserve Bank of India (section names)", "url": "https://opportunities.rbi.org.in/", "note": "Compiled study map of commonly tested areas." },
+      "verification": "compiled-needs-verification",
+      "units": [
+        { "id": "rbi-qa-u01", "number": 1, "name": "Arithmetic", "chapters": [
+          { "id": "rbi-qa-u01-c01", "name": "Percentage, Profit and Interest", "topics": [
+            { "id": "rbi-qa-u01-c01-t01", "name": "Percentage, profit and loss", "subtopics": ["Percentage change", "Discount"] },
+            { "id": "rbi-qa-u01-c01-t02", "name": "Simple and compound interest", "subtopics": ["SI", "CI"] }
+          ]},
+          { "id": "rbi-qa-u01-c02", "name": "Ratio, Averages, Time and Work", "topics": [
+            { "id": "rbi-qa-u01-c02-t01", "name": "Ratio, proportion, averages and mixtures", "subtopics": ["Ratio", "Averages", "Mixtures and alligation"] },
+            { "id": "rbi-qa-u01-c02-t02", "name": "Time and work, speed and distance", "subtopics": ["Work", "Pipes", "Trains", "Boats"] }
+          ]}
+        ]},
+        { "id": "rbi-qa-u02", "number": 2, "name": "Data Interpretation and Numeracy", "chapters": [
+          { "id": "rbi-qa-u02-c01", "name": "Data Interpretation", "topics": [
+            { "id": "rbi-qa-u02-c01-t01", "name": "Tabular and graphical DI", "subtopics": ["Table", "Bar", "Pie", "Caselet"] }
+          ]},
+          { "id": "rbi-qa-u02-c02", "name": "Number Skills", "topics": [
+            { "id": "rbi-qa-u02-c02-t01", "name": "Number series, quadratic equations and approximation", "subtopics": ["Missing / wrong number series", "Quadratic comparison", "Approximation"] }
+          ]}
+        ]}
+      ]
+    },
+    {
+      "id": "rbi-ra", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 1", "code": "RA",
+      "name": "Reasoning", "shortName": "Reasoning",
+      "syllabusVersion": "Section name per RBI notification; topic breakdown compiled",
+      "source": { "type": "compiled", "authority": "Reserve Bank of India (section names)", "url": "https://opportunities.rbi.org.in/", "note": "Compiled study map of commonly tested areas." },
+      "verification": "compiled-needs-verification",
+      "units": [
+        { "id": "rbi-ra-u01", "number": 1, "name": "Analytical Reasoning", "chapters": [
+          { "id": "rbi-ra-u01-c01", "name": "Puzzles and Arrangements", "topics": [
+            { "id": "rbi-ra-u01-c01-t01", "name": "Seating arrangement and puzzles", "subtopics": ["Linear", "Circular", "Floor / box puzzles"] }
+          ]},
+          { "id": "rbi-ra-u01-c02", "name": "Logical Reasoning", "topics": [
+            { "id": "rbi-ra-u01-c02-t01", "name": "Syllogism and inequality", "subtopics": ["Syllogism", "Coded inequality"] },
+            { "id": "rbi-ra-u01-c02-t02", "name": "Blood relations, direction and coding", "subtopics": ["Blood relations", "Direction sense", "Coding-decoding"] },
+            { "id": "rbi-ra-u01-c02-t03", "name": "Critical and verbal reasoning", "subtopics": ["Statement and assumption", "Course of action", "Inference"] }
+          ]}
+        ]}
+      ]
+    },
+    {
+      "id": "rbi-esi", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 2", "code": "ESI",
+      "name": "Economic and Social Issues", "shortName": "ESI",
+      "syllabusVersion": "Phase 2 Paper I syllabus as published in recent RBI Grade B (DR) General notifications",
+      "source": { "type": "official-syllabus", "authority": "Reserve Bank of India", "url": "https://opportunities.rbi.org.in/", "note": "Headings follow the notification syllabus. Re-verify against the current notification." },
+      "verification": "official-syllabus-transcribed-needs-verification",
+      "units": [
+        { "id": "rbi-esi-u01", "number": 1, "name": "Growth and Development", "chapters": [
+          { "id": "rbi-esi-u01-c01", "name": "Growth, Development and Poverty", "topics": [
+            { "id": "rbi-esi-u01-c01-t01", "name": "Measurement of growth: national income and per capita income", "subtopics": ["GDP, GNP, NNP", "Per capita income"] },
+            { "id": "rbi-esi-u01-c01-t02", "name": "Poverty alleviation and employment generation", "subtopics": ["Poverty measurement", "Employment schemes"] },
+            { "id": "rbi-esi-u01-c01-t03", "name": "Sustainable development and environmental issues", "subtopics": ["SDGs", "Green growth"] }
+          ]}
+        ]},
+        { "id": "rbi-esi-u02", "number": 2, "name": "Economic Reforms in India", "chapters": [
+          { "id": "rbi-esi-u02-c01", "name": "Economic Reforms", "topics": [
+            { "id": "rbi-esi-u02-c01-t01", "name": "Industrial and labour policy", "subtopics": ["1991 reforms", "Labour codes"] },
+            { "id": "rbi-esi-u02-c01-t02", "name": "Monetary and fiscal policy", "subtopics": ["Inflation targeting", "FRBM"] },
+            { "id": "rbi-esi-u02-c01-t03", "name": "Privatisation and role of the central bank", "subtopics": ["Disinvestment", "Central bank role"] }
+          ]}
+        ]},
+        { "id": "rbi-esi-u03", "number": 3, "name": "Globalisation", "chapters": [
+          { "id": "rbi-esi-u03-c01", "name": "Globalisation and International Institutions", "topics": [
+            { "id": "rbi-esi-u03-c01-t01", "name": "Opening up of the Indian economy and balance of payments", "subtopics": ["Current and capital account", "Export-import policy"] },
+            { "id": "rbi-esi-u03-c01-t02", "name": "International economic institutions and regional co-operation", "subtopics": ["IMF", "World Bank", "WTO", "Regional co-operation"] }
+          ]}
+        ]},
+        { "id": "rbi-esi-u04", "number": 4, "name": "Social Structure in India", "chapters": [
+          { "id": "rbi-esi-u04-c01", "name": "Society and Demography", "topics": [
+            { "id": "rbi-esi-u04-c01-t01", "name": "Multiculturalism, demographic trends, urbanisation and migration", "subtopics": ["Demographic dividend", "Urbanisation", "Migration"] },
+            { "id": "rbi-esi-u04-c01-t02", "name": "Gender issues and social justice", "subtopics": ["Gender issues", "Positive discrimination", "Social movements"] },
+            { "id": "rbi-esi-u04-c01-t03", "name": "Social infrastructure, human development and the political system", "subtopics": ["Education", "Health", "HDI", "Indian political system"] }
+          ]}
+        ]}
+      ]
+    },
+    {
+      "id": "rbi-ewr", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 2", "code": "EWS",
+      "name": "English (Writing Skills)", "shortName": "English Writing",
+      "syllabusVersion": "Phase 2 Paper II per RBI notification",
+      "source": { "type": "official-syllabus", "authority": "Reserve Bank of India", "url": "https://opportunities.rbi.org.in/", "note": "The notification describes the paper as testing writing skills including expression and understanding of the topic." },
+      "verification": "official-syllabus-transcribed-needs-verification",
+      "units": [
+        { "id": "rbi-ewr-u01", "number": 1, "name": "Descriptive Writing", "chapters": [
+          { "id": "rbi-ewr-u01-c01", "name": "Writing Tasks", "topics": [
+            { "id": "rbi-ewr-u01-c01-t01", "name": "Essay writing", "subtopics": ["Structure", "Argument", "Economy and society essays"] },
+            { "id": "rbi-ewr-u01-c01-t02", "name": "Precis writing", "subtopics": ["Condensing", "Retaining key ideas"] },
+            { "id": "rbi-ewr-u01-c01-t03", "name": "Reading comprehension (descriptive)", "subtopics": ["Answering in own words"] },
+            { "id": "rbi-ewr-u01-c01-t04", "name": "Business and formal writing", "subtopics": ["Letters", "Reports", "Emails"] }
+          ]}
+        ]}
+      ]
+    },
+    {
+      "id": "rbi-fm", "examId": "rbi-grade-b", "track": "general", "phase": "Phase 2", "code": "FM",
+      "name": "Finance and Management", "shortName": "F&M",
+      "syllabusVersion": "Phase 2 Paper III syllabus as published in recent RBI Grade B (DR) General notifications",
+      "source": { "type": "official-syllabus", "authority": "Reserve Bank of India", "url": "https://opportunities.rbi.org.in/", "note": "Headings follow the notification syllabus. Re-verify against the current notification." },
+      "verification": "official-syllabus-transcribed-needs-verification",
+      "units": [
+        { "id": "rbi-fm-u01", "number": 1, "name": "Financial System", "chapters": [
+          { "id": "rbi-fm-u01-c01", "name": "Regulators and Banking System", "topics": [
+            { "id": "rbi-fm-u01-c01-t01", "name": "Regulators of banks and financial institutions; functions of RBI", "subtopics": ["RBI", "SEBI", "IRDAI", "PFRDA", "NABARD"] },
+            { "id": "rbi-fm-u01-c01-t02", "name": "Banking system in India: structure, concerns and changes", "subtopics": ["NPAs", "Consolidation", "Basel norms"] }
+          ]}
+        ]},
+        { "id": "rbi-fm-u02", "number": 2, "name": "Financial Markets", "chapters": [
+          { "id": "rbi-fm-u02-c01", "name": "Markets and Instruments", "topics": [
+            { "id": "rbi-fm-u02-c01-t01", "name": "Primary and secondary markets", "subtopics": ["Forex", "Money", "Bond", "Equity"] },
+            { "id": "rbi-fm-u02-c01-t02", "name": "Derivatives and global financial markets", "subtopics": ["Forwards, futures, options, swaps"] }
+          ]}
+        ]},
+        { "id": "rbi-fm-u03", "number": 3, "name": "General Finance Topics", "chapters": [
+          { "id": "rbi-fm-u03-c01", "name": "Risk, Inclusion and Policy", "topics": [
+            { "id": "rbi-fm-u03-c01-t01", "name": "Risk management in banking and Basel norms", "subtopics": ["Credit, market, operational risk", "Basel III"] },
+            { "id": "rbi-fm-u03-c01-t02", "name": "Financial inclusion, priority sector and alternative finance", "subtopics": ["PMJDY", "Priority sector lending", "Microfinance"] },
+            { "id": "rbi-fm-u03-c01-t03", "name": "Inflation, union budget, FinTech and e-governance", "subtopics": ["Inflation measures", "Budget", "FinTech"] }
+          ]}
+        ]},
+        { "id": "rbi-fm-u04", "number": 4, "name": "Management", "chapters": [
+          { "id": "rbi-fm-u04-c01", "name": "Fundamentals of Management", "topics": [
+            { "id": "rbi-fm-u04-c01-t01", "name": "Evolution of management thought and functions", "subtopics": ["Scientific management", "Administrative theory", "Human relations", "Systems approach"] }
+          ]},
+          { "id": "rbi-fm-u04-c02", "name": "Organisational Behaviour", "topics": [
+            { "id": "rbi-fm-u04-c02-t01", "name": "Motivation theories", "subtopics": ["Maslow", "Herzberg", "McGregor", "Vroom"] },
+            { "id": "rbi-fm-u04-c02-t02", "name": "Leadership theories", "subtopics": ["Trait", "Behavioural", "Contingency", "Transformational"] },
+            { "id": "rbi-fm-u04-c02-t03", "name": "Communication, HRM and change management", "subtopics": ["Communication barriers", "HRM functions", "Change models"] }
+          ]},
+          { "id": "rbi-fm-u04-c03", "name": "Governance and Ethics", "topics": [
+            { "id": "rbi-fm-u04-c03-t01", "name": "Corporate governance and ethics at the workplace", "subtopics": ["Board structure", "Ethics"] }
+          ]}
+        ]}
+      ]
+    }
+  ]
+}

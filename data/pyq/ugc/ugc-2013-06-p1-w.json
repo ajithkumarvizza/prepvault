@@ -1,0 +1,3492 @@
+{
+"paperId": "ugc-2013-06-p1-w",
+"catalog": {
+"id": "ugc-2013-06-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-06",
+"cycle": "June 2013 (30 June 2013)",
+"year": 2013,
+"month": 6,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2013.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2013_3006.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2013-06-p1-w-q001",
+"number": 1,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following references is written as per Modern Language Association (MLA) format ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hall, Donald. Fundamentals of Electronics, New Delhi : Prentice Hall of India, 2005"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hall, Donald, Fundamentals of Electronics, New Delhi : Prentice Hall of India, 2005"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hall, Donald, Fundamentals of Electronics, New Delhi – Prentice Hall of India, 2005"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Hall, Donald. Fundamentals of Electronics. New Delhi : Prentice Hall of India, 2005"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "MLA style for a book is: Last name, First name. Title. City : Publisher, Year — with full stops after the author and after the title. Option D follows this; A uses a comma after the title, B uses commas throughout, and C uses a dash instead of a colon after the place.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q002",
+"number": 2,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A workshop is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a conference for discussion on a topic."
+},
+{
+"id": "B",
+"label": "B",
+"text": "a meeting for discussion on a topic."
+},
+{
+"id": "C",
+"label": "C",
+"text": "a class at a college or a university in which a teacher and the students discuss a topic."
+},
+{
+"id": "D",
+"label": "D",
+"text": "a brief intensive course for a small group emphasizing the development of a skill or technique for solving a specific problem."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A workshop is a brief, intensive programme for a small group that focuses on developing a skill or technique for solving a specific problem, with hands-on participation. Conferences, meetings and seminar-type classes are mainly for discussion, not skill development.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q003",
+"number": 3,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A working hypothesis is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a proven hypothesis for an argument."
+},
+{
+"id": "B",
+"label": "B",
+"text": "not required to be tested."
+},
+{
+"id": "C",
+"label": "C",
+"text": "a provisionally accepted hypothesis for further research."
+},
+{
+"id": "D",
+"label": "D",
+"text": "a scientific theory."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A working hypothesis is provisionally accepted as a basis for further research, to be tested and revised as evidence comes in. It is not proven, it must be tested, and it is not yet a theory.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q004",
+"number": 4,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "comprehension",
+"text": "Marble stone used for the construction of the Taj Mahal was brought from the ancestral domain of Raja Jai Singh. The name of the place where mines of marble is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Burhanpur"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Makrana"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Amber"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Jaipur"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (4 to 9) :\nThe Taj Mahal has become one of the world’s best known monuments. This domed white marble structure is situated on a high plinth at the southern end of a four-quartered garden, evoking the gardens of paradise, enclosed within walls measuring 305 by 549 metres. Outside the walls, in an area known as Mumtazabad, were living quarters for attendants, markets, serais and other structures built by local merchants and nobles. The tomb complex and the other imperial structures of Mumtazabad were maintained by the income of thirty villages given specifically for the tomb’s support. The name Taj Mahal is unknown in Mughal chronicles, but it is used by contemporary Europeans in India, suggesting that this was the tomb’s popular name. In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara).\nMumtaz Mahal died shortly after delivering her fourteenth child in 1631. The Mughal court was then residing in Burhanpur. Her remains were temporarily buried by the grief-stricken emperor in a spacious garden known as Zainabad on the bank of the river Tapti. Six months later her body was transported to Agra, where it was interred in land chosen for the mausoleum. This land, situated south of the Mughal city on the bank of the Jamuna, had belonged to the Kachhwaha rajas since the time of Raja Man Singh and was purchased from the then current raja, Jai Singh. Although contemporary chronicles indicate Jai Singh’s willing cooperation in this exchange, extant farmans (imperial commands) indicate that the final price was not settled until almost two years after the mausoleum’s commencement. Jai Singh’s further cooperation was insured by imperial orders issued between 1632 and 1637 demanding that he provide stone masons and carts to transport marble from the mines at Makrana, within his “ancestral domain”, to Agra where both the Taj Mahal and Shah Jahan’s additions to the Agra fort were constructed concurrently.\nWork on the mausoleum was commenced early in 1632. Inscriptional evidence indicates much of the tomb was completed by 1636. By 1643, when Shah Jahan most lavishly celebrated the ‘Urs ceremony for Mumtaz Mahal’, the entire complex was virtually complete.",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says marble was transported 'from the mines at Makrana, within his “ancestral domain”'. Burhanpur is where Mumtaz Mahal died, and Amber and Jaipur are not mentioned as marble sources.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q005",
+"number": 5,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "comprehension",
+"text": "The popular name Taj Mahal was given by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Shah Jahan"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Tourists"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Public"
+},
+{
+"id": "D",
+"label": "D",
+"text": "European travellers"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (4 to 9) :\nThe Taj Mahal has become one of the world’s best known monuments. This domed white marble structure is situated on a high plinth at the southern end of a four-quartered garden, evoking the gardens of paradise, enclosed within walls measuring 305 by 549 metres. Outside the walls, in an area known as Mumtazabad, were living quarters for attendants, markets, serais and other structures built by local merchants and nobles. The tomb complex and the other imperial structures of Mumtazabad were maintained by the income of thirty villages given specifically for the tomb’s support. The name Taj Mahal is unknown in Mughal chronicles, but it is used by contemporary Europeans in India, suggesting that this was the tomb’s popular name. In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara).\nMumtaz Mahal died shortly after delivering her fourteenth child in 1631. The Mughal court was then residing in Burhanpur. Her remains were temporarily buried by the grief-stricken emperor in a spacious garden known as Zainabad on the bank of the river Tapti. Six months later her body was transported to Agra, where it was interred in land chosen for the mausoleum. This land, situated south of the Mughal city on the bank of the Jamuna, had belonged to the Kachhwaha rajas since the time of Raja Man Singh and was purchased from the then current raja, Jai Singh. Although contemporary chronicles indicate Jai Singh’s willing cooperation in this exchange, extant farmans (imperial commands) indicate that the final price was not settled until almost two years after the mausoleum’s commencement. Jai Singh’s further cooperation was insured by imperial orders issued between 1632 and 1637 demanding that he provide stone masons and carts to transport marble from the mines at Makrana, within his “ancestral domain”, to Agra where both the Taj Mahal and Shah Jahan’s additions to the Agra fort were constructed concurrently.\nWork on the mausoleum was commenced early in 1632. Inscriptional evidence indicates much of the tomb was completed by 1636. By 1643, when Shah Jahan most lavishly celebrated the ‘Urs ceremony for Mumtaz Mahal’, the entire complex was virtually complete.",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage states the name Taj Mahal is unknown in Mughal chronicles but is used by contemporary Europeans in India, suggesting it was the popular name. So it came from European travellers, not from Shah Jahan.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q006",
+"number": 6,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "comprehension",
+"text": "Point out the true statement from the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Marble was not used for the construction of the Taj Mahal."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Red sand stone is non-visible in the Taj Mahal complex."
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Taj Mahal is surrounded by a four-quartered garden known as Chahr Bagh."
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Taj Mahal was constructed to celebrate the ‘Urs ceremony for Mumtaz Mahal’."
+}
+],
+"passage": "Read the following passage carefully and answer the questions (4 to 9) :\nThe Taj Mahal has become one of the world’s best known monuments. This domed white marble structure is situated on a high plinth at the southern end of a four-quartered garden, evoking the gardens of paradise, enclosed within walls measuring 305 by 549 metres. Outside the walls, in an area known as Mumtazabad, were living quarters for attendants, markets, serais and other structures built by local merchants and nobles. The tomb complex and the other imperial structures of Mumtazabad were maintained by the income of thirty villages given specifically for the tomb’s support. The name Taj Mahal is unknown in Mughal chronicles, but it is used by contemporary Europeans in India, suggesting that this was the tomb’s popular name. In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara).\nMumtaz Mahal died shortly after delivering her fourteenth child in 1631. The Mughal court was then residing in Burhanpur. Her remains were temporarily buried by the grief-stricken emperor in a spacious garden known as Zainabad on the bank of the river Tapti. Six months later her body was transported to Agra, where it was interred in land chosen for the mausoleum. This land, situated south of the Mughal city on the bank of the Jamuna, had belonged to the Kachhwaha rajas since the time of Raja Man Singh and was purchased from the then current raja, Jai Singh. Although contemporary chronicles indicate Jai Singh’s willing cooperation in this exchange, extant farmans (imperial commands) indicate that the final price was not settled until almost two years after the mausoleum’s commencement. Jai Singh’s further cooperation was insured by imperial orders issued between 1632 and 1637 demanding that he provide stone masons and carts to transport marble from the mines at Makrana, within his “ancestral domain”, to Agra where both the Taj Mahal and Shah Jahan’s additions to the Agra fort were constructed concurrently.\nWork on the mausoleum was commenced early in 1632. Inscriptional evidence indicates much of the tomb was completed by 1636. By 1643, when Shah Jahan most lavishly celebrated the ‘Urs ceremony for Mumtaz Mahal’, the entire complex was virtually complete.",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The tomb stands at the end of a four-quartered garden, i.e. the char bagh layout, so option C is true. A is false (it is a white marble structure), and D is false because the Urs was celebrated when the complex was nearly complete, not the reason it was built. B is not supported by the passage.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "comprehension",
+"text": "In the contemporary texts the Taj Mahal is known",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Mumtazabad"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Mumtaz Mahal"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Zainabad"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Rauza-i-Munavvara"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (4 to 9) :\nThe Taj Mahal has become one of the world’s best known monuments. This domed white marble structure is situated on a high plinth at the southern end of a four-quartered garden, evoking the gardens of paradise, enclosed within walls measuring 305 by 549 metres. Outside the walls, in an area known as Mumtazabad, were living quarters for attendants, markets, serais and other structures built by local merchants and nobles. The tomb complex and the other imperial structures of Mumtazabad were maintained by the income of thirty villages given specifically for the tomb’s support. The name Taj Mahal is unknown in Mughal chronicles, but it is used by contemporary Europeans in India, suggesting that this was the tomb’s popular name. In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara).\nMumtaz Mahal died shortly after delivering her fourteenth child in 1631. The Mughal court was then residing in Burhanpur. Her remains were temporarily buried by the grief-stricken emperor in a spacious garden known as Zainabad on the bank of the river Tapti. Six months later her body was transported to Agra, where it was interred in land chosen for the mausoleum. This land, situated south of the Mughal city on the bank of the Jamuna, had belonged to the Kachhwaha rajas since the time of Raja Man Singh and was purchased from the then current raja, Jai Singh. Although contemporary chronicles indicate Jai Singh’s willing cooperation in this exchange, extant farmans (imperial commands) indicate that the final price was not settled until almost two years after the mausoleum’s commencement. Jai Singh’s further cooperation was insured by imperial orders issued between 1632 and 1637 demanding that he provide stone masons and carts to transport marble from the mines at Makrana, within his “ancestral domain”, to Agra where both the Taj Mahal and Shah Jahan’s additions to the Agra fort were constructed concurrently.\nWork on the mausoleum was commenced early in 1632. Inscriptional evidence indicates much of the tomb was completed by 1636. By 1643, when Shah Jahan most lavishly celebrated the ‘Urs ceremony for Mumtaz Mahal’, the entire complex was virtually complete.",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "According to the passage, 'In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara)'. Mumtazabad was the area outside the walls and Zainabad the garden at Burhanpur.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "comprehension",
+"text": "The construction of the Taj Mahal was completed between the period",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1632 – 1636 A.D."
+},
+{
+"id": "B",
+"label": "B",
+"text": "1630 – 1643 A.D."
+},
+{
+"id": "C",
+"label": "C",
+"text": "1632 – 1643 A.D."
+},
+{
+"id": "D",
+"label": "D",
+"text": "1636 – 1643 A.D."
+}
+],
+"passage": "Read the following passage carefully and answer the questions (4 to 9) :\nThe Taj Mahal has become one of the world’s best known monuments. This domed white marble structure is situated on a high plinth at the southern end of a four-quartered garden, evoking the gardens of paradise, enclosed within walls measuring 305 by 549 metres. Outside the walls, in an area known as Mumtazabad, were living quarters for attendants, markets, serais and other structures built by local merchants and nobles. The tomb complex and the other imperial structures of Mumtazabad were maintained by the income of thirty villages given specifically for the tomb’s support. The name Taj Mahal is unknown in Mughal chronicles, but it is used by contemporary Europeans in India, suggesting that this was the tomb’s popular name. In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara).\nMumtaz Mahal died shortly after delivering her fourteenth child in 1631. The Mughal court was then residing in Burhanpur. Her remains were temporarily buried by the grief-stricken emperor in a spacious garden known as Zainabad on the bank of the river Tapti. Six months later her body was transported to Agra, where it was interred in land chosen for the mausoleum. This land, situated south of the Mughal city on the bank of the Jamuna, had belonged to the Kachhwaha rajas since the time of Raja Man Singh and was purchased from the then current raja, Jai Singh. Although contemporary chronicles indicate Jai Singh’s willing cooperation in this exchange, extant farmans (imperial commands) indicate that the final price was not settled until almost two years after the mausoleum’s commencement. Jai Singh’s further cooperation was insured by imperial orders issued between 1632 and 1637 demanding that he provide stone masons and carts to transport marble from the mines at Makrana, within his “ancestral domain”, to Agra where both the Taj Mahal and Shah Jahan’s additions to the Agra fort were constructed concurrently.\nWork on the mausoleum was commenced early in 1632. Inscriptional evidence indicates much of the tomb was completed by 1636. By 1643, when Shah Jahan most lavishly celebrated the ‘Urs ceremony for Mumtaz Mahal’, the entire complex was virtually complete.",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Work began early in 1632 and by 1643 the entire complex was virtually complete, so the period is 1632–1643. 1636 is only when much of the tomb itself was completed.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "comprehension",
+"text": "The documents indicating the ownership of land, where the Taj Mahal was built, known as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Farman"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sale Deed"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sale-Purchase Deed"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": "Read the following passage carefully and answer the questions (4 to 9) :\nThe Taj Mahal has become one of the world’s best known monuments. This domed white marble structure is situated on a high plinth at the southern end of a four-quartered garden, evoking the gardens of paradise, enclosed within walls measuring 305 by 549 metres. Outside the walls, in an area known as Mumtazabad, were living quarters for attendants, markets, serais and other structures built by local merchants and nobles. The tomb complex and the other imperial structures of Mumtazabad were maintained by the income of thirty villages given specifically for the tomb’s support. The name Taj Mahal is unknown in Mughal chronicles, but it is used by contemporary Europeans in India, suggesting that this was the tomb’s popular name. In contemporary texts, it is generally called simply the Illuminated Tomb (Rauza-i-Munavvara).\nMumtaz Mahal died shortly after delivering her fourteenth child in 1631. The Mughal court was then residing in Burhanpur. Her remains were temporarily buried by the grief-stricken emperor in a spacious garden known as Zainabad on the bank of the river Tapti. Six months later her body was transported to Agra, where it was interred in land chosen for the mausoleum. This land, situated south of the Mughal city on the bank of the Jamuna, had belonged to the Kachhwaha rajas since the time of Raja Man Singh and was purchased from the then current raja, Jai Singh. Although contemporary chronicles indicate Jai Singh’s willing cooperation in this exchange, extant farmans (imperial commands) indicate that the final price was not settled until almost two years after the mausoleum’s commencement. Jai Singh’s further cooperation was insured by imperial orders issued between 1632 and 1637 demanding that he provide stone masons and carts to transport marble from the mines at Makrana, within his “ancestral domain”, to Agra where both the Taj Mahal and Shah Jahan’s additions to the Agra fort were constructed concurrently.\nWork on the mausoleum was commenced early in 1632. Inscriptional evidence indicates much of the tomb was completed by 1636. By 1643, when Shah Jahan most lavishly celebrated the ‘Urs ceremony for Mumtaz Mahal’, the entire complex was virtually complete.",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says extant farmans (imperial commands) indicate that the final price for the land was settled about two years after construction began. So the documents referred to are farmans; no sale deed is mentioned.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q010",
+"number": 10,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In the process of communication, which one of the following is in the chronological order ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Communicator, Medium, Receiver, Effect, Message"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Medium, Communicator, Message, Receiver, Effect"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Communicator, Message, Medium, Receiver, Effect"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Message, Communicator, Medium, Receiver, Effect"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the basic communication model (e.g. Lasswell/SMCR), a communicator (source) creates a message, sends it through a medium (channel) to a receiver, producing an effect. Options that put the medium or message before the communicator break this sequence.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q011",
+"number": 11,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Bengal Gazette, the first Newspaper in India was started in 1780 by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Dr. Annie Besant"
+},
+{
+"id": "B",
+"label": "B",
+"text": "James Augustus Hicky"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lord Cripson"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A.O. Hume"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "James Augustus Hicky started Hicky's Bengal Gazette in Calcutta in 1780, regarded as India's first newspaper. Annie Besant and A.O. Hume were later public figures, and 'Lord Cripson' is a distractor.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q012",
+"number": 12,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Press censorship in India was imposed during the tenure of the Prime Minister",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Rajeev Gandhi"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Narasimha Rao"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Indira Gandhi"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Deve Gowda"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Press censorship was imposed in India during the Emergency (1975–77) under Prime Minister Indira Gandhi. No comparable general censorship was imposed under the other Prime Ministers listed.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q013",
+"number": 13,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Communication via New media such as computers, teleshopping, internet and mobile telephony is termed as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Entertainment"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Interactive communication"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Developmental communication"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Communitarian"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "New media such as computers, the internet, teleshopping and mobile phones allow two-way exchange between users and the medium, so communication through them is called interactive communication. Developmental communication refers to communication for social development goals.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q014",
+"number": 14,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Classroom communication of a teacher rests on the principle of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Infotainment"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Edutainment"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Entertainment"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Enlightenment"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Classroom communication aims to educate while keeping learners engaged, i.e. edutainment (education + entertainment). Entertainment or infotainment alone lack the educational purpose.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q015",
+"number": 15,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "________ is important when a teacher communicates with his/her student.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Sympathy"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Empathy"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Apathy"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Antipathy"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Empathy — understanding the student's feelings and point of view — is vital for effective teacher–student communication. Sympathy is feeling pity, while apathy and antipathy are indifference and hostility.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In a certain code GALIB is represented by HBMJC. TIGER will be represented by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "UJHFS"
+},
+{
+"id": "B",
+"label": "B",
+"text": "UHJSF"
+},
+{
+"id": "C",
+"label": "C",
+"text": "JHUSF"
+},
+{
+"id": "D",
+"label": "D",
+"text": "HUJSF"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each letter of GALIB moves one place forward: G→H, A→B, L→M, I→J, B→C. Applying the same rule to TIGER gives UJHFS.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q017",
+"number": 17,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In a certain cricket tournament 45 matches were played. Each team played once against each of the other teams. The number of teams participated in the tournament is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "8"
+},
+{
+"id": "B",
+"label": "B",
+"text": "10"
+},
+{
+"id": "C",
+"label": "C",
+"text": "12"
+},
+{
+"id": "D",
+"label": "D",
+"text": "14"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "If each of n teams plays every other team once, the number of matches is n(n−1)/2. Setting n(n−1)/2 = 45 gives n(n−1) = 90, so n = 10.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q018",
+"number": 18,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The missing number in the series 40, 120, 60, 180, 90, ?, 135 is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "110"
+},
+{
+"id": "B",
+"label": "B",
+"text": "270"
+},
+{
+"id": "C",
+"label": "C",
+"text": "105"
+},
+{
+"id": "D",
+"label": "D",
+"text": "210"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The series alternately multiplies by 3 and divides by 2: 40×3 = 120, ÷2 = 60, ×3 = 180, ÷2 = 90, ×3 = 270, ÷2 = 135. The missing number is 270.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q019",
+"number": 19,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The odd numbers from 1 to 45 which are exactly divisible by 3 are arranged in an ascending order. The number at 6th position is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "18"
+},
+{
+"id": "B",
+"label": "B",
+"text": "24"
+},
+{
+"id": "C",
+"label": "C",
+"text": "33"
+},
+{
+"id": "D",
+"label": "D",
+"text": "36"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Odd multiples of 3 from 1 to 45 are 3, 9, 15, 21, 27, 33, 39, 45. The sixth number is 33. Options 18, 24 and 36 are even.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q020",
+"number": 20,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The mean of four numbers a, b, c, d is 100. If c = 70, then the mean of the remaining numbers is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "30"
+},
+{
+"id": "B",
+"label": "B",
+"text": "85/2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "170/3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "110"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The sum of the four numbers is 4 × 100 = 400. Removing c = 70 leaves 330 for the other three, whose mean is 330/3 = 110.",
+"topicId": "ugc-p1-u05-c03-t03",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q021",
+"number": 21,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "If the radius of a circle is increased by 50%, the perimeter of the circle will increase by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "20%"
+},
+{
+"id": "B",
+"label": "B",
+"text": "30%"
+},
+{
+"id": "C",
+"label": "C",
+"text": "40%"
+},
+{
+"id": "D",
+"label": "D",
+"text": "50%"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The perimeter (circumference) 2πr is directly proportional to the radius. So a 50% increase in radius gives a 50% increase in perimeter (the area would increase by 125%).",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q022",
+"number": 22,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "If the statement ‘some men are honest’ is false, which among the following statements will be true. Choose the correct code given below :\n(i) All men are honest.\n(ii) No men are honest.\n(iii) Some men are not honest.\n(iv) All men are dishonest.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii) and (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(ii), (iii) and (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i), (iii) and (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii), (i) and (iv)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "If the I proposition 'Some men are honest' is false, its contradictory E 'No men are honest' is true, and so is the subaltern O 'Some men are not honest'. 'All men are dishonest' expresses the same as 'No men are honest'. 'All men are honest' (A) must be false, which rules out codes containing (i).",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q023",
+"number": 23,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Choose the proper alternative given in the codes to replace the question mark.\nBee – Honey, Cow – Milk, Teacher – ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Intelligence"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Marks"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lessons"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Wisdom"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Each pair links a giver with what it gives: a bee gives honey, a cow gives milk, and a teacher gives wisdom (the official key). Lessons and marks are means or outcomes of teaching rather than its ultimate product.",
+"topicId": "ugc-p1-u06-c03-t01",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q024",
+"number": 24,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "P is the father of R and S is the son of Q and T is the brother of P. If R is the sister of S, how is Q related to T ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Wife"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sister-in-law"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Brother-in-law"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Daughter-in-law"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "R and S are siblings, P is R's father and S is Q's son, so Q is the mother — P's wife. T is P's brother, so Q is T's brother's wife, i.e. T's sister-in-law.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A definition put forward to resolve a dispute by influencing attitudes or stirring emotions is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Lexical"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Persuasive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Stipulative"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Precisions"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A persuasive definition is framed to influence attitudes or stir emotions, often to win a dispute. A lexical definition reports existing usage, a stipulative definition assigns a new meaning, and a precising definition reduces vagueness.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q026",
+"number": 26,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the codes given below contains only the correct statements ?\nStatements :\n(i) Venn diagram is a clear method of notation.\n(ii) Venn diagram is the most direct method of testing the validity of categorical syllogisms.\n(iii) In Venn diagram method the premises and the conclusion of a categorical syllogism is diagrammed.\n(iv) In Venn diagram method the three overlapping circles are drawn for testing a categorical syllogism.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii) & (iii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i), (ii) & (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii), (iii) & (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i), (iii) & (iv)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Venn diagrams are a clear notation and the most direct way to test categorical syllogisms, using three overlapping circles for the three terms. In the Venn method only the premises are diagrammed; one then inspects whether the conclusion is already shown, so statement (iii) is wrong.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q027",
+"number": 27,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Inductive reasoning presupposes",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "unity in human nature"
+},
+{
+"id": "B",
+"label": "B",
+"text": "integrity in human nature"
+},
+{
+"id": "C",
+"label": "C",
+"text": "uniformity in human nature"
+},
+{
+"id": "D",
+"label": "D",
+"text": "harmony in human nature"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Inductive reasoning generalises from observed cases to unobserved ones, which presupposes uniformity (of nature, and here of human nature) — that what held in observed cases will hold in others. Unity, integrity and harmony are not the logical presupposition of induction.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q028",
+"number": 28,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "di",
+"text": "Which of the following two years have recorded the highest rate of increase in area under the total horticulture ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2005–06 & 2006–07"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2006–07 & 2008–09"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2007–08 & 2008–09"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2006–07 & 2007–08"
+}
+],
+"passage": "Read the table below and based on this table answer questions from 28 to 33 :\nArea under Major Horticulture Crops\n(in lakh hectares)\nYear | Fruits | Vegetables | Flowers | Total Horticulture Area\n2005-06 | 53 | 72 | 1 | 187\n2006-07 | 56 | 75 | 1 | 194\n2007-08 | 58 | 78 | 2 | 202\n2008-09 | 61 | 79 | 2 | 207\n2009-10 | 63 | 79 | 2 | 209",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Total area grew by 7 (3.7%) in 2006-07, 8 (4.1%) in 2007-08, 5 (2.5%) in 2008-09 and 2 (1.0%) in 2009-10. The two highest rates are in 2006-07 and 2007-08.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q029",
+"number": 29,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "di",
+"text": "Shares of the area under flowers, vegetables and fruits in the area under total horticulture are respectively :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1, 38 and 30 percent"
+},
+{
+"id": "B",
+"label": "B",
+"text": "30, 38 and 1 percent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "38, 30 and 1 percent"
+},
+{
+"id": "D",
+"label": "D",
+"text": "35, 36 and 2 percent"
+}
+],
+"passage": "Read the table below and based on this table answer questions from 28 to 33 :\nArea under Major Horticulture Crops\n(in lakh hectares)\nYear | Fruits | Vegetables | Flowers | Total Horticulture Area\n2005-06 | 53 | 72 | 1 | 187\n2006-07 | 56 | 75 | 1 | 194\n2007-08 | 58 | 78 | 2 | 202\n2008-09 | 61 | 79 | 2 | 207\n2009-10 | 63 | 79 | 2 | 209",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In 2009-10, flowers = 2/209 ≈ 1%, vegetables = 79/209 ≈ 38% and fruits = 63/209 ≈ 30% of total horticulture area. Option A matches this order (flowers, vegetables, fruits); B and C reverse the order.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q030",
+"number": 30,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "di",
+"text": "Which of the following has recorded the highest rate of increase in area during 2005-06 to 2009-10 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Fruits"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Vegetables"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Flowers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Total horticulture"
+}
+],
+"passage": "Read the table below and based on this table answer questions from 28 to 33 :\nArea under Major Horticulture Crops\n(in lakh hectares)\nYear | Fruits | Vegetables | Flowers | Total Horticulture Area\n2005-06 | 53 | 72 | 1 | 187\n2006-07 | 56 | 75 | 1 | 194\n2007-08 | 58 | 78 | 2 | 202\n2008-09 | 61 | 79 | 2 | 207\n2009-10 | 63 | 79 | 2 | 209",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Flowers doubled from 1 to 2 lakh hectares (100% increase). Fruits rose about 19%, vegetables about 10% and total horticulture about 12%.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q031",
+"number": 31,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "di",
+"text": "Find out the horticultural crop that has recorded an increase of area by around 10 percent from 2005-06 to 2009-10",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Fruits"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Vegetables"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Flowers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Total horticulture"
+}
+],
+"passage": "Read the table below and based on this table answer questions from 28 to 33 :\nArea under Major Horticulture Crops\n(in lakh hectares)\nYear | Fruits | Vegetables | Flowers | Total Horticulture Area\n2005-06 | 53 | 72 | 1 | 187\n2006-07 | 56 | 75 | 1 | 194\n2007-08 | 58 | 78 | 2 | 202\n2008-09 | 61 | 79 | 2 | 207\n2009-10 | 63 | 79 | 2 | 209",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Vegetables increased from 72 to 79 lakh hectares, i.e. 7/72 ≈ 9.7%, about 10%. Fruits rose about 19%, flowers 100% and total horticulture about 12%.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q032",
+"number": 32,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "di",
+"text": "What has been the share of area under fruits, vegetables and flowers in the area under total horticulture in 2007-08 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "53 percent"
+},
+{
+"id": "B",
+"label": "B",
+"text": "68 percent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "79 percent"
+},
+{
+"id": "D",
+"label": "D",
+"text": "100 percent"
+}
+],
+"passage": "Read the table below and based on this table answer questions from 28 to 33 :\nArea under Major Horticulture Crops\n(in lakh hectares)\nYear | Fruits | Vegetables | Flowers | Total Horticulture Area\n2005-06 | 53 | 72 | 1 | 187\n2006-07 | 56 | 75 | 1 | 194\n2007-08 | 58 | 78 | 2 | 202\n2008-09 | 61 | 79 | 2 | 207\n2009-10 | 63 | 79 | 2 | 209",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In 2007-08, fruits + vegetables + flowers = 58 + 78 + 2 = 138 lakh hectares out of 202. 138/202 ≈ 68%.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q033",
+"number": 33,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "di",
+"text": "In which year, area under fruits has recorded the highest rate of increase ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2006-07"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2007-08"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2008-09"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2009-10"
+}
+],
+"passage": "Read the table below and based on this table answer questions from 28 to 33 :\nArea under Major Horticulture Crops\n(in lakh hectares)\nYear | Fruits | Vegetables | Flowers | Total Horticulture Area\n2005-06 | 53 | 72 | 1 | 187\n2006-07 | 56 | 75 | 1 | 194\n2007-08 | 58 | 78 | 2 | 202\n2008-09 | 61 | 79 | 2 | 207\n2009-10 | 63 | 79 | 2 | 209",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Growth in fruit area: 2006-07: 3/53 ≈ 5.7%; 2007-08: 2/56 ≈ 3.6%; 2008-09: 3/58 ≈ 5.2%; 2009-10: 2/61 ≈ 3.3%. The highest rate is in 2006-07; 2008-09 has the same absolute increase but a larger base.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q034",
+"number": 34,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "‘www’ stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "work with web"
+},
+{
+"id": "B",
+"label": "B",
+"text": "word wide web"
+},
+{
+"id": "C",
+"label": "C",
+"text": "world wide web"
+},
+{
+"id": "D",
+"label": "D",
+"text": "worth while web"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "WWW stands for World Wide Web, the system of interlinked hypertext documents accessed via the Internet. The other expansions are not used.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q035",
+"number": 35,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A hard disk is divided into tracks which is further subdivided into",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Clusters"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sectors"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Vectors"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Heads"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A hard disk surface is organised into concentric tracks, and each track is divided into sectors, the smallest addressable storage units. Clusters are groups of sectors used by the file system, and heads read/write the data.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q036",
+"number": 36,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A computer program that translates a program statement by statement into machine language is called a/an",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Compiler"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Simulator"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Translator"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Interpreter"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An interpreter translates and executes a program one statement at a time. A compiler translates the whole program into machine code before execution.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q037",
+"number": 37,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A Gigabyte is equal to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1024 Megabytes"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1024 Kilobytes"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1024 Terabytes"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1024 Bytes"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In binary units, 1 Gigabyte = 1024 Megabytes (1 MB = 1024 KB, 1 KB = 1024 bytes). 1024 Gigabytes make a Terabyte.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q038",
+"number": 38,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A Compiler is a software which converts",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "characters to bits"
+},
+{
+"id": "B",
+"label": "B",
+"text": "high level language to machine language"
+},
+{
+"id": "C",
+"label": "C",
+"text": "machine language to high level language"
+},
+{
+"id": "D",
+"label": "D",
+"text": "words to bits"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A compiler translates a program written in a high-level language into machine language as a whole. Converting machine language back to a high-level language would be decompiling.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q039",
+"number": 39,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Virtual memory is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "an extremely large main memory."
+},
+{
+"id": "B",
+"label": "B",
+"text": "an extremely large secondary memory."
+},
+{
+"id": "C",
+"label": "C",
+"text": "an illusion of extremely large main memory."
+},
+{
+"id": "D",
+"label": "D",
+"text": "a type of memory used in super computers."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Virtual memory uses part of secondary storage (disk) so that programs behave as if a very large main memory were available — an illusion of a large main memory. It is not actually a larger main memory, and it is not specific to supercomputers.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q040",
+"number": 40,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The phrase ‘tragedy of commons’ is in the context of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "tragic event related to damage caused by release of poisonous gases."
+},
+{
+"id": "B",
+"label": "B",
+"text": "tragic conditions of poor people."
+},
+{
+"id": "C",
+"label": "C",
+"text": "degradation of renewable free access resources."
+},
+{
+"id": "D",
+"label": "D",
+"text": "climate change."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The 'tragedy of the commons' (Garrett Hardin, 1968) describes how freely accessible shared resources, such as pastures or fisheries, get over-exploited and degraded because each user acts in self-interest. It is not about gas leaks or poverty as such.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q041",
+"number": 41,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Kyoto Protocol is related to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Ozone depletion"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hazardous waste"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Climate change"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Nuclear energy"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Kyoto Protocol (1997) under the UNFCCC set binding greenhouse-gas reduction targets for developed countries, so it relates to climate change. Ozone depletion is covered by the Montreal Protocol and hazardous waste by the Basel Convention.",
+"topicId": "ugc-p1-u09-c06-t02",
+"chapterId": "ugc-p1-u09-c06",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q042",
+"number": 42,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following is a source of emissions leading to the eventual formation of surface ozone as a pollutant ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Transport sector"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Refrigeration and Airconditioning"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Wetlands"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Fertilizers"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Surface (tropospheric) ozone forms when nitrogen oxides and volatile organic compounds react in sunlight; vehicle exhaust from the transport sector is a major source of these precursors. Refrigeration (CFCs) relates to stratospheric ozone depletion, and wetlands emit methane.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q043",
+"number": 43,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The smog in cities in India mainly consists of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Oxides of sulphur"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Oxides of nitrogen and unburnt hydrocarbons"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Carbon monoxide and SPM"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Oxides of sulphur and ozone"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Urban smog in Indian cities is mainly photochemical smog, formed from nitrogen oxides and unburnt hydrocarbons emitted largely by vehicles. Sulphur oxides are characteristic of the older 'London-type' smog from coal burning.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q044",
+"number": 44,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following types of natural hazards have the highest potential to cause damage to humans ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Earthquakes"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Forest fires"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Volcanic eruptions"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Droughts and Floods"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Droughts and floods affect far larger areas and numbers of people than other hazards, causing the greatest overall damage to humans. Earthquakes and volcanic eruptions can be very destructive locally but affect fewer people overall.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q045",
+"number": 45,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The percentage share of renewable energy sources in the power production in India is around",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2-3%"
+},
+{
+"id": "B",
+"label": "B",
+"text": "22-25%"
+},
+{
+"id": "C",
+"label": "C",
+"text": "10-12%"
+},
+{
+"id": "D",
+"label": "D",
+"text": "< 1%"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "At the time of the exam (2013), renewable sources (excluding large hydro) made up roughly 10–12% of India's installed power capacity. The other ranges are either too low or too high for that period.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q046",
+"number": 46,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In which of the following categories the enrolment of students in higher education in 2010-11 was beyond the percentage of seats reserved ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "OBC students"
+},
+{
+"id": "B",
+"label": "B",
+"text": "SC students"
+},
+{
+"id": "C",
+"label": "C",
+"text": "ST students"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Woman students"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "According to higher-education data for 2010-11 (AISHE), OBC students formed a share of enrolment above the 27% reservation for OBCs. SC and ST enrolment shares were below their reserved percentages (15% and 7.5%), and women are not a reserved category in the same sense.",
+"topicId": "ugc-p1-u10-c02-t01",
+"chapterId": "ugc-p1-u10-c02",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q047",
+"number": 47,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following statements is not correct about the University Grants Commission (UGC) ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "It was established in 1956 by an Act of Parliament."
+},
+{
+"id": "B",
+"label": "B",
+"text": "It is tasked with promoting and coordinating higher education."
+},
+{
+"id": "C",
+"label": "C",
+"text": "It receives Plan and Non-Plan funds from the Central Government."
+},
+{
+"id": "D",
+"label": "D",
+"text": "It receives funds from State Governments in respect of State Universities."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The UGC was set up as a statutory body by an Act of Parliament in 1956, coordinates and promotes higher education, and is funded by the Central Government (Plan and Non-Plan grants at that time). It does not receive funds from State Governments for State Universities, so D is the incorrect statement.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q048",
+"number": 48,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Consider the statement which is followed by two arguments (I) and (II) :\nStatement : Should India switch over to a two party system ?\nArguments : (I) Yes, it will lead to stability of Government.\n(II) No, it will limit the choice of voters.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Only argument (I) is strong."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Only argument (II) is strong."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both the arguments are strong."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Neither of the arguments is strong."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Both arguments address important consequences: a two-party system can provide stable governments, and it would also narrow voters' choices in a diverse democracy. Since both are relevant and significant, both arguments are strong.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q049",
+"number": 49,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Consider the statement which is followed by two arguments (I) and (II) :\nStatement : Should persons with criminal background be banned from contesting elections ?\nArguments : (I) Yes, it will decriminalise politics.\n(II) No, it will encourage the ruling party to file frivolous cases against their political opponents.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Only argument (I) is strong."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Only argument (II) is strong."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both the arguments are strong."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Neither of the arguments is strong."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Barring persons with criminal backgrounds directly serves the goal of decriminalising politics, so argument I is strong. Argument II is weak because the fear of misuse is speculative and can be handled through safeguards; it does not undermine the principle.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q050",
+"number": 50,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following statement(s) is/are correct about a Judge of the Supreme Court of India ?\n1. A Judge of the Supreme Court is appointed by the President of India.\n2. He holds office during the pleasure of the President.\n3. He can be suspended, pending an inquiry.\n4. He can be removed for proven misbehaviour or incapacity.\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1, 2 and 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1, 3 and 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1 and 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1 and 4"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A Supreme Court judge is appointed by the President and can be removed only on grounds of proved misbehaviour or incapacity through a special parliamentary process (Article 124). Judges do not hold office during the President's pleasure, and the Constitution has no provision for suspending them pending inquiry.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q051",
+"number": 51,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In the warrant of precedence, the Speaker of the Lok Sabha comes next only to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The President"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Vice-President"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Prime Minister"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Cabinet Ministers"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the Table of Precedence the order begins President, Vice-President, Prime Minister; the official answer takes the Speaker of the Lok Sabha as coming next after the Prime Minister. Cabinet Ministers rank below the Speaker.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "In the actual Table of Precedence, Governors (within their States) and former Presidents rank between the Prime Minister and the Speaker (who shares rank 6 with the Chief Justice), so 'next only to the Prime Minister' is approximate."
+},
+{
+"id": "ugc-2013-06-p1-w-q052",
+"number": 52,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The black-board can be utilised best by a teacher for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "putting the matter of teaching in black and white"
+},
+{
+"id": "B",
+"label": "B",
+"text": "making the students attentive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "writing the important and notable points"
+},
+{
+"id": "D",
+"label": "D",
+"text": "highlighting the teacher himself"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The blackboard is best used to write the important and notable points of a lesson so that students can focus on and note them. Writing everything or using it to show off the teacher is not effective use.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q053",
+"number": 53,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Nowadays the most effective mode of learning is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "self study"
+},
+{
+"id": "B",
+"label": "B",
+"text": "face-to-face learning"
+},
+{
+"id": "C",
+"label": "C",
+"text": "e-learning"
+},
+{
+"id": "D",
+"label": "D",
+"text": "blended learning"
+}
+],
+"passage": null,
+"answer": [
+"C",
+"D"
+],
+"acceptAny": true,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The revised official key accepts both C (e-learning) and D (blended learning). Blended learning combines face-to-face teaching with online learning and is widely regarded as the most effective modern mode; e-learning was also credited. Self-study or face-to-face learning alone are less effective today.",
+"topicId": "ugc-p1-u01-c04-t02",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q054",
+"number": 54,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "At the primary school stage, most of the teachers should be women because they",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "can teach children better than men."
+},
+{
+"id": "B",
+"label": "B",
+"text": "know basic content better than men."
+},
+{
+"id": "C",
+"label": "C",
+"text": "are available on lower salaries."
+},
+{
+"id": "D",
+"label": "D",
+"text": "can deal with children with love and affection."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Young children need warmth and care, and women teachers are generally considered better able to deal with them with love and affection. Claims that women know content better or cost less are not valid reasons.",
+"topicId": "ugc-p1-u01-c02-t01",
+"chapterId": "ugc-p1-u01-c02",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q055",
+"number": 55,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one is the highest order of learning ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Chain learning"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Problem-solving learning"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Stimulus-response learning"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Conditioned-reflex learning"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives D (conditioned-reflex learning). In Gagné's hierarchy of learning, signal (conditioned-reflex) learning is at the base and problem-solving learning is at the top, with stimulus–response and chain learning in between.",
+"topicId": "ugc-p1-u01-c01-t02",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "By Gagné's hierarchy, problem-solving (B) is the highest order of learning and conditioned-reflex (signal) learning the lowest; the official key D appears to be an error."
+},
+{
+"id": "ugc-2013-06-p1-w-q056",
+"number": 56,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A person can enjoy teaching as a profession when he",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "has control over students."
+},
+{
+"id": "B",
+"label": "B",
+"text": "commands respect from students."
+},
+{
+"id": "C",
+"label": "C",
+"text": "is more qualified than his colleagues."
+},
+{
+"id": "D",
+"label": "D",
+"text": "is very close to higher authorities."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A teacher enjoys the profession when students respect him for his knowledge and conduct. Control over students, being more qualified than colleagues or being close to authorities do not bring real satisfaction in teaching.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q057",
+"number": 57,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "“A diagram speaks more than 1000 words.” The statement means that the teacher should",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "use diagrams in teaching."
+},
+{
+"id": "B",
+"label": "B",
+"text": "speak more and more in the class."
+},
+{
+"id": "C",
+"label": "C",
+"text": "use teaching aids in the class."
+},
+{
+"id": "D",
+"label": "D",
+"text": "not speak too much in the class."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The saying stresses that visual material conveys a lot quickly, so the teacher should use teaching aids (diagrams, charts, models, etc.) in class. Option A is narrower; the official answer takes the broader lesson of using teaching aids.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q058",
+"number": 58,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A research paper",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "is a compilation of information on a topic."
+},
+{
+"id": "B",
+"label": "B",
+"text": "contains original research as deemed by the author."
+},
+{
+"id": "C",
+"label": "C",
+"text": "contains peer-reviewed original research or evaluation of research conducted by others."
+},
+{
+"id": "D",
+"label": "D",
+"text": "can be published in more than one journal."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A research paper reports original research, or an evaluation of research conducted by others, that has gone through peer review. A mere compilation of information is not a research paper, and publishing the same paper in more than one journal is unethical.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q059",
+"number": 59,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following belongs to the category of good ‘research ethics’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Publishing the same paper in two research journals without telling the editors."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Conducting a review of the literature that acknowledges the contributions of other people in the relevant field or relevant prior work."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Trimming outliers from a data set without discussing your reasons in a research paper."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Including a colleague as an author on a research paper in return for a favour even though the colleague did not make a serious contribution to the paper."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Acknowledging the contributions of others in a literature review is good research ethics. Duplicate publication, unreported trimming of data and gift authorship are all forms of misconduct.",
+"topicId": "ugc-p1-u02-c06-t01",
+"chapterId": "ugc-p1-u02-c06",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p1-w-q060",
+"number": 60,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-06-p1-w",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following sampling methods is not based on probability ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Simple Random Sampling"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Stratified Sampling"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Quota Sampling"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Cluster Sampling"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-I/W-00-I.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Quota sampling selects units non-randomly to fill quotas, so it is not based on probability. Simple random, stratified and cluster sampling all use random selection.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2013-06-p1-w-key",
+"paperId": "ugc-2013-06-p1-w",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2013_3006_updatekeys/Paper-I_Set-W.pdf",
+"answers": {
+"1": "D",
+"26": "B",
+"51": "C",
+"2": "D",
+"27": "C",
+"52": "C",
+"3": "C",
+"28": "D",
+"53": "C,D",
+"4": "B",
+"29": "A",
+"54": "D",
+"5": "D",
+"30": "C",
+"55": "D",
+"6": "C",
+"31": "B",
+"56": "B",
+"7": "D",
+"32": "B",
+"57": "C",
+"8": "C",
+"33": "A",
+"58": "C",
+"9": "A",
+"34": "C",
+"59": "B",
+"10": "C",
+"35": "B",
+"60": "C",
+"11": "B",
+"36": "D",
+"12": "C",
+"37": "A",
+"13": "B",
+"38": "B",
+"14": "B",
+"39": "C",
+"15": "B",
+"40": "C",
+"16": "A",
+"41": "C",
+"17": "B",
+"42": "A",
+"18": "B",
+"43": "B",
+"19": "C",
+"44": "D",
+"20": "D",
+"45": "C",
+"21": "D",
+"46": "A",
+"22": "B",
+"47": "D",
+"23": "D",
+"48": "C",
+"24": "B",
+"49": "A",
+"25": "B",
+"50": "D"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "3-16",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 2,
+"badTopic": 0,
+"suggested": 0
+}
+}

@@ -1,0 +1,3560 @@
+{
+"paperId": "ugc-2010-06-p1-w",
+"catalog": {
+"id": "ugc-2010-06-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2010-06",
+"cycle": "June 2010",
+"year": 2010,
+"month": 6,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2010.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2010-06-p1-w-q001",
+"number": 1,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which one of the following is the most important quality of a good teacher ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Punctuality and sincerity"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Content mastery"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Content mastery and reactive"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Content mastery and sociable"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A good teacher needs thorough command of the subject and also the ability to relate well with students, colleagues and the community. 'Content mastery and sociable' combines both, whereas content mastery alone ignores the interpersonal side of teaching. The question is subjective, so this suggestion is low-confidence.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q002",
+"number": 2,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "The primary responsibility for the teacher's adjustment lies with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The children"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The principal"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The teacher himself"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The community"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Adjustment is a personal process: although the principal, students and community can help, it is primarily the teacher who must adapt to the institution, students and work conditions.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q003",
+"number": 3,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "As per the NCTE norms, what should be the staff strength for a unit of 100 students at B.Ed. level ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 + 7"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1 + 9"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1 + 10"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1 + 5"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Under the NCTE norms in force at the time (2009 regulations), a basic B.Ed. unit of 100 students required one Principal/Head and seven lecturers, i.e. 1 + 7 teaching staff. NCTE norms have since been revised, so this answer applies to the period of the exam.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q004",
+"number": 4,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Research has shown that the most frequent symptom of nervous instability among teachers is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Digestive upsets"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Explosive behaviour"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Fatigue"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Worry"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Studies of teacher mental health commonly identify worry and anxiety as the most common sign of nervous instability among teachers. Fatigue and digestive upsets are physical after-effects and explosive behaviour is less frequent. This is based on older research findings and the suggestion is low-confidence.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q005",
+"number": 5,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which one of the following statements is correct ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Syllabus is an annexure to the curriculum."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Curriculum is the same in all educational institutions."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Curriculum includes both formal, and informal education."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Curriculum does not include methods of evaluation."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Curriculum is the total of experiences a learner has under the guidance of the institution, both inside and outside the classroom, so it covers formal as well as informal education. It includes objectives, content, methods and evaluation, and it differs between institutions; the syllabus is a part of the curriculum, not an annexure.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q006",
+"number": 6,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "A successful teacher is one who is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Compassionate and disciplinarian"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Quite and reactive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Tolerant and dominating"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Passive and active"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A successful teacher balances care and empathy for students with firmness in maintaining order, i.e. is compassionate as well as a disciplinarian. 'Dominating' and 'passive' are undesirable traits, and 'passive and active' is self-contradictory.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "comprehension",
+"text": "The problem raised in the passage reflects on",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "thought process"
+},
+{
+"id": "B",
+"label": "B",
+"text": "human behaviour"
+},
+{
+"id": "C",
+"label": "C",
+"text": "cultural perceptions"
+},
+{
+"id": "D",
+"label": "D",
+"text": "professional opinion"
+}
+],
+"passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage opens by saying that the phrase 'What is it like?' stands for a fundamental thought process, and goes on to discuss how we observe, form mental images and concepts. Cultural perceptions and professional opinion are only aspects mentioned within that discussion.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "comprehension",
+"text": "According to the passage, human beings have mostly in mind",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Observation of things"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Preparation of mental images"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Expression through language"
+},
+{
+"id": "D",
+"label": "D",
+"text": "To gain knowledge"
+}
+],
+"passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage stresses that what people observe is shaped by the abstract images and models developed in the human mind, and that words symbolise mental images of classes of things. The mind is thus mainly occupied with forming mental images. Other options are related but less central; the stem is vaguely worded.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "comprehension",
+"text": "Concept means",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A mental image"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A reality"
+},
+{
+"id": "C",
+"label": "C",
+"text": "An idea expressed in language form"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All the above"
+}
+],
+"passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage defines it directly: 'the mental image is described as a concept'. Reality is linked to percepts, not concepts.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "comprehension",
+"text": "The relation of Percept to Concept is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Positive"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Negative"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Reflective"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Absolute"
+}
+],
+"passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says that what people perceive 'is a reflection of these preconceptions' (mental images), and that concepts themselves come from earlier percepts. The relation is therefore reflective; the passage explicitly says it is not simple or absolute.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "comprehension",
+"text": "In the passage, the earth is taken as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Globe"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Human Habitat"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A Celestial Body"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A Planet"
+}
+],
+"passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage refers to 'knowledge about the face of the earth as the human habitat'. The earth is never discussed as a globe, planet or celestial body.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "comprehension",
+"text": "Percept means",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Direct observation through the senses"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A conceived idea"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ends of a spectrum"
+},
+{
+"id": "D",
+"label": "D",
+"text": "An abstract image"
+}
+],
+"passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage states: 'The direct observation through the senses is described as a percept.' An abstract or mental image is a concept, not a percept.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q013",
+"number": 13,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Action research means",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A longitudinal research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "An applied research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A research initiated to solve an immediate problem"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A research with socio-economic objective"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Action research is undertaken by practitioners to solve an immediate, practical problem in their own situation and improve practice. It is short-term rather than longitudinal; it is applied in nature, but its defining feature is solving an immediate problem.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q014",
+"number": 14,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Research is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Searching again and again"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Finding solution to any problem"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Working in a scientific way to search for truth of any problem"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Research is a systematic, scientific inquiry aimed at discovering truth or new knowledge about a problem. 'Searching again and again' is only the literal meaning of the word 're-search', and finding a solution by any means is not necessarily research.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q015",
+"number": 15,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "A common test in research demands much priority on",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Reliability"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Useability"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Objectivity"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A good research tool or test must be reliable (consistent), objective (free from scorer bias) and usable (practical to administer, score and interpret), along with being valid. Since all three are required, (D) is correct.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which of the following is the first step in starting the research process ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Searching sources of information to locate problem."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Survey of related literature"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Identification of problem"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Searching for solutions to the problem"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The research process begins with identifying (and then defining) the problem; the literature review, hypotheses, data collection and analysis follow. Searching sources may help to find a problem, but identification of the problem is the recognised first step.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "If a researcher conducts a research on finding out which administrative style contributes more to institutional effectiveness ? This will be an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Basic Research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Action Research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Applied Research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Studying which administrative style improves institutional effectiveness applies existing theory to a practical field problem with general implications, which is applied research. Basic research aims at theory building, and action research would be a practitioner solving an immediate problem in their own institution.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Normal Probability Curve should be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Positively skewed"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Negatively skewed"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Leptokurtic skewed"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Zero skewed"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The normal curve is perfectly symmetrical, with mean, median and mode coinciding, so its skewness is zero. It is mesokurtic, not leptokurtic.",
+"topicId": "ugc-p1-u02-c02-t02",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q019",
+"number": 19,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "In communication, a major barrier to reception of messages is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "audience attitude"
+},
+{
+"id": "B",
+"label": "B",
+"text": "audience knowledge"
+},
+{
+"id": "C",
+"label": "C",
+"text": "audience education"
+},
+{
+"id": "D",
+"label": "D",
+"text": "audience income"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The receiver's attitude (prejudices, selective attention and perception) strongly decides whether a message is accepted, and is a major psychological barrier. Income or education are not themselves barriers to receiving messages.",
+"topicId": "ugc-p1-u04-c03-t01",
+"chapterId": "ugc-p1-u04-c03",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q020",
+"number": 20,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Post-modernism is associated with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "newspapers"
+},
+{
+"id": "B",
+"label": "B",
+"text": "magazines"
+},
+{
+"id": "C",
+"label": "C",
+"text": "radio"
+},
+{
+"id": "D",
+"label": "D",
+"text": "television"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Post-modern media theory (e.g. Baudrillard's ideas of simulation and hyper-reality) is closely tied to television and its image-based, fragmented flow of content. Print media and radio are associated with earlier, modern forms of communication.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q021",
+"number": 21,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Didactic communication is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "intra-personal"
+},
+{
+"id": "B",
+"label": "B",
+"text": "inter-personal"
+},
+{
+"id": "C",
+"label": "C",
+"text": "organisational"
+},
+{
+"id": "D",
+"label": "D",
+"text": "relational"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Didactic communication is instructive communication, such as a teacher teaching students; it takes place between persons, so it is a form of inter-personal communication. It is not communication within oneself (intra-personal). Sources differ on this classification, so the suggestion is low-confidence.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q022",
+"number": 22,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "In communication, the language is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the non-verbal code"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the verbal code"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the symbolic code"
+},
+{
+"id": "D",
+"label": "D",
+"text": "the iconic code"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Language uses words, spoken or written, so it is the verbal code of communication. Gestures, facial expressions and images form non-verbal and iconic codes.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q023",
+"number": 23,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "sequence",
+"text": "Identify the correct sequence of the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Source, channel, message, receiver"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Source, receiver, channel, message"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Source, message, receiver, channel"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Source, message, channel, receiver"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the basic (Berlo SMCR) model, the source creates a message, sends it through a channel, and it reaches the receiver: Source, Message, Channel, Receiver.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q024",
+"number": 24,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "assertion-reason",
+"text": "Assertion (A) : Mass media promote a culture of violence in the society.\nReason (R) : Because violence sells in the market as people themselves are violent in character.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (R) are false."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "It is widely argued that mass media, through repeated portrayal of violence, promote a culture of violence, so (A) is accepted as true. The claim that people are by nature violent in character is a sweeping generalisation, so (R) is treated as false. Some sources keep (A) as the answer, so the suggestion is low-confidence.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "When an error of 1% is made in the length of a square, the percentage error in the area of a square will be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "0"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1/2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Area of a square = side², so a 1% error in the side gives (1.01)² = 1.0201, an error of about 2% (2.01%) in the area.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q026",
+"number": 26,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "On January 12, 1980, it was a Saturday. The day of the week on January 12, 1979 was",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Thursday"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Friday"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Saturday"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sunday"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "From 12 January 1979 to 12 January 1980 there are 365 days (the period does not include 29 February 1980), which is 52 weeks + 1 day. So 12 January 1979 was one day before Saturday, i.e. Friday.",
+"topicId": "ugc-p1-u05-c01-t01",
+"chapterId": "ugc-p1-u05-c01",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q027",
+"number": 27,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "If water is called food, food is called tree, tree is called earth, earth is called world, which of the following grows a fruit ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Water"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Tree"
+},
+{
+"id": "C",
+"label": "C",
+"text": "World"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Earth"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A fruit grows on a tree, and in this code a tree is called 'earth'. So the answer is Earth; 'Tree' in the options is the code name for food.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q028",
+"number": 28,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "E is the son of A, D is the son of B, E is married to C, C is the daughter of B. How is D related to E ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Brother"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Uncle"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Father-in-law"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Brother-in-law"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "D and C are both children of B, so D is C's brother. Since E is married to C, D is the brother of E's wife, i.e. E's brother-in-law.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q029",
+"number": 29,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "If INSURANCE is coded as ECNARUSNI, how HINDRANCE will be coded ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "CADNIHWCE"
+},
+{
+"id": "B",
+"label": "B",
+"text": "HANODEINR"
+},
+{
+"id": "C",
+"label": "C",
+"text": "AENIRHDCN"
+},
+{
+"id": "D",
+"label": "D",
+"text": "ECNARDNIH"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "ECNARUSNI is INSURANCE written backwards. Writing HINDRANCE backwards gives ECNARDNIH.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q030",
+"number": 30,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "sequence",
+"text": "Find the next number in the following series :\n2, 5, 10, 17, 26, 37, 50, ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "63"
+},
+{
+"id": "B",
+"label": "B",
+"text": "65"
+},
+{
+"id": "C",
+"label": "C",
+"text": "67"
+},
+{
+"id": "D",
+"label": "D",
+"text": "69"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The differences are 3, 5, 7, 9, 11, 13, so the next difference is 15: 50 + 15 = 65. Equivalently, the terms are n² + 1 (1+1, 4+1, 9+1, ..., 64+1).",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q031",
+"number": 31,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which of the following is an example of circular argument ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "God created man in his image and man created God in his own image."
+},
+{
+"id": "B",
+"label": "B",
+"text": "God is the source of a scripture and the scripture is the source of our knowledge of God."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Some of the Indians are great because India is great."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Rama is great because he is Rama."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "A circular argument uses its conclusion as a premise: in (B) the scripture is trusted because it comes from God, while our knowledge of God comes only from the scripture, so the reasoning goes round in a circle. (C) is a fallacy of division, and (D) is closer to a bare tautology. Some keys treat (D) as the circular case, so the suggestion is low-confidence.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q032",
+"number": 32,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Lakshmana is a morally good person because",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "he is religious"
+},
+{
+"id": "B",
+"label": "B",
+"text": "he is educated"
+},
+{
+"id": "C",
+"label": "C",
+"text": "he is rich"
+},
+{
+"id": "D",
+"label": "D",
+"text": "he is rational"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In ethical theory (e.g. Kant), moral goodness is grounded in rationality, i.e. the ability to act on reasoned principles. Being religious, educated or rich does not by itself make a person morally good.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q033",
+"number": 33,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Two statements I and II given below are followed by two conclusions (a) and (b). Supposing the statements are true, which of the following conclusions can logically follow ?\nI. Some religious people are morally good.\nII. Some religious people are rational.\nConclusions :\n(a) Rationally religious people are good morally.\n(b) Non-rational religious persons are not morally good.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Only (a) follows."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Only (b) follows."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both (a) and (b) follow."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Neither (a) nor (b) follows."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Both premises are particular ('some'), and from two particular premises no conclusion follows. The religious people who are rational may or may not be the ones who are morally good, so neither (a) nor (b) can be drawn.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q034",
+"number": 34,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Certainty is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "an objective fact"
+},
+{
+"id": "B",
+"label": "B",
+"text": "emotionally satisfying"
+},
+{
+"id": "C",
+"label": "C",
+"text": "logical"
+},
+{
+"id": "D",
+"label": "D",
+"text": "ontological"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In logic, certainty belongs to conclusions that follow necessarily from premises, as in valid deduction; it is a logical property rather than a fact about the world. Being emotionally satisfying is psychological certitude, not certainty. The question is philosophical and keys vary, so confidence is low.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q035",
+"number": 35,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "di",
+"text": "The region which represents non-Indian scientists who are politicians.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "f"
+},
+{
+"id": "B",
+"label": "B",
+"text": "d"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a"
+},
+{
+"id": "D",
+"label": "D",
+"text": "c"
+}
+],
+"passage": "Questions from 35 to 36 are based on the following diagram in which there are three intersecting circles I, S and P where circle I stands for Indians, circle S stands for scientists and circle P for politicians. Different regions of the figure are lettered from a to g.\n[Venn diagram — see original page. Regions as drawn: c in I only; e in S only; g in P only; d in I and S only; b in I and P only; f in S and P only; a in all three]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Non-Indian scientists who are politicians lie in both S and P but outside I, which is region f. Region a lies in all three circles, so those people are Indians.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2010-06-p1-w-q036",
+"number": 36,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "di",
+"text": "The region which represents politicians who are Indians as well as scientists.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "b"
+},
+{
+"id": "B",
+"label": "B",
+"text": "c"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a"
+},
+{
+"id": "D",
+"label": "D",
+"text": "d"
+}
+],
+"passage": "Questions from 35 to 36 are based on the following diagram in which there are three intersecting circles I, S and P where circle I stands for Indians, circle S stands for scientists and circle P for politicians. Different regions of the figure are lettered from a to g.\n[Venn diagram — see original page. Regions as drawn: c in I only; e in S only; g in P only; d in I and S only; b in I and P only; f in S and P only; a in all three]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Politicians who are Indians and scientists must be in all three circles, the central region a. Region d is Indian scientists who are not politicians, and b is Indian politicians who are not scientists.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2010-06-p1-w-q037",
+"number": 37,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "di",
+"text": "The population of a city is plotted as a function of time (years) in graphic form below :\n[Graph: Population against time t, rising slowly, then steeply, then levelling off below a dashed horizontal line — see original page]\nWhich of the following inference can be drawn from above plot ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The population increases exponentially."
+},
+{
+"id": "B",
+"label": "B",
+"text": "The population increases in parabolic fashion."
+},
+{
+"id": "C",
+"label": "C",
+"text": "The population initially increases in a linear fashion and then stabilizes."
+},
+{
+"id": "D",
+"label": "D",
+"text": "The population initially increases exponentially and then stabilizes."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The curve is S-shaped (logistic): growth is slow and then accelerates exponentially, and finally the curve flattens towards the dashed limit, i.e. the population stabilises. The early part is curved, not linear, so (C) is wrong, and pure exponential growth (A) would never level off.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2010-06-p1-w-q038",
+"number": 38,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "di",
+"text": "Which product shows the maximum percentage increase in price over the period ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Saw timber"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Plywood"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Log"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": "In the following chart, the price of logs is shown in per cubic metre and that of Plywood and Saw Timber in per tonnes. Study the chart and answer the following questions 38, 39 and 40.\n[Line chart: Price in Rupees (Y axis, 0 to 21) for years 2000 to 2006 (X axis); lines for Plywood, Saw Timber and Log — see original page]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Reading the chart, plywood rises from about Rs. 3 (2000) to about Rs. 7 (2006), more than doubling (over 100%). Saw timber rises from just under 10 to about 18 (under 100%), and log only from 18 to 21 (about 17%). So plywood shows the largest percentage increase.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2010-06-p1-w-q039",
+"number": 39,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "di",
+"text": "What is the maximum percentage increase in price per cubic metre of log ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "6"
+},
+{
+"id": "B",
+"label": "B",
+"text": "12"
+},
+{
+"id": "C",
+"label": "C",
+"text": "18"
+},
+{
+"id": "D",
+"label": "D",
+"text": "20"
+}
+],
+"passage": "In the following chart, the price of logs is shown in per cubic metre and that of Plywood and Saw Timber in per tonnes. Study the chart and answer the following questions 38, 39 and 40.\n[Line chart: Price in Rupees (Y axis, 0 to 21) for years 2000 to 2006 (X axis); lines for Plywood, Saw Timber and Log — see original page]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The log line moves between about Rs. 18 and Rs. 21. The largest rise is from 18 to 21 (2003 to 2004, and also over the whole period), i.e. 3/18 ≈ 16.7%, which is closest to 18. Because the values must be read from an unlabelled chart and 16.7% does not exactly match any option, this suggestion is low-confidence.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here. Chart points are not labelled with values; the answer depends on readings from the plotted lines."
+},
+{
+"id": "ugc-2010-06-p1-w-q040",
+"number": 40,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "di",
+"text": "In which year the prices of two products increased and that of the third increased ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2000"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2002"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2003"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2006"
+}
+],
+"passage": "In the following chart, the price of logs is shown in per cubic metre and that of Plywood and Saw Timber in per tonnes. Study the chart and answer the following questions 38, 39 and 40.\n[Line chart: Price in Rupees (Y axis, 0 to 21) for years 2000 to 2006 (X axis); lines for Plywood, Saw Timber and Log — see original page]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "As printed, the question asks for a year in which all three prices rose over the previous year. From the chart, in 2002 plywood, saw timber and log all rose compared with 2001, whereas in 2003 saw timber and log fell and in 2006 the log price stayed level. The wording looks like a misprint (perhaps 'decreased' was intended for the third product, which would point to 2004, not an option), so the suggestion is low-confidence.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here. Stem appears to contain a misprint ('...and that of the third increased'); transcribed as printed."
+},
+{
+"id": "ugc-2010-06-p1-w-q041",
+"number": 41,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which one of the following is the oldest Archival source of data in India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "National Sample Surveys"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Agricultural Statistics"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Census"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Vital Statistics"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "India's census began with the non-synchronous census of 1872 and has been held every ten years since 1881, making it one of the oldest continuous archival data sources. The National Sample Survey started only in 1950. Agricultural and vital statistics were also collected from the late 19th century, so the suggestion is low-confidence.",
+"topicId": "ugc-p1-u07-c01-t01",
+"chapterId": "ugc-p1-u07-c01",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q042",
+"number": 42,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "In a large random data set following normal distribution, the ratio (%) of number of data points which are in the range of (mean ± standard deviation) to the total number of data points, is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "~ 50%"
+},
+{
+"id": "B",
+"label": "B",
+"text": "~ 67%"
+},
+{
+"id": "C",
+"label": "C",
+"text": "~ 97%"
+},
+{
+"id": "D",
+"label": "D",
+"text": "~ 47%"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In a normal distribution about 68.3% of values lie within one standard deviation of the mean (about 95% within two and 99.7% within three). The nearest option is ~67%.",
+"topicId": "ugc-p1-u07-c01-t02",
+"chapterId": "ugc-p1-u07-c01",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q043",
+"number": 43,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which number system is usually followed in a typical 32-bit computer ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "8"
+},
+{
+"id": "C",
+"label": "C",
+"text": "10"
+},
+{
+"id": "D",
+"label": "D",
+"text": "16"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "All digital computers, including 32-bit ones, internally work in the binary (base-2) number system; '32-bit' refers to the width of the binary words they process. Octal and hexadecimal are only convenient notations for humans.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q044",
+"number": 44,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which one of the following is an example of Operating System ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Microsoft Word"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Microsoft Excel"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Microsoft Access"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Microsoft Windows"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Microsoft Windows is an operating system that manages hardware and runs other programs. Word, Excel and Access are application software (word processor, spreadsheet and database) that run on it.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q045",
+"number": 45,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which one of the following represent the binary equivalent of the decimal number 23 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "01011"
+},
+{
+"id": "B",
+"label": "B",
+"text": "10111"
+},
+{
+"id": "C",
+"label": "C",
+"text": "10011"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "23 = 16 + 4 + 2 + 1, i.e. 1×16 + 0×8 + 1×4 + 1×2 + 1×1 = 10111 in binary. 01011 is 11 and 10011 is 19.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q046",
+"number": 46,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which one of the following is different from other members ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Google"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Windows"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Linux"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Mac"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Windows, Linux and Mac (OS X) are operating systems, whereas Google is a search engine/company. So Google is the odd one out.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q047",
+"number": 47,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Where does a computer add and compare its data ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "CPU"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Memory"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hard disk"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Floppy disk"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Arithmetic (adding) and logical (comparing) operations are done by the Arithmetic Logic Unit, which is part of the CPU. Memory and disks only store data.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q048",
+"number": 48,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Computers on an internet are identified by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "e-mail address"
+},
+{
+"id": "B",
+"label": "B",
+"text": "street address"
+},
+{
+"id": "C",
+"label": "C",
+"text": "IP address"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Every device on the Internet is identified by a unique numerical Internet Protocol (IP) address. E-mail addresses identify mailboxes of users, not computers.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q049",
+"number": 49,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "The Right to Information Act, 2005 makes the provision of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Dissemination of all types of information by all Public authorities to any person."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Establishment of Central, State and District Level Information Commissions as an appellate body."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Transparency and accountability in Public authorities."
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The RTI Act's stated purpose is to promote transparency and accountability in the working of every public authority. It does not require disclosure of all types of information (Sections 8 and 9 contain exemptions), and it creates only Central and State Information Commissions, not district-level ones, so (A), (B) and therefore (D) are wrong.",
+"topicId": "ugc-p1-u08-c04-t01",
+"chapterId": "ugc-p1-u08-c04",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q050",
+"number": 50,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which type of natural hazards cause maximum damage to property and lives ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hydrological"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hydro-meteorological"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Geological"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Geo-chemical"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Hydro-meteorological hazards (floods, cyclones, storms, droughts and the like) account for the majority of disasters and of total losses of life and property worldwide. Geological hazards such as earthquakes can be very destructive individually but are less frequent overall.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q051",
+"number": 51,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Dioxins are produced from",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Wastelands"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Power plants"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sugar factories"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Combustion of plastics"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Dioxins are highly toxic chlorinated compounds formed mainly when chlorine-containing materials such as PVC plastics are burnt, e.g. in open burning or waste incineration.",
+"topicId": "ugc-p1-u09-c03-t03",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q052",
+"number": 52,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "The slogan \"A tree for each child\" was coined for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Social forestry programme"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Clean Air programme"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Soil conservation programme"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Environmental protection programme"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Social forestry promotes tree planting by communities and individuals, including schoolchildren, on common and private land, and the slogan 'A tree for each child' was associated with this programme. The slogan is not linked specifically to clean-air or soil conservation schemes. The attribution is not certain, so confidence is low.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q053",
+"number": 53,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "The main constituents of biogas are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Methane and Carbon di-oxide"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Methane and Nitric oxide"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Methane, Hydrogen and Nitric oxide"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Methane and Sulphur di-oxide"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Biogas, produced by anaerobic digestion of organic matter, consists mainly of methane (about 50-70%) and carbon dioxide (about 30-40%), with traces of hydrogen sulphide and other gases.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q054",
+"number": 54,
+"page": 17,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "assertion-reason",
+"text": "Assertion (A) : In the world as a whole, the environment has degraded during past several decades.\nReason (R) : The population of the world has been growing significantly.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(A) is correct, (R) is correct and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is correct, (R) is correct and (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is correct, but (R) is false."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(A) is false, but (R) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 17
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Global environmental degradation over recent decades is well documented, and world population has grown rapidly. Population growth raises demand for resources, land, energy and waste disposal, so it is commonly accepted as a correct explanation. Some argue that consumption patterns and technology matter more than numbers alone, which would favour (B), so confidence is low.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2010-06-p1-w-q055",
+"number": 55,
+"page": 17,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Climate change has implications for\n1. soil moisture\n2. forest fires\n3. biodiversity\n4. ground water\nIdentify the correct combination according to the code :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 and 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1, 2 and 3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1, 3 and 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1, 2, 3 and 4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 17
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Rising temperatures and changing rainfall alter soil moisture and groundwater recharge, increase the frequency of forest fires, and threaten biodiversity by shifting habitats. All four are affected.",
+"topicId": "ugc-p1-u09-c03-t02",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q056",
+"number": 56,
+"page": 17,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "The accreditation process by National Assessment and Accreditation Council (NAAC) differs from that of National Board of Accreditation (NBA) in terms of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Disciplines covered by both being the same, there is duplication of efforts."
+},
+{
+"id": "B",
+"label": "B",
+"text": "One has institutional grading approach and the other has programme grading approach."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Once get accredited by NBA or NAAC, the institution is free from renewal of grading, which is not a progressive decision."
+},
+{
+"id": "D",
+"label": "D",
+"text": "This accreditation amounts to approval of minimum standards in the quality of education in the institution concerned."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 17
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "NAAC accredits whole institutions (universities and colleges), whereas NBA accredits individual programmes, mainly in technical and professional education. Accreditation by both is time-bound and must be renewed, so (C) is wrong.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q057",
+"number": 57,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which option is not correct ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Most of the educational institutions of National repute in scientific and technical sphere fall under 64th entry of Union list."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Education, in general, is the subject of concurrent list since 42nd Constitutional Amendment Act 1976."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Central Advisory Board on Education (CABE) was first established in 1920."
+},
+{
+"id": "D",
+"label": "D",
+"text": "India had implemented the right to Free and Compulsory Primary Education in 2002 through 86th Constitutional Amendment."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The 86th Amendment (2002) inserted Article 21A, but the right to free and compulsory education was actually brought into force only from 1 April 2010 with the RTE Act, 2009, so (D) is not correct. Entry 64 of the Union List covers scientific/technical institutions declared of national importance, the 42nd Amendment moved education to the Concurrent List, and CABE was first set up in 1920 (revived in 1935).",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2010-06-p1-w-q058",
+"number": 58,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Which statement is not correct about the \"National Education Day\" of India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "It is celebrated on 5th September every year."
+},
+{
+"id": "B",
+"label": "B",
+"text": "It is celebrated on 11th November every year."
+},
+{
+"id": "C",
+"label": "C",
+"text": "It is celebrated in the memory of India's first Union Minister of Education, Dr. Abul Kalam Azad."
+},
+{
+"id": "D",
+"label": "D",
+"text": "It is being celebrated since 2008."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "National Education Day is observed on 11 November, the birth anniversary of Maulana Abul Kalam Azad, India's first Education Minister, and has been celebrated since 2008. 5 September (Dr S. Radhakrishnan's birthday) is Teachers' Day, so (A) is the incorrect statement.",
+"topicId": "ugc-p1-u10-c02-t01",
+"chapterId": "ugc-p1-u10-c02",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q059",
+"number": 59,
+"page": 19,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "match",
+"text": "Match List-I with List-II and select the correct answer from the codes given below :\nList-I (Articles of the Constitution) | List-II (Institutions)\n(a) Article 280 | (i) Administrative Tribunals\n(b) Article 324 | (ii) Election Commission of India\n(c) Article 323 | (iii) Finance Commission at Union level\n(d) Article 315 | (iv) Union Public Service Commission\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iii) (ii) (i) (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii) (iv) (iii) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 19
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Article 280 provides for the Finance Commission, Article 324 for the Election Commission, Article 315 for Public Service Commissions including UPSC, and Part XIV-A (Article 323A/323B) for administrative tribunals. This gives (iii), (ii), (i), (iv), i.e. code (B).",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2010-06-p1-w-q060",
+"number": 60,
+"page": 19,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2010-06-p1-w",
+"year": 2010,
+"cycle": "June 2010",
+"type": "mcq",
+"text": "Deemed Universities declared by UGC under Section 3 of the UGC Act 1956, are not permitted to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "offer programmes in higher education and issue degrees."
+},
+{
+"id": "B",
+"label": "B",
+"text": "give affiliation to any institute of higher education."
+},
+{
+"id": "C",
+"label": "C",
+"text": "open off-campus and off-shore campus anywhere in the country and overseas respectively without the permission of the UGC."
+},
+{
+"id": "D",
+"label": "D",
+"text": "offer distance education programmes without the approval of the Distance Education Council."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2010, Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/june2010_p-I/J-0010%20SET-W.pdf",
+"keyUrl": null,
+"page": 19
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Deemed-to-be universities can run their own programmes and award degrees, but they are unitary institutions and cannot affiliate colleges or institutions. Options (C) and (D) also describe things that need prior approval, but affiliation is something they cannot do at all, so (B) is the intended answer.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "3-19",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 60
+}
+}

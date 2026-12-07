@@ -1,0 +1,214 @@
+{
+  "id": "ugc-p1",
+  "examId": "ugc-net",
+  "code": "00",
+  "name": "Paper 1 — General Paper on Teaching and Research Aptitude",
+  "shortName": "Paper 1",
+  "paper": "Paper 1",
+  "syllabusVersion": "UGC NET Paper 1 syllabus (in force since June 2019 cycle)",
+  "source": {
+    "type": "official-syllabus",
+    "authority": "University Grants Commission / National Testing Agency",
+    "url": "https://ugcnet.nta.ac.in/",
+    "note": "Unit and topic text follows the official Paper 1 syllabus. Re-verify against the latest Information Bulletin before each cycle."
+  },
+  "verification": "official-syllabus-transcribed",
+  "units": [
+    {
+      "id": "ugc-p1-u01", "number": 1, "name": "Teaching Aptitude",
+      "chapters": [
+        { "id": "ugc-p1-u01-c01", "name": "Teaching: Concept, Objectives and Levels", "topics": [
+          { "id": "ugc-p1-u01-c01-t01", "name": "Concept and objectives of teaching", "subtopics": ["Meaning of teaching", "Objectives of teaching", "Characteristics and basic requirements of teaching"] },
+          { "id": "ugc-p1-u01-c01-t02", "name": "Levels of teaching", "subtopics": ["Memory level", "Understanding level", "Reflective level"] }
+        ]},
+        { "id": "ugc-p1-u01-c02", "name": "Learner's Characteristics", "topics": [
+          { "id": "ugc-p1-u01-c02-t01", "name": "Adolescent and adult learners", "subtopics": ["Academic characteristics", "Social characteristics", "Emotional characteristics", "Cognitive characteristics"] },
+          { "id": "ugc-p1-u01-c02-t02", "name": "Individual differences", "subtopics": ["Nature of individual differences", "Implications for teaching"] }
+        ]},
+        { "id": "ugc-p1-u01-c03", "name": "Factors Affecting Teaching", "topics": [
+          { "id": "ugc-p1-u01-c03-t01", "name": "Teacher and learner related factors", "subtopics": ["Teacher", "Learner"] },
+          { "id": "ugc-p1-u01-c03-t02", "name": "Material, facilities, environment and institution", "subtopics": ["Support material", "Instructional facilities", "Learning environment", "Institution"] }
+        ]},
+        { "id": "ugc-p1-u01-c04", "name": "Methods of Teaching in Institutions of Higher Learning", "topics": [
+          { "id": "ugc-p1-u01-c04-t01", "name": "Teacher-centred vs learner-centred methods", "subtopics": ["Lecture, demonstration", "Discussion, project, problem solving, case study"] },
+          { "id": "ugc-p1-u01-c04-t02", "name": "Offline vs online methods", "subtopics": ["SWAYAM", "SWAYAM Prabha", "MOOCs"] }
+        ]},
+        { "id": "ugc-p1-u01-c05", "name": "Teaching Support System", "topics": [
+          { "id": "ugc-p1-u01-c05-t01", "name": "Traditional, modern and ICT-based support", "subtopics": ["Traditional aids", "Modern aids", "ICT-based aids"] }
+        ]},
+        { "id": "ugc-p1-u01-c06", "name": "Evaluation Systems", "topics": [
+          { "id": "ugc-p1-u01-c06-t01", "name": "Elements and types of evaluation", "subtopics": ["Formative", "Summative", "Diagnostic", "Placement", "Norm- and criterion-referenced"] },
+          { "id": "ugc-p1-u01-c06-t02", "name": "Evaluation in CBCS, computer-based testing and innovations", "subtopics": ["Choice Based Credit System", "Grading", "Computer based testing", "Innovations in evaluation"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u02", "number": 2, "name": "Research Aptitude",
+      "chapters": [
+        { "id": "ugc-p1-u02-c01", "name": "Research: Meaning, Types and Characteristics", "topics": [
+          { "id": "ugc-p1-u02-c01-t01", "name": "Meaning, types and characteristics of research", "subtopics": ["Fundamental", "Applied", "Action research", "Characteristics of research"] },
+          { "id": "ugc-p1-u02-c01-t02", "name": "Positivism and post-positivistic approaches", "subtopics": ["Positivism", "Post-positivism", "Interpretivism"] }
+        ]},
+        { "id": "ugc-p1-u02-c02", "name": "Methods of Research", "topics": [
+          { "id": "ugc-p1-u02-c02-t01", "name": "Experimental, descriptive and historical methods", "subtopics": ["Experimental", "Descriptive", "Historical"] },
+          { "id": "ugc-p1-u02-c02-t02", "name": "Qualitative and quantitative methods", "subtopics": ["Qualitative", "Quantitative", "Mixed methods"] }
+        ]},
+        { "id": "ugc-p1-u02-c03", "name": "Steps of Research", "topics": [
+          { "id": "ugc-p1-u02-c03-t01", "name": "Research process, hypothesis and sampling", "subtopics": ["Problem identification", "Hypothesis", "Sampling", "Data collection and analysis"] }
+        ]},
+        { "id": "ugc-p1-u02-c04", "name": "Thesis and Article Writing", "topics": [
+          { "id": "ugc-p1-u02-c04-t01", "name": "Format and styles of referencing", "subtopics": ["Thesis structure", "APA", "MLA", "Chicago"] }
+        ]},
+        { "id": "ugc-p1-u02-c05", "name": "Application of ICT in Research", "topics": [
+          { "id": "ugc-p1-u02-c05-t01", "name": "ICT tools in research", "subtopics": ["Databases", "Statistical software", "Reference managers", "Plagiarism detection"] }
+        ]},
+        { "id": "ugc-p1-u02-c06", "name": "Research Ethics", "topics": [
+          { "id": "ugc-p1-u02-c06-t01", "name": "Ethics and integrity in research", "subtopics": ["Plagiarism", "Informed consent", "Fabrication and falsification", "UGC regulations on academic integrity"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u03", "number": 3, "name": "Comprehension",
+      "chapters": [
+        { "id": "ugc-p1-u03-c01", "name": "Reading Comprehension", "topics": [
+          { "id": "ugc-p1-u03-c01-t01", "name": "Passage-based questions", "subtopics": ["Main idea", "Inference", "Vocabulary in context", "Author's tone"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u04", "number": 4, "name": "Communication",
+      "chapters": [
+        { "id": "ugc-p1-u04-c01", "name": "Communication: Meaning, Types and Characteristics", "topics": [
+          { "id": "ugc-p1-u04-c01-t01", "name": "Meaning, types and characteristics", "subtopics": ["Process and models", "Types of communication"] }
+        ]},
+        { "id": "ugc-p1-u04-c02", "name": "Effective Communication", "topics": [
+          { "id": "ugc-p1-u04-c02-t01", "name": "Verbal and non-verbal communication", "subtopics": ["Verbal", "Non-verbal", "Paralanguage"] },
+          { "id": "ugc-p1-u04-c02-t02", "name": "Inter-cultural, group and classroom communication", "subtopics": ["Inter-cultural", "Group", "Classroom communication"] }
+        ]},
+        { "id": "ugc-p1-u04-c03", "name": "Barriers to Effective Communication", "topics": [
+          { "id": "ugc-p1-u04-c03-t01", "name": "Barriers to communication", "subtopics": ["Physical", "Semantic", "Psychological", "Cultural"] }
+        ]},
+        { "id": "ugc-p1-u04-c04", "name": "Mass-Media and Society", "topics": [
+          { "id": "ugc-p1-u04-c04-t01", "name": "Mass media and society", "subtopics": ["Functions of mass media", "Media effects"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u05", "number": 5, "name": "Mathematical Reasoning and Aptitude",
+      "chapters": [
+        { "id": "ugc-p1-u05-c01", "name": "Types of Reasoning", "topics": [
+          { "id": "ugc-p1-u05-c01-t01", "name": "Types of reasoning", "subtopics": ["Deductive", "Inductive", "Abductive", "Analogical"] }
+        ]},
+        { "id": "ugc-p1-u05-c02", "name": "Series, Codes and Relationships", "topics": [
+          { "id": "ugc-p1-u05-c02-t01", "name": "Number and letter series", "subtopics": ["Number series", "Letter series"] },
+          { "id": "ugc-p1-u05-c02-t02", "name": "Coding-decoding and relationships", "subtopics": ["Codes", "Blood relations"] }
+        ]},
+        { "id": "ugc-p1-u05-c03", "name": "Mathematical Aptitude", "topics": [
+          { "id": "ugc-p1-u05-c03-t01", "name": "Fractions, ratio, proportion and percentage", "subtopics": ["Fraction", "Ratio and proportion", "Percentage"] },
+          { "id": "ugc-p1-u05-c03-t02", "name": "Profit and loss, interest and discounting", "subtopics": ["Profit and loss", "Simple and compound interest", "Discounting"] },
+          { "id": "ugc-p1-u05-c03-t03", "name": "Time and distance, averages", "subtopics": ["Time and distance", "Averages"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u06", "number": 6, "name": "Logical Reasoning",
+      "chapters": [
+        { "id": "ugc-p1-u06-c01", "name": "Structure of Arguments", "topics": [
+          { "id": "ugc-p1-u06-c01-t01", "name": "Argument forms and categorical propositions", "subtopics": ["Argument forms", "Categorical propositions (A, E, I, O)", "Mood and figure"] },
+          { "id": "ugc-p1-u06-c01-t02", "name": "Fallacies, uses of language and terms", "subtopics": ["Formal and informal fallacies", "Uses of language", "Connotation and denotation", "Classical square of opposition"] }
+        ]},
+        { "id": "ugc-p1-u06-c02", "name": "Deductive and Inductive Reasoning", "topics": [
+          { "id": "ugc-p1-u06-c02-t01", "name": "Evaluating deductive and inductive reasoning", "subtopics": ["Validity and soundness", "Inductive strength"] }
+        ]},
+        { "id": "ugc-p1-u06-c03", "name": "Analogies and Venn Diagrams", "topics": [
+          { "id": "ugc-p1-u06-c03-t01", "name": "Analogies", "subtopics": ["Analogical reasoning"] },
+          { "id": "ugc-p1-u06-c03-t02", "name": "Venn diagrams for validity of arguments", "subtopics": ["Simple use", "Multiple use"] }
+        ]},
+        { "id": "ugc-p1-u06-c04", "name": "Indian Logic", "topics": [
+          { "id": "ugc-p1-u06-c04-t01", "name": "Pramanas (means of knowledge)", "subtopics": ["Pratyaksha", "Anumana", "Upamana", "Shabda", "Arthapatti", "Anupalabdhi"] },
+          { "id": "ugc-p1-u06-c04-t02", "name": "Anumana, Vyapti and Hetvabhasas", "subtopics": ["Structure and kinds of Anumana", "Vyapti", "Hetvabhasas"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u07", "number": 7, "name": "Data Interpretation",
+      "chapters": [
+        { "id": "ugc-p1-u07-c01", "name": "Data: Sources, Acquisition and Classification", "topics": [
+          { "id": "ugc-p1-u07-c01-t01", "name": "Sources, acquisition and classification of data", "subtopics": ["Primary and secondary data", "Classification"] },
+          { "id": "ugc-p1-u07-c01-t02", "name": "Quantitative and qualitative data", "subtopics": ["Levels of measurement"] }
+        ]},
+        { "id": "ugc-p1-u07-c02", "name": "Graphical Representation and Interpretation", "topics": [
+          { "id": "ugc-p1-u07-c02-t01", "name": "Graphical representation and mapping of data", "subtopics": ["Bar chart", "Histogram", "Pie chart", "Table chart", "Line chart"] },
+          { "id": "ugc-p1-u07-c02-t02", "name": "Data interpretation", "subtopics": ["Table-based", "Chart-based"] }
+        ]},
+        { "id": "ugc-p1-u07-c03", "name": "Data and Governance", "topics": [
+          { "id": "ugc-p1-u07-c03-t01", "name": "Data and governance", "subtopics": ["Open government data", "Data protection"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u08", "number": 8, "name": "Information and Communication Technology (ICT)",
+      "chapters": [
+        { "id": "ugc-p1-u08-c01", "name": "ICT: Abbreviations and Terminology", "topics": [
+          { "id": "ugc-p1-u08-c01-t01", "name": "General abbreviations and terminology", "subtopics": ["Hardware and software terms", "Memory units", "Common abbreviations"] }
+        ]},
+        { "id": "ugc-p1-u08-c02", "name": "Internet, Intranet, E-mail and Conferencing", "topics": [
+          { "id": "ugc-p1-u08-c02-t01", "name": "Internet, intranet, e-mail, audio and video conferencing", "subtopics": ["Internet and intranet", "E-mail", "Audio and video conferencing"] }
+        ]},
+        { "id": "ugc-p1-u08-c03", "name": "Digital Initiatives in Higher Education", "topics": [
+          { "id": "ugc-p1-u08-c03-t01", "name": "Digital initiatives in higher education", "subtopics": ["SWAYAM", "NDLI", "Shodhganga", "e-PG Pathshala"] }
+        ]},
+        { "id": "ugc-p1-u08-c04", "name": "ICT and Governance", "topics": [
+          { "id": "ugc-p1-u08-c04-t01", "name": "ICT and governance", "subtopics": ["e-Governance", "Digital India"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u09", "number": 9, "name": "People, Development and Environment",
+      "chapters": [
+        { "id": "ugc-p1-u09-c01", "name": "Development and Environment", "topics": [
+          { "id": "ugc-p1-u09-c01-t01", "name": "Millennium Development and Sustainable Development Goals", "subtopics": ["MDGs", "SDGs"] }
+        ]},
+        { "id": "ugc-p1-u09-c02", "name": "Human and Environment Interaction", "topics": [
+          { "id": "ugc-p1-u09-c02-t01", "name": "Anthropogenic activities and their impacts", "subtopics": ["Anthropogenic activities", "Impacts on environment"] }
+        ]},
+        { "id": "ugc-p1-u09-c03", "name": "Environmental Issues and Pollution", "topics": [
+          { "id": "ugc-p1-u09-c03-t01", "name": "Air, water, soil and noise pollution", "subtopics": ["Air", "Water", "Soil", "Noise"] },
+          { "id": "ugc-p1-u09-c03-t02", "name": "Waste and climate change", "subtopics": ["Solid, liquid, biomedical, hazardous, electronic waste", "Climate change and its socio-economic and political dimensions"] },
+          { "id": "ugc-p1-u09-c03-t03", "name": "Impacts of pollutants on human health", "subtopics": ["Health impacts"] }
+        ]},
+        { "id": "ugc-p1-u09-c04", "name": "Natural and Energy Resources", "topics": [
+          { "id": "ugc-p1-u09-c04-t01", "name": "Natural and energy resources", "subtopics": ["Solar", "Wind", "Soil", "Hydro", "Geothermal", "Biomass", "Nuclear", "Forests"] }
+        ]},
+        { "id": "ugc-p1-u09-c05", "name": "Natural Hazards and Disasters", "topics": [
+          { "id": "ugc-p1-u09-c05-t01", "name": "Natural hazards, disasters and mitigation", "subtopics": ["Mitigation strategies"] }
+        ]},
+        { "id": "ugc-p1-u09-c06", "name": "Environmental Laws and International Agreements", "topics": [
+          { "id": "ugc-p1-u09-c06-t01", "name": "Environment Protection Act 1986 and NAPCC", "subtopics": ["Environment (Protection) Act, 1986", "National Action Plan on Climate Change"] },
+          { "id": "ugc-p1-u09-c06-t02", "name": "International agreements and efforts", "subtopics": ["Montreal Protocol", "Rio Summit", "Convention on Biological Diversity", "Kyoto Protocol", "Paris Agreement", "International Solar Alliance"] }
+        ]}
+      ]
+    },
+    {
+      "id": "ugc-p1-u10", "number": 10, "name": "Higher Education System",
+      "chapters": [
+        { "id": "ugc-p1-u10-c01", "name": "Higher Learning in Ancient India", "topics": [
+          { "id": "ugc-p1-u10-c01-t01", "name": "Institutions of higher learning in ancient India", "subtopics": ["Takshashila", "Nalanda", "Vikramshila", "Vallabhi"] }
+        ]},
+        { "id": "ugc-p1-u10-c02", "name": "Higher Education after Independence", "topics": [
+          { "id": "ugc-p1-u10-c02-t01", "name": "Evolution of higher learning and research in post-independence India", "subtopics": ["Commissions and committees", "Regulatory bodies"] }
+        ]},
+        { "id": "ugc-p1-u10-c03", "name": "Types of Learning Programmes", "topics": [
+          { "id": "ugc-p1-u10-c03-t01", "name": "Oriental, conventional and non-conventional programmes", "subtopics": ["Oriental", "Conventional", "Non-conventional / distance"] },
+          { "id": "ugc-p1-u10-c03-t02", "name": "Professional, technical and skill-based education", "subtopics": ["Professional", "Technical", "Skill-based"] }
+        ]},
+        { "id": "ugc-p1-u10-c04", "name": "Value and Environmental Education", "topics": [
+          { "id": "ugc-p1-u10-c04-t01", "name": "Value education and environmental education", "subtopics": ["Value education", "Environmental education"] }
+        ]},
+        { "id": "ugc-p1-u10-c05", "name": "Policies, Governance and Administration", "topics": [
+          { "id": "ugc-p1-u10-c05-t01", "name": "Policies, governance and administration", "subtopics": ["National Education Policy 2020", "Governance structures", "Administration"] }
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1585 @@
+{
+ "items": [
+  {
+   "id": "formula-001",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Percentage",
+   "title": "Percentage change",
+   "expression": "Percentage change = (New value - Old value) ÷ Old value × 100",
+   "explanation": "Always divide by the original (base) value. A positive result is an increase, a negative result a decrease.",
+   "example": "A price rises from 250 to 300. Change = 50 ÷ 250 × 100 = 20% increase.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-002",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Percentage",
+   "title": "Successive percentage changes",
+   "expression": "Net change % = a + b + (a × b ÷ 100)",
+   "explanation": "Combines two successive changes of a% and b%. Use negative signs for decreases. Works for price changes, population changes and successive discounts.",
+   "example": "A salary is raised 20% and then cut 10%. Net = 20 + (-10) + (20 × -10 ÷ 100) = 20 - 10 - 2 = 8% increase.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-003",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Percentage",
+   "title": "Reduction in consumption to keep expenditure constant",
+   "expression": "Required reduction % = r ÷ (100 + r) × 100",
+   "explanation": "If the price of an item rises by r%, consumption must fall by this percentage so that total expenditure stays the same. For a price fall of r%, the increase in consumption is r ÷ (100 - r) × 100.",
+   "example": "Price of sugar rises 25%. Reduction = 25 ÷ 125 × 100 = 20%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-004",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Percentage",
+   "title": "Percentage of a percentage",
+   "expression": "x% of y% of N = (x × y × N) ÷ 10000",
+   "explanation": "Successive fractions multiply. Useful for questions such as 'what is 20% of 30% of a number'.",
+   "example": "20% of 30% of 5000 = 20 × 30 × 5000 ÷ 10000 = 300.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-005",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Profit and Loss",
+   "title": "Profit and loss percentage",
+   "expression": "Profit % = (SP - CP) ÷ CP × 100 ; Loss % = (CP - SP) ÷ CP × 100",
+   "explanation": "Profit and loss percentages are always calculated on the cost price (CP) unless the question states otherwise. SP is the selling price.",
+   "example": "CP = 400, SP = 500. Profit % = 100 ÷ 400 × 100 = 25%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-006",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Profit and Loss",
+   "title": "Selling price from profit or loss percentage",
+   "expression": "SP = CP × (100 + Profit %) ÷ 100 ; SP = CP × (100 - Loss %) ÷ 100",
+   "explanation": "Converts a cost price into a selling price directly. Reverse it to find CP: CP = SP × 100 ÷ (100 + Profit %).",
+   "example": "CP = 800 and profit = 15%. SP = 800 × 115 ÷ 100 = 920.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-007",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Profit and Loss",
+   "title": "Discount on marked price",
+   "expression": "SP = MP × (100 - Discount %) ÷ 100",
+   "explanation": "Discount is always calculated on the marked price (MP), not on the cost price.",
+   "example": "MP = 1200, discount = 15%. SP = 1200 × 85 ÷ 100 = 1020.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-008",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Profit and Loss",
+   "title": "Equivalent of two successive discounts",
+   "expression": "Single equivalent discount % = d1 + d2 - (d1 × d2 ÷ 100)",
+   "explanation": "Two successive discounts are never equal to their simple sum; the second discount applies to an already reduced price.",
+   "example": "Discounts of 20% and 10%. Equivalent = 20 + 10 - 2 = 28%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-009",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Profit and Loss",
+   "title": "Same selling price, equal profit and loss percentage",
+   "expression": "Overall loss % = x² ÷ 100",
+   "explanation": "When two articles are sold at the same selling price, one at x% profit and the other at x% loss, the transaction always results in a net loss of x²/100 percent.",
+   "example": "Two chairs sold at the same price, one at 10% profit and one at 10% loss. Net loss = 100 ÷ 100 = 1%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-010",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Profit and Loss",
+   "title": "Dishonest dealer using false weight",
+   "expression": "Gain % = (True weight - False weight) ÷ False weight × 100",
+   "explanation": "Applies when goods are claimed to be sold at cost price but a lighter weight is given.",
+   "example": "A shopkeeper gives 900 g instead of 1 kg. Gain % = 100 ÷ 900 × 100 = 11.11% (approx).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-011",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Simple and Compound Interest",
+   "title": "Simple interest",
+   "expression": "SI = P × R × T ÷ 100 ; Amount = P + SI",
+   "explanation": "P is principal, R is the annual rate in percent and T is time in years. Interest is charged only on the principal.",
+   "example": "P = 5000, R = 8%, T = 3 years. SI = 5000 × 8 × 3 ÷ 100 = 1200; Amount = 6200.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-012",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Simple and Compound Interest",
+   "title": "Compound interest (annual compounding)",
+   "expression": "A = P × (1 + R/100)^n ; CI = A - P",
+   "explanation": "Interest is added to the principal at the end of every year, so each year's interest is earned on a larger base.",
+   "example": "P = 10000, R = 10%, n = 2. A = 10000 × 1.1 × 1.1 = 12100; CI = 2100.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-013",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Simple and Compound Interest",
+   "title": "Difference between CI and SI for 2 years",
+   "expression": "CI - SI = P × (R/100)²",
+   "explanation": "Shortcut valid for exactly two years at the same rate with annual compounding.",
+   "example": "P = 10000, R = 10%. Difference = 10000 × 0.01 = 100. (CI 2100 minus SI 2000 = 100.)",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-014",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Simple and Compound Interest",
+   "title": "Difference between CI and SI for 3 years",
+   "expression": "CI - SI = P × (R/100)² × (3 + R/100)",
+   "explanation": "Shortcut valid for exactly three years at the same rate with annual compounding.",
+   "example": "P = 10000, R = 10%. Difference = 10000 × 0.01 × 3.1 = 310. Check: CI = 13310 - 10000 = 3310, SI = 3000, difference = 310.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-015",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Simple and Compound Interest",
+   "title": "Compounding more than once a year",
+   "expression": "A = P × (1 + R/(100k))^(k × n)",
+   "explanation": "k is the number of compounding periods per year (2 for half-yearly, 4 for quarterly). The rate per period is divided by k and the number of periods is multiplied by k.",
+   "example": "P = 10000, R = 10% compounded half-yearly for 1 year. A = 10000 × (1.05)² = 11025.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-016",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Simple and Compound Interest",
+   "title": "Rule of 72 (doubling time)",
+   "expression": "Years to double ≈ 72 ÷ R",
+   "explanation": "An approximation for compound growth at R% per year. It is close for rates between about 6% and 10%. For simple interest the exact doubling time is 100 ÷ R years.",
+   "example": "At 8% compound interest, money doubles in about 72 ÷ 8 = 9 years (exact value is about 9.01 years).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-017",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Ratio and Proportion",
+   "title": "Dividing a quantity in a given ratio",
+   "expression": "Share of A = a ÷ (a + b) × Total ; Share of B = b ÷ (a + b) × Total",
+   "explanation": "Split a total in the ratio a : b by dividing it into (a + b) equal parts.",
+   "example": "Divide 1200 in the ratio 3 : 5. A = 3/8 × 1200 = 450; B = 5/8 × 1200 = 750.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-018",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Ratio and Proportion",
+   "title": "Combining two ratios with a common term",
+   "expression": "If A : B = a : b and B : C = c : d, then A : B : C = ac : bc : bd",
+   "explanation": "Make the common term (B) equal in both ratios by cross multiplication.",
+   "example": "A : B = 2 : 3 and B : C = 4 : 5. A : B : C = 8 : 12 : 15.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-019",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Averages",
+   "title": "Average and sum of the first n natural numbers",
+   "expression": "Average = Sum ÷ Number of items ; Sum of first n natural numbers = n(n + 1) ÷ 2",
+   "explanation": "The average of the first n natural numbers is therefore (n + 1) ÷ 2. For any arithmetic progression, the average equals (first term + last term) ÷ 2.",
+   "example": "Average of 1 to 50 = 51 ÷ 2 = 25.5; Sum = 50 × 51 ÷ 2 = 1275.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-020",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Averages",
+   "title": "Replacement of a member in a group",
+   "expression": "Weight of new member = Weight of replaced member + (n × change in average)",
+   "explanation": "If the average of n members changes when one member is replaced, the difference between the new and old member equals n times the change in average.",
+   "example": "The average weight of 8 people rises by 2.5 kg when a person of 65 kg is replaced. New person = 65 + 8 × 2.5 = 85 kg.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-021",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Averages",
+   "title": "Weighted (combined) average",
+   "expression": "Combined average = (n1 × a1 + n2 × a2) ÷ (n1 + n2)",
+   "explanation": "Used when groups of different sizes are merged. The combined average always lies between the two group averages, closer to the larger group.",
+   "example": "30 students average 60 and 20 students average 70. Combined = (1800 + 1400) ÷ 50 = 64.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-022",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Time and Work",
+   "title": "Two workers working together",
+   "expression": "Time together = (a × b) ÷ (a + b)",
+   "explanation": "If A alone takes a days and B alone takes b days, their one-day works are 1/a and 1/b, which add up when they work together.",
+   "example": "A takes 12 days and B takes 24 days. Together = 288 ÷ 36 = 8 days.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-023",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Time and Work",
+   "title": "Man-days (work equivalence)",
+   "expression": "(M1 × D1 × H1) ÷ W1 = (M2 × D2 × H2) ÷ W2",
+   "explanation": "M is the number of workers, D days, H hours per day and W the quantity of work. Drop H or W if they are unchanged.",
+   "example": "12 men finish a job in 10 days. 15 men will take 12 × 10 ÷ 15 = 8 days.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-024",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Time and Work",
+   "title": "Filling pipe and emptying pipe",
+   "expression": "Net time to fill = (a × b) ÷ (b - a), where a is filling time and b is emptying time (b greater than a)",
+   "explanation": "The emptying pipe's work is subtracted from the filling pipe's work per unit time.",
+   "example": "A pipe fills a tank in 10 hours and another empties it in 15 hours. Net time = 150 ÷ 5 = 30 hours.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-025",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Time, Speed and Distance",
+   "title": "Speed and unit conversion",
+   "expression": "Speed = Distance ÷ Time ; 1 km/h = 5/18 m/s ; 1 m/s = 18/5 km/h",
+   "explanation": "Convert all quantities into consistent units before applying the formula.",
+   "example": "72 km/h = 72 × 5 ÷ 18 = 20 m/s.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-026",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Time, Speed and Distance",
+   "title": "Average speed over equal distances",
+   "expression": "Average speed = 2xy ÷ (x + y)",
+   "explanation": "Valid when equal distances are covered at speeds x and y. It is the harmonic mean, not the simple average, of the two speeds.",
+   "example": "Going at 40 km/h and returning at 60 km/h. Average = 2 × 40 × 60 ÷ 100 = 48 km/h.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-027",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Time, Speed and Distance",
+   "title": "Train crossing an object",
+   "expression": "Time = (Length of train + Length of object) ÷ Relative speed",
+   "explanation": "Relative speed is the sum of speeds for opposite directions and the difference for the same direction. For a pole or a person, the object length is taken as zero.",
+   "example": "A 200 m train at 54 km/h (15 m/s) crosses a 250 m platform in (200 + 250) ÷ 15 = 30 seconds.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-028",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Time, Speed and Distance",
+   "title": "Boats and streams",
+   "expression": "Downstream = u + v ; Upstream = u - v ; u = (D + U) ÷ 2 ; v = (D - U) ÷ 2",
+   "explanation": "u is the speed of the boat in still water, v the speed of the stream, D the downstream speed and U the upstream speed.",
+   "example": "Downstream speed 15 km/h, upstream 9 km/h. Still water speed = 12 km/h; stream = 3 km/h.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-029",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Mixtures and Alligation",
+   "title": "Rule of alligation",
+   "expression": "Quantity of cheaper : Quantity of dearer = (Dearer price - Mean price) : (Mean price - Cheaper price)",
+   "explanation": "Gives the ratio in which two ingredients at different prices (or concentrations) must be mixed to obtain a mixture at a given mean price.",
+   "example": "Rice at 60 per kg and 90 per kg mixed to get 70 per kg. Ratio = (90 - 70) : (70 - 60) = 20 : 10 = 2 : 1 (cheaper : dearer).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-030",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Mixtures and Alligation",
+   "title": "Repeated replacement (dilution)",
+   "expression": "Final quantity of original liquid = Initial quantity × (1 - x/V)^n",
+   "explanation": "V is the volume of the container, x the quantity drawn out and replaced each time, and n the number of operations.",
+   "example": "40 litres of milk; 4 litres removed and replaced with water twice. Milk left = 40 × (0.9)² = 32.4 litres.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-031",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Number Series",
+   "title": "Arithmetic progression",
+   "expression": "nth term = a + (n - 1)d ; Sum of n terms = n/2 × [2a + (n - 1)d]",
+   "explanation": "a is the first term and d the common difference. Series with a constant difference between terms are APs.",
+   "example": "Series 3, 7, 11, ... : 10th term = 3 + 9 × 4 = 39; sum of 10 terms = 5 × (6 + 36) = 210.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-032",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Number Series",
+   "title": "Geometric progression",
+   "expression": "nth term = a × r^(n - 1) ; Sum of n terms = a(r^n - 1) ÷ (r - 1) for r not equal to 1",
+   "explanation": "a is the first term and r the common ratio. Series with a constant ratio between terms are GPs.",
+   "example": "Series 2, 6, 18, ... : 6th term = 2 × 3^5 = 486; sum of 6 terms = 2 × (729 - 1) ÷ 2 = 728.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-033",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Number Series",
+   "title": "Pattern detection in series",
+   "expression": "Check in order: differences, second differences, ratios, squares/cubes (n² ± k, n³ ± k), primes, alternating series",
+   "explanation": "Most reasoning series follow one of a few standard patterns. Writing the differences below the terms usually reveals the rule.",
+   "example": "2, 5, 10, 17, 26, ? : differences are 3, 5, 7, 9, so next difference is 11 and the answer is 37 (the series is n² + 1).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-034",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Number Series",
+   "title": "Sum of squares and cubes",
+   "expression": "Sum of squares = n(n + 1)(2n + 1) ÷ 6 ; Sum of cubes = [n(n + 1) ÷ 2]²",
+   "explanation": "Standard results for the first n natural numbers.",
+   "example": "For n = 10: sum of squares = 10 × 11 × 21 ÷ 6 = 385; sum of cubes = 55² = 3025.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-035",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Numbers",
+   "title": "HCF and LCM of two numbers",
+   "expression": "HCF × LCM = Product of the two numbers",
+   "explanation": "Holds for exactly two numbers. Use it to find a missing number when the HCF and LCM are given.",
+   "example": "12 and 18: HCF = 6, LCM = 36; 6 × 36 = 216 = 12 × 18.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-036",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Numbers",
+   "title": "Number of factors",
+   "expression": "If N = p^a × q^b × r^c (prime factorisation), number of factors = (a + 1)(b + 1)(c + 1)",
+   "explanation": "Counts all positive divisors including 1 and N itself.",
+   "example": "360 = 2³ × 3² × 5. Number of factors = 4 × 3 × 2 = 24.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-037",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Permutations and Probability",
+   "title": "Combinations, permutations and handshakes",
+   "expression": "nCr = n! ÷ [r!(n - r)!] ; nPr = n! ÷ (n - r)! ; Handshakes among n people = nC2 = n(n - 1) ÷ 2",
+   "explanation": "Use combinations when order does not matter (selections) and permutations when order matters (arrangements).",
+   "example": "10 people shaking hands once with each other: 10 × 9 ÷ 2 = 45 handshakes. Arranging 3 of 5 books in a row: 5P3 = 60.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-038",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-qa",
+   "unitId": "rbi-qa-u01",
+   "category": "Permutations and Probability",
+   "title": "Classical probability",
+   "expression": "P(E) = Number of favourable outcomes ÷ Total number of equally likely outcomes",
+   "explanation": "Probability lies between 0 and 1. P(not E) = 1 - P(E).",
+   "example": "Two fair dice: favourable outcomes for a sum of 7 are 6 out of 36, so P = 1/6.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-039",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u05",
+   "category": "Clocks",
+   "title": "Angle between the hands of a clock",
+   "expression": "Angle = |30H - 5.5M| degrees (take 360 minus the result if it exceeds 180 for the smaller angle)",
+   "explanation": "H is the hour and M the minutes. The hour hand moves 0.5 degree per minute and the minute hand 6 degrees per minute.",
+   "example": "At 3:40, angle = |90 - 220| = 130 degrees.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-040",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Square of Opposition",
+   "title": "Contradictory propositions (A and O, E and I)",
+   "expression": "A and O are contradictories ; E and I are contradictories: exactly one is true and exactly one is false",
+   "explanation": "Contradictories differ in both quantity and quality. Knowing the truth value of one always fixes the other.",
+   "example": "If 'All teachers are graduates' (A) is true, then 'Some teachers are not graduates' (O) is false; if the A is false, the O is true.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-041",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Square of Opposition",
+   "title": "Contrary propositions (A and E)",
+   "expression": "A and E are contraries: both cannot be true together, but both can be false",
+   "explanation": "If one is true the other must be false; if one is false the other is undetermined (traditional square, assuming the subject class is non-empty).",
+   "example": "If 'All metals are solids' is false, 'No metals are solids' is not necessarily true; its truth value is doubtful.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-042",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Square of Opposition",
+   "title": "Subcontrary propositions (I and O)",
+   "expression": "I and O are subcontraries: both cannot be false together, but both can be true",
+   "explanation": "If one is false the other must be true; if one is true the other is undetermined.",
+   "example": "If 'Some students are athletes' (I) is false, then 'Some students are not athletes' (O) must be true.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-043",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Square of Opposition",
+   "title": "Subalternation (A to I, E to O)",
+   "expression": "Truth flows downward (A true gives I true; E true gives O true) ; falsity flows upward (I false gives A false; O false gives E false)",
+   "explanation": "The universal is the superaltern and the particular of the same quality is the subaltern (traditional square).",
+   "example": "If 'All roses are red' is true, 'Some roses are red' is true. If 'Some roses are red' is false, 'All roses are red' is false.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-044",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Syllogism",
+   "title": "Distribution of terms",
+   "expression": "A distributes subject only ; E distributes both terms ; I distributes neither ; O distributes predicate only",
+   "explanation": "A term is distributed when the proposition refers to every member of the class it names. Easy rule: universal propositions distribute the subject and negative propositions distribute the predicate.",
+   "example": "In 'No cats are dogs' (E), both 'cats' and 'dogs' are distributed. In 'Some birds are not flyers' (O), only 'flyers' is distributed.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-045",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Syllogism",
+   "title": "Rule of the middle term",
+   "expression": "The middle term must be distributed at least once in the premises",
+   "explanation": "Violation is the fallacy of the undistributed middle.",
+   "example": "All dogs are animals; all cats are animals; therefore all cats are dogs. Invalid: 'animals' (middle term) is undistributed in both premises (A propositions do not distribute their predicates).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-046",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Syllogism",
+   "title": "Rule of illicit process",
+   "expression": "A term distributed in the conclusion must also be distributed in the premise in which it occurs",
+   "explanation": "Violation is the illicit major or illicit minor fallacy.",
+   "example": "All poets are dreamers; no scientist is a poet; therefore no scientist is a dreamer. Invalid (illicit major): 'dreamers' is distributed in the E conclusion but not in the A premise.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-047",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Syllogism",
+   "title": "Rules of quality and quantity",
+   "expression": "Two negative premises give no conclusion ; if one premise is negative the conclusion must be negative ; two particular premises give no conclusion ; if one premise is particular the conclusion must be particular",
+   "explanation": "These rules, along with the middle-term and illicit-process rules, test the validity of any standard-form categorical syllogism.",
+   "example": "No A is B; no B is C. No valid conclusion follows because both premises are negative.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-048",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Syllogism",
+   "title": "Venn diagram test of validity",
+   "expression": "Draw three overlapping circles ; shade empty regions for universal premises first ; place an X for particular premises ; the argument is valid only if the conclusion is already shown",
+   "explanation": "Shading means the region is empty; an X means at least one member exists. If an X could fall in either of two regions, place it on the line between them.",
+   "example": "All M are P; all S are M. Shading S outside M and M outside P leaves S entirely inside P, so 'All S are P' is valid (Barbara).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-049",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Immediate Inference",
+   "title": "Conversion",
+   "expression": "E and I convert simply ; A converts only by limitation (All S are P gives Some P are S) ; O has no valid converse",
+   "explanation": "In conversion the subject and predicate are interchanged without changing quality. No term may become distributed in the converse unless it was distributed in the original.",
+   "example": "'No men are immortal' converts to 'No immortals are men'. 'All teachers are graduates' gives only 'Some graduates are teachers'.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-050",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Immediate Inference",
+   "title": "Obversion",
+   "expression": "Change the quality of the proposition and replace the predicate by its complement",
+   "explanation": "Obversion is valid for all four categorical forms: A to E, E to A, I to O, O to I.",
+   "example": "'All citizens are voters' obverts to 'No citizens are non-voters'.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-051",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u06",
+   "category": "Logic: Conditional Reasoning",
+   "title": "Modus ponens and modus tollens",
+   "expression": "If P then Q; P; therefore Q (valid) ; If P then Q; not Q; therefore not P (valid)",
+   "explanation": "Affirming the consequent (Q; therefore P) and denying the antecedent (not P; therefore not Q) are fallacies.",
+   "example": "If it rains, the ground is wet. The ground is not wet. Therefore it did not rain (modus tollens).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-052",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u07",
+   "category": "Data Interpretation",
+   "title": "Percentage points versus percent change",
+   "expression": "Percentage point change = New rate - Old rate ; Percent change in rate = (New rate - Old rate) ÷ Old rate × 100",
+   "explanation": "A rise from one percentage to another is described in percentage points; the relative change is a percent change.",
+   "example": "A pass rate rising from 20% to 25% is a rise of 5 percentage points, which is a 25% increase in the pass rate.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-053",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u07",
+   "category": "Data Interpretation",
+   "title": "Compound annual growth rate (CAGR)",
+   "expression": "CAGR = (Ending value ÷ Beginning value)^(1/n) - 1",
+   "explanation": "n is the number of years. CAGR smooths year-to-year fluctuations into a single constant growth rate.",
+   "example": "Sales grow from 100 to 121 in 2 years. CAGR = (1.21)^(1/2) - 1 = 1.1 - 1 = 10% per year.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-054",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u07",
+   "category": "Data Interpretation",
+   "title": "Pie chart conversion",
+   "expression": "Central angle = (Component value ÷ Total) × 360 degrees ; Percentage = Angle ÷ 360 × 100",
+   "explanation": "Every 1% of the total corresponds to 3.6 degrees.",
+   "example": "A 25% share is 90 degrees. A sector of 72 degrees represents 72 ÷ 360 × 100 = 20%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-055",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u07",
+   "category": "Data Interpretation",
+   "title": "Comparing fractions quickly",
+   "expression": "a/b greater than c/d if and only if a × d greater than b × c (all positive)",
+   "explanation": "Cross multiplication avoids converting each ratio to a decimal when ranking shares or growth rates.",
+   "example": "Is 17/23 bigger than 22/30? 17 × 30 = 510 and 23 × 22 = 506, so 17/23 is bigger.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-056",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p1",
+   "unitId": "ugc-p1-u07",
+   "category": "Data Interpretation",
+   "title": "Mean, median and mode (empirical relation)",
+   "expression": "Mode ≈ 3 Median - 2 Mean",
+   "explanation": "Karl Pearson's empirical relation holds approximately for moderately skewed distributions.",
+   "example": "Median = 40 and mean = 42. Mode ≈ 120 - 84 = 36.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-057",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u03",
+   "category": "Statistics",
+   "title": "Laspeyres and Paasche price indices",
+   "expression": "Laspeyres = Σp1q0 ÷ Σp0q0 × 100 ; Paasche = Σp1q1 ÷ Σp0q1 × 100 ; Fisher = √(Laspeyres × Paasche)",
+   "explanation": "Laspeyres uses base-year quantities as weights, Paasche uses current-year quantities. Fisher's ideal index is their geometric mean and satisfies the time reversal and factor reversal tests.",
+   "example": "Two goods: p0 = 10 and 20, q0 = 5 and 2, p1 = 12 and 25. Σp1q0 = 60 + 50 = 110; Σp0q0 = 50 + 40 = 90. Laspeyres = 110 ÷ 90 × 100 = 122.22.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-058",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u03",
+   "category": "Statistics",
+   "title": "Coefficient of variation",
+   "expression": "CV = (Standard deviation ÷ Mean) × 100",
+   "explanation": "A relative measure of dispersion. The series with the lower CV is more consistent (less variable).",
+   "example": "Mean = 40, SD = 6. CV = 6 ÷ 40 × 100 = 15%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-059",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u03",
+   "category": "Statistics",
+   "title": "Regression coefficient from correlation",
+   "expression": "byx = r × (σy ÷ σx) ; bxy = r × (σx ÷ σy) ; r² = byx × bxy",
+   "explanation": "byx is the slope of the regression of Y on X. Both regression coefficients have the same sign as r, and r is their geometric mean.",
+   "example": "r = 0.8, σy = 10, σx = 5. byx = 0.8 × 2 = 1.6; bxy = 0.8 × 0.5 = 0.4; check r² = 1.6 × 0.4 = 0.64.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-060",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u01",
+   "category": "Banking Ratios",
+   "title": "Capital to Risk-weighted Assets Ratio (CRAR / CAR)",
+   "expression": "CRAR = (Tier 1 capital + Tier 2 capital) ÷ Risk-weighted assets × 100",
+   "explanation": "Risk-weighted assets include credit, market and operational risk. Basel III sets a minimum total capital of 8% of RWA plus buffers; RBI prescribes a higher minimum for Indian banks. Check the latest RBI Master Circular for current requirements.",
+   "example": "Tier 1 = 80 crore, Tier 2 = 40 crore, RWA = 1000 crore. CRAR = 120 ÷ 1000 × 100 = 12%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-061",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u01",
+   "category": "Banking Ratios",
+   "title": "Net Interest Margin (NIM)",
+   "expression": "NIM = (Interest earned - Interest expended) ÷ Average interest-earning assets × 100",
+   "explanation": "Measures the core lending profitability of a bank. Spread is a related measure: yield on advances minus cost of deposits.",
+   "example": "Interest earned = 500, interest expended = 300, average earning assets = 5000. NIM = 200 ÷ 5000 × 100 = 4%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-062",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u01",
+   "category": "Monetary Policy Instruments",
+   "title": "Cash Reserve Ratio requirement",
+   "expression": "Required CRR balance = CRR rate × Net Demand and Time Liabilities (NDTL)",
+   "explanation": "CRR is the share of NDTL that a bank must keep as cash balance with the RBI. It earns no interest. The rate used below is illustrative; check the current rate notified by RBI.",
+   "example": "NDTL = 10,000 crore and an illustrative CRR of 4%. Required balance = 400 crore.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-063",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u01",
+   "category": "Monetary Policy Instruments",
+   "title": "Statutory Liquidity Ratio requirement",
+   "expression": "Required SLR assets = SLR rate × NDTL",
+   "explanation": "SLR is the share of NDTL that a bank must maintain in specified liquid assets such as cash, gold and unencumbered approved government securities. The rate below is illustrative.",
+   "example": "NDTL = 10,000 crore and an illustrative SLR of 18%. Required SLR assets = 1,800 crore.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-064",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u07",
+   "category": "Money and Banking",
+   "title": "Money multiplier",
+   "expression": "Simple deposit multiplier = 1 ÷ r ; With currency drain: m = (1 + c) ÷ (c + r)",
+   "explanation": "r is the reserve ratio and c the currency-deposit ratio. Broad money M = m × Reserve money (H).",
+   "example": "r = 0.1 gives a simple multiplier of 10. With c = 0.2 and r = 0.1, m = 1.2 ÷ 0.3 = 4.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-065",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u02",
+   "category": "Bond Mathematics",
+   "title": "Current yield",
+   "expression": "Current yield = Annual coupon ÷ Current market price × 100",
+   "explanation": "Ignores capital gain or loss at maturity, unlike yield to maturity.",
+   "example": "Face value 1000, coupon 8% (80 per year), price 960. Current yield = 80 ÷ 960 × 100 = 8.33%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-066",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u02",
+   "category": "Bond Mathematics",
+   "title": "Approximate yield to maturity",
+   "expression": "YTM ≈ [C + (F - P) ÷ n] ÷ [(F + P) ÷ 2]",
+   "explanation": "C is the annual coupon, F the face value, P the price and n the years to maturity. This is an approximation; the exact YTM is the discount rate that equates the present value of cash flows to the price. A bond priced below par has YTM above its coupon rate.",
+   "example": "C = 80, F = 1000, P = 960, n = 5. YTM ≈ (80 + 8) ÷ 980 = 8.98% approx.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-067",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u02",
+   "category": "Bond Mathematics",
+   "title": "Bond price",
+   "expression": "Price = Σ C ÷ (1 + y)^t + F ÷ (1 + y)^n",
+   "explanation": "Price and yield move inversely. When the coupon rate equals the yield, the bond trades at par.",
+   "example": "2-year bond, face value 100, coupon 10, yield 10%. Price = 10 ÷ 1.1 + 110 ÷ 1.21 = 9.09 + 90.91 = 100.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-068",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u02",
+   "category": "Bond Mathematics",
+   "title": "Macaulay and modified duration",
+   "expression": "Macaulay duration D = Σ [t × PV(CFt)] ÷ Price ; Modified duration = D ÷ (1 + y) ; % price change ≈ - Modified duration × change in yield",
+   "explanation": "Duration is the weighted average time to receive a bond's cash flows and measures interest-rate sensitivity. Longer maturity and lower coupon mean higher duration.",
+   "example": "2-year 10% bond at 10% yield: PV of cash flows = 9.091 and 90.909. D = (1 × 9.091 + 2 × 90.909) ÷ 100 = 1.909 years. Modified duration = 1.909 ÷ 1.1 = 1.736. A 1 percentage point rise in yield lowers price by about 1.74%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-069",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u03",
+   "category": "Time Value of Money",
+   "title": "Present value and future value",
+   "expression": "FV = PV × (1 + r)^n ; PV = FV ÷ (1 + r)^n",
+   "explanation": "Discounting converts future cash flows to today's value. NPV is the sum of present values of all inflows minus the initial outlay.",
+   "example": "PV of 12100 receivable after 2 years at 10% = 12100 ÷ 1.21 = 10000.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-070",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u03",
+   "category": "Time Value of Money",
+   "title": "Equated Monthly Instalment (EMI)",
+   "expression": "EMI = P × r × (1 + r)^n ÷ [(1 + r)^n - 1]",
+   "explanation": "P is the loan amount, r the monthly interest rate (annual rate ÷ 12) and n the number of monthly instalments.",
+   "example": "P = 1,00,000, annual rate 12% (r = 1% per month), n = 12. EMI = 1,00,000 × 0.01 × 1.126825 ÷ 0.126825 = 8,884.88 approx.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-071",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u01",
+   "category": "Asset Quality",
+   "title": "Gross and net NPA ratios and provision coverage",
+   "expression": "Gross NPA ratio = Gross NPAs ÷ Gross advances × 100 ; Net NPA ratio = (Gross NPAs - Provisions) ÷ (Gross advances - Provisions) × 100 ; PCR = Provisions ÷ Gross NPAs × 100",
+   "explanation": "Net NPA deducts provisions held against bad loans. A higher provision coverage ratio indicates a larger cushion against loan losses.",
+   "example": "Gross NPAs = 50, gross advances = 1000, provisions = 30. GNPA = 5%; NNPA = 20 ÷ 970 = 2.06%; PCR = 60%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-072",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u01",
+   "category": "Banking Ratios",
+   "title": "Basel III leverage ratio and liquidity coverage ratio",
+   "expression": "Leverage ratio = Tier 1 capital ÷ Total exposure × 100 ; LCR = Stock of high-quality liquid assets ÷ Total net cash outflows over the next 30 days × 100 (minimum 100%)",
+   "explanation": "The leverage ratio is a non-risk-based backstop to the risk-weighted capital ratio. LCR ensures banks can survive a 30-day stress scenario.",
+   "example": "HQLA = 1200 and net 30-day stressed outflows = 1000. LCR = 120%, which meets the 100% minimum.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-073",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u03",
+   "category": "Corporate Finance",
+   "title": "DuPont analysis of return on equity",
+   "expression": "ROE = Net profit margin × Asset turnover × Equity multiplier = (Net income ÷ Sales) × (Sales ÷ Total assets) × (Total assets ÷ Equity)",
+   "explanation": "Breaks ROE into profitability, efficiency and leverage. For banks, ROE = ROA × (Assets ÷ Equity).",
+   "example": "Margin 10%, asset turnover 1.5, equity multiplier 2. ROE = 0.10 × 1.5 × 2 = 30%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-074",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u02",
+   "category": "Corporate Finance",
+   "title": "Capital Asset Pricing Model (CAPM)",
+   "expression": "Expected return = Rf + β × (Rm - Rf)",
+   "explanation": "Rf is the risk-free rate, Rm the expected market return and β the sensitivity of the asset to market movements. (Rm - Rf) is the market risk premium.",
+   "example": "Rf = 6%, Rm = 12%, β = 1.2. Expected return = 6 + 1.2 × 6 = 13.2%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-075",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "unitId": "rbi-fm-u03",
+   "category": "Interest Rates",
+   "title": "Fisher relation (real interest rate)",
+   "expression": "Exact: (1 + i) = (1 + r)(1 + π) ; Approximate: r ≈ i - π",
+   "explanation": "i is the nominal rate, r the real rate and π the expected inflation rate.",
+   "example": "Nominal rate 8%, inflation 5%. Approximate real rate = 3%; exact = 1.08 ÷ 1.05 - 1 = 2.86%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-076",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "unitId": "rbi-esi-u01",
+   "category": "Development Indicators",
+   "title": "Human Development Index (UNDP method since 2010)",
+   "expression": "Dimension index = (Actual - Minimum) ÷ (Maximum - Minimum) ; Income index uses natural logs of GNI per capita ; HDI = (I health × I education × I income)^(1/3)",
+   "explanation": "HDI is the geometric mean of three dimension indices: health (life expectancy at birth), education (mean and expected years of schooling) and standard of living (GNI per capita, PPP). The geometric mean means poor performance in one dimension cannot be fully offset by another.",
+   "example": "Health index 0.8, education index 0.6, income index 0.7. HDI = (0.8 × 0.6 × 0.7)^(1/3) = (0.336)^(1/3) = 0.695 approx.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-077",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "unitId": "rbi-esi-u01",
+   "category": "Development Indicators",
+   "title": "Gini coefficient",
+   "expression": "Gini = A ÷ (A + B) = 1 - 2B (when total area under the line of equality is 0.5)",
+   "explanation": "A is the area between the line of perfect equality and the Lorenz curve; B is the area under the Lorenz curve. Gini ranges from 0 (perfect equality) to 1 (perfect inequality).",
+   "example": "If the area under the Lorenz curve is 0.35, Gini = 1 - 0.70 = 0.30.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-078",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "unitId": "rbi-esi-u04",
+   "category": "Demography",
+   "title": "Dependency ratio",
+   "expression": "Dependency ratio = (Population aged 0-14 + Population aged 65 and above) ÷ Population aged 15-64 × 100",
+   "explanation": "Shows how many dependants each 100 working-age persons support. A falling dependency ratio is the basis of the demographic dividend.",
+   "example": "Children 30 million, elderly 10 million, working-age 60 million. Ratio = 40 ÷ 60 × 100 = 66.7.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-079",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "unitId": "rbi-esi-u04",
+   "category": "Demography",
+   "title": "Sex ratio (Indian convention)",
+   "expression": "Sex ratio = Number of females ÷ Number of males × 1000",
+   "explanation": "India reports sex ratio as females per 1000 males; many international sources report males per 100 females, so read definitions carefully.",
+   "example": "4,70,000 females and 5,00,000 males. Sex ratio = 940 females per 1000 males.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-080",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u01",
+   "category": "Elasticity",
+   "title": "Price elasticity of demand (arc or midpoint method)",
+   "expression": "Ed = [(Q2 - Q1) ÷ ((Q1 + Q2)/2)] ÷ [(P2 - P1) ÷ ((P1 + P2)/2)]",
+   "explanation": "The midpoint method gives the same value whether price rises or falls. Demand is elastic if |Ed| is greater than 1, inelastic if less than 1, and unitary if equal to 1.",
+   "example": "Price rises from 10 to 12 and quantity falls from 100 to 80. %ΔQ = -20 ÷ 90 = -22.22%; %ΔP = 2 ÷ 11 = 18.18%; Ed = -1.22 (elastic).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-081",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u01",
+   "category": "Elasticity",
+   "title": "Point price elasticity",
+   "expression": "Ed = (dQ/dP) × (P ÷ Q)",
+   "explanation": "For a linear demand curve elasticity varies along the curve: it is unitary at the midpoint, elastic above it and inelastic below it.",
+   "example": "Q = 100 - 2P at P = 20: Q = 60; Ed = -2 × 20 ÷ 60 = -0.67 (inelastic).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-082",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u01",
+   "category": "Elasticity",
+   "title": "Income and cross elasticity",
+   "expression": "Income elasticity = %ΔQ ÷ %ΔIncome ; Cross elasticity = %ΔQx ÷ %ΔPy",
+   "explanation": "Income elasticity is negative for inferior goods, positive for normal goods and greater than 1 for luxuries. Cross elasticity is positive for substitutes and negative for complements.",
+   "example": "Income rises 10% and demand rises 15%: income elasticity = 1.5 (luxury). Price of tea rises 10% and coffee demand rises 4%: cross elasticity = 0.4 (substitutes).",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-083",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u01",
+   "category": "Market Structure",
+   "title": "Marginal revenue, elasticity and the Lerner index",
+   "expression": "MR = P × (1 - 1/|e|) ; Lerner index L = (P - MC) ÷ P = 1/|e| at profit maximum",
+   "explanation": "A monopolist always produces in the elastic region of demand because MR is negative where |e| is less than 1.",
+   "example": "P = 10 and |e| = 2. MR = 10 × (1 - 0.5) = 5. Lerner index = 0.5.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-084",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u02",
+   "category": "Income Determination",
+   "title": "Investment (expenditure) multiplier",
+   "expression": "k = 1 ÷ (1 - MPC) = 1 ÷ MPS ; ΔY = k × ΔI",
+   "explanation": "In a simple closed economy without taxes. A higher marginal propensity to consume gives a larger multiplier.",
+   "example": "MPC = 0.8 gives k = 5. An increase in investment of 100 raises income by 500.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-085",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u02",
+   "category": "Income Determination",
+   "title": "Tax and balanced-budget multipliers",
+   "expression": "Lump-sum tax multiplier = -MPC ÷ (1 - MPC) ; Balanced-budget multiplier = 1",
+   "explanation": "A rise in taxes reduces income by less than an equal rise in government spending increases it, because part of the tax would have been saved.",
+   "example": "MPC = 0.8. Tax multiplier = -0.8 ÷ 0.2 = -4. Raising G and T by 100 each raises income by 500 - 400 = 100.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-086",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u02",
+   "category": "Income Determination",
+   "title": "Multiplier with proportional tax and imports",
+   "expression": "k = 1 ÷ [1 - c(1 - t) + m]",
+   "explanation": "c is MPC, t the proportional income tax rate and m the marginal propensity to import. Taxes and imports are leakages that reduce the multiplier.",
+   "example": "c = 0.8, t = 0.25, m = 0. k = 1 ÷ (1 - 0.6) = 2.5. With m = 0.1, k = 1 ÷ 0.5 = 2.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-087",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u07",
+   "category": "Money and Banking",
+   "title": "Quantity theory of money (Fisher's equation)",
+   "expression": "MV = PT ; income version MV = PY",
+   "explanation": "M is money supply, V velocity, P price level and T (or Y) the volume of transactions (or real output). With V and Y constant, P varies proportionally with M.",
+   "example": "M = 1000, V = 4, Y = 500. P = 1000 × 4 ÷ 500 = 8.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-088",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u08",
+   "category": "Growth Models",
+   "title": "Harrod-Domar growth equation",
+   "expression": "g = s ÷ v",
+   "explanation": "s is the saving ratio and v the capital-output ratio (ICOR). The warranted growth rate rises with saving and falls with a higher capital-output ratio.",
+   "example": "s = 24% and v = 4. g = 24 ÷ 4 = 6% per year.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-089",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u08",
+   "category": "Growth Models",
+   "title": "Solow model steady state",
+   "expression": "Steady state: s × f(k) = (n + δ) × k ; Golden rule: MPK = n + δ",
+   "explanation": "k is capital per worker, n population growth and δ depreciation. At the steady state, capital per worker stays constant.",
+   "example": "f(k) = √k, s = 0.2, n + δ = 0.1. 0.2√k = 0.1k gives √k = 2, so k = 4 and output per worker = 2.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-090",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u04",
+   "category": "Production",
+   "title": "Cobb-Douglas production function",
+   "expression": "Q = A × L^α × K^β ; returns to scale = α + β",
+   "explanation": "α and β are output elasticities of labour and capital. α + β = 1 means constant returns, greater than 1 increasing, less than 1 decreasing.",
+   "example": "Q = A × L^0.6 × K^0.5. α + β = 1.1, so increasing returns to scale: doubling both inputs raises output by 2^1.1, about 2.14 times.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-091",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u06",
+   "category": "Public Finance",
+   "title": "Fiscal, revenue and primary deficit",
+   "expression": "Fiscal deficit = Total expenditure - (Revenue receipts + Non-debt capital receipts) ; Revenue deficit = Revenue expenditure - Revenue receipts ; Primary deficit = Fiscal deficit - Interest payments",
+   "explanation": "The fiscal deficit equals the government's total borrowing requirement. The primary deficit shows borrowing for current needs excluding past interest.",
+   "example": "Total expenditure 500, revenue receipts 350, non-debt capital receipts 20, interest 60. Fiscal deficit = 130; primary deficit = 70.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-092",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u02",
+   "category": "National Income",
+   "title": "GDP deflator",
+   "expression": "GDP deflator = Nominal GDP ÷ Real GDP × 100 ; Real GDP = Nominal GDP ÷ Deflator × 100",
+   "explanation": "Covers all goods and services produced domestically, unlike the CPI which covers a fixed consumer basket.",
+   "example": "Nominal GDP = 1200, real GDP = 1000. Deflator = 120, implying prices are 20% above the base year.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "formula-093",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u05",
+   "category": "International Economics",
+   "title": "Terms of trade and relative purchasing power parity",
+   "expression": "Net barter terms of trade = (Export price index ÷ Import price index) × 100 ; Relative PPP: % change in exchange rate ≈ Domestic inflation - Foreign inflation",
+   "explanation": "A rise in the terms of trade index is a favourable movement. Under relative PPP the currency of the higher-inflation country depreciates.",
+   "example": "Export price index 120, import price index 100: terms of trade = 120. Indian inflation 6% and foreign inflation 2%: the rupee is expected to depreciate by about 4%.",
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  }
+ ]
+}

@@ -1,0 +1,795 @@
+[
+ {
+  "id": "ugc-2009-06-p1-m",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 6,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2009-12-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 5,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2010-06-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 18,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2010-12-p1-m",
+  "status": "failed-download"
+ },
+ {
+  "id": "ugc-2011-06-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 29,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2011-12-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 3,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2012-06-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": true,
+  "keyAnswers": 60,
+  "flagged": 7,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-06-p2-001",
+  "status": "imported",
+  "questions": 15,
+  "expected": null,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [],
+  "mode": "raw"
+ },
+ {
+  "id": "ugc-2012-06-p3-001",
+  "status": "imported",
+  "questions": 53,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 4,
+  "issues": [
+   "parsed 53 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-06-p2-008",
+  "status": "imported",
+  "questions": 8,
+  "expected": null,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 2,
+  "issues": [],
+  "mode": "raw"
+ },
+ {
+  "id": "ugc-2012-06-p3-008",
+  "status": "imported",
+  "questions": 19,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 2,
+  "issues": [
+   "parsed 19 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-06-p2-030",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-06-p3-030",
+  "status": "imported",
+  "questions": 4,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 1,
+  "issues": [
+   "parsed 4 of 75 questions"
+  ],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2012-06-p2-087",
+  "status": "imported",
+  "questions": 43,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 3,
+  "issues": [
+   "parsed 43 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-06-p3-087",
+  "status": "imported",
+  "questions": 31,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 4,
+  "issues": [
+   "parsed 31 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-12-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": true,
+  "keyAnswers": 60,
+  "flagged": 10,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2012-12-p2-001",
+  "status": "imported",
+  "questions": 32,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 4,
+  "issues": [
+   "parsed 32 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-12-p3-001",
+  "status": "imported",
+  "questions": 27,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 0,
+  "issues": [
+   "parsed 27 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-12-p2-008",
+  "status": "imported",
+  "questions": 0,
+  "expected": null,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 0,
+  "issues": [],
+  "mode": "raw"
+ },
+ {
+  "id": "ugc-2012-12-p3-008",
+  "status": "imported",
+  "questions": 18,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 0,
+  "issues": [
+   "parsed 18 of 75 questions"
+  ],
+  "mode": "raw"
+ },
+ {
+  "id": "ugc-2012-12-p2-030",
+  "status": "imported",
+  "questions": 49,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [
+   "parsed 49 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-12-p3-030",
+  "status": "imported",
+  "questions": 29,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 4,
+  "issues": [
+   "parsed 29 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-12-p2-087",
+  "status": "imported",
+  "questions": 47,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 2,
+  "issues": [
+   "parsed 47 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2012-12-p3-087",
+  "status": "imported",
+  "questions": 21,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 4,
+  "issues": [
+   "parsed 21 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": true,
+  "keyAnswers": 60,
+  "flagged": 13,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p2-001",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 3,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p3-001",
+  "status": "imported",
+  "questions": 26,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 2,
+  "issues": [
+   "parsed 26 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p2-008",
+  "status": "imported",
+  "questions": 12,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 0,
+  "issues": [
+   "parsed 12 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p3-008",
+  "status": "imported",
+  "questions": 15,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 2,
+  "issues": [
+   "parsed 15 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p2-030",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 0,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p3-030",
+  "status": "imported",
+  "questions": 22,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 3,
+  "issues": [
+   "parsed 22 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p2-087",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 10,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06-p3-087",
+  "status": "imported",
+  "questions": 73,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 9,
+  "issues": [
+   "parsed 73 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": true,
+  "keyAnswers": 60,
+  "flagged": 12,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2013-06r-p2-001",
+  "status": "imported",
+  "questions": 35,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 2,
+  "issues": [
+   "parsed 35 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p3-001",
+  "status": "imported",
+  "questions": 75,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 3,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p2-008",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 3,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p3-008",
+  "status": "imported",
+  "questions": 36,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 4,
+  "issues": [
+   "parsed 36 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p2-030",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p3-030",
+  "status": "imported",
+  "questions": 4,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 1,
+  "issues": [
+   "parsed 4 of 75 questions"
+  ],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2013-06r-p2-087",
+  "status": "imported",
+  "questions": 49,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 8,
+  "issues": [
+   "parsed 49 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-06r-p3-087",
+  "status": "imported",
+  "questions": 49,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 8,
+  "issues": [
+   "parsed 49 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": true,
+  "keyAnswers": 60,
+  "flagged": 2,
+  "issues": [],
+  "mode": "raw"
+ },
+ {
+  "id": "ugc-2013-12-p2-001",
+  "status": "imported",
+  "questions": 15,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 3,
+  "issues": [
+   "parsed 15 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p3-001",
+  "status": "imported",
+  "questions": 5,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 1,
+  "issues": [
+   "parsed 5 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p2-008",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p3-008",
+  "status": "imported",
+  "questions": 28,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 2,
+  "issues": [
+   "parsed 28 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p2-030",
+  "status": "failed-download"
+ },
+ {
+  "id": "ugc-2013-12-p3-030",
+  "status": "imported",
+  "questions": 39,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 2,
+  "issues": [
+   "parsed 39 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p2-087",
+  "status": "imported",
+  "questions": 11,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [
+   "parsed 11 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2013-12-p3-087",
+  "status": "imported",
+  "questions": 33,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 11,
+  "issues": [
+   "parsed 33 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": true,
+  "keyAnswers": 60,
+  "flagged": 6,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p2-001",
+  "status": "imported",
+  "questions": 49,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 5,
+  "issues": [
+   "parsed 49 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p3-001",
+  "status": "imported",
+  "questions": 74,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 9,
+  "issues": [
+   "parsed 74 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p2-008",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 3,
+  "issues": [],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p3-008",
+  "status": "imported",
+  "questions": 25,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 3,
+  "issues": [
+   "parsed 25 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p2-030",
+  "status": "imported",
+  "questions": 7,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 1,
+  "issues": [
+   "parsed 7 of 50 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p3-030",
+  "status": "imported",
+  "questions": 22,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 3,
+  "issues": [
+   "parsed 22 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-06-p2-087",
+  "status": "imported",
+  "questions": 5,
+  "expected": 50,
+  "keyed": true,
+  "keyAnswers": 50,
+  "flagged": 3,
+  "issues": [
+   "parsed 5 of 50 questions"
+  ],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2014-06-p3-087",
+  "status": "imported",
+  "questions": 35,
+  "expected": 75,
+  "keyed": true,
+  "keyAnswers": 75,
+  "flagged": 3,
+  "issues": [
+   "parsed 35 of 75 questions"
+  ],
+  "mode": "columns"
+ },
+ {
+  "id": "ugc-2014-12-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 2,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2015-06-p1-a",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 2,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2015-12-p1-p",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 1,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2016-07-p1-a",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 5,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2017-01-p1-w",
+  "status": "imported",
+  "questions": 60,
+  "expected": 60,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 3,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2017-11-p1-a",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 5,
+  "issues": [],
+  "mode": "layout"
+ },
+ {
+  "id": "ugc-2018-07-p1-p",
+  "status": "imported",
+  "questions": 50,
+  "expected": 50,
+  "keyed": false,
+  "keyAnswers": 0,
+  "flagged": 21,
+  "issues": [],
+  "mode": "layout"
+ }
+]

@@ -1,0 +1,62 @@
+/* Login page (single predefined user) and signed-in account controls */
+.login { min-height: 100vh; min-height: 100dvh; display: grid; grid-template-columns: 1.05fr 1fr; background: var(--bg); }
+.login[hidden], #app[hidden] { display: none !important; }
+.login__art { position: relative; overflow: hidden; color: #fff; padding: 48px 56px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px;
+  background: radial-gradient(900px 500px at 100% 0%, rgba(139,108,240,.55), transparent 60%), radial-gradient(700px 500px at 0% 100%, rgba(20,176,163,.5), transparent 60%), linear-gradient(160deg, var(--navy-800), var(--navy-950)); }
+.login__art h2 { color: #fff; font-size: clamp(28px, 3.4vw, 42px); font-weight: 800; letter-spacing: -0.03em; max-width: 16ch; margin: 0 0 14px; }
+.login__art p { color: #b8c4e4; font-size: 16px; max-width: 46ch; margin: 0; }
+.login__brand { font-family: var(--font-display); font-size: 18px; }
+.login__foot { color: #7c89b0 !important; font-size: 12px !important; }
+.login__panel { display: flex; align-items: center; justify-content: center; padding: 40px 32px; }
+.login__box { width: min(420px, 100%); display: grid; gap: 14px; }
+.login__box h1 { font-size: var(--fs-2xl); margin: 0; }
+.login__sub { margin: -6px 0 4px; }
+.login__mobile-brand { display: none; align-items: center; gap: 10px; margin-bottom: 6px; }
+.login__box .field { margin: 0; }
+.login__box .field label { font-weight: 600; }
+.login__box .input { min-height: 48px; font-size: 16px; } /* 16px stops iOS zooming into the field */
+.login__pass { position: relative; }
+.login__pass .input { padding-right: 52px; }
+.login__pass .icon-btn { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; }
+.login__err { color: var(--danger); font-size: 13px; margin: 6px 0 0; min-height: 0; }
+.login__err:empty { display: none; }
+.login__hint { display: flex; align-items: center; gap: 6px; color: var(--warning); font-size: 13px; margin: 6px 0 0; }
+.login__hint svg { width: 15px; height: 15px; }
+.login__box .input[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 3px color-mix(in srgb, var(--danger) 18%, transparent); }
+.login__box .btn-lg { min-height: 50px; gap: 10px; }
+.login__box .btn .spinner { width: 18px; height: 18px; border-width: 2px; border-color: rgba(255,255,255,.35); border-top-color: #fff; }
+.login__box .notice code { font-size: 12.5px; background: rgba(0,0,0,.06); padding: 1px 5px; border-radius: 5px; overflow-wrap: anywhere; }
+.login__privacy { display: flex; align-items: center; gap: 6px; justify-content: center; margin: 0; text-align: center; }
+.login__privacy svg { width: 13px; height: 13px; flex: none; }
+
+.sidebar__account { display: flex; align-items: center; gap: 8px; padding: 8px 10px 12px 14px; color: var(--sidebar-text); font-size: 13px; min-width: 0; }
+.sidebar__account > svg { width: 16px; height: 16px; flex: none; color: #7c89b0; }
+.sidebar__account > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.sidebar__logout { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 10px; border-radius: 9px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.05); color: var(--sidebar-text-strong); font-size: 12.5px; font-weight: 600; cursor: pointer; flex: none; }
+.sidebar__logout:hover { background: rgba(255,255,255,.12); }
+.sidebar__logout svg { width: 15px; height: 15px; }
+.app.is-collapsed .sidebar__account > span, .app.is-collapsed .sidebar__account > svg, .app.is-collapsed .sidebar__logout span { display: none; }
+.app.is-collapsed .sidebar__account { justify-content: center; padding: 8px 0 12px; }
+
+@media (max-width: 900px) {
+  .login { grid-template-columns: 1fr; }
+  .login__art { display: none; }
+  .login__mobile-brand { display: flex; }
+  .login__panel { align-items: flex-start; padding: max(28px, env(safe-area-inset-top)) 18px 32px; }
+  .login__box h1 { font-size: 26px; }
+  .app.is-collapsed .sidebar__account > span, .app.is-collapsed .sidebar__account > svg, .app.is-collapsed .sidebar__logout span { display: initial; }
+}
+@media (max-width: 520px) {
+  .topbar [data-logout] { display: none; } /* still available in the menu drawer (More → Log out) */
+}
+@media (max-width: 360px) {
+  .login__panel { padding-left: 14px; padding-right: 14px; }
+}
+
+/* "New version available" prompt (service-worker update) */
+.sw-update { position: fixed; left: 50%; transform: translateX(-50%); bottom: 18px; z-index: 200; display: flex; align-items: center; gap: 10px; width: max-content; max-width: calc(100vw - 24px);
+  padding: 10px 10px 10px 14px; border-radius: 14px; background: var(--navy-900); color: #fff; box-shadow: var(--shadow-lg); font-size: 14px; }
+.sw-update > svg { width: 18px; height: 18px; color: var(--teal-500); flex: none; }
+.sw-update span { min-width: 0; }
+.sw-update .icon-btn { color: #c9d3ec; }
+@media (max-width: 900px) { .sw-update { bottom: calc(var(--bottomnav-h, 64px) + 12px + env(safe-area-inset-bottom)); } }

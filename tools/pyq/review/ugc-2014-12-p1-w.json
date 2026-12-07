@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2014-12-p1-w",
+ "reviewedPages": "1-24",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The term ‘Yellow Journalism’ refers to",
+   "options": [
+    "sensational news about terrorism and violence",
+    "sensationalism and exaggeration to attract readers / viewers.",
+    "sensational news about arts and culture",
+    "sensational news prints in yellow paper."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "easy",
+   "explanation": "Yellow journalism means news presented with sensationalism and exaggeration to attract readers or viewers, rather than with well-researched facts. The name comes from the 'Yellow Kid' comic in 1890s New York papers, not from yellow paper.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "In the classroom, the teacher sends the message either as words or images. The students are really",
+   "options": [
+    "Encoders",
+    "Decoders",
+    "Agitators",
+    "Propagators"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "The teacher encodes the message into words or images, and the students interpret it, which makes them decoders. Encoders create the message; agitators and propagators are not roles in the communication model.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Media is known as",
+   "options": [
+    "First Estate",
+    "Second Estate",
+    "Third Estate",
+    "Fourth Estate"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "easy",
+   "explanation": "The press or media is called the Fourth Estate because of its role as a watchdog alongside the other pillars of the state (legislature, executive and judiciary). The first three estates historically referred to the clergy, nobility and commoners.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "The mode of communication that involves a single source transmitting information to a large number of receivers simultaneously, is called",
+   "options": [
+    "Group Communication",
+    "Mass Communication",
+    "Intrapersonal Communication",
+    "Interpersonal Communication"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "One source sending the same message simultaneously to a large, scattered audience (as in radio, TV or newspapers) is mass communication. Group communication involves a small group in interaction, and interpersonal communication is between individuals.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "A smart classroom is a teaching space which has\n(i) Smart portion with a touch panel control system.\n(ii) PC/Laptop connection and DVD/VCR player.\n(iii) Document camera and specialized software\n(iv) Projector and screen\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(i) and (ii) only",
+    "(ii) and (iv) only",
+    "(i), (ii) and (iii) only",
+    "(i), (ii), (iii) and (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "easy",
+   "explanation": "A smart classroom integrates several technologies: a touch-panel control system, computer and media-player connections, a document camera with software, and a projector and screen. All four listed features belong to it, so code (D) is suggested.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "Digital Empowerment means\n(i) Universal digit literacy\n(ii) Universal access to all digital resources.\n(iii) Collaborative digital platform for participative governance.\n(iv) Probability of all entitlements for individuals through cloud.\nChoose the correct answer from the codes given below :",
+   "options": [
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i), (ii) and (iii) only",
+    "(i), (ii), (iii) and (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c04-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c04",
+   "difficulty": "medium",
+   "explanation": "Under the Digital India programme (2014), 'digital empowerment of citizens' included universal digital literacy, universally accessible digital resources, collaborative digital platforms for participative governance, and portability of entitlements through the cloud. Item (iv) appears to say 'Probability' where 'portability' is meant, so all four belong.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "The next term in the series :\n2, 7, 28, 63, 126, _______ is",
+   "options": [
+    "215",
+    "245",
+    "276",
+    "296"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "The terms are n³ + 1 and n³ − 1 alternately: 1³+1 = 2, 2³−1 = 7, 3³+1 = 28, 4³−1 = 63, 5³+1 = 126. The next is 6³ − 1 = 215.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "The next term in the series :\nAB, ED, IH, NM, ________ is",
+   "options": [
+    "TS",
+    "ST",
+    "TU",
+    "SU"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "After the first pair, each term is two consecutive letters in reverse order (ED, IH, NM), and the first letters A, E, I, N move forward by increasing steps (+4, +4, +5). Only TS keeps the reverse-consecutive pattern with a further forward move, while ST, TU and SU are in forward order.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "If STREAMERS is coded as UVTGALDQR, then KNOWLEDGE will be coded as",
+   "options": [
+    "MQPYLCDFD",
+    "MPQYLDCFD",
+    "PMYQLDFCD",
+    "YMQPLDDFC"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "In STREAMERS the first four letters shift +2 (S→U, T→V, R→T, E→G), the fifth stays (A→A) and the last four shift −1 (M→L, E→D, R→Q, S→R). Applying the same to KNOWLEDGE gives M P Q Y L D C F D, i.e. MPQYLDCFD.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "A is brother of B. B is the brother of C. C is the husband of D. E is the father of A. D is related to E as",
+   "options": [
+    "Daughter",
+    "Daughter-in-law",
+    "Sister-in-law",
+    "Sister"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "A, B and C are brothers, and E is the father of A, so E is also the father of C. D is C's wife, which makes D the daughter-in-law of E.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from the numbers, the ratio becomes 12 : 23. The numbers are",
+   "options": [
+    "30, 50",
+    "36, 60",
+    "33, 55",
+    "42, 70"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "Let the numbers be 3x and 5x. (3x − 9)/(5x − 9) = 12/23 gives 69x − 207 = 60x − 108, so x = 11. The numbers are 33 and 55 (24 : 46 = 12 : 23).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "The mean of the ages of father and his son is 27 years. After 18 years, father will be twice as old as his son. Their present ages are",
+   "options": [
+    "42, 12",
+    "40, 14",
+    "30, 24",
+    "36, 18"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "Father + son = 54. After 18 years F + 18 = 2(S + 18), so F = 2S + 18; substituting, 3S + 18 = 54, giving S = 12 and F = 42. Check: in 18 years they will be 60 and 30.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "According to the passage, a political novel often turns out to be a",
+   "options": [
+    "Literary distaste for politics",
+    "Literary representation of politics",
+    "Novel with its own politics",
+    "Depiction of murky practice of politics"
+   ],
+   "passage": "Read the following passage carefully and answer questions 13 to 17 :\nThe literary distaste for politics, however, seems to be focused not so much on the largely murky practice of politics in itself as a subject of literary representation but rather more on how it is often depicted in literature, i.e., on the very politics of such representation. A political novel often turns out to be not merely a novel about politics but a novel with a politics of its own, for it seeks not merely to show us how things are but has fairly definite ideas about how things should be, and precisely what one should think and do in order to make things move in that desired direction. In short, it seeks to convert and enlist the reader to a particular cause or ideology; it often is (in an only too familiar phrase) not literature but propaganda. This is said to violate the very spirit of literature which is to broaden our understanding of the world and the range of our sympathies rather than to narrow them down through partisan commitment. As John Keats said, ‘We hate poetry that has a palpable design upon us’.\nAnother reason why politics does not seem amenable to the highest kind of literary representation seems to arise from the fact that politics by its very nature is constituted of ideas and ideologies. If political situations do not lend themselves to happy literary treatment, political ideas present perhaps an even greater problem in this regard. Literature, it is argued, is about human experiences rather than about intellectual abstractions; it deals in what is called the ‘felt reality’ of human flesh and blood, and in sap and savour (rasa) rather than in arid and lifeless ideas. In an extensive discussion of the matter in her book Ideas and the Novel, the American novelist Mary McCarthy observed that ‘ideas are still today felt to be unsightly in the novel’ though that was not so in ‘former days’, i.e., in the 18th and 19th centuries. Her formulation of the precise nature of the incompatibility between ideas on the one hand and the novel on the other betrays perhaps a divided conscience in the matter and a sense of dilemma shared by many writers and readers : ‘An idea cannot have loose ends, but a novel, I almost think, needs them. Nevertheless, there is enough in common for the novelists to feel… the attraction of ideas while taking up arms against them – most often with weapons of mockery.’",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states that a political novel often turns out to be 'not merely a novel about politics but a novel with a politics of its own'. The other options misquote phrases from different parts of the passage.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "A political novel reveals",
+   "options": [
+    "Reality of the things",
+    "Writer’s perception",
+    "Particular ideology of the readers",
+    "The spirit of literature"
+   ],
+   "passage": "Read the following passage carefully and answer questions 13 to 17 :\nThe literary distaste for politics, however, seems to be focused not so much on the largely murky practice of politics in itself as a subject of literary representation but rather more on how it is often depicted in literature, i.e., on the very politics of such representation. A political novel often turns out to be not merely a novel about politics but a novel with a politics of its own, for it seeks not merely to show us how things are but has fairly definite ideas about how things should be, and precisely what one should think and do in order to make things move in that desired direction. In short, it seeks to convert and enlist the reader to a particular cause or ideology; it often is (in an only too familiar phrase) not literature but propaganda. This is said to violate the very spirit of literature which is to broaden our understanding of the world and the range of our sympathies rather than to narrow them down through partisan commitment. As John Keats said, ‘We hate poetry that has a palpable design upon us’.\nAnother reason why politics does not seem amenable to the highest kind of literary representation seems to arise from the fact that politics by its very nature is constituted of ideas and ideologies. If political situations do not lend themselves to happy literary treatment, political ideas present perhaps an even greater problem in this regard. Literature, it is argued, is about human experiences rather than about intellectual abstractions; it deals in what is called the ‘felt reality’ of human flesh and blood, and in sap and savour (rasa) rather than in arid and lifeless ideas. In an extensive discussion of the matter in her book Ideas and the Novel, the American novelist Mary McCarthy observed that ‘ideas are still today felt to be unsightly in the novel’ though that was not so in ‘former days’, i.e., in the 18th and 19th centuries. Her formulation of the precise nature of the incompatibility between ideas on the one hand and the novel on the other betrays perhaps a divided conscience in the matter and a sense of dilemma shared by many writers and readers : ‘An idea cannot have loose ends, but a novel, I almost think, needs them. Nevertheless, there is enough in common for the novelists to feel… the attraction of ideas while taking up arms against them – most often with weapons of mockery.’",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage says a political novel has definite ideas about how things should be and seeks to convert the reader to a cause, i.e. it expresses the writer's own perception or ideology. It does not simply show the reality of things, and the ideology is the writer's, not the readers'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "The constructs of politics by its nature is",
+   "options": [
+    "Prevalent political situation",
+    "Ideas and Ideologies",
+    "Political propaganda",
+    "Understanding of human nature"
+   ],
+   "passage": "Read the following passage carefully and answer questions 13 to 17 :\nThe literary distaste for politics, however, seems to be focused not so much on the largely murky practice of politics in itself as a subject of literary representation but rather more on how it is often depicted in literature, i.e., on the very politics of such representation. A political novel often turns out to be not merely a novel about politics but a novel with a politics of its own, for it seeks not merely to show us how things are but has fairly definite ideas about how things should be, and precisely what one should think and do in order to make things move in that desired direction. In short, it seeks to convert and enlist the reader to a particular cause or ideology; it often is (in an only too familiar phrase) not literature but propaganda. This is said to violate the very spirit of literature which is to broaden our understanding of the world and the range of our sympathies rather than to narrow them down through partisan commitment. As John Keats said, ‘We hate poetry that has a palpable design upon us’.\nAnother reason why politics does not seem amenable to the highest kind of literary representation seems to arise from the fact that politics by its very nature is constituted of ideas and ideologies. If political situations do not lend themselves to happy literary treatment, political ideas present perhaps an even greater problem in this regard. Literature, it is argued, is about human experiences rather than about intellectual abstractions; it deals in what is called the ‘felt reality’ of human flesh and blood, and in sap and savour (rasa) rather than in arid and lifeless ideas. In an extensive discussion of the matter in her book Ideas and the Novel, the American novelist Mary McCarthy observed that ‘ideas are still today felt to be unsightly in the novel’ though that was not so in ‘former days’, i.e., in the 18th and 19th centuries. Her formulation of the precise nature of the incompatibility between ideas on the one hand and the novel on the other betrays perhaps a divided conscience in the matter and a sense of dilemma shared by many writers and readers : ‘An idea cannot have loose ends, but a novel, I almost think, needs them. Nevertheless, there is enough in common for the novelists to feel… the attraction of ideas while taking up arms against them – most often with weapons of mockery.’",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says 'politics by its very nature is constituted of ideas and ideologies'. Political situations and propaganda are discussed separately and are not what politics is said to be made of.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "Literature deals with",
+   "options": [
+    "Human experiences in politics",
+    "Intellectual abstractions",
+    "Dry and empty ideas",
+    "Felt reality of human life"
+   ],
+   "passage": "Read the following passage carefully and answer questions 13 to 17 :\nThe literary distaste for politics, however, seems to be focused not so much on the largely murky practice of politics in itself as a subject of literary representation but rather more on how it is often depicted in literature, i.e., on the very politics of such representation. A political novel often turns out to be not merely a novel about politics but a novel with a politics of its own, for it seeks not merely to show us how things are but has fairly definite ideas about how things should be, and precisely what one should think and do in order to make things move in that desired direction. In short, it seeks to convert and enlist the reader to a particular cause or ideology; it often is (in an only too familiar phrase) not literature but propaganda. This is said to violate the very spirit of literature which is to broaden our understanding of the world and the range of our sympathies rather than to narrow them down through partisan commitment. As John Keats said, ‘We hate poetry that has a palpable design upon us’.\nAnother reason why politics does not seem amenable to the highest kind of literary representation seems to arise from the fact that politics by its very nature is constituted of ideas and ideologies. If political situations do not lend themselves to happy literary treatment, political ideas present perhaps an even greater problem in this regard. Literature, it is argued, is about human experiences rather than about intellectual abstractions; it deals in what is called the ‘felt reality’ of human flesh and blood, and in sap and savour (rasa) rather than in arid and lifeless ideas. In an extensive discussion of the matter in her book Ideas and the Novel, the American novelist Mary McCarthy observed that ‘ideas are still today felt to be unsightly in the novel’ though that was not so in ‘former days’, i.e., in the 18th and 19th centuries. Her formulation of the precise nature of the incompatibility between ideas on the one hand and the novel on the other betrays perhaps a divided conscience in the matter and a sense of dilemma shared by many writers and readers : ‘An idea cannot have loose ends, but a novel, I almost think, needs them. Nevertheless, there is enough in common for the novelists to feel… the attraction of ideas while taking up arms against them – most often with weapons of mockery.’",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "Literature, the passage says, is about human experiences and deals in the 'felt reality' of human flesh and blood rather than arid ideas. 'Intellectual abstractions' and 'dry and empty ideas' are what literature is said to avoid.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "The observation of the novelist, Mary McCarthy reveals",
+   "options": [
+    "unseen felt ideas of today in the novel",
+    "dichotomy of conscience on political ideas and novels",
+    "compatibility between idea and novel",
+    "endless ideas and novels"
+   ],
+   "passage": "Read the following passage carefully and answer questions 13 to 17 :\nThe literary distaste for politics, however, seems to be focused not so much on the largely murky practice of politics in itself as a subject of literary representation but rather more on how it is often depicted in literature, i.e., on the very politics of such representation. A political novel often turns out to be not merely a novel about politics but a novel with a politics of its own, for it seeks not merely to show us how things are but has fairly definite ideas about how things should be, and precisely what one should think and do in order to make things move in that desired direction. In short, it seeks to convert and enlist the reader to a particular cause or ideology; it often is (in an only too familiar phrase) not literature but propaganda. This is said to violate the very spirit of literature which is to broaden our understanding of the world and the range of our sympathies rather than to narrow them down through partisan commitment. As John Keats said, ‘We hate poetry that has a palpable design upon us’.\nAnother reason why politics does not seem amenable to the highest kind of literary representation seems to arise from the fact that politics by its very nature is constituted of ideas and ideologies. If political situations do not lend themselves to happy literary treatment, political ideas present perhaps an even greater problem in this regard. Literature, it is argued, is about human experiences rather than about intellectual abstractions; it deals in what is called the ‘felt reality’ of human flesh and blood, and in sap and savour (rasa) rather than in arid and lifeless ideas. In an extensive discussion of the matter in her book Ideas and the Novel, the American novelist Mary McCarthy observed that ‘ideas are still today felt to be unsightly in the novel’ though that was not so in ‘former days’, i.e., in the 18th and 19th centuries. Her formulation of the precise nature of the incompatibility between ideas on the one hand and the novel on the other betrays perhaps a divided conscience in the matter and a sense of dilemma shared by many writers and readers : ‘An idea cannot have loose ends, but a novel, I almost think, needs them. Nevertheless, there is enough in common for the novelists to feel… the attraction of ideas while taking up arms against them – most often with weapons of mockery.’",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "Mary McCarthy's formulation is said to betray 'a divided conscience in the matter and a sense of dilemma' about ideas in novels. Option (C) is the opposite, since she speaks of incompatibility between ideas and the novel.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "When in a group of propositions, one proposition is claimed to follow from the others, that group of propositions is called",
+   "options": [
+    "An argument",
+    "A valid argument",
+    "An explanation",
+    "An invalid argument"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "In logic, an argument is any group of propositions in which one (the conclusion) is claimed to follow from the others (the premises). Whether it is valid or invalid is a further question, and an explanation tries to account for a fact rather than prove it.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "Namita and Samita are brilliant and studious. Anita and Karabi are obedient and irregular. Babita and Namita are irregular but brilliant. Samita and Kabita are regular and obedient. Who among them is/are brilliant, obedient, regular and studious ?",
+   "options": [
+    "Samita alone",
+    "Namita and Samita",
+    "Kabita alone",
+    "Anita alone"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Samita is brilliant and studious (with Namita) and regular and obedient (with Kabita), so she has all four qualities. Namita is irregular, Kabita is not said to be brilliant or studious, and Anita is irregular.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "Warrior is related to sword, carpenter is related to saw, farmer is related to plough. In the same way, the author is related to",
+   "options": [
+    "Book",
+    "Fame",
+    "Reader",
+    "Pen"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Each pair links a worker to the tool used in the work: warrior–sword, carpenter–saw, farmer–plough. An author's working tool is the pen; the book is the product, not the tool.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "Given below is a diagram of three circles A, B and C over-lapping each other. The circle A represents the class of honest people, the circle B represents the class of sincere people and circle C represents the class of politicians. p, q, r, s, U, X, Y represent different regions. Select the code that represents the region indicating the class of honest politicians who are not sincere.\nCodes :",
+   "options": [
+    "X",
+    "q",
+    "p",
+    "s"
+   ],
+   "passage": null,
+   "figure": true,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Honest politicians lie in the overlap of A (honest) and C (politicians); those who are not sincere must be outside B. In the diagram, that is region s, between A and C only; p lies inside all three circles.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "“A man ought no more to value himself for being wiser than a woman if he owes his advantage to a better education, than he ought to boast of his courage for beating a man when his hands were tied.”\nThe above passage is an instance of",
+   "options": [
+    "Deductive argument",
+    "Hypothetical argument",
+    "Analogical argument",
+    "Factual argument"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "The passage compares an unearned advantage from better education with the 'courage' of beating a man whose hands are tied, and argues that both are equally unworthy of pride. Reasoning from such a comparison is an analogical argument.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "By which of the following proposition, the proposition ‘wise men are hardly afraid of death’ is contradicted ?",
+   "options": [
+    "Some wise men are afraid of death.",
+    "All wise men are afraid of death.",
+    "No wise men is afraid of death.",
+    "Some wise men are not afraid of death."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'Wise men are hardly afraid of death' is read as the universal negative 'No wise men are afraid of death' (E proposition). The contradictory of an E proposition is the particular affirmative I: 'Some wise men are afraid of death'. 'All wise men are afraid of death' is only its contrary.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "What is the percentage (%) growth of CO2 emissions from power sector during 2005 to 2009 ?",
+   "options": [
+    "60",
+    "50",
+    "40",
+    "80"
+   ],
+   "passage": "For a country CO2 emissions (million metric tons) from various sectors are given in the following table. Answer the questions (24 to 29) based on the data given :\nCO2 emissions (million metric tons)\nYear | Power | Industry | Commercial | Agriculture | Domestic\n2005 | 500 | 200 | 150 | 80 | 100\n2006 | 600 | 300 | 200 | 90 | 110\n2007 | 650 | 320 | 250 | 100 | 120\n2008 | 700 | 400 | 300 | 150 | 150\n2009 | 800 | 450 | 320 | 200 | 180",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Power sector emissions rose from 500 to 800 million tonnes, an increase of 300. 300 ÷ 500 × 100 = 60%.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "Which sector has recorded maximum growth in CO2 emissions during 2005 to 2009 ?",
+   "options": [
+    "Power",
+    "Industry",
+    "Commercial",
+    "Agriculture"
+   ],
+   "passage": "For a country CO2 emissions (million metric tons) from various sectors are given in the following table. Answer the questions (24 to 29) based on the data given :\nCO2 emissions (million metric tons)\nYear | Power | Industry | Commercial | Agriculture | Domestic\n2005 | 500 | 200 | 150 | 80 | 100\n2006 | 600 | 300 | 200 | 90 | 110\n2007 | 650 | 320 | 250 | 100 | 120\n2008 | 700 | 400 | 300 | 150 | 150\n2009 | 800 | 450 | 320 | 200 | 180",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Growth from 2005 to 2009: Agriculture 80 to 200 (+150%), Industry 200 to 450 (+125%), Commercial 150 to 320 (+113%), Power 500 to 800 (+60%). Agriculture has the maximum percentage growth; in absolute terms Power grew most (+300), so the question is read as percentage growth.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "By what percentage (%), the total emissions of CO2 have increased from 2005 to 2009 ?",
+   "options": [
+    "~89.32%",
+    "~57.62%",
+    "~40.32%",
+    "~113.12%"
+   ],
+   "passage": "For a country CO2 emissions (million metric tons) from various sectors are given in the following table. Answer the questions (24 to 29) based on the data given :\nCO2 emissions (million metric tons)\nYear | Power | Industry | Commercial | Agriculture | Domestic\n2005 | 500 | 200 | 150 | 80 | 100\n2006 | 600 | 300 | 200 | 90 | 110\n2007 | 650 | 320 | 250 | 100 | 120\n2008 | 700 | 400 | 300 | 150 | 150\n2009 | 800 | 450 | 320 | 200 | 180",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Total emissions were 1030 in 2005 and 1950 in 2009. The increase is 920 ÷ 1030 × 100 ≈ 89.32%.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "What is the average annual growth rate of CO2 emissions in power sector ?",
+   "options": [
+    "~12.57%",
+    "~16.87%",
+    "~30.81%",
+    "~50.25%"
+   ],
+   "passage": "For a country CO2 emissions (million metric tons) from various sectors are given in the following table. Answer the questions (24 to 29) based on the data given :\nCO2 emissions (million metric tons)\nYear | Power | Industry | Commercial | Agriculture | Domestic\n2005 | 500 | 200 | 150 | 80 | 100\n2006 | 600 | 300 | 200 | 90 | 110\n2007 | 650 | 320 | 250 | 100 | 120\n2008 | 700 | 400 | 300 | 150 | 150\n2009 | 800 | 450 | 320 | 200 | 180",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Annual growth of power-sector emissions was 20% (2006), 8.33% (2007), 7.69% (2008) and 14.29% (2009); their average is about 12.57%. The compound annual rate is close (about 12.5%), whereas 60% is the total growth over four years.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "What is the percentage contribution of power sector to total CO2 emissions in the year 2008 ?",
+   "options": [
+    "~30.82%",
+    "~41.18%",
+    "~51.38%",
+    "~60.25%"
+   ],
+   "passage": "For a country CO2 emissions (million metric tons) from various sectors are given in the following table. Answer the questions (24 to 29) based on the data given :\nCO2 emissions (million metric tons)\nYear | Power | Industry | Commercial | Agriculture | Domestic\n2005 | 500 | 200 | 150 | 80 | 100\n2006 | 600 | 300 | 200 | 90 | 110\n2007 | 650 | 320 | 250 | 100 | 120\n2008 | 700 | 400 | 300 | 150 | 150\n2009 | 800 | 450 | 320 | 200 | 180",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "In 2008 the total is 700 + 400 + 300 + 150 + 150 = 1700. Power's share is 700 ÷ 1700 ≈ 41.18%.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "In which year, the contribution (%) of industry to total sectoral CO2 emissions was minimum ?",
+   "options": [
+    "2005",
+    "2006",
+    "2007",
+    "2009"
+   ],
+   "passage": "For a country CO2 emissions (million metric tons) from various sectors are given in the following table. Answer the questions (24 to 29) based on the data given :\nCO2 emissions (million metric tons)\nYear | Power | Industry | Commercial | Agriculture | Domestic\n2005 | 500 | 200 | 150 | 80 | 100\n2006 | 600 | 300 | 200 | 90 | 110\n2007 | 650 | 320 | 250 | 100 | 120\n2008 | 700 | 400 | 300 | 150 | 150\n2009 | 800 | 450 | 320 | 200 | 180",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Industry's share of the total was about 19.4% in 2005 (200/1030), 23.1% in 2006, 22.2% in 2007, 23.5% in 2008 and 23.1% in 2009. The minimum is in 2005.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "Symbols A-F are used in which one of the following ?",
+   "options": [
+    "Binary number system",
+    "Decimal number system",
+    "Hexadecimal number system",
+    "Octal number system"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "The hexadecimal (base-16) system uses digits 0–9 plus the symbols A–F for values 10–15. Binary uses only 0 and 1, octal 0–7 and decimal 0–9.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "Which one of the following is not a search engine ?",
+   "options": [
+    "Google",
+    "Chrome",
+    "Yahoo",
+    "Bing"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "Chrome is Google's web browser, used to display web pages. Google, Yahoo and Bing are search engines.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "CSS stands for",
+   "options": [
+    "Cascading Style Sheets",
+    "Collecting Style Sheets",
+    "Comparative Style Sheets",
+    "Comprehensive Style Sheets"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "CSS stands for Cascading Style Sheets, the language used to style the presentation of web pages written in HTML. The other expansions are invented.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "MOOC stands for",
+   "options": [
+    "Media Online Open Course",
+    "Massachusetts Open Online Course",
+    "Massive Open Online Course",
+    "Myrind Open Online Course"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c03-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c03",
+   "difficulty": "easy",
+   "explanation": "MOOC stands for Massive Open Online Course: online courses open to very large numbers of learners. In India SWAYAM is the national MOOC platform (launched after this exam, in 2017).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Binary equivalent of decimal number 35 is",
+   "options": [
+    "100011",
+    "110001",
+    "110101",
+    "101011"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "35 = 32 + 2 + 1 = 2⁵ + 2¹ + 2⁰, so in binary it is 100011. For comparison, 110001 = 49, 110101 = 53 and 101011 = 43.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "gif, jpg, bmp, png are used as extensions for files which store",
+   "options": [
+    "audio data",
+    "image data",
+    "video data",
+    "text data"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "GIF, JPG (JPEG), BMP and PNG are all image file formats. Audio uses extensions like mp3 or wav, video uses mp4 or avi, and text uses txt.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "Which of the anthropogenic activity accounts for more than 2/3rd of global water consumption ?",
+   "options": [
+    "Agriculture",
+    "Hydropower generation",
+    "Industry",
+    "Domestic and Municipal usage"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c02-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c02",
+   "difficulty": "easy",
+   "explanation": "Agriculture, mainly irrigation, accounts for about 70% of global freshwater withdrawals, i.e. more than two-thirds. Industry takes roughly a fifth and domestic/municipal use roughly a tenth.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "One of the anthropogenic sources of gaseous pollutants chlorofluorocarbons (CFCs) in air is",
+   "options": [
+    "Cement industry",
+    "Fertiliser industry",
+    "Foam industry",
+    "Pesticide industry"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "CFCs were widely used as blowing agents in making foams (as well as in refrigerants and aerosol propellants), so the foam industry is a source. Cement, fertiliser and pesticide industries are not significant CFC sources.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "In terms of total CO2 emissions from a country, identify the correct sequence :",
+   "options": [
+    "U.S.A. > China > India > Russia",
+    "China > U.S.A. > India > Russia",
+    "China > U.S.A. > Russia > India",
+    "U.S.A. > China > Russia > India"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t02",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "By the time of this 2014 exam, China was the largest emitter of CO2, followed by the USA, with India third, having overtaken Russia in the late 2000s. So China > USA > India > Russia.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "Match List – I and List – II and identify the correct code :\nList – I | List – II\na. World Health Day | i. 16th September\nb. World Population Day | ii. 1st December\nc. World Ozone Day | iii. 11th July\nd. World AIDS Day | iv. 7th April\nCodes :\na b c d",
+   "options": [
+    "i ii iii iv",
+    "iv iii i ii",
+    "ii iii iv i",
+    "iii iv ii i"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "topicId": "ugc-p1-u09-c06-t02",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c06",
+   "difficulty": "easy",
+   "explanation": "World Health Day is 7 April (iv), World Population Day 11 July (iii), World Ozone Day 16 September (i) and World AIDS Day 1 December (ii). That gives iv, iii, i, ii.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "The cyclone ‘Hudhud’ hit the coast of which State ?",
+   "options": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Kerala",
+    "Gujarat"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "easy",
+   "explanation": "Cyclone Hudhud made landfall near Visakhapatnam, Andhra Pradesh, in October 2014, causing extensive damage. It did not hit Karnataka, Kerala or Gujarat.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "Which of the following is not a renewable natural resource ?",
+   "options": [
+    "Clean air",
+    "Fresh water",
+    "Fertile soil",
+    "Salt"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "Clean air, fresh water and fertile soil are renewed through natural cycles. Salt is treated here as a mineral resource that is not renewed on human time scales, making it the non-renewable option, though sea salt is in practice abundant.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "The maximum number of fake institutions / universities as identified by the UGC in the year 2014 are in the State / Union territory of",
+   "options": [
+    "Bihar",
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Delhi"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "The UGC's 2014 list of fake universities placed the largest number in Uttar Pradesh, ahead of Delhi. This is a time-specific fact; UGC updates the list from year to year.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Which of the following institutions are empowered to confer or grant degrees under the UGC Act, 1956 ?\n1. A university established by an Act of Parliament.\n2. A university established by an Act of Legislature.\n3. A university / institution established by a linguistic minority.\n4. An institution which is a deemed to be university.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "1 and 2",
+    "1, 2 and 3",
+    "1, 2 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Section 22 of the UGC Act lets only universities set up by a Central, State or Provincial Act, institutions deemed to be universities under Section 3, and institutions specially empowered by Parliament confer degrees. Being founded by a linguistic minority does not by itself confer that right, so the answer is 1, 2 and 4.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Which of the following are the tools of good governance ?\n1. Social Audit\n2. Separation of Powers\n3. Citizen’s Charter\n4. Right to Information\nSelect the correct answer from the codes given below :",
+   "options": [
+    "1, 3 and 4",
+    "2, 3 and 4",
+    "1 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Social audit, Citizen's Charter and the Right to Information are specific administrative tools that promote transparency, accountability and citizen participation. Separation of powers is a broad constitutional principle rather than a governance tool, although some sources include it, so the suggestion is tentative.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "Which of the following powers, the President has in relation to Lok Sabha ?\n1. Summoning\n2. Adjournment – sine die\n3. Prorogation\n4. Dissolution\nSelect the correct answer from the codes given below :",
+   "options": [
+    "1 and 4",
+    "1, 2 and 3",
+    "1, 3 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Under Article 85 the President summons and prorogues the Houses and can dissolve the Lok Sabha. Adjournment, including adjournment sine die, is done by the presiding officer (the Speaker), not the President.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "The interval between two sessions of parliament must not exceed",
+   "options": [
+    "3 months",
+    "6 months",
+    "4 months",
+    "100 days"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Article 85 of the Constitution requires that six months must not pass between the last sitting of one session and the first sitting of the next. So Parliament must meet at least twice a year.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Right to Privacy as a Fundamental Right is implied in",
+   "options": [
+    "Right to Freedom",
+    "Right to Life and Personal Liberty",
+    "Right to Equality",
+    "Right against Exploitation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Courts have read the right to privacy into Article 21 (Right to Life and Personal Liberty); a nine-judge bench confirmed it as a fundamental right in 2017 (after this exam). It is not derived chiefly from the rights to equality or against exploitation.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which of the following organizations deals with ‘capacity building program’ on Educational Planning ?",
+   "options": [
+    "NCERT",
+    "UGC",
+    "NAAC",
+    "NUEPA"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "NUEPA (National University of Educational Planning and Administration, now NIEPA) runs capacity-building programmes in educational planning and administration. NCERT focuses on school curriculum, UGC on funding universities and NAAC on accreditation.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "“Education is the manifestation of perfection already in man” was stated by",
+   "options": [
+    "M.K. Gandhi",
+    "R.N. Tagore",
+    "Swami Vivekanand",
+    "Sri Aurobindo"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c04-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c04",
+   "difficulty": "easy",
+   "explanation": "'Education is the manifestation of the perfection already in man' is a well-known definition by Swami Vivekananda. Gandhi described education as drawing out the best in body, mind and spirit.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Which of the following is not a prescribed level of teaching ?",
+   "options": [
+    "Memory",
+    "Understanding",
+    "Reflective",
+    "Differentiation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "easy",
+   "explanation": "The three recognised levels of teaching are memory (Herbart), understanding (Morrison) and reflective (Hunt). 'Differentiation' is not a level of teaching.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "Maximum participation of students during teaching is possible through",
+   "options": [
+    "Lecture method",
+    "Demonstration method",
+    "Inductive method",
+    "Textbook method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "medium",
+   "explanation": "In the inductive method students observe examples and work out the general rule themselves, which requires active participation. Lecture and textbook methods are teacher- or text-centred, and in demonstration students mostly watch.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "Diagnostic evaluation ascertains",
+   "options": [
+    "Students performance at the beginning of instructions.",
+    "Learning progress and failures during instructions.",
+    "Degree of achievement of instructions at the end.",
+    "Causes and remedies of persistent learning problems during instructions."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "medium",
+   "explanation": "Diagnostic evaluation identifies the causes of persistent learning difficulties so that remedial measures can be planned. Option (B) describes formative evaluation, (A) placement evaluation and (C) summative evaluation.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "Instructional aids are used by the teacher to",
+   "options": [
+    "glorify the class",
+    "attract the students",
+    "clarify the concepts",
+    "ensure discipline"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "easy",
+   "explanation": "Instructional aids such as charts, models and videos are used to make concepts clear and concrete. Attracting attention is a side benefit, while 'glorifying the class' or 'ensuring discipline' is not their purpose.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "Attitude of the teacher that affects teaching pertains to",
+   "options": [
+    "Affective domain",
+    "Cognitive domain",
+    "Connative domain",
+    "Psychomotor domain"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Attitudes, feelings, values and interests belong to the affective domain of Bloom's taxonomy. The cognitive domain covers knowledge and thinking, and the psychomotor domain covers physical skills.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "When planning to do as social research, it is better to",
+   "options": [
+    "approach the topic with an open mind",
+    "do a pilot study before getting stuck into it",
+    "be familiar with literature on the topic",
+    "forget about theory because this is a very practical"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "Before planning a social research project the researcher should be familiar with the existing literature on the topic, which shapes the research question and design. Keeping an open mind and doing a pilot study are also sensible, so this suggestion is uncertain; forgetting about theory is clearly wrong.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "When academicians are called to deliver lecture or presentation to an audience on certain topics or a set of topics of educational nature, it is called",
+   "options": [
+    "Training Program",
+    "Seminar",
+    "Workshop",
+    "Symposium"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "medium",
+   "explanation": "A seminar is a session in which academics present lectures or papers on an educational topic to an audience, usually followed by discussion. A workshop is hands-on, a training programme builds specific skills, and a symposium is a set of short presentations by several experts on one theme.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "The core elements of a dissertation are",
+   "options": [
+    "Introduction; Data Collection; Data Analysis; Conclusions and Recommendations",
+    "Executive Summary; Literature review; Data gathered; Conclusions; Bibliography",
+    "Research Plan; Research Data; Analysis; References",
+    "Introduction; Literature Review; Research Methodology; Results; Discussion and Conclusion"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "medium",
+   "explanation": "The standard structure of a dissertation is Introduction, Literature Review, Research Methodology, Results, and Discussion and Conclusion. The other options leave out the literature review or methodology, or include items such as an executive summary that belong to reports.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "What is a Research Design ?",
+   "options": [
+    "A way of conducting research that is not grounded in theory.",
+    "The choice between using qualitative or quantitative methods.",
+    "The style in which you present your research findings e.g. a graph.",
+    "A framework for every stage of the collection and analysis of data."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "A research design is the overall framework or plan that guides the collection and analysis of data. Choosing between qualitative and quantitative methods is only one decision within it, and presentation style is a separate matter.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "‘Sampling Cases’ means",
+   "options": [
+    "Sampling using a sampling frame",
+    "Identifying people who are suitable for research",
+    "Literally the researcher’s brief case",
+    "Sampling of people, newspapers, television programmes etc."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "In social research the 'cases' that are sampled are not only people; they can also be newspapers, television programmes, organisations or documents. So sampling cases means selecting such units, not just finding suitable people or using a sampling frame.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "The frequency distribution of a research data which is symmetrical in shape similar to a normal distribution but center peak is much higher, is",
+   "options": [
+    "Skewed",
+    "Mesokurtic",
+    "Leptokurtic",
+    "Platykurtic"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "medium",
+   "explanation": "A symmetrical distribution with a much higher, sharper central peak than the normal curve is leptokurtic. The normal curve is mesokurtic, a flatter one is platykurtic, and 'skewed' refers to asymmetry.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

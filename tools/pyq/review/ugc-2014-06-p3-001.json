@@ -1,0 +1,1955 @@
+{
+ "paperId": "ugc-2014-06-p3-001",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-22",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "Which of the following are the basic assumptions of cardinal utility analysis ?\nI. Utility is a measurable and quantifiable entity.\nII. Marginal utility of money changes with changes in real income.\nIII. Utilities derived from various goods are inter-dependent.\nIV. The use of introspective method in judging the behaviour of marginal utility.\nCodes :",
+   "options": [
+    "I and II are correct.",
+    "I and III are correct.",
+    "I and IV are correct.",
+    "I, III and IV are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Cardinal utility analysis assumes utility can be measured in cardinal units (I) and that the consumer's own introspection reveals how marginal utility behaves (IV). It also assumes the marginal utility of money is constant and that utilities of different goods are independent, so II and III are not its assumptions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "Engel Curve denotes",
+   "options": [
+    "various amounts of a good which a consumer would be willing to purchase at various price levels.",
+    "various amounts of a good which a consumer would be willing to purchase at various income levels.",
+    "various amounts of a good purchased when the price of its substitutes tend to rise.",
+    "the relationship between income effect and substitution effect."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "An Engel curve shows the quantity of a good the consumer buys at different levels of income, holding prices constant. It is derived from the income-consumption curve, not from price changes.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "A producer is said to be operating with excess capacity",
+   "options": [
+    "when he produces an output greater than that given by the minimum Average Total Cost",
+    "when he produces an output greater than at given by the maximum Average Total Cost",
+    "When he produces an output equal to that given by the minimum Average Total Cost",
+    "When he produces an output smaller than that given by the Minimum Average Total Cost"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Excess capacity means the firm produces less than the output at which average total cost is at its minimum, as under monopolistic competition where the tangency with the downward-sloping demand curve lies to the left of minimum ATC.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Assertion (A) : Harvey Leibenstein asserted that marginal conditions required for economic efficiency are not usually satisfied in practice.\nReason (R) : People are not fully motivated towards maximization or minimization.\nCodes :",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "(A) is correct, but (R) is not correct.",
+    "Both (A) and (R) are correct, but (R) is incorrect explanation of (A).",
+    "(R) is correct, but (A) is incorrect."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In his X-efficiency theory Leibenstein argued that firms usually do not operate at the efficiency frontier. He traced this to the fact that people (managers and workers) are not fully motivated to maximise or minimise, so R explains A.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "A graphical illustration used to explain efficiency conditions and demonstrates how the allocations of some goods and resources can be improved through exchange is called",
+   "options": [
+    "production possibility curves",
+    "social indifference curves",
+    "Edgeworth box diagram",
+    "Phillips curve"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Edgeworth box diagram shows the allocation of given quantities of two goods (or inputs) between two parties and shows how exchange can move the allocation onto the contract curve, where Pareto efficiency conditions hold.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Match the following :\nList – I | List – II\na. A double Kaldor-Hicks Test | 1. A. Bergson\nb. Compensation Principle | 2. K.J. Arrow\nc. Social Welfare function | 3. T. Scitovsky\nd. Impossibility theorem | 4. Kaldor-Hicks\nCodes :\n   a b c d",
+   "options": [
+    "4 1 3 2",
+    "3 4 1 2",
+    "3 4 2 1",
+    "4 3 2 1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Scitovsky proposed the double (reversal) Kaldor-Hicks test; the compensation principle is due to Kaldor and Hicks; the social welfare function was introduced by Bergson; and the impossibility theorem is Arrow's. This gives a-3, b-4, c-1, d-2.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 4,
+   "text": "The oligopoly model in which the businessman assumes that his competitors output are fixed and simultaneously decide how much to produce is",
+   "options": [
+    "Cournot oligopoly model",
+    "Stackelberg oligopoly model",
+    "Chamberlin’s oligopoly model",
+    "Bertrand oligopoly model"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In the Cournot duopoly model each firm takes its rival's output as fixed and chooses its own output simultaneously. In the Stackelberg model one firm leads, and in the Bertrand model firms choose prices.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 4,
+   "text": "According to Game Theory, if increased advertising, raises costs more than revenues and the profits of both firms decline, we have a",
+   "options": [
+    "Positive-sum game",
+    "Non zero-sum game",
+    "Zero-sum game",
+    "Negative-sum game"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "If increased advertising raises costs more than revenues so that the profits of both firms fall, the players' combined payoff falls. This is a negative-sum game.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 4,
+   "text": "Arrows impossibility theorem implies",
+   "options": [
+    "Any social decision rule should not violates the requirements of rational choice.",
+    "Any social decision rule must violate atleast one of the requirements of rational choice.",
+    "Any social decision rule must violate all the requirements of rational choice.",
+    "It is impossible to violate social decision rules."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Arrow showed that no social decision rule can satisfy all of his reasonable conditions (unrestricted domain, Pareto principle, independence of irrelevant alternatives, non-dictatorship) at once. So any rule must violate at least one of the requirements of rational social choice.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 4,
+   "text": "‘Bandwagon effect’ is found in",
+   "options": [
+    "Relative Income hypothesis",
+    "Permanent Income hypothesis",
+    "Life cycle Hypothesis",
+    "Absolute Income hypothesis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Duesenberry's relative income hypothesis holds that a household's consumption depends on that of others (the demonstration or bandwagon effect) and on its own past peak income. The bandwagon effect is therefore associated with the relative income hypothesis.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "page": 4,
+   "text": "Let the consumption function in life cycle hypothesis be represented as\nC = (w/(w + e)) ȳ\nwhere e = number of post retirement years of living.\nȳ = average annual income during the working period\nThen Marginal Propensity to Consume (MPC) is represented by the equation :",
+   "options": [
+    "(1/(w + e)) (Σy)",
+    "(w/(w + e)) (∂ȳ/∂y)",
+    "(w/(w + e)) (ȳ/y)",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Consumption depends on average lifetime income ȳ, spread over the w + e years of remaining life. The MPC out of current income y is the derivative of C with respect to y, (w/(w + e))(∂ȳ/∂y): the share w/(w + e) multiplied by how far current income raises average income.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 4,
+   "text": "Complete the statements given in List – I with there given in List – II :\nList – I | List – II\na. Instantaneous adjustment of income with investment spending occurs in | 1. MPC is smaller\nb. Consumption lags income by one period in | 2. increase in investment expenditure is once-for-all\nc. Value of investment multiplier is zero when | 3. state multiplier\nd. Major portion of multiplier is realized in fewer periods when | 4. dynamic multiplier\nCodes :\n   a b c d",
+   "options": [
+    "3 4 1 2",
+    "3 4 2 1",
+    "4 3 1 2",
+    "2 3 1 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Instantaneous adjustment is assumed in the static (comparative static) multiplier, while a one-period consumption lag gives the dynamic or period multiplier. A once-for-all rise in investment raises income only temporarily, so its long-run multiplier effect is zero. With a smaller MPC the multiplier is small and most of it is realised in a few periods. This gives a-3, b-4, c-2, d-1.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 6,
+   "text": "Assertion (A) : The individual speculative demand for money is a discontinuous one.\nReason (R) : Because the aggregate speculative demand for money function is smooth downward sloping with liquidity trap at extremely low interest rates.\nCodes :",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A).",
+    "(A) is correct, but (R) is incorrect.",
+    "(A) is incorrect, but (R) is correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "In Keynes's theory each individual holds either all bonds or all money depending on whether the rate is above or below his critical rate, so individual speculative demand is a discontinuous step function. The aggregate demand is smooth and downward sloping, with a liquidity trap, because critical rates differ across people. Both are true, but the smoothness of the aggregate does not explain the discontinuity of the individual curve.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "page": 6,
+   "text": "Transaction Cost is also called",
+   "options": [
+    "Shoe Leather Cost",
+    "Menu Cost",
+    "Opportunity Cost of holding cash",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key treats transaction cost as shoe-leather cost: the cost of the extra trips to the bank and the time spent managing cash when people economise on money holdings. Menu cost is the cost of changing prices.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 6,
+   "text": "Given the consumption function, C = 0.8Y, and the investment function I = 102 – 0.2i, then the IS-curve is",
+   "options": [
+    "Y = 500 – 10i",
+    "Y = 450 – i",
+    "Y = 510 – i",
+    "Y = 505 – 2i"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Goods-market equilibrium requires Y = C + I = 0.8Y + 102 − 0.2i. So 0.2Y = 102 − 0.2i, which gives the IS curve Y = 510 − i.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 6,
+   "text": "Match the premise given in List – I with that in List – II :\nList – I | List – II\na. Price expectations are static | 1. Okun’s law\nb. Price expectations are adaptive | 2. Phillips Curve\nc. People do not make systematic errors | 3. Natural Rate of unemployment hypothesis\nd. Deviations of output from its natural rate is inversely related to the deviation of unemployment rate from its natural level | 4. Rational expectations hypothesis\nCodes :\n   a b c d",
+   "options": [
+    "2 3 4 1",
+    "4 3 2 1",
+    "1 3 4 2",
+    "4 2 1 3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The original Phillips curve implicitly assumes static price expectations; Friedman–Phelps's natural-rate hypothesis uses adaptive expectations; the rational expectations hypothesis assumes people make no systematic errors; and Okun's law relates the output gap inversely to the unemployment gap. So a-2, b-3, c-4, d-1.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 6,
+   "text": "Given that the increment in aggregate demand (Y) per unit of time, t, is given by the equation\n[∂Y/∂t]d = (1/(1 – MPC)) [∂I/∂t]\nand the increment in supply of output is represented by the equation\n[∂Y/∂t]s = σ ∂k/∂t\nWhere MPC = Marginal Propensity to Consume, ∂I/∂t & ∂k/∂t are change in investment & capital stock respectively, per unit of time, then the capacity creating effect or Domar effect of investment following goods market equilibrium equals",
+   "options": [
+    "σ (1 – MPC)",
+    "σ (1/(1 – MPC))",
+    "(1/σ) (1 – MPC)",
+    "(1/σ) · (1/(1 – MPC))"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "In the Domar model, capacity grows by σ times net investment (∂k/∂t = I), while demand grows by the multiplier times the change in investment. Setting the two equal gives (∂I/∂t)/I = σ(1 – MPC) = σs. This is the rate at which investment must grow for the capacity created to be fully used.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 6,
+   "text": "When the aggregate supply schedule is positively sloped, continuous increases in the nominal money supply, ceteris parilus, result in",
+   "options": [
+    "No change in the price level and proportional increases in real output.",
+    "No change in real output and proportional increases in the price level.",
+    "An increase in the price level and real output.",
+    "An increase in the price level and a decrease in real output."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "With an upward-sloping aggregate supply curve, a rise in nominal money shifts aggregate demand to the right and moves the economy along the supply curve. Both the price level and real output rise; neither is fully unchanged.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "page": 6,
+   "text": "“Golden Age” as per Mrs. Joan Robinson is (where ∆N/N is growth rate of population and ∆K/K is growth rate of capital)",
+   "options": [
+    "∆N/N = ∆K/K",
+    "∆N/N > ∆K/K",
+    "∆N/N < ∆K/K",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Joan Robinson called it a 'golden age' when the economy grows at a steady rate with full employment, so that the capital stock grows at the same rate as the labour force: ∆K/K = ∆N/N.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 8,
+   "text": "A technical change is neutral if MPK/MPL remains unchanged at constant K/L ratio :",
+   "options": [
+    "Harrod",
+    "Hicks",
+    "Solow",
+    "Kaldor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Hicks-neutral technical progress leaves the ratio of marginal products MPK/MPL (the marginal rate of technical substitution) unchanged at a constant capital-labour ratio. Harrod neutrality instead holds the capital-output ratio constant at a given rate of profit, and Solow neutrality holds the labour-output ratio constant.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 8,
+   "text": "Concept of disembodied technical change is associated with\nI. Abramovitz\nII. Kaldor\nIII. Kendrick\nIV. Solow",
+   "options": [
+    "I and II",
+    "III and IV",
+    "I, III and IV",
+    "II, III and IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Disembodied technical change (the 'residual' in output growth that is not due to inputs) is associated with the growth-accounting work of Abramovitz, Kendrick and Solow. Kaldor is known instead for the technical progress function, in which technical progress is embodied in capital accumulation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "page": 8,
+   "text": "Joan Robinson’s growth model deals with\nI. Desired growth rate\nII. Possible growth rate\nIII. Natural growth rate\nIV. Warranted growth rate\nCodes :",
+   "options": [
+    "I and III",
+    "II and IV",
+    "I and II",
+    "III and IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Joan Robinson's growth model uses the desired rate of accumulation (the rate firms wish to achieve) and the possible rate (the rate allowed by the inflation barrier). Natural and warranted growth rates are Harrod's concepts.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 8,
+   "text": "Assertion (A) : To Marx, it is surplus labour that lead to capital accumulation.\nReason (R) : The difference between actual labour and subsistence labour that a labourer puts in for which he receives nothing is surplus labour.\nCodes :",
+   "options": [
+    "(A) is correct, but (R) is not the correct reason for (A).",
+    "(A) is correct and (R) is incorrect.",
+    "Both (A) and (R) are correct.",
+    "Both (A) and (R) are incorrect."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "For Marx, capitalists appropriate the surplus value created by surplus labour and reinvest it, which drives capital accumulation. Surplus labour is the labour time beyond what is needed to produce the worker's subsistence, for which he is not paid. Both statements are correct, as the official key holds.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "page": 8,
+   "text": "Arrange the “Structural Development Processes” in a sequential order :\nI. Resource Allocation Processes\nII. Accumulation Process\nIII. Distributional Processes\nIV. Demographic Processes\nCodes :",
+   "options": [
+    "I, IV, II, III",
+    "II, I, IV, III",
+    "III, II, I, IV",
+    "IV, III, I, II"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "In Chenery and Syrquin's 'Patterns of Development', structural change is grouped into accumulation processes, resource allocation processes, and then demographic and distributional processes. This order is II, I, IV, III.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 8,
+   "text": "Match the items in List – I with List – II :\nList – I | List – II\na. MPL is zero in overpopulated economies | 1. Gunnar Myrdal\nb. Two gap model | 2. J.E. Mead\nc. Critical growth rate | 3. Arthur Lewis\nd. Backwash effects | 4. Hollis Chenery & others\nCodes :\n   a b c d",
+   "options": [
+    "1 3 4 2",
+    "3 4 2 1",
+    "2 1 3 4",
+    "4 2 1 3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Lewis's model of surplus labour assumes zero marginal product of labour in overpopulated economies; the two-gap model is due to Chenery and Strout; the critical growth rate is attributed in the key to J.E. Meade; and backwash effects are Myrdal's concept. So a-3, b-4, c-2, d-1.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 8,
+   "text": "Match the items in List – I with List – II :\nList – I | List – II\na. Learning by doing | 1. Kaldor\nb. Biased Technical Progress | 2. Karl Sax\nc. Co-efficient of sensitivity of income distribution | 3. Kenneth J. Arrow\nd. Theory of Demographic Transition : Four stages of Population growth | 4. Joan Robinson\nCodes :\n   a b c d",
+   "options": [
+    "3 4 1 2",
+    "1 3 2 4",
+    "2 1 4 3",
+    "4 2 3 1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Learning by doing is Arrow's model; Joan Robinson analysed biased technical progress; the coefficient of sensitivity of income distribution appears in Kaldor's distribution-based growth model; and Karl Sax described demographic transition in four stages. So a-3, b-4, c-1, d-2.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 10,
+   "text": "Assertion (A) : Solow model is a major improvement over Harrod-Domar Model.\nReason (R) : Solow built a model of long run growth without the assumption of fixed proportion in production.\nCodes :",
+   "options": [
+    "(A) is correct, but (R) is not the correct reason of (A).",
+    "(A) is not correct, but (R) is correct.",
+    "Both (A) and (R) are correct.",
+    "Both (A) and (R) are not correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Solow replaced the Harrod-Domar assumption of fixed factor proportions with a production function that allows substitution between capital and labour. This removes the 'knife-edge' instability, so the model is an improvement and the reason is correct.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 10,
+   "text": "The concentrations effect explained in Peacock-Wiseman hypothesis implies",
+   "options": [
+    "public expenditure does not increase in smooth and continuous manner",
+    "public expenditure increases the necessity of increased revenue",
+    "the Central Government’s economic activity to grow faster than that of subnational Governments",
+    "absolute level of public expenditure increases"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Peacock and Wiseman's concentration effect is the tendency for the economic activity of the central government to grow faster than that of state and local governments, especially after social upheavals. The displacement effect, by contrast, describes the step-like rise in spending.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 10,
+   "text": "A tax imposed upon monopoly profits",
+   "options": [
+    "can be shifted forward",
+    "can be shifted backward",
+    "can be shifted both forward and backward",
+    "cannot be shifted"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A monopolist already sets the profit-maximising price and output, where MR = MC. A lump-sum tax on profits does not change MR or MC, so price and output stay the same and the tax cannot be shifted.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 10,
+   "text": "The plan expenditure on Revenue Account of the Union Government includes\nI. Economic Services\nII. Social and community services\nIII. Grants-in-aid to States and Union Territories\nIV. Loans and Advances to finance public enterprises\nCodes :",
+   "options": [
+    "I and II are correct.",
+    "I, II and III are correct.",
+    "I, II and IV are correct.",
+    "I, II, III and IV are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "In the Union budget classification of the time, plan expenditure on revenue account covered economic services, social and community services, and plan grants to States and Union Territories. Loans and advances to public enterprises are capital-account items.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 10,
+   "text": "Debt obligations of Government of India (Government liabilities)\nI. State Provident Funds\nII. Small Savings\nIII. Reserve Funds and Deposits\nIV. Consolidated Fund of India\nCodes :",
+   "options": [
+    "II and III are correct.",
+    "I, II and III are correct.",
+    "II, III and IV are correct.",
+    "I, III and IV are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The Union government's liabilities in the public account include State Provident Funds, small savings deposits, and reserve funds and deposits. The Consolidated Fund of India is the government's main account, not a debt obligation.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 10,
+   "text": "Identify the chronology of the following Committees on tax reforms in India :\nI. Committee on Taxation of Agricultural Income and Wealth\nII. Kaldor Proposal for Tax Reform in India\nIII. Taskforces on Direct and Indirect Taxes\nIV. Direct Taxes Administration Enquiry Committee\nCodes :",
+   "options": [
+    "II, I, IV, III",
+    "II, IV, I, III",
+    "II, III, I, IV",
+    "I, III, IV, II"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Kaldor's proposals for Indian tax reform came in 1956, the Direct Taxes Administration Enquiry Committee in 1958–59, the K.N. Raj Committee on Taxation of Agricultural Income and Wealth in 1972, and the Kelkar task forces on direct and indirect taxes in 2002. The order is II, IV, I, III.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 10,
+   "text": "Which of the following are the role of Finance Commissions in India ?\nI. To make recommendations on the distribution of tax proceeds between Centre and States.\nII. To make Recommendations on levying, removing or restructuring of taxes.\nIII. To recommend Grants-in-aid under Article 275 of the Constitution\nIV. To recommend plan and other grants under Article 282 of the Constitution\nCodes :",
+   "options": [
+    "I and II are correct.",
+    "I and III are correct.",
+    "I, III and IV are correct.",
+    "All are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Under Article 280, the Finance Commission recommends how net tax proceeds are shared between the Centre and the States and the grants-in-aid to States under Article 275. Discretionary plan grants under Article 282 and decisions on levying or restructuring taxes are outside its mandate.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "page": 12,
+   "text": "Under a managed floating exchange rate system, the nation’s monetary authorities intervene in foreign exchange markets to",
+   "options": [
+    "smooth out short-run and long-run fluctuations in exchange rates",
+    "keep exchange rates fixed among a group of nations",
+    "smooth out short-run fluctuations in exchange rates",
+    "keep exchange rates flexible"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Under managed floating, the exchange rate is mainly market-determined, but the monetary authorities intervene to smooth out short-run fluctuations without trying to resist long-run trends.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "page": 12,
+   "text": "Euro currency market is a part of a larger global market known as Eurodollar market.",
+   "options": [
+    "Above statement is correct.",
+    "Above statement is not correct.",
+    "Above statement is partially correct.",
+    "Above statement is partially incorrect."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The relationship is the other way round: the Eurodollar market (dollar deposits held outside the US) is part of the larger Eurocurrency market, which covers deposits in any currency held outside its country of issue. So the statement is not correct.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 12,
+   "text": "Match the following :\nList – I | List – II\na. WTO | 1. Provide finance to correct disequilibrium in balance of payments.\nb. IMF | 2. Generally forbids the use of quantitative restrictions in trade.\nc. SAARC | 3. Sanction of soft loans\nd. IDA | 4. Promotes trade among South Asian Countries\nCodes :\n   a b c d",
+   "options": [
+    "1 2 3 4",
+    "2 3 4 1",
+    "2 1 4 3",
+    "3 2 4 1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The WTO (like GATT) generally prohibits quantitative restrictions on trade; the IMF provides finance to correct balance-of-payments disequilibrium; SAARC promotes trade among South Asian countries; and IDA, the World Bank's soft-loan window, gives concessional loans. So a-2, b-1, c-4, d-3.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 12,
+   "text": "A sudden shift from import tariffs to free trade may induce short term unemployment in",
+   "options": [
+    "import competing industries",
+    "industries that are only exporters",
+    "industries that sell domestically as well as export",
+    "industries that neither import nor export"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Removing tariffs exposes import-competing industries to cheaper foreign goods. Their output falls and workers are laid off until resources shift to export or other sectors, so short-term unemployment arises there.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 12,
+   "text": "The immediate cause for the collapse of the Bretton woods system was",
+   "options": [
+    "the expectation that the U.S.A. would soon be forced to devalue the dollar",
+    "the massive flight of liquid capital from the U.S.A.",
+    "the attempt by three small European Central Banks to convert part of their dollar holding into gold at the Federal Reserve Bank.",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In Salvatore's account, the collapse of Bretton Woods in 1971 followed from expectations that the US would devalue the dollar, the resulting massive flight of liquid capital from the US, and attempts by some European central banks to convert dollars into gold at the Federal Reserve. All three together made up the immediate cause.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 12,
+   "text": "A feasible effect of international trade is that",
+   "options": [
+    "a monopoly in the home market becomes an oligopoly in the world market",
+    "an oligopoly in the home market becomes a monopoly in the world market",
+    "a purely competitive firm in the home market becomes an oligopolist",
+    "a purely competitive firm in the home market becomes a monopolist"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Opening to trade exposes a firm that is a monopolist at home to foreign rivals. It then becomes one of a few sellers, an oligopolist, in the world market. Trade increases competition rather than reducing it.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 12,
+   "text": "The European Union has achieved all of the following, except",
+   "options": [
+    "adopted a common fiscal policy for member nations",
+    "established a common system of agricultural price supports",
+    "disbanded all tariffs between its member countries",
+    "levied common tariffs on products imported from non-members"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The EU set up a customs union, with internal tariffs removed and a common external tariff, and a common agricultural policy with price supports. It has not adopted a common fiscal policy: taxation and budgets remain with member states.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 14,
+   "text": "A Foreign Trade Zone (FTZ) is",
+   "options": [
+    "a regional area within which trade with foreign nations is allowed",
+    "a free trade agreement among several nations",
+    "designed to promote exports by deferring import duties on intermediate inputs and waving such duties if the final product is re-exported rather than sold domestically",
+    "designed to limit exports of manufactured goods by placing import taxes on goods made within the zone"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A foreign trade zone is an area where imported intermediate inputs can enter without paying customs duty. Duties are deferred, and waived if the final product is re-exported rather than sold domestically. The aim is to promote exports.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 14,
+   "text": "The formula that shows the correct relationship between\nI. The supply of high powered money (H)\nII. The currency (C)\nIII. The money supply (M)\nIV. Required Reserves (RR)\nV. Excess Reserves (ER)\nVI. Demand deposits (D), is",
+   "options": [
+    "M/H = (D + C)/(C + RR + ER)",
+    "H/M = (D + C)/(C + RR + ER)",
+    "M/(D + C) = (C + RR + ER)/H",
+    "H/M = (C + RR + ER)/D"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Money supply is M = C + D and high-powered money is H = C + RR + ER. So the money multiplier is M/H = (D + C)/(C + RR + ER).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 14,
+   "text": "Which of the following will act as the ‘lender of intermediate resort’ ?",
+   "options": [
+    "RBI",
+    "NABARD",
+    "SBI",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives SBI. In Indian banking literature the RBI is the lender of last resort, while the State Bank of India, as the largest commercial bank and banker to other banks, is described as the 'lender of intermediate resort'.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 14,
+   "text": "According to Gurley and shaw, the various substitutes of currency and commercial bank demand deposits should be assigned different weights according to",
+   "options": [
+    "their degree of replacement",
+    "their degree of substitutability",
+    "their share in the money market",
+    "their share in money supply"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Gurley and Shaw argued that near-money assets issued by non-bank financial intermediaries are close substitutes for money. In measuring money they should be weighted according to their degree of substitutability with currency and demand deposits.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "page": 14,
+   "text": "Assertion (A) : Primary financial markets deals in new financial claims.\nReason (R) : It mobilises savings and supplies new capital to the business units.\nCodes :",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct and (R) is not a correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The primary (new issues) market deals in newly issued securities. Because it handles fresh claims, it channels savings directly into new capital for business, so the official key treats R as explaining A.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 14,
+   "text": "Margin requirement specified under which instruments of monetary policy ?",
+   "options": [
+    "Variable Reserve Requirement",
+    "Statutory Liquidity Requirement",
+    "Selective Credit Controls",
+    "Open Market Operations"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Margin requirements, the gap between a loan and the value of the security pledged, are a selective (qualitative) credit control. They regulate credit for particular purposes rather than the overall volume of credit.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "page": 14,
+   "text": "As per Micro, Small and Medium Enterprise Development Act, 2006, Medium Enterprises are defined as those with investments :",
+   "options": [
+    "< 25 lakhs",
+    "25 lakhs to 5 crores",
+    "5 crores to 10 crores",
+    "> 10 crores"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Under the MSMED Act, 2006, a medium manufacturing enterprise was one with investment in plant and machinery of more than Rs 5 crore and up to Rs 10 crore. Micro meant up to Rs 25 lakh and small Rs 25 lakh to 5 crore.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 16,
+   "text": "Theory of Industrial Location is associated with the names of\nI. Losch\nII. Weber\nIII. Christaller\nIV. Lerner\nCodes :",
+   "options": [
+    "I & II",
+    "I only",
+    "I, II and III",
+    "I, II, III and IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The theory of industrial location is associated with Alfred Weber (least-cost location), August Lösch (market areas) and Walter Christaller (central place theory). Lerner is known for the Lerner index of monopoly power, not location theory.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 16,
+   "text": "The Committees related to industrial licensing policy are\nI. Arjun Sengupta Committee\nII. D.G. Karve Committee\nIII. Subimal Dutt Committee\nIV. R.K. Hazari Committee\nCodes :",
+   "options": [
+    "I and II",
+    "II and III",
+    "III and IV",
+    "I, II and III"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Industrial licensing policy was reviewed by the R.K. Hazari Committee (1967) and the Industrial Licensing Policy Inquiry Committee headed by Subimal Dutt (1969). The D.G. Karve Committee dealt with village and small industries, and the Arjun Sengupta Committee with public sector enterprises.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 16,
+   "text": "Which Industrial Policy Resolution gave the public sector a strategic role in the Indian Economy ?",
+   "options": [
+    "1948",
+    "1956",
+    "1977",
+    "1980"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Industrial Policy Resolution of 1956 reserved Schedule A industries for the state. It gave the public sector the strategic, commanding-heights role in line with the socialistic pattern of society.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "page": 16,
+   "text": "Average industrial growth rate during Tenth Plan period was",
+   "options": [
+    "5.3%",
+    "8.8%",
+    "10.2%",
+    "15.3%"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives 8.8%. Industrial growth picked up strongly in the later years of the Tenth Plan (2002–07), and the period average is reported as about 8–9% per year.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "page": 16,
+   "text": "Suggest the correct choices about the nature of the Environmental Economics :\nI. Nature of Market failure is similar to public goods under public finance.\nII. Willingness to pay can be negative.\nIII. It deals for items which are not used.\nIV. It deals for items which are used.\nCodes :",
+   "options": [
+    "I, II, III & IV",
+    "I, II & III",
+    "II, III & IV",
+    "II & IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The official key gives II, III and IV. Environmental valuation uses willingness to pay, which can be negative for environmental 'bads'. It covers non-use values (existence and option values) as well as use values. The key does not accept statement I as describing environmental economics.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "page": 16,
+   "text": "Which of the following methods would be used for estimation of price change of a house due to either pollution or good environment like existence of park and scenic beauty ?",
+   "options": [
+    "Hedonic Method",
+    "Contingent Valuation Method",
+    "Externality Effects",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The hedonic pricing method uses differences in house prices to infer the value of environmental attributes such as pollution, parks or scenic views. Contingent valuation instead asks people directly what they are willing to pay.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "page": 16,
+   "text": "In a life table which of the following does not fit ?",
+   "options": [
+    "There are eight columns in a life table.",
+    "It tells the age-specific mortality rate.",
+    "Age-specific birth rate can be derived from a life table.",
+    "Age-specific life expectancy can be estimated"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A life table records mortality: age-specific death probabilities, survivors, person-years lived and life expectancy at each age, usually in about eight columns. It has no information on fertility, so age-specific birth rates cannot be derived from it.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "page": 18,
+   "text": "Optimum theory of population tells about the relationship between",
+   "options": [
+    "Population and food supply",
+    "Population and overall resources",
+    "Dependent population and working population",
+    "Present population and growth rate of population"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The optimum theory of population (Cannan, Robbins) relates the size of the population to the country's overall resources and technology. The optimum is the population at which per capita income is at its maximum.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "page": 18,
+   "text": "What is meant by ‘population neutralism’ ?",
+   "options": [
+    "Impact of population growth on economic growth is negligible.",
+    "Growth rate of population is hovering around stationary population.",
+    "Impact of population growth on food supply is neutral.",
+    "Due to population growth, change in age structure is almost neutral."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Population neutralism is the view, backed by cross-country studies, that population growth has no significant net effect, positive or negative, on economic growth.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "page": 18,
+   "text": "What is the essence of wage goods model explained by Professor P.R. Brahmananda in the Indian economy context ?",
+   "options": [
+    "It tells about low wage rate in the agriculture.",
+    "It tells about low wage rate for labour in the economy.",
+    "It tells about shift of labour from agriculture to industry.",
+    "It tells about the impact of the shortage of food items on the wage rate and growth rate of the economy."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Brahmananda and Vakil's wage-goods model holds that the supply of wage goods, mainly food, is the binding constraint on development in India. Food shortages push up wages and limit employment and the rate of growth.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "page": 18,
+   "text": "Match the highest crop production states given in List – I with List – II from the given code :\nList – I (States) | List – II (Highest crop production)\na. West Bengal | 1. Total course cereals\nb. Uttar Pradesh | 2. Rice\nc. Maharashtra | 3. Potato\nd. Gujarat | 4. Groundnut\nCodes :\n   a b c d",
+   "options": [
+    "2 3 1 4",
+    "3 2 1 4",
+    "4 2 3 1",
+    "1 3 4 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "At the time, West Bengal led in rice, Uttar Pradesh in potato, Maharashtra in coarse cereals, and Gujarat in groundnut. So a-2, b-3, c-1, d-4.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "page": 18,
+   "text": "About minimum support price, find out the correct combinations :\nI. If market price is higher, farmers will sell to the government.\nII. It ensures minimum assured price for the produce of the farmers.\nIII. It helps in food security mission.\nIV. This is highly rewarding to farmers because they earn huge profits on their produce.\nCodes :",
+   "options": [
+    "I, II & IV",
+    "II, III & IV",
+    "II & III",
+    "II & IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The minimum support price guarantees farmers a floor price for their produce (II). Procurement at MSP builds the buffer stocks used for food security (III). Farmers sell to the government only when the market price falls below MSP, and MSP does not guarantee huge profits, so I and IV are wrong.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "page": 18,
+   "text": "Which of the followings have been important in growth of rice and wheat output in India after initiating green revolution programme ?\nI. Changes in cropping pattern\nII. Improved yields\nIII. Crop insurance\nIV. Increased area under cultivation\nCodes :",
+   "options": [
+    "II, III & IV",
+    "I, II & IV",
+    "I, II & III",
+    "I, III & IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key credits post-Green Revolution growth in rice and wheat output to changes in cropping pattern, higher yields from HYV seeds, irrigation and fertiliser, and expansion of the area under these crops. Crop insurance played no significant role.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 61,
+   "page": 20,
+   "text": "‘Green agriculture’ involves",
+   "options": [
+    "organic farming and emphasis on horticulture",
+    "avoiding pesticides, chemical fertilizers while focussing on horticulture and floriculture",
+    "integrated pest management, integrated nutrient supply and integrated natural resource management",
+    "emphasis on food crops, horticulture and floriculture"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Green agriculture refers to sustainable farming that combines integrated pest management, integrated nutrient supply (mixing organic and chemical sources) and integrated management of natural resources such as soil and water.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 62,
+   "page": 20,
+   "text": "The average cost function is given as AC = (1/3)x² – 10x + 9. The level of output at which average cost is equal to marginal cost is :",
+   "options": [
+    "18",
+    "12",
+    "15",
+    "21"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "TC = x·AC = x³/3 – 10x² + 9x, so MC = x² – 20x + 9. Setting AC = MC gives (2/3)x² = 10x, so x = 15, which is where AC is at its minimum.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 63,
+   "page": 20,
+   "text": "The demand and supply functions are given as : Pα = 30 – 5x and Ps = 3x – 10 respectively (x = quantity). The consumer surplus is",
+   "options": [
+    "125",
+    "– 62.5",
+    "62.5",
+    "–125"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Equilibrium is where 30 – 5x = 3x – 10, so x = 5 and P = 5. Consumer surplus is the area under the demand curve above price: ½ × 5 × (30 – 5) = 62.5.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 64,
+   "page": 20,
+   "text": "The linear programming problem specified as\nMax : Z = 3x1 + 5x2 + 10x3\nSub to: x1 + x2 + x3 ≤ 100\n9x1 + x2 + 8x3 ≤ 95\nx1 + 8x2 + 3x3 ≤ 60\n2x1 + 7x2 + x3 ≤ 150\nand x1 ≥ 0, x2 < 0 and x3 > 0 has",
+   "options": [
+    "a feasible solution",
+    "an optimal solution",
+    "multiple solutions",
+    "no solutions"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The official key gives 'no solutions'. The reasoning behind it is that the conditions x2 < 0 and x3 > 0 violate the standard non-negativity requirements (≥ 0) of a linear programming problem. So the problem as specified is not a proper LP and has no admissible solution.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "The constraints admit feasible points (e.g. x1 = 0, x2 = –1, x3 = 1), so 'no solutions' is literally false. Because the strict inequalities x2 < 0 and x3 > 0 mean the supremum (x2 → 0) is never attained, the problem has no optimal solution, and option A (a feasible solution) appears mathematically correct.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 65,
+   "page": 20,
+   "text": "The estimated regression equation of a firm producing scooter tyres is :\nln y = – 3.56 + 0.31 ln X1 – 0.05 ln X2 + 0.53 ln X3 + 0.37 ln X4, R̄² = 0.89 (Y = output and X1 to X4 are factor inputs).\nAssuming that all the estimated parameters are statistically significant from zero, the firm has",
+   "options": [
+    "constant returns to scale",
+    "decreasing returns to scale",
+    "increasing returns to scale",
+    "neutral returns to scale"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In a log-linear (Cobb-Douglas) production function the slope coefficients are output elasticities, and their sum gives returns to scale. 0.31 – 0.05 + 0.53 + 0.37 = 1.16 > 1, so the firm has increasing returns to scale.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 66,
+   "page": 20,
+   "text": "The test statistic used to test the significance of the adjusted coefficient of multiple determination (R̄²) is :",
+   "options": [
+    "t–test",
+    "Z–test",
+    "χ²–test",
+    "F–test"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The overall significance of a multiple regression, and so of R² and R̄², is tested with the F statistic F = [R²/(k – 1)]/[(1 – R²)/(n – k)]. The t-test is used for individual coefficients.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 67,
+   "page": 20,
+   "text": "Given that the CES production function as :\nY = A[αL^(–β) + (1 – α) K^(–β)]^(–γ/β)\nMatch List – I with List – II and select the answer from the codes given below :\nList – I | List – II\na. A | 1. Factor intensity\nb. α | 2. Elasticity of substitution\nc. β | 3. Factor homogeneity\nd. γ | 4. Efficiency parameter\nCodes :\n   a b c d",
+   "options": [
+    "1 4 2 3",
+    "2 4 1 3",
+    "1 2 3 4",
+    "1 4 3 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-001-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "This question was dropped in the official key. In the CES function, A is the efficiency parameter, α the distribution (factor-intensity) parameter, β the substitution parameter that determines the elasticity of substitution, and γ the degree of homogeneity. That is a-4, b-1, c-2, d-3, which matches none of the codes.",
+   "suggestedAnswer": [],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 68,
+   "page": 20,
+   "text": "The technique used to estimate the over-identified system of simultaneous equations is",
+   "options": [
+    "ordinary least squares",
+    "maximum likelihood",
+    "limited information maximum likelihood",
+    "two stage least squares"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "For over-identified equations indirect least squares gives no unique estimates, so two-stage least squares is the standard method. It replaces endogenous regressors with their fitted values from the reduced form.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 69,
+   "page": 22,
+   "text": "Which of the following assumptions are required to show the consistency, unbiasedness and efficiency of the OLS estimates\nI. E (νt) = 0\nII. Var (νt) = σ²\nIII. cov (νt, νt – j) = 0 for all values of j ≠ 0\nIV. νt ~ N(0, σ²)\nCodes :",
+   "options": [
+    "II and IV only.",
+    "I and III only.",
+    "I, II and III only.",
+    "All the above four"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The official key includes all four assumptions. Zero mean, homoscedasticity and no autocorrelation give unbiasedness, consistency and BLUE efficiency (Gauss–Markov). Normality of the errors is added so that OLS is efficient among all unbiased estimators (it coincides with maximum likelihood) and so that the usual t and F tests are valid.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 70,
+   "page": 22,
+   "text": "The sources of auto correlation among the following are :\nI. Omitted explanatory variables\nII. Interpolation in the statistical observation\nIII. Mis-specification of the true random term ‘ν’\nIV. Economic variables to move together over time\nCodes :",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I, III and IV only",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key lists omitted explanatory variables, interpolation or smoothing of data, and mis-specification of the true random term as sources of autocorrelation. These are the standard textbook (Koutsoyiannis) list.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 71,
+   "page": 22,
+   "text": "Arrange the following sub-sectors of the services sector of the Indian economy in ascending order of their contributions to the GDP in recent years :\nI. Trade, hotels and restaurants\nII. Transport, storage and communication\nIII. Financing, insurance, real estate and business services\nIV. Community, social and personal services\nCodes :",
+   "options": [
+    "I, II, III, IV",
+    "II, IV, III, I",
+    "II, I, III, IV",
+    "I, III, IV, II"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "In the national accounts of the time, transport, storage and communication had the smallest share among these services, followed by community, social and personal services, then financing, insurance, real estate and business services, with trade, hotels and restaurants the largest. The ascending order is II, IV, III, I.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 72,
+   "page": 22,
+   "text": "Which of the following can be linked with those providing method for estimating black money in India ?\nI. Kaldor’s approach\nII. NIPFP method\nIII. O.P. Chopra’s method\nIV. Arjun Sengupta\nCodes :",
+   "options": [
+    "I, II & III",
+    "II, III & IV",
+    "I, III & IV",
+    "I & II"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Estimates of black money in India were made by Kaldor (1956), by the NIPFP (1985) and by O.P. Chopra using a monetary approach. Arjun Sengupta is associated with reports on the unorganised sector, not black-money estimation.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 73,
+   "page": 22,
+   "text": "What is the share of single lane/intermediate lane in the total length of National Highways ?",
+   "options": [
+    "12 percent",
+    "15 percent",
+    "22 percent",
+    "29 percent"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives 22 percent. This figure comes from the Economic Survey data of the time on National Highways by lane width.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 74,
+   "page": 22,
+   "text": "During which year, gross domestic savings of the public sector turned negative in the Indian economy ?\nI. 1990 – 91\nII. 1995 – 96\nIII. 1999 – 2000\nIV. 2002 – 2003\nCodes :",
+   "options": [
+    "I and II",
+    "II and III",
+    "III and IV",
+    "I and IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Public sector saving in India was negative from about 1998–99 to 2002–03, mainly because of large government dissaving after the Fifth Pay Commission. So it was negative in 1999–2000 and 2002–03 but positive in 1990–91 and 1995–96.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 75,
+   "page": 22,
+   "text": "What has been the projected investment ratio for the infrastructure development for the Eleventh Five Year Plan of India ?",
+   "options": [
+    "5.43 percent",
+    "6.53 percent",
+    "7.60 percent",
+    "9.34 percent"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-001-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The Eleventh Plan projected infrastructure investment to rise from about 5% of GDP to about 9% by 2011–12, which averages about 7.6% of GDP over the Plan period.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Missed by the parser (its text was merged into Q74); transcribed from page 22."
+  }
+ ]
+}

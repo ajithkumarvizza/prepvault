@@ -1,0 +1,1305 @@
+{
+ "paperId": "ugc-2012-12-p2-030",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-7",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "Identify the work below that does not belong to the literature of the eighteenth century:",
+   "options": [
+    "Advancement of Learning",
+    "Gulliver’s Travels",
+    "The Spectator",
+    "An Epistle to Dr. Arbuthnot"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Francis Bacon's The Advancement of Learning was published in 1605, in the early seventeenth century. Swift's Gulliver's Travels (1726), Addison and Steele's The Spectator (1711–12, 1714) and Pope's An Epistle to Dr. Arbuthnot (1735) all belong to the eighteenth century.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "Which, among the following, is a place through which John Bunyan’s Christian does NOT pass ?",
+   "options": [
+    "The Slough of Despond",
+    "Mount Helicon",
+    "The Valley of Humiliation",
+    "Vanity Fair"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In The Pilgrim's Progress Christian passes through the Slough of Despond, the Valley of Humiliation and the town of Vanity Fair on his way to the Celestial City. Mount Helicon is the classical mountain of the Muses and is not a station on his journey.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "The period of Queen Victoria’s reign is",
+   "options": [
+    "1830–1900",
+    "1837–1901",
+    "1830–1901",
+    "1837–1900"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": null,
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Queen Victoria came to the throne in June 1837 and reigned until her death in January 1901, so her reign spans 1837–1901.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Which of the following statements about The Lyrical Ballads is NOT true ?",
+   "options": [
+    "It carried only one ballad proper, which was Coleridge’s The Rime of the Ancient Mariner.",
+    "It also carried pastoral and other poems.",
+    "It carried a “Preface” which Wordsworth added in 1800.",
+    "It also printed from Gray’s Elegy Written in a Country Churchyard."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Lyrical Ballads (1798) by Wordsworth and Coleridge contained only their own poems; nothing from Gray's Elegy was printed in it (Wordsworth in fact criticised Gray's diction in the Preface). The Rime of the Ancient Mariner opened the volume, pastoral poems such as 'Michael' appeared in the 1800 edition, and the famous Preface was added in 1800.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "One of the following texts was published earlier than 1955. Identify the text:",
+   "options": [
+    "William Golding, The Inheritors",
+    "Philip Larkin, The Less Deceived",
+    "William Empson, Collected Poems",
+    "Samuel Becket, Waiting for Godot"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Beckett's En attendant Godot was published in 1952 and staged in 1953, and his English version Waiting for Godot appeared in 1954. Golding's The Inheritors, Larkin's The Less Deceived and Empson's Collected Poems were all published in 1955.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Who among the poets in England during the 1930s had left–leaning tendencies ?",
+   "options": [
+    "T. S. Eliot, Ezra Pound, Richard Aldington",
+    "Wilfred Owen, Siegfried Sassoon, Rupert Brooke",
+    "W. H. Auden, Louis MacNeice, Cecil Day Lewis",
+    "J. Fleckner, W. H. Davies, Edward Marsh"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The 'Auden group' or 'Pylon poets' of the 1930s (W. H. Auden, Louis MacNeice, Cecil Day Lewis and Stephen Spender) were known for their left-wing, often Marxist, sympathies. Owen, Sassoon and Brooke were First World War poets, and Davies and Marsh were associated with the Georgians.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "text": "Match the following :\n1. The Sage of Concord — 5. Emily Dickinson\n2. The Nun of Amherst — 6. R.W. Emerson\n3. Mark Twain — 7. T.S. Eliot\n4. Old Possum — 8. Samuel L. Clemens",
+   "options": [
+    "1–6; 2–5; 3–8; 4–7",
+    "1–5; 2–6; 3–7; 4–8",
+    "1–8; 2–7; 3–6; 4–5",
+    "1–7; 2–8; 3–5; 4–6"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Emerson was called 'the Sage of Concord'. Emily Dickinson, who lived reclusively in Amherst, was nicknamed 'the Nun of Amherst'. 'Mark Twain' was the pen name of Samuel L. Clemens, and 'Old Possum' was T. S. Eliot's nickname (Old Possum's Book of Practical Cats). So the matching is 1–6, 2–5, 3–8, 4–7.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 3,
+   "text": "Name the theorist who divided poets into “strong” and “weak” and popularized the practice of misreading:",
+   "options": [
+    "Alan Bloom",
+    "Harold Bloom",
+    "Geoffrey Hartman",
+    "Stanley Fish"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Harold Bloom's The Anxiety of Influence (1973) and A Map of Misreading (1975) argue that 'strong' poets creatively misread (misprision) their precursors to clear imaginative space, while 'weak' poets merely imitate.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 3,
+   "text": "In The Rape of the Lock Pope repeatedly compares Belinda to",
+   "options": [
+    "the sun",
+    "the moon",
+    "the north star",
+    "the rose"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Pope repeatedly likens Belinda to the sun: she rivals the sun's beams as she sets out on the Thames ('Not with more glories, in th'etherial plain, / The Sun first rises o'er the purpled main'), and her eyes are said to eclipse the day.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 3,
+   "text": "Which of the following awards is not given to Indian–English writers ?",
+   "options": [
+    "The Booker Prize",
+    "The Sahitya Akademi Award",
+    "The Gyanpeeth",
+    "Whitbread Prize"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "No official key is available for this question. When the paper was set (2012), the Jnanpith ('Gyanpeeth') Award had only been given for writing in Indian languages listed in the Eighth Schedule, not for English. Indian-English writers had won the Booker (Rushdie, Roy, Desai, Adiga), the Sahitya Akademi Award for English, and the Whitbread (Rushdie). English was made eligible later, and Amitav Ghosh received the Jnanpith in 2018.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "No official answer in the parsed data (keyStatus unverified); suggested answer is the reviewer's own."
+  },
+  {
+   "number": 11,
+   "page": 3,
+   "text": "Identify the correct statement below :",
+   "options": [
+    "Gorboduc is a comedy, while Ralph Roister Doister and Gammer Gurton’s Needle are tragedies.",
+    "Gorboduc is a tragedy, while Ralph Roister Doister and Gammer Gurton’s Needle are comedies.",
+    "All of them are problem plays.",
+    "All of them are farces."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Gorboduc (1561) by Sackville and Norton is the first English tragedy in blank verse. Udall's Ralph Roister Doister and Gammer Gurton's Needle are the earliest regular English comedies.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 3,
+   "text": "W.M. Thackeray’s Vanity Fair owes its title to",
+   "options": [
+    "Browning’s Fifine at the Fair",
+    "Shakespeare’s Merchant of Venice",
+    "Goldsmith’s Vicar of Wakefield",
+    "Bunyan’s Pilgrim’s Progress"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Thackeray took the title from Vanity Fair, the town fair in Bunyan's The Pilgrim's Progress where worldly vanities are sold all year round.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 3,
+   "text": "The Puritans shut down all theaters in England in",
+   "options": [
+    "1642",
+    "1640",
+    "1659",
+    "1660"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In September 1642, when the Civil War began, Parliament under Puritan influence ordered the London theatres closed. They reopened only after the Restoration of Charles II in 1660.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "page": 3,
+   "text": "Who of the following was not a contemporary of Wordsworth and Coleridge ?",
+   "options": [
+    "Robert Southey",
+    "Sir Walter Scott",
+    "William Hazlitt",
+    "A. C. Swinburne"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Algernon Charles Swinburne (1837–1909) was a Victorian poet, born after Coleridge had died (1834). Southey, Scott and Hazlitt were all Romantic-period contemporaries of Wordsworth and Coleridge.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 3,
+   "text": "Which of the following statements about Waiting for Godot is NOT true ?\n1. It carries a subtitle: “a tragicomedy in two acts”.\n2. It carries a subtitle: “a tragicomedy in two scenes”.\n3. It carries a subtitle: “a tragicomedy in two parts”.\n4. It does not carry a subtitle.",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives (D), statement 1. Beckett's English text is subtitled 'a tragicomedy in two acts', so statement 1 is the accurate description of the play; statements 2, 3 and 4 are all inaccurate.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": "Statement 1 ('a tragicomedy in two acts') is the TRUE statement, and statements 2, 3 and 4 are all untrue, so the 'NOT true' wording does not fit the key. The question seems to have meant 'true', and (D) is right only on that reading.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 3,
+   "text": "The Bloomsbury Group included British intellectuals, critics, writers and artists. Who among the following belonged to the Bloomsbury Group ?\nI. John Maynard Keynes, Lytton Strachey\nII. E.M. Forster, Roger Fry, Clive Bell\nIII. Patrick Brunty, Paul Haworth\nIV. Thomas Hardy, Henry James, Walter Pater",
+   "options": [
+    "I and II",
+    "I",
+    "II and III",
+    "IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Keynes, Lytton Strachey, E. M. Forster, Roger Fry and Clive Bell, together with Virginia and Leonard Woolf and Vanessa Bell, were members of the Bloomsbury Group. Patrick Brunty (the Brontës' father) and the Victorians Hardy, James and Pater were not.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 4,
+   "text": "Who, among the following is credited with the making of the first authoritative Dictionary of the English Language ?",
+   "options": [
+    "Bishop Berkeley",
+    "Samuel Johnson",
+    "Edmund Burke",
+    "Horace Walpole"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Samuel Johnson's A Dictionary of the English Language (1755) was the first authoritative English dictionary, notable for its definitions illustrated with literary quotations.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 4,
+   "text": "In Dryden’s Essay of Dramatic Poesy (1668), who opens the discussion on behalf of the ancients ?",
+   "options": [
+    "Lisideius",
+    "Crites",
+    "Eugenius",
+    "Neander"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In Of Dramatic Poesy: An Essay, Crites (often identified with Sir Robert Howard) opens the debate by defending the ancients. Eugenius champions the moderns, Lisideius the French, and Neander (Dryden himself) the English.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "page": 4,
+   "text": "The term invective refers to",
+   "options": [
+    "the abusive writing or speech in which there is harsh denunciation of some person or thing.",
+    "an insulting writing attack upon a real person, in verse or prose, usually involving caricature and ridicule.",
+    "a written or spoken text in which an apparently straightforward statement or event is undermined in its context so as to give it a very different significance.",
+    "the chanting or reciting of words deemed to have magical power."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Invective is abusive speech or writing that harshly denounces a person or thing. Option B describes a lampoon, C describes irony, and D describes an incantation or charm.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 4,
+   "text": "Which of the following novels depicts the plight of the Bangladeshi immigrants in East London ?",
+   "options": [
+    "How far can you go",
+    "The White Teeth",
+    "An Equal Music",
+    "Brick Lane"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Monica Ali's Brick Lane (2003) follows Nazneen, a Bangladeshi woman who settles in the Tower Hamlets area of East London after an arranged marriage. It depicts the lives of Bangladeshi immigrants there.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 4,
+   "text": "The year 1939 proved to be a crucial year for two important writers in England. Identify the correct phrase below :",
+   "options": [
+    "For Yeats who died, for Auden who left England for the U. S.",
+    "For Eliot who started publishing verse–drama, for Hardy whose Wessex Poems were published.",
+    "For Evelyn Waugh and Graham Greene, each for publishing his first novels.",
+    "For Eliot who won the Nobel Prize and Orwell who published his Animal Farm."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "W. B. Yeats died in January 1939, the same month W. H. Auden left England for the United States. Hardy's Wessex Poems came out in 1898, Eliot won the Nobel Prize in 1948, Animal Farm was published in 1945, and Waugh's and Greene's first novels appeared in 1928 and 1929.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "page": 4,
+   "text": "The Enlightenment was characterized by",
+   "options": [
+    "accelerated industrial production and general well–being of the public.",
+    "a belief in the universal authority of reason and emphasis on scientific experimentation.",
+    "the Protestant work ethic and compliance with Christian values of life.",
+    "an undue faith in predestination and neglect of free will."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Enlightenment (the eighteenth-century 'Age of Reason') emphasised the authority of reason, empirical and scientific inquiry, and scepticism towards tradition and dogma.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 4,
+   "text": "Which Shakespearean play contains the line: “...there is a special providence in the fall of a sparrow” ?",
+   "options": [
+    "King Lear",
+    "Hamlet",
+    "Coriolanus",
+    "Macbeth"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Hamlet says this to Horatio in Act V, scene ii, before the fencing match: 'We defy augury: there's a special providence in the fall of a sparrow.'",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "page": 5,
+   "text": "Match the following pairs of books and authors :\nBooks — Authors\nI. Condition of the Working Class in England — i. John Ruskin\nII. London Labour and the London Poor — ii. Henry Mayhew\nIII. Past and Present — iii. Thomas Carlyle\nIV. The Unto This Last — iv. Friedrich Engels\nCodes :\n   I  II  III  IV",
+   "options": [
+    "iv i ii iii",
+    "iv ii iii i",
+    "ii iv i ii",
+    "iii ii iv iv"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Engels wrote The Condition of the Working Class in England (1845), Henry Mayhew wrote London Labour and the London Poor, Carlyle wrote Past and Present (1843), and Ruskin wrote Unto This Last (1860). So the matching is I–iv, II–ii, III–iii, IV–i.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 5,
+   "text": "In which of the following texts do Aston, Davies and Mick appear as characters ?",
+   "options": [
+    "Wyndham Lewis’s Enemy",
+    "Harold Pinter’s Caretaker",
+    "Katherine Mansfield’s “Life of Ma Parker”",
+    "Graham Greene’s Brighton Rock"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Pinter's The Caretaker (1960) has just three characters: the brothers Aston and Mick, and the tramp Davies, whom Aston brings home.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 5,
+   "text": "What is common to the following writers ? Identify the correct description below :\nWilliam Congreve\nGeorge Etherege\nWilliam Wycherley\nThomas Otway",
+   "options": [
+    "All of these were Restoration playwrights",
+    "All of them were critics of Orwell’s regime",
+    "All of them edited Shakespeare’s plays",
+    "All of them wrote tragedies in the same age"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Congreve, Etherege, Wycherley and Otway all wrote for the stage after the Restoration of 1660. The first three are known for comedy of manners and Otway for tragedies such as Venice Preserv'd. Only 'Restoration playwrights' applies to all four.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 5,
+   "text": "In which Jane Austen novel do you find the characters Anne Elliott, Lady Russell, Louisa Musgrove and Captain Wentworth ?",
+   "options": [
+    "Emma",
+    "Mansfield Park",
+    "Persuasion",
+    "Northanger Abbey"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "These characters are from Persuasion (1817). Anne Elliot was persuaded by Lady Russell to break off her engagement to Frederick Wentworth, and Louisa Musgrove's fall at Lyme is a turning point in the story.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 5,
+   "text": "In which of his essays does Homi Bhabha discuss the ‘discovery’ of English in colonial India ?",
+   "options": [
+    "“Signs taken for Wonders”",
+    "“Mimicry”",
+    "Nation and Narration",
+    "“The Commitment to Theory”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Bhabha's essay 'Signs Taken for Wonders: Questions of Ambivalence and Authority under a Tree outside Delhi, May 1817' (1985, collected in The Location of Culture) opens with the 'sudden, fortuitous discovery of the English book' in colonial India. Nation and Narration is an edited volume, not an essay.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 5,
+   "text": "______was the first Sonnet Sequence in English.",
+   "options": [
+    "Edmund Spenser’s Amoretti",
+    "Philip Sidney’s Astrophel and Stella",
+    "Samuel Daniel’s Delia",
+    "Michael Drayton’s Idea’s Mirror"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives (A), Spenser's Amoretti. Amoretti was published in 1595 and is a major Elizabethan sonnet sequence. Sidney's Astrophel and Stella (written c. 1582, published 1591), Daniel's Delia (1592) and Drayton's Idea's Mirror (1594) are the other sequences listed.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "By the usual literary-history account, Sidney's Astrophel and Stella (written c. 1582, published 1591) is the first major English sonnet sequence and predates Amoretti (1595), Delia (1592) and Idea's Mirror (1594). The official key (A) looks doubtful, and (B) seems more defensible.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 5,
+   "text": "Which is the correct sequence of the novels of V.S.Naipaul ?",
+   "options": [
+    "The Mystic Masseur–Miguel Street–The Suffrage of Elvira – A House for Mr. Biswas.",
+    "Miguel Street – The Mystic Masseur – A House for Mr. Biswas – The Suffrage of Elvira.",
+    "The Suffrage of Elvira – Miguel Street – The Mystic Masseur – A House for Mr. Biswas.",
+    "The Mystic Masseur – The Suffrage of Elvira, Miguel Street – A House for Mr, Biswas."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In order of publication: The Mystic Masseur (1957), The Suffrage of Elvira (1958), Miguel Street (1959) and A House for Mr Biswas (1961). Miguel Street was written first but published third.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 5,
+   "text": "“Kubla Khan” takes an epigraph from",
+   "options": [
+    "Samuel Purchas’ Purchas His Pilgrimage",
+    "Hakluyt’s Voyages",
+    "The Book Named the Governour",
+    "Sir Thomas More’s Utopia"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Coleridge's prefatory note to 'Kubla Khan' says he fell asleep while reading this sentence from Samuel Purchas's Purchas his Pilgrimage (1613): 'Here the Khan Kubla commanded a palace to be built…'. The poem's opening lines echo it.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Strictly, the Purchas passage is quoted in Coleridge's prose preface, not as a formal epigraph, but (A) is clearly the intended answer."
+  },
+  {
+   "number": 32,
+   "page": 6,
+   "text": "Which of the following author– theme is correctly matched ?",
+   "options": [
+    "The Battle of the Books — Tribute to “The rude forefathers of the hamlet”.",
+    "The Rape of the Lock — Quarrel between ancient and modern authors.",
+    "Gray’s “Elegy” — Accumulation of wealth and the consequent loss of human lives and values.",
+    "The Deserted Village — Quarrel between two families caused by Lord Petre."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "This question was dropped in the official key. None of the four pairs is correctly matched: Swift's The Battle of the Books is about the quarrel between ancients and moderns; Pope's The Rape of the Lock grew out of a quarrel between two families caused by Lord Petre; Gray's Elegy pays tribute to 'the rude forefathers of the hamlet'; and Goldsmith's The Deserted Village attacks the accumulation of wealth at the cost of rural life and values ('where wealth accumulates, and men decay').",
+   "suggestedAnswer": [],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Dropped in the official key; none of the options is correct because the themes are shuffled, so suggestedAnswer is left empty."
+  },
+  {
+   "number": 33,
+   "page": 6,
+   "text": "Which among the following titles set a course for academic literary feminism ?",
+   "options": [
+    "Nostromo",
+    "From Ritual to Romance",
+    "A Room of One’s Own",
+    "A Dance to the Music of Time"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Virginia Woolf's A Room of One's Own (1929) examines the material conditions women writers need and the history of women's writing, and it is regarded as a founding text of feminist literary criticism. The other titles are Conrad's novel, Jessie Weston's study of the Grail legend, and Anthony Powell's novel sequence.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "page": 6,
+   "text": "In which play do we see a reworking of E.M.Forster’s A Passage to India as a camaeo ?",
+   "options": [
+    "The Birthday Party",
+    "A Resounding Tinkle",
+    "Indian Ink",
+    "Amadeus"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Tom Stoppard's Indian Ink (1995), set partly in 1930s colonial India, echoes A Passage to India in miniature through the relationship between the English poet Flora Crewe and the Indian painter Nirad Das.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "page": 6,
+   "text": "Shakespeare’s sonnets",
+   "options": [
+    "do not carry a dedication.",
+    "are dedicated to James I of England.",
+    "are dedicated to Mary Arden.",
+    "are dedicated to an unknown “Mr. W.H.”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The 1609 quarto of Shake-speares Sonnets carries Thomas Thorpe's dedication 'To the onlie begetter of these insuing sonnets Mr. W. H.' The identity of Mr. W. H. is still unknown.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 6,
+   "text": "Which of the following poems uses terza rima ?",
+   "options": [
+    "John Keats’s “Ode to a Nightingale”",
+    "P.B. Shelley’s “Ode to the West Wind”",
+    "William Wordsworth’s “The Solitary Reaper”",
+    "Alfred Tennyson’s “Ulysses”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Each section of Shelley's 'Ode to the West Wind' is a set of four terza rima tercets (aba bcb cdc ded) closed by a couplet. 'Ulysses' is in blank verse, and the other two poems use rhymed stanzas.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 6,
+   "text": "When one says that “someone is no more” or that “someone has breathed his/ her last”, the speaker is resorting to",
+   "options": [
+    "euphism",
+    "euphony",
+    "understatement",
+    "euphemism"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A euphemism is a mild or indirect expression used in place of a harsh or unpleasant one, here instead of saying 'died'. Euphony means pleasing sound, and 'euphism' is a distractor (euphuism is an ornate Elizabethan prose style).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 6,
+   "text": "Which of the following are “companion poems” ?",
+   "options": [
+    "“Gypsy songs” and “Songs and Sonnets”",
+    "“L’Allegro” and “II Penseroso”",
+    "“The Good Morrow” and “The Sun Rising”",
+    "“Full Fathom Five” and “Hark, Hark! the Lark”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Milton's 'L'Allegro' (the cheerful man) and 'Il Penseroso' (the contemplative man) are written as contrasting companion pieces with parallel structure.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Option B is printed as “II Penseroso” (a misprint of 'Il'); kept as printed."
+  },
+  {
+   "number": 39,
+   "page": 6,
+   "text": "What does the term episteme signify ?",
+   "options": [
+    "Knowledge",
+    "Archive",
+    "Theology",
+    "Scholarship"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Episteme is the Greek word for knowledge, as opposed to doxa or opinion. Foucault (The Order of Things) uses it for the underlying system of knowledge that shapes what counts as knowledge in a given period.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 6,
+   "text": "Which of the following is a better definition of an image in literary writing ?",
+   "options": [
+    "A reflection",
+    "A speaking picture",
+    "A refraction",
+    "A reflected picture"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A literary image is a word-picture: language that evokes a sensory picture in the reader's mind. 'Speaking picture' is Sidney's phrase from An Apology for Poetry (poetry is 'a speaking picture'), which fits the idea of a verbal image.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 6,
+   "text": "Whom did Keats regard as the prime example of ‘negative capability’ ?",
+   "options": [
+    "John Milton",
+    "William Wordsworth",
+    "William Shakespeare",
+    "P.B. Shelley"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In his letter of December 1817 to his brothers, Keats defines negative capability as being 'capable of being in uncertainties, Mysteries, doubts, without any irritable reaching after fact and reason'. He says Shakespeare possessed it 'so enormously'.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 6,
+   "text": "Charles Dickens’s A Tale of Two Cities begins with the sentence",
+   "options": [
+    "It was the best of times, it was the worst of times.",
+    "It was the brightest of times, it was the darkest of times.",
+    "It was the richest of times, it was the poorest of times.",
+    "It was the happiest of times, it was the saddest of times."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A Tale of Two Cities (1859) opens: 'It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness…'.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 6,
+   "text": "The works of Gerard Manley Hopkins were published posthumously by",
+   "options": [
+    "Edwin Muir",
+    "Edward Thomas",
+    "Robert Bridges",
+    "Coventry Patmore"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Hopkins's poems were not published in his lifetime. His friend Robert Bridges, later Poet Laureate, edited and published Poems of Gerard Manley Hopkins in 1918.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 7,
+   "text": "Which of the following is the correct chronological sequence ?",
+   "options": [
+    "A Poison Tree – The Deserted Village – The Blessed Damozel – Ozymandias",
+    "The Deserted Village – A Poison Tree – Ozymandias – The Blessed Damozel",
+    "The Blessed Damozel – A Poison Tree – The Deserted Village – Ozymandias",
+    "The Deserted Village – The Blessed Damozel – Ozymandias – A Poison Tree"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Goldsmith's The Deserted Village (1770), Blake's 'A Poison Tree' (Songs of Experience, 1794), Shelley's 'Ozymandias' (1818) and D. G. Rossetti's 'The Blessed Damozel' (1850, in The Germ).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "page": 7,
+   "text": "The term homology means a correspondence between two or more structures. Who of the following developed a theory of relations between literary works and social classes in terms of homologies ?",
+   "options": [
+    "Raymond Williams",
+    "Christopher Caudwell",
+    "Lucien Goldmann",
+    "Antonio Gramsci"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives (A), Raymond Williams. Williams developed cultural materialism and the idea of 'structures of feeling' that relate literary forms to social experience and class formations.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": "Genetic structuralism, which explains literary works through homologies between their structures and the world-view of a social class, is generally credited to Lucien Goldmann (The Hidden God, Towards a Sociology of the Novel). Option (C) appears correct, and the official key (A) looks doubtful.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 7,
+   "text": "F. Turner’s famous hypothesis is that",
+   "options": [
+    "the Frontier has outlived its ideological utility in American civilization.",
+    "the Frontier has posed a challenge to the American creative imagination.",
+    "the Frontier has been the one great determinant of American civilization.",
+    "the Frontier has been the one great deterrent to American progress."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Frederick Jackson Turner's 'frontier thesis' ('The Significance of the Frontier in American History', 1893) argues that the existence of free land and the westward-moving frontier was the decisive force shaping American character, democracy and civilization.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser failed to split the options for this question; options corrected from the PDF."
+  },
+  {
+   "number": 47,
+   "page": 7,
+   "text": "Which statement(s) below on the Spenserian Stanza is/are accurate ?\nI. a quatrain, unrhymed, but alliterative\nII. a stanza of four lines in iambic pentameter\nIII. an eight–line stanza in iambic pentameter followed by a ninth in six iambic feet\nIV. an eight–line stanza with six iambic feet followed by a ninth in iambic pentameter",
+   "options": [
+    "I and II",
+    "II",
+    "III",
+    "IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Spenserian stanza, devised for The Faerie Queene, has eight lines of iambic pentameter followed by a ninth line of iambic hexameter (an alexandrine), rhyming ababbcbcc. Only statement III describes it.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 7,
+   "text": "Match the following texts with their respective themes :\nI. Areopagitica (Milton) — i. Fashion, courtship, seduction\nII. Leviathan (Hobbes) — ii. The liberty for unlicensed printing\nIII. Alexander’s Feast (Dryden) — iii. Absolute sovereignty\nIV. The Way of the World (Congreve) — iv. The power of music\nCodes :\n   I  II  III  IV",
+   "options": [
+    "i ii iii iv",
+    "ii iii iv i",
+    "iii iv i ii",
+    "iv iii i ii"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Areopagitica (1644) defends the liberty of unlicensed printing, Leviathan (1651) argues for absolute sovereignty, Alexander's Feast (1697) celebrates the power of music, and The Way of the World (1700) is a comedy of fashion, courtship and seduction. So the matching is I–ii, II–iii, III–iv, IV–i.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 7,
+   "text": "The preliminary version of James Joyce’s Portrait of the Artist as a Young Man was called",
+   "options": [
+    "Stephen Hero",
+    "Bloom’s Blunder",
+    "A Day in the life of Stephen Dedalus",
+    "The Dead"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Stephen Hero, written c. 1904–06 and published posthumously in 1944, was the early draft that Joyce reworked into A Portrait of the Artist as a Young Man (1916). 'The Dead' is the last story in Dubliners.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 7,
+   "text": "(i) A pastiche is a mixture of themes, stylistic elements or subjects borrowed from other works.\n(ii) It is distinguished from parody because not all parody is pastiche\n(iii) A pastiche is also known as a ‘purple passage’.\n(iv) A pastiche is given to an elevated style, especially in its use of figurative language.",
+   "options": [
+    "(i) and (ii) are correct.",
+    "only (i) is correct.",
+    "(iii) and (iv) are correct.",
+    "only (iv) is correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A pastiche is a work assembled from themes, styles or passages borrowed from other works, so (i) is correct. Pastiche is generally distinguished from parody, which imitates in order to mock, so (ii) is taken as correct. Statements (iii) and (iv) describe a 'purple passage', a showy piece of elevated, ornate writing, not pastiche.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser missed this question; it was transcribed from the PDF. No official key is available in the parsed data, so suggestedAnswer is the reviewer's own. The reasoning in statement (ii) is loosely worded."
+  }
+ ]
+}

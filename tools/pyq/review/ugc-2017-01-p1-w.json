@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2017-01-p1-w",
+ "reviewedPages": "2-24 (English pages, even-numbered)",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The principal of a school conducts an interview session of teachers and students with a view to explore the possibility of their enhanced participation in school programmes. This endeavour may be related to which type of research ?",
+   "options": [
+    "Evaluation Research",
+    "Fundamental Research",
+    "Action Research",
+    "Applied Research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Action research is undertaken by practitioners (here, the principal) to study and improve a problem in their own institution, such as increasing teacher and student participation in school programmes. Fundamental research aims at theory building, and applied or evaluation research would test a solution or judge a programme rather than explore local improvement.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "In doing action research what is the usual sequence of steps ?",
+   "options": [
+    "Reflect, observe, plan, act",
+    "Plan, act, observe, reflect",
+    "Plan, reflect, observe, act",
+    "Act, observe, plan, reflect"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "The action research cycle (Kemmis and McTaggart) runs plan → act → observe → reflect, after which the cycle repeats with a revised plan. Options starting with reflection or action reverse this logic: you cannot observe the effect of an action before planning and carrying it out.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Which sequence of research steps is logical in the list given below ?",
+   "options": [
+    "Problem formulation, Analysis, Development of Research design, Hypothesis making, Collection of data, Arriving at generalizations and conclusions.",
+    "Development of Research design, Hypothesis making, Problem formulation, Data analysis, Arriving at conclusions and data collection.",
+    "Problem formulation, Hypothesis making, Development of a Research design, Collection of data, Data analysis and formulation of generalizations and conclusions.",
+    "Problem formulation, Deciding about the sample and data collection tools, Formulation of hypothesis, Collection and interpretation of research evidence."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "The standard research process is: formulate the problem, frame hypotheses, develop the research design, collect data, analyse the data and draw generalisations/conclusions. Other options put analysis before data collection or design before the problem, which is illogical.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "Below are given two sets – research methods (Set-I) and data collection tools (Set-II). Match the two sets and indicate your answer by selecting the correct code :\nSet – I (Research Methods) | Set – II (Data Collection Tools)\na. Experimental method | i. Using primary and secondary sources\nb. Ex post-facto method | ii. Questionnaire\nc. Descriptive survey method | iii. Standardized tests\nd. Historical method | iv. Typical characteristic tests\nCodes :\na b c d",
+   "options": [
+    "ii i iii iv",
+    "iii iv ii i",
+    "ii iii i iv",
+    "ii iv iii i"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "medium",
+   "explanation": "Experimental studies typically measure outcomes with standardized tests (a–iii); ex post-facto studies look for typical characteristics already present in groups (b–iv); descriptive surveys rely on questionnaires (c–ii); historical research uses primary and secondary sources (d–i). This gives iii, iv, ii, i.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "The issue of ‘research ethics’ may be considered pertinent at which stage of research ?",
+   "options": [
+    "At the stage of problem formulation and its definition",
+    "At the stage of defining the population of research",
+    "At the stage of data collection and interpretation",
+    "At the stage of reporting the findings."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c06-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c06",
+   "difficulty": "medium",
+   "explanation": "Ethical issues such as informed consent, confidentiality, honest recording and unbiased interpretation arise most directly when data are collected and interpreted. Ethics actually matters at every stage, so this question is somewhat ambiguous; data collection and interpretation is the most commonly accepted answer.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "In which of the following, reporting format is formally prescribed ?",
+   "options": [
+    "Doctoral level thesis",
+    "Conference of researchers",
+    "Workshops and seminars",
+    "Symposia"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "easy",
+   "explanation": "A doctoral thesis must follow a formally prescribed format (chapters, references, declaration, etc.) laid down by the university. Conferences, workshops, seminars and symposia have looser presentation formats that vary from event to event.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "What was the impact of the last great war on Indian literature ?",
+   "options": [
+    "It had no impact.",
+    "It aggravated popular revulsion against violence.",
+    "It shook the foundations of literature.",
+    "It offered eloquent support to the Western World."
+   ],
+   "passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says the war had little impact on Indian literature 'beyond aggravating the popular revulsion against violence'. Option 'It had no impact' is too strong, since the passage says 'little', not 'no', impact.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "What did Tagore articulate in his last testament ?",
+   "options": [
+    "Offered support to Subhas Bose.",
+    "Exposed the humane pretensions of the Western World.",
+    "Expressed loyalty to England.",
+    "Encouraged the liberation of countries."
+   ],
+   "passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says the disillusionment with the 'humane pretensions' of the Western World was eloquently voiced in Tagore's later poems and his last testament, Crisis in Civilisation. There is no mention of Tagore supporting Subhas Bose or expressing loyalty to England.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "What was the stance of Indian intelligentsia during the period of great war ?",
+   "options": [
+    "Indifference to Russia’s plight.",
+    "They favoured Japanese militarism.",
+    "They prompted creativity out of confused loyalties.",
+    "They expressed sympathy for England’s dogged courage."
+   ],
+   "passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The intelligentsia 'could not help sympathising with England's dogged courage in the hour of peril'. The passage says no creative impulse could come from the confused loyalties, so 'prompted creativity' is the opposite of what it says.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "Identify the factor responsible for the submergence of creative energy in Indian literature.",
+   "options": [
+    "Military occupation of one’s own soil.",
+    "Resistance to colonial occupation.",
+    "Great agony of partition.",
+    "Victory of Allies."
+   ],
+   "passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The upsurge of creative energy after independence 'was soon submerged in the great agony of partition'. Military occupation is mentioned in the wartime context, not as the cause of the submergence after 1947.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "What was the aftermath that survived tragedies in Kashmir and Bangladesh ?",
+   "options": [
+    "Suspicion of other countries",
+    "Continuance of rivalry",
+    "Menace of war",
+    "National reconstruction"
+   ],
+   "passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states that what enthusiasm and confidence survived these disasters was 'mainly absorbed in the task of national reconstruction and economic development'. Rivalry, suspicion or war are not described as the aftermath.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "The passage has the message that",
+   "options": [
+    "Disasters are inevitable.",
+    "Great literature emerges out of chains of convulsions.",
+    "Indian literature does not have a marked landscape.",
+    "Literature has no relation with war and independence."
+   ],
+   "passage": "Read the following passage carefully and answer questions from 7 to 12 :\nThe last great war, which nearly shook the foundations of the modern world, had little impact on Indian literature beyond aggravating the popular revulsion against violence and adding to the growing disillusionment with the ‘humane pretensions’ of the Western World. This was eloquently voiced in Tagore’s later poems and his last testament, Crisis in Civilisation. The Indian intelligentsia was in a state of moral dilemma. On the one hand, it could not help sympathising with England’s dogged courage in the hour of peril, with the Russians fighting with their backs to the wall against the ruthless Nazi hordes, and with China groaning under the heel of Japanese militarism; on the other hand, their own country was practically under military occupation of their own soil, and an Indian army under Subhas Bose was trying from the opposite camp to liberate their country. No creative impulse could issue from such confusion of loyalties. One would imagine that the achievement of Indian independence in 1947, which came in the wake of the Allies’ victory and was followed by the collapse of colonialism in the neighbouring countries of South-East Asia, would have released an upsurge of creative energy. No doubt it did, but unfortunately it was soon submerged in the great agony of partition, with its inhuman slaughter of the innocents and the uprooting of millions of people from their homeland, followed by the martyrdom of Mahatma Gandhi. These tragedies, along with Pakistan’s invasion of Kashmir and its later atrocities in Bangladesh, did indeed provoke a poignant writing, particularly in the languages of the regions most affected, Bengali, Hindi, Kashmiri, Punjabi, Sindhi and Urdu. But poignant or passionate writing does not by itself make great literature. What reserves of enthusiasm and confidence survived these disasters have been mainly absorbed in the task of national reconstruction and economic development. Great literature has always emerged out of chains of convulsions. Indian literature is richer today in volume, range and variety than it ever was in the past.\nBased on the passage answer the following questions from 7 to 12 :",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage sums up its view in the line 'Great literature has always emerged out of chains of convulsions'. The other options are either never stated or contradict the passage, which links literature to war and independence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "Effective communication pre-supposes",
+   "options": [
+    "Non-alignment",
+    "Domination",
+    "Passivity",
+    "Understanding"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Communication is effective only when the receiver understands the message as the sender intended, so mutual understanding is presupposed. Domination or passivity block two-way exchange.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "When verbal and non-verbal messages are contradictory, it is said that most people believe in",
+   "options": [
+    "indeterminate messages",
+    "verbal messages",
+    "non-verbal messages",
+    "aggressive messages"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "When words and body language conflict, people generally trust the non-verbal cues (tone, facial expression, gestures) because these are seen as harder to fake. Verbal messages are the ones usually doubted in such cases.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "The typical feature of an information-rich classroom lecture is in the nature of being",
+   "options": [
+    "Sedentary",
+    "Staggered",
+    "Factual",
+    "Sectoral"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "An information-rich lecture is mainly about facts, data and content, so it is factual in nature. 'Sedentary', 'staggered' and 'sectoral' describe posture, timing or scope, not the nature of information-rich content.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "Expressive communication is driven by",
+   "options": [
+    "Passive aggression",
+    "Encoder’s personality characteristics",
+    "External clues",
+    "Encoder-decoder contract"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "medium",
+   "explanation": "Expressive communication expresses the sender's own feelings, attitudes and emotions, so it is driven by the encoder's personality characteristics. External clues or an encoder-decoder contract relate more to instrumental or contextual communication.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "Positive classroom communication leads to",
+   "options": [
+    "Coercion",
+    "Submission",
+    "Confrontation",
+    "Persuasion"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Positive classroom communication builds trust and two-way dialogue, so students are persuaded rather than forced. Coercion, submission and confrontation are outcomes of negative or authoritarian communication.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "Classroom communication is the basis of",
+   "options": [
+    "Social identity",
+    "External inanities",
+    "Biased passivity",
+    "Group aggression"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Through regular classroom interaction, learners develop a sense of belonging to the group and a shared social identity. The other options are negative or meaningless outcomes ('inanities', 'biased passivity', 'group aggression').",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "The missing term in the series 1, 4, 27, 16, ?, 36, 343, … is",
+   "options": [
+    "30",
+    "49",
+    "125",
+    "81"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The terms are 1¹, 2², 3³, 4², ?, 6², 7³: even positions are squares (4, 16, 36) and odd positions are cubes (1, 27, ?, 343). The missing fifth term is 5³ = 125; 49 or 81 do not fit the cube pattern.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "The next term in the following series\nYEB, WFD, UHG, SKI, ? will be",
+   "options": [
+    "TLO",
+    "QOL",
+    "QLO",
+    "GQP"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "First letters go Y, W, U, S, Q (−2 each). Second letters go E, F, H, K, O (+1, +2, +3, +4). Third letters go B, D, G, I, L (+2, +3, +2, +3). The next term is QOL.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "If A is coded as C, M as I, N as P, S as O, I as A, P as N, E as M, O as E and C as S, then the code of COMPANIES will be",
+   "options": [
+    "SPEINMOAC",
+    "NCPSEIOMA",
+    "SMOPIEACN",
+    "SEINCPAMO"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Substitute letter by letter: C→S, O→E, M→I, P→N, A→C, N→P, I→A, E→M, S→O, giving SEINCPAMO. The other options scramble the order of the substituted letters.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "Among the following, identify the continuous type of data :",
+   "options": [
+    "Number of languages a person speaks",
+    "Number of children in a household",
+    "Population of cities",
+    "Weight of students in a class"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "easy",
+   "explanation": "Continuous data can take any value within a range, like weight (e.g. 52.35 kg). The number of languages, number of children and population are counts, so they are discrete.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "Ali buys a glass, a pencil box and a cup and pays ₹ 21 to the shopkeeper. Rakesh buys a cup, two pencil boxes and a glass and pays ₹ 28 to the shopkeeper. Preeti buys two glasses, a cup and two pencil boxes and pays ₹ 35 to the shopkeeper. The cost of 10 cups will be",
+   "options": [
+    "₹ 40",
+    "₹ 60",
+    "₹ 80",
+    "₹ 70"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Let g, p, c be the prices. g + p + c = 21 and g + 2p + c = 28 give p = 7. 2g + 2p + c = 35 minus the second equation gives g = 7, so c = 21 − 14 = 7. Ten cups cost ₹ 70.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "Out of four cities given below three are alike in some manner while the fourth one is different. Identify the odd one",
+   "options": [
+    "Lucknow",
+    "Rishikesh",
+    "Allahabad",
+    "Patna"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "Rishikesh, Allahabad (Prayagraj) and Patna all lie on the Ganga, while Lucknow lies on the Gomti. So Lucknow is the odd one out.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "Given below are some characteristics of reasoning. Select the code that states a characteristic which is not of deductive reasoning :",
+   "options": [
+    "The conclusion must be based on observation and experiment.",
+    "The conclusion should be supported by the premise/premises.",
+    "The conclusion must follow from the premise/premises necessarily.",
+    "The argument may be valid or invalid."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "Basing a conclusion on observation and experiment is typical of inductive (empirical) reasoning. In deduction the conclusion follows necessarily from the premises, and arguments are judged as valid or invalid.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "If two standard form categorical propositions with the same subject and predicate are related in such a manner that if one is undetermined the other must be undetermined, what is their relation ?",
+   "options": [
+    "Contrary",
+    "Subcontrary",
+    "Contradictory",
+    "Sub-altern"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "hard",
+   "explanation": "In the square of opposition, contradictories (A–O, E–I) always have opposite truth values, so the truth value of one is fixed exactly by the other: if one is undetermined, the other must be undetermined too. For contraries, subcontraries and subalterns, knowing one value often leaves the other undetermined even when the first is known.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "Men and woman may have different reproductive strategies but neither can be considered inferior or superior to the other, any more than a bird’s wings can be considered superior or inferior to a fish’s fins. What type of argument it is ?",
+   "options": [
+    "Biological",
+    "Physiological",
+    "Analogical",
+    "Hypothetical"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "The argument compares men and women's reproductive strategies with a bird's wings and a fish's fins, so it reasons by likeness, i.e. by analogy. The subject matter is biological, but the form of the argument is analogical.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "Among the following propositions two are related in such a way that they cannot both be true but can both be false. Select the code that states those two propositions.\nPropositions :\n(a) Every student is attentive.\n(b) Some students are attentive.\n(c) Students are never attentive.\n(d) Some students are not attentive.\nCodes :",
+   "options": [
+    "(a) and (b)",
+    "(a) and (c)",
+    "(b) and (c)",
+    "(c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'Every student is attentive' (A) and 'Students are never attentive' (E) are contraries: they cannot both be true but can both be false. (b) and (c) are contradictories, and (b)–(d) are subcontraries (they can both be true).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "Given below are two premises ((a) and (b)). From those two premises four conclusions (i), (ii), (iii) & (iv) are drawn. Select the code that states the conclusions validly drawn from the premises (taking singly or jointly.)\nPremises :\n(a) Untouchability is a curse.\n(b) All hot pans are untouchable.\nConclusions :\n(i) All hot pans are curse.\n(ii) Some untouchable things are hot pans.\n(iii) All curses are untouchability.\n(iv) Some curses are untouchability.\nCodes :",
+   "options": [
+    "(i) and (ii)",
+    "(ii) and (iii)",
+    "(iii) and (iv)",
+    "(ii) and (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "hard",
+   "explanation": "(ii) is the converse by limitation of 'All hot pans are untouchable', and (iv) is the converse by limitation of 'Untouchability is a curse', so both are valid. (i) does not follow because 'untouchable' (cannot be touched) and 'untouchability' (the social practice) are different terms, so there is no common middle term. (iii) is an illegitimate simple conversion of an A proposition.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "If the statement ‘None but the brave wins the race’ is false which of the following statements can be claimed to be true ?\nSelect the correct code :",
+   "options": [
+    "All brave persons win the race.",
+    "Some persons who win the race are not brave.",
+    "Some persons who win the race are brave.",
+    "No person who wins the race is brave."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'None but the brave wins the race' means 'All who win the race are brave' (an A proposition). If it is false, its contradictory O proposition, 'Some persons who win the race are not brave', must be true. The other options are not guaranteed.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "In 2015, approximately what percent of total revenue came from books ?",
+   "options": [
+    "45%",
+    "55%",
+    "35%",
+    "25%"
+   ],
+   "passage": "The table below embodies data on the sales revenue (₹ in lakh) generated by a publishing house during the years 2012-15 while selling books, magazines and journals as three categories of items. Answer questions 31 – 33 based on the data contained in the table.\nSales Revenue (₹ in lakh)\nItems ↓ / Year → | 2012 | 2013 | 2014 | 2015\nJournals | 46 | 47 | 45 | 44\nMagazines | 31 | 39 | 46 | 51\nBooks | 73 | 77 | 78 | 78\nTotal |  |  |  | ",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Total revenue in 2015 = 44 + 51 + 78 = 173 lakh. Books = 78, and 78/173 ≈ 45%.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "The number of years in which there was an increase in revenue from at least two categories of items, is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "passage": "The table below embodies data on the sales revenue (₹ in lakh) generated by a publishing house during the years 2012-15 while selling books, magazines and journals as three categories of items. Answer questions 31 – 33 based on the data contained in the table.\nSales Revenue (₹ in lakh)\nItems ↓ / Year → | 2012 | 2013 | 2014 | 2015\nJournals | 46 | 47 | 45 | 44\nMagazines | 31 | 39 | 46 | 51\nBooks | 73 | 77 | 78 | 78\nTotal |  |  |  | ",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "2013: all three categories rose. 2014: magazines (39→46) and books (77→78) rose. 2015: only magazines rose (books stayed at 78, journals fell). So two years (2013 and 2014) qualify.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "If the year 2016 were to show the same growth in terms of total sales revenue as the year 2015 over the year 2014, then the revenue in the year 2016 must be approximately :",
+   "options": [
+    "₹ 194 lakh",
+    "₹ 187 lakh",
+    "₹ 172 lakh",
+    "₹ 177 lakh"
+   ],
+   "passage": "The table below embodies data on the sales revenue (₹ in lakh) generated by a publishing house during the years 2012-15 while selling books, magazines and journals as three categories of items. Answer questions 31 – 33 based on the data contained in the table.\nSales Revenue (₹ in lakh)\nItems ↓ / Year → | 2012 | 2013 | 2014 | 2015\nJournals | 46 | 47 | 45 | 44\nMagazines | 31 | 39 | 46 | 51\nBooks | 73 | 77 | 78 | 78\nTotal |  |  |  | ",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Totals: 2014 = 169, 2015 = 173. Applying the same growth (173/169 ≈ 1.024, or +4 lakh) to 2015 gives about 173 × 1.024 ≈ 177 lakh for 2016.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "How many female students are excellent ?",
+   "options": [
+    "0",
+    "8",
+    "16",
+    "32"
+   ],
+   "passage": "A University professor maintains data on MCA students tabulated by performance and gender of the students. The data is kept on a computer hard disk, but accidently some of it is lost because of a computer virus. Only the following could be recovered :\nNumber of MCA Students\nGender ↓ / Performance → | Average | Good | Excellent | Total\nMale |  |  | 10 | \nFemale |  |  |  | 32\nTotal |  | 30 |  | \nPanic buttons were pressed but to no avail. An expert committee was formed, which decided that the following facts were self evident :\n(a) Half the students were either excellent or good.\n(b) 40% of the students were females.\n(c) One-third of the male students were average.\nAnswer questions 34 – 36 based on the data given above :",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "Female total 32 is 40%, so there are 80 students and 48 males. Half (40) are good or excellent; good total = 30, so excellent total = 10. All 10 excellent students are male, so 0 females are excellent.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "What proportion of female students are good ?",
+   "options": [
+    "0",
+    "0.25",
+    "0.50",
+    "0.75"
+   ],
+   "passage": "A University professor maintains data on MCA students tabulated by performance and gender of the students. The data is kept on a computer hard disk, but accidently some of it is lost because of a computer virus. Only the following could be recovered :\nNumber of MCA Students\nGender ↓ / Performance → | Average | Good | Excellent | Total\nMale |  |  | 10 | \nFemale |  |  |  | 32\nTotal |  | 30 |  | \nPanic buttons were pressed but to no avail. An expert committee was formed, which decided that the following facts were self evident :\n(a) Half the students were either excellent or good.\n(b) 40% of the students were females.\n(c) One-third of the male students were average.\nAnswer questions 34 – 36 based on the data given above :",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "Male average = 48/3 = 16, so female average = 40 − 16 = 24. Females who are good or excellent = 32 − 24 = 8, and none are excellent, so 8 are good. 8/32 = 0.25.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "Approximately, what proportion of good students are male ?",
+   "options": [
+    "0",
+    "0.73",
+    "0.43",
+    "0.27"
+   ],
+   "passage": "A University professor maintains data on MCA students tabulated by performance and gender of the students. The data is kept on a computer hard disk, but accidently some of it is lost because of a computer virus. Only the following could be recovered :\nNumber of MCA Students\nGender ↓ / Performance → | Average | Good | Excellent | Total\nMale |  |  | 10 | \nFemale |  |  |  | 32\nTotal |  | 30 |  | \nPanic buttons were pressed but to no avail. An expert committee was formed, which decided that the following facts were self evident :\n(a) Half the students were either excellent or good.\n(b) 40% of the students were females.\n(c) One-third of the male students were average.\nAnswer questions 34 – 36 based on the data given above :",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "Good students total 30, of whom 8 are female, so 22 are male. 22/30 ≈ 0.73.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "Which of the following statement(s) is/are TRUE ?\nS1 : The decimal number 11 is larger than the hexadecimal number 11.\nS2 : In the binary number 1110.101, the fractional part has the decimal value as 0.625.",
+   "options": [
+    "S1 only",
+    "S2 only",
+    "Both S1 and S2",
+    "Neither S1 nor S2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "medium",
+   "explanation": "Hexadecimal 11 = 1×16 + 1 = 17 in decimal, which is larger than decimal 11, so S1 is false. In binary, .101 = 1/2 + 0/4 + 1/8 = 0.625, so S2 is true.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "Read the following two statements :\nI : Information and Communication Technology (ICT) is considered a subset of Information Technology (IT).\nII : The ‘right to use’ a piece of software is termed as copyright.\nWhich of the above statement(s) is/are CORRECT ?",
+   "options": [
+    "Both I and II",
+    "Neither I nor II",
+    "II only",
+    "I only"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "medium",
+   "explanation": "ICT is usually treated as an extension of IT that adds communication technologies, so it is not a subset of IT; statement I is false. The 'right to use' a piece of software is granted by a licence; copyright is the creator's ownership right. So neither statement is correct.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "Which of the following correctly lists computer memory types from highest to lowest speed ?",
+   "options": [
+    "Secondary Storage; Main Memory (RAM); Cache Memory; CPU Registers",
+    "CPU Registers; Cache Memory; Secondary Storage; Main Memory (RAM)",
+    "CPU Registers; Cache Memory; Main Memory (RAM); Secondary Storage",
+    "Cache Memory; CPU Registers; Main Memory (RAM); Secondary Storage"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Speed falls as you move away from the CPU: registers (inside the CPU) are fastest, then cache, then main memory (RAM), and secondary storage (disk) is slowest. The other options misplace cache or secondary storage.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "Which of the following is a characteristic of Web2.0 applications ?",
+   "options": [
+    "Multiple users schedule their time to use Web2.0 applications one by one.",
+    "Web2.0 applications are focused on the ability for people to collaborate and share information online.",
+    "Web2.0 applications provide users with content rather than facilitating users to create it.",
+    "Web2.0 applications use only static pages."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "Web 2.0 refers to the interactive, participatory web (blogs, wikis, social media), where users collaborate and create and share content. Static pages and one-way content delivery describe Web 1.0.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "With regard to a word processing software, the process of combining static information in a publication together with variable information in a data source to create one merged publication is called",
+   "options": [
+    "Electronic mail",
+    "Data sourcing",
+    "Mail merge",
+    "Spam mail"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Mail merge combines a standard document (static text) with a data source (names, addresses) to produce personalised copies. Electronic mail and spam are messaging terms, not word-processing features.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "DVD technology uses an optical media to store the digital data. DVD is an acronym for",
+   "options": [
+    "Digital Vector Disc",
+    "Digital Volume Disc",
+    "Digital Versatile Disc",
+    "Digital Visualization Disc"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "DVD stands for Digital Versatile Disc (originally also expanded as Digital Video Disc). 'Vector', 'Volume' and 'Visualization' are not standard expansions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Assertion (A) : Sustainable development is critical to well being of human society.\nReason (R) : Environmentally sound policies do not harm the environment or deplete the natural resources.\nChoose the correct code :",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+    "(A) is true and (R) is false.",
+    "(A) is false and (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u09-c01-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c01",
+   "difficulty": "medium",
+   "explanation": "Both statements are true: sustainable development is essential for human well-being, and environmentally sound policies by definition avoid harming the environment or depleting resources. Because such policies keep resources available for present and future generations, R can be read as explaining A. Some keys treat R as a mere definition (option B), so this answer is not certain.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "The dominant source of pollution due to oxides of nitrogen (NOx) in urban areas is",
+   "options": [
+    "road transport",
+    "commercial sector",
+    "energy use in industry",
+    "power plants"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "In Indian cities, vehicle exhaust from road transport is the largest source of NOx emissions at ground level. Power plants emit a lot of NOx overall but are usually located away from urban centres.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "Which of the following is not a water-brone disease ?",
+   "options": [
+    "Typhoid",
+    "Hepatitis",
+    "Cholera",
+    "Dengue"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Dengue is a vector-borne disease spread by the Aedes mosquito. Typhoid, cholera and hepatitis (A and E) spread through contaminated water.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Indian government’s target for power production from small hydro projects by the year 2022 is",
+   "options": [
+    "1 Giga-Watt",
+    "5 Giga-Watt",
+    "10 Giga-Watt",
+    "15 Giga-Watt"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "India's 175 GW renewable target for 2022 consisted of 100 GW solar, 60 GW wind, 10 GW bio-power and 5 GW small hydro. So the small hydro target was 5 GW.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "In which country, the recent international agreement on phasing out Hydro Fluoro Carbons (HFCs) was signed ?",
+   "options": [
+    "Rwanda",
+    "Morocco",
+    "South Africa",
+    "Algeria"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c06-t02",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c06",
+   "difficulty": "easy",
+   "explanation": "The Kigali Amendment to the Montreal Protocol, which phases down HFCs, was adopted in Kigali, Rwanda in October 2016, shortly before this exam. Marrakech, Morocco hosted the UNFCCC COP22 in November 2016, which is the main distractor.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which of the following natural hazards is not hydro-meteorological ?",
+   "options": [
+    "Snow avalanche",
+    "Sea erosion",
+    "Tropical cyclone",
+    "Tsunami"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "easy",
+   "explanation": "A tsunami is a geophysical hazard caused by undersea earthquakes, landslides or volcanic eruptions. Snow avalanches, sea erosion and tropical cyclones are driven by weather and water processes, i.e. hydro-meteorological.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "Which of the following are the demerits of globalisation of higher education ?\n(a) Exposure to global curriculum\n(b) Promotion of elitism in education\n(c) Commodification of higher education\n(d) Increase in the cost of education\nSelect the correct answer from the codes given below :\nCodes :",
+   "options": [
+    "(a) and (d)",
+    "(a), (c) and (d)",
+    "(b), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Elitism, commodification and rising costs are the usual criticisms of globalised higher education. Exposure to a global curriculum is considered a benefit, so any code that includes (a) is wrong.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Which of the following statements are correct about deemed universities ?\n(a) The Governor of the State is the chancellor of deemed universities.\n(b) They can design their own syllabus and course work.\n(c) They can frame their own guidelines regarding admission and fees.\n(d) They can grant degrees.\nSelect the correct answer from the codes given below :\nCodes :",
+   "options": [
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Deemed-to-be universities under Section 3 of the UGC Act have academic autonomy: they design their own courses, set admission and fee guidelines (within regulations) and award degrees. The Governor is the chancellor of state universities, not of deemed universities, so (a) is false.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "The purpose of value education is best served by focussing on",
+   "options": [
+    "Cultural practices prevailing in the society.",
+    "Norms of conduct laid down by a social group.",
+    "Concern for human values.",
+    "Religious and moral practices and instructions."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c04-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c04",
+   "difficulty": "easy",
+   "explanation": "Value education is meant to develop concern for universal human values such as truth, compassion and respect. Prevailing cultural practices, group norms or religious instructions are narrower and may not reflect universal values.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "Which of the following statements are correct ?\n(a) Rajya Sabha is a permanent House which can be dissolved only during national emergency.\n(b) Rajya Sabha does not represent the local interests of the States.\n(c) Members of the Rajya Sabha are not bound to vote at the dictates of the states they represent.\n(d) No Union territory has a representative in the Rajya Sabha.\nSelect the correct answer from the codes given below :\nCodes :",
+   "options": [
+    "(a) and (d)",
+    "(b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "hard",
+   "explanation": "(a) is false because the Rajya Sabha is a permanent House that is never dissolved. (d) is false because UTs such as Delhi and Puducherry (and, from 2019, Jammu and Kashmir) send members. Rajya Sabha members vote as individuals and are not bound by state instructions, and the House does not represent narrow local interests, so (b) and (c) is the accepted answer.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "Which of the following are not necessarily the immediate consequences of the proclamation of the President’s Rule in a State ?\n(a) Dissolution of the State Assembly.\n(b) Removal of the Council of Ministers in the State.\n(c) Takeover of the State administration by the Union Government.\n(d) Appointment of a new Chief Secretary.\nSelect the correct answer from the codes given below :\nCodes :",
+   "options": [
+    "(a) and (d)",
+    "(a), (b) and (c)",
+    "(a), (b), (c) and (d)",
+    "(b) and (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "hard",
+   "explanation": "Under Article 356, the state council of ministers is dismissed and the Union takes over the executive, so (b) and (c) follow immediately. The Assembly may be dissolved or only kept in suspended animation, and a new Chief Secretary need not be appointed, so (a) and (d) are not necessary consequences.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "Instead of holding the office during the pleasure of the President who among the following hold(s) office during good behaviour ?\n(a) Governor of a State\n(b) Attorney General of India\n(c) Judges of the High Court\n(d) Administrator of a Union Territory\nSelect the correct answer from the codes given below :\nCodes :",
+   "options": [
+    "(a) only",
+    "(c) only",
+    "(a) and (c)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "High Court judges can be removed only on proven misbehaviour or incapacity through the impeachment process, so in effect they hold office during good behaviour. The Governor, Attorney General and UT administrators all hold office during the pleasure of the President.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "Which of the following set of statements represents acceptable propositions in respect of teaching-learning relationships ? Choose the correct code to indicate your answer.\n(i) When students fail in a test, it is the teacher who fails.\n(ii) Every teaching must aim at ensuring learning.\n(iii) There can be teaching without learning taking place.\n(iv) There can be no learning without teaching.\n(v) A teacher teaches but learns also.\n(vi) Real learning implies rote learning.\nCodes :",
+   "options": [
+    "(ii), (iii), (iv) and (v)",
+    "(i), (ii), (iii) and (v)",
+    "(iii), (iv), (v) and (vi)",
+    "(i), (ii), (v) and (vi)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "Teaching should aim at learning (ii); teaching can happen without learning (iii); teachers also learn (v); and failure of students reflects on the teacher (i). (iv) is wrong because people can learn without being taught, and (vi) is wrong because real learning means understanding, not rote memorisation.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "Assertion (A) : Learning is a life long process.\nReason (R) : Learning to be useful must be linked with life processes.\nChoose the correct answer from the following code :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "Learning continues throughout life, and it stays useful when it is tied to real-life processes and needs, so learning goes on as long as life goes on. On this reading R explains A. Some keys mark option B instead, so treat this as a judgment call.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "Effectiveness of teaching has to be judged in terms of",
+   "options": [
+    "Course coverage",
+    "Students’ interest",
+    "Learning outcomes of students",
+    "Use of teaching aids in the classroom"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Teaching is effective only if students actually learn, so it is judged by learning outcomes. Covering the syllabus, holding interest or using teaching aids are means, not proof of effectiveness.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "In which teaching method learner’s participation is made optimal and proactive ?",
+   "options": [
+    "Discussion method",
+    "Buzz session method",
+    "Brainstorming session method",
+    "Project method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "medium",
+   "explanation": "In the project method, learners plan and carry out a real-life task themselves, so their participation is fullest and self-directed (proactive). Discussion, buzz sessions and brainstorming also involve learners, but within a shorter, teacher-structured activity.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "One of the most powerful factors affecting teaching effectiveness is related to the",
+   "options": [
+    "Social system of the country",
+    "Economic status of the society",
+    "Prevailing political system",
+    "Educational system"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "Teaching effectiveness depends heavily on the educational system: curriculum, institutional facilities, evaluation practices and teacher preparation. Social, economic and political systems act more indirectly, through the educational system.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "Assertion (A) : Formative evaluation tends to accelerate the pace of learning.\nReason (R) : As against summative evaluation, formative evaluation is highly reliable.\nChoose the correct answer from the following code :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "medium",
+   "explanation": "Formative evaluation gives continuous feedback during instruction, which helps correct errors and speeds up learning, so A is true. Formative evaluation is not more reliable than summative evaluation; it is usually informal and less standardised, so R is false.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

@@ -1,0 +1,1307 @@
+{
+ "paperId": "ugc-2013-06r-p2-008",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-14",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "Government regulation of business is basically intended to",
+   "options": [
+    "make sure all business units have the opportunity to be successful.",
+    "warn consumers against unfair business practices",
+    "make sure business firms are socially responsible.",
+    "protect the public from the negative consequences of business behaviour."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The basic purpose of government regulation is to protect the public (consumers, workers, society) from harmful consequences of business behaviour such as monopoly, unfair trade practices and pollution. Guaranteeing every firm's success or merely warning consumers are not its basic aim, and social responsibility is a narrower outcome of that protective goal.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "What is not the advantage of SEZ ?",
+   "options": [
+    "Improvement of infrastructure in the hinterland.",
+    "Diversion of large tracts of farm land.",
+    "Attracting foreign investment.",
+    "All of the above."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Diversion of large tracts of agricultural land to Special Economic Zones is a widely criticised drawback of SEZs, not an advantage. Better infrastructure and attracting foreign investment are among the intended benefits of SEZs.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "Which type of the complaints are not to be entertained by Consumer Forums under the Consumer Protection Act, 1986 ?",
+   "options": [
+    "A defective product purchased 1½ years back.",
+    "Misleading advertisement in a newspaper.",
+    "Services provided free of cost.",
+    "Tie in sales."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Under the Consumer Protection Act, 1986, a 'service' means a service availed for consideration; services rendered free of charge are excluded, so a person receiving free service is not a 'consumer' and the forum cannot entertain the complaint. Defective goods within the limitation period of two years, misleading advertisements and tie-in sales (unfair/restrictive trade practices) are all covered.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Which of the following is a WTO procedure to promote globalisation ?",
+   "options": [
+    "Promotion of free trade.",
+    "Reduction of budgetary subsidies.",
+    "Reduction in shipping costs.",
+    "Promotion of foreign portfolio investment."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The WTO's central mechanism is promoting free (liberalised) trade through reduction of tariff and non-tariff barriers under negotiated multilateral agreements, which drives globalisation. Budgetary subsidies, shipping costs and portfolio investment flows are not the WTO's core procedures.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "Match the following regarding disinvestment in India :\nList – I\n(a) Disinvestment Policy by the Chandrashekhar Government\n(b) Rangarajan Committee on disivestment in public sector enterprises\n(c) Strategic and nonstrategic classification of public enterprises for disinvestment\n(d) Formation of Disinvestment Commission\nList – II\nI. 1999\nII. 1996\nIII. 1991-92\nIV. 1993\nCodes :\n    I  II  III  IV",
+   "options": [
+    "(c) (d) (a) (b)",
+    "(a) (b) (c) (d)",
+    "(c) (b) (a) (d)",
+    "(a) (d) (c) (b)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Disinvestment began with the Chandrashekhar Government's policy in 1991-92 (III = a); the Rangarajan Committee reported in 1993 (IV = b); the Disinvestment Commission was set up in 1996 (II = d); and public enterprises were classified into strategic and non-strategic in 1999 (I = c). Reading the codes against I, II, III, IV gives (c), (d), (a), (b), i.e. option A.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Codes are headed I II III IV (List-II) and list the matching List-I items."
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "When a partnership is dissolved and the following claims need to be met out piece-meal of the cash released, which is the correct sequence in which these claims have to be met ?\n(a) Any partner's loan\n(b) Capital and Current account balances\n(c) Expenses of dissolution\n(d) Outsider's claim (both payable and accrued)",
+   "options": [
+    "(c), (d), (a), (b)",
+    "(b), (c), (a), (d)",
+    "(a), (b), (d), (c)",
+    "(a), (b), (c), (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Under Section 48 of the Indian Partnership Act and piecemeal distribution practice, cash realised is applied first to realisation (dissolution) expenses, then to outside creditors, then to partners' loans, and finally to partners' capital and current account balances. This gives (c), (d), (a), (b).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 4,
+   "text": "In practice, accountants consider revenue from sales if a transaction meets the following condition(s) :",
+   "options": [
+    "The seller has passed the legal or economic ownership of the goods to the buyer.",
+    "The seller and the buyer have agreed on the price of the goods.",
+    "The buyer has paid the price of the goods or it is certain that he will pay the price.",
+    "All of the above."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Revenue from a sale is recognised when significant risks and rewards of ownership have passed to the buyer, the price is determinable (agreed), and it is reasonably certain that consideration will be collected (AS 9). All three conditions apply, so the answer is 'All of the above'.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 4,
+   "text": "The main difference between marginal costing and absorption costing lies in the treatment of",
+   "options": [
+    "Direct cost",
+    "Fixed overhead",
+    "Variable overhead",
+    "Semi-variable overhead"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The official key gives (C) Variable overhead. Under both methods variable overheads are charged to products; the distinguishing feature is fixed (manufacturing) overhead, which absorption costing includes in product/inventory cost while marginal costing treats it as a period cost charged against contribution.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": "Official key is (C) Variable overhead, but the standard textbook answer is (B) Fixed overhead: variable overheads are treated identically in both methods; only fixed overheads are treated differently.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 4,
+   "text": "Which of the following items is not an appropriation of profit for a limited company ?",
+   "options": [
+    "Corporate tax payable",
+    "Ordinary dividend payable",
+    "Debenture interest payable",
+    "Preference dividend payable"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Debenture interest is a charge against profit (a finance cost payable whether or not profits are earned), not an appropriation of profit. Dividends on ordinary and preference shares are appropriations; the key treats corporate tax as appropriated from profit in the traditional P&L appropriation format.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 4,
+   "text": "Which of the following is not applicable to responsibility accounting ?",
+   "options": [
+    "Accounting Centre",
+    "Cost Centre",
+    "Investment Centre",
+    "Profit Centre"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Responsibility accounting classifies responsibility centres as cost (expense) centres, revenue centres, profit centres and investment centres. 'Accounting centre' is not a responsibility centre.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "page": 4,
+   "text": "Which one of the following is not the basic assumption of Cardinal Utility analysis ?",
+   "options": [
+    "Rationality of Consumer.",
+    "Utility cardinally measurable.",
+    "Diminishing marginal utility of money.",
+    "Hypothesis of independent utilities."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Marshallian cardinal utility analysis assumes rational consumers, cardinally measurable utility, independent (additive) utilities and constant marginal utility of money. Diminishing marginal utility of money is therefore not one of its assumptions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 4,
+   "text": "Which one of the following is not a property of indifference curve ?",
+   "options": [
+    "Negatively sloping.",
+    "Convex to the point of origin.",
+    "Indifference curves necessarily have to be parallel.",
+    "Two indifference curves do not intersect each other."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Indifference curves slope downward, are convex to the origin and never intersect, but they need not be parallel to one another. Hence (C) is not a property.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 4,
+   "text": "Find the correct matching between items of List-I and the items of List-II.\nList – I\n(a) Increase in demand\n(b) Contraction of demand\n(c) Cross demand\n(d) Joint demand\nList – II\n(i) Leftward movement along the demand curve.\n(ii) Rightward shift of the demand curve.\n(iii) Demand of more than one commodity to satisfy one specific want.\n(iv) Demand of one commodity with changes in the prices of another related commodity\nCodes :\n    (i)  (ii)  (iii)  (iv)",
+   "options": [
+    "(b) (a) (d) (c)",
+    "(a) (b) (c) (d)",
+    "(b) (a) (c) (d)",
+    "(a) (b) (d) (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A leftward (upward) movement along the demand curve is a contraction of demand (i-b); a rightward shift is an increase in demand (ii-a); demand for several goods to satisfy one want is joint demand (iii-d); and the response of demand to another good's price is cross demand (iv-c). Read under (i)-(iv) this gives (b), (a), (d), (c).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Codes are headed (i)-(iv) (List-II) and list the matching List-I letters."
+  },
+  {
+   "number": 14,
+   "page": 6,
+   "text": "According to the Law of Variable Proportions, the second stage of production ends when",
+   "options": [
+    "Marginal productivity of the variable input becomes maximum.",
+    "Both marginal productivity and average productivity of the variable input are equal.",
+    "Marginal productivity of the variable input becomes zero and average productivity is positive.",
+    "Marginal productivity of the variable input is negative but average productivity is positive."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Stage II of the law of variable proportions runs from the point where AP is maximum (AP = MP) to the point where MP of the variable input becomes zero (total product maximum). At that point AP is still positive; beyond it MP is negative (Stage III).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 6,
+   "text": "Total Revenue (TR) function and the Total Cost (TC) function of a perfectly competitive market firm are as follows :\nTR = 480 Q – 8 Q²\nTC = 400 + 8 Q²\nThe profit maximizing output would be :",
+   "options": [
+    "60",
+    "15",
+    "50",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Profit is maximised where MR = MC. MR = dTR/dQ = 480 – 16Q and MC = dTC/dQ = 16Q, so 480 = 32Q and Q = 15. The second-order condition holds since the slope of MR (–16) is less than that of MC (+16).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 6,
+   "text": "From a population with mean of 220 and standard deviation of 30, a sample of 36 was drawn at random. Calculate the standard error of the sampling distribution and choose the correct answer from the following options.",
+   "options": [
+    "7.3",
+    "6.2",
+    "6.0",
+    "5.0"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The standard error of the sample mean is σ/√n = 30/√36 = 30/6 = 5.0.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 6,
+   "text": "A committee of six people is to be formed from a group of seven men and four women. What is the probability that the committee will have exactly two women ?",
+   "options": [
+    "0.456",
+    "0.803",
+    "0.962",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "P = C(4,2) × C(7,4) / C(11,6) = 6 × 35 / 462 = 210/462 ≈ 0.4545, which rounds to 0.455 rather than 0.456. On that basis the official key treats none of the listed values as exact and gives (D).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "The computed probability 0.4545 is very close to option (A) 0.456; the official answer (D) relies on the rounding difference, so (A) may also be argued.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 6,
+   "text": "From the following Anova table, calculate the 'F' value and select the correct answer from the options given below :",
+   "options": [
+    "22.2",
+    "31.5",
+    "33.3",
+    "36.2"
+   ],
+   "passage": "ANOVA Table\nSources of Variation | Sum of Squares | Degrees of Freedom\nBetween columns | 100 | 3\nBetween rows | 24 | 16\nTotal | 124 | 19",
+   "figure": false,
+   "type": "di",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Mean square between columns = 100/3 = 33.33; mean square for the other (error) source = 24/16 = 1.5. F = 33.33/1.5 ≈ 22.2.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser merged the ANOVA table into Q19 and lost Q18's options; fixed from PDF."
+  },
+  {
+   "number": 19,
+   "page": 6,
+   "text": "For a hypothesis test, alpha (α) is 0.05 and beta (β) is 0.10. The power of this test is",
+   "options": [
+    "0.95",
+    "0.90",
+    "0.80",
+    "0.15"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The power of a test is the probability of correctly rejecting a false null hypothesis, i.e. 1 – β = 1 – 0.10 = 0.90. Alpha is the Type I error level and does not enter the power calculation here.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text for this question was the Q18 table; fixed from PDF."
+  },
+  {
+   "number": 20,
+   "page": 6,
+   "text": "Which one(s) of the following statements is (are) correct with respect to Decision Support System (DSS) ?\n(i) It (DSS) is used by middle level management.\n(ii) DSS applies to mostly structured problems.\n(iii) DSS relies on mathematical models for analysis.\n(iv) DSS is largely heuristics based.\nCodes :",
+   "options": [
+    "(i) and (ii) are correct.",
+    "(i) and (iii) are correct.",
+    "(i), (ii) and (iii) are correct.",
+    "All the four are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key is (C): (i), (ii) and (iii). A DSS is used mainly by middle (and senior) managers and relies on analytical/mathematical models and data to support decisions. Textbooks, however, describe DSS as supporting semi-structured and unstructured problems, which makes statement (ii) doubtful.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "Standard MIS texts say DSS supports semi-structured/unstructured problems (structured problems are handled by TPS/MIS), so (ii) appears false and (B) '(i) and (iii)' would be the better answer; official key is (C).",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 8,
+   "text": "Given below are two statements, one labelled as Assertion (A), and the other labelled as Reason (R). Select the correct answer using the code given below :\nAssertion (A) : Strategies necessarily need to be changed over time to suit environmental changes.\nReason (R) : To remain competitive, organisations develop those strategies that create value for customers.\nCodes :",
+   "options": [
+    "(A) is correct, but (R) is incorrect.",
+    "Both (A) and (R) are correct.",
+    "(A) is incorrect, but (R) is correct.",
+    "Both (A) and (R) are incorrect."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Strategy must be adapted as the environment changes, so (A) is correct; and competitive organisations do develop strategies that create customer value, so (R) is also correct. The codes here only ask about correctness, so (B) applies.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "page": 8,
+   "text": "Which of the following is not true about proactive planning ?",
+   "options": [
+    "Way of thinking about managing the future risks.",
+    "Anticipating future contingencies.",
+    "Reacting to external events.",
+    "Getting ready with alternative routes for unforseen situations."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Proactive planning anticipates future contingencies and prepares alternatives in advance. Merely reacting to external events after they occur describes reactive planning, so (C) is not true of proactive planning.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 8,
+   "text": "Which of the following is not a characteristic of non-programmed decisions ?",
+   "options": [
+    "Problems are unique and novel.",
+    "There are no pre-established policies or procedures to rely on.",
+    "The conditions for non-programmed decisions are highly certain.",
+    "These are the responsibility of top-management."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Non-programmed decisions deal with novel, unstructured problems for which no standing procedures exist, and are usually made by top management under conditions of uncertainty and risk. High certainty characterises programmed (routine) decisions, so (C) is not a characteristic.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "page": 8,
+   "text": "Which of the following is an ethical behaviour of a manager ?",
+   "options": [
+    "Trading stocks on the basis of inside information.",
+    "Padding expense accounts.",
+    "Not divulging trade secrets to competitors.",
+    "Being severely critical of competitors."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Keeping the employer's trade secrets confidential is ethical conduct. Insider trading and padding expense accounts are dishonest, and harshly disparaging competitors is unprofessional.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 8,
+   "text": "Which of the following is suggested by Blake and Mouton as the best leadership behaviour ?",
+   "options": [
+    "Low concern for people but high concern for production.",
+    "Low concern for both people and production.",
+    "High concern for both people and production.",
+    "High concern for people and low concern for production."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Blake and Mouton's Managerial Grid, the 9,9 'team management' style, with high concern for both people and production, is presented as the most effective leadership style.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 8,
+   "text": "Which segmentation approach is the most compatible with the spirit of the marketing concept ?",
+   "options": [
+    "Benefit sought",
+    "Income",
+    "Social class",
+    "Family size"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The marketing concept starts from customer needs and wants. Benefit segmentation groups buyers by the benefits they seek from a product, directly reflecting those needs, whereas income, social class and family size are descriptive demographic/socio-economic bases.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 8,
+   "text": "Which of the stages of new product development process can be skipped ?",
+   "options": [
+    "Business analysis",
+    "Idea screening",
+    "Product testing",
+    "Test marketing"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Test marketing is costly and time-consuming and may reveal plans to competitors, so firms often skip it (e.g. for simple line extensions or when confidence is high). Idea screening, business analysis and product testing are essential stages.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 8,
+   "text": "The price-setting method which most closely corresponds to the concept of product positioning is",
+   "options": [
+    "cost-plus pricing",
+    "going-rate pricing",
+    "perceived value pricing",
+    "psychological pricing"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Perceived-value pricing sets price according to the value buyers perceive, which is built through the product's positioning and the other marketing-mix elements (Kotler). Cost-plus and going-rate pricing are based on costs and competitors rather than customer perception of the positioned offer.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 8,
+   "text": "The most important retail marketing decision a retailer has to make is to",
+   "options": [
+    "select the product assortment.",
+    "identify its target market.",
+    "choose the desired service level.",
+    "develop an effective store atmosphere."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Retailers must first define their target market; decisions on product assortment, service level, store atmosphere, price and location all follow from it. Kotler describes the target market decision as the most important retail marketing decision.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 10,
+   "text": "Which element of the promotion mix do wholesalers primarily use ?",
+   "options": [
+    "Advertising",
+    "Personal selling",
+    "Public relations",
+    "Trade show"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Wholesalers deal with a limited number of business customers (retailers and institutions) and rely mainly on their sales force, so personal selling is their principal promotion tool. Advertising and public relations are used far less.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 10,
+   "text": "Out of the following alternative methods of project evaluation and selection used in capital budgeting, which one of the combinations in the code corresponds to discounted cash flow methods ?\n(i) Internal Rate of Return\n(ii) Pay Back Period\n(iii) Profitability Index\n(iv) Net Present Value\nCodes :",
+   "options": [
+    "(i), (ii), (iii)",
+    "(i), (iii), (iv)",
+    "(ii), (iii), (iv)",
+    "(i), (ii), (iii), (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "IRR, Profitability Index and NPV all discount future cash flows and so are discounted cash flow techniques. The (traditional) payback period ignores the time value of money and is a non-discounted method.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 10,
+   "text": "When the expected level of EBIT exceeds the indifferent point for two alternative financial plans, (Equity-financing and Debt-financing), then",
+   "options": [
+    "The use of debt financing would be advantageous to increase EPS.",
+    "the use of equity financing would be advantageous to maximize EPS.",
+    "the use of debt-financing would reduce EPS.",
+    "the use of equity financing would keep the EPS constant."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "At the EBIT–EPS indifference point both plans give the same EPS. Above it, the fixed interest burden of debt is more than covered and financial leverage magnifies EPS, so debt financing gives higher EPS than equity financing.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 10,
+   "text": "Which one of the following is not the assumption of the Modigliani-Miller Irrelevance Theory of Dividend Policy ?",
+   "options": [
+    "No personal or corporate income taxes.",
+    "Dividend policy has its effect on firm's cost of equity.",
+    "Capital investment policy is independent of its dividend policy.",
+    "Stock floatation or transaction cost does not exist."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "MM's dividend irrelevance theory assumes perfect capital markets with no taxes, no flotation/transaction costs, and a fixed investment policy independent of dividends. It holds that dividend policy does not affect the firm's value or cost of equity, so (B) is not an assumption.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser lost this question's stem and options and shifted them into Q34; fixed from PDF."
+  },
+  {
+   "number": 34,
+   "page": 10,
+   "text": "Match the items of List-I with the items of List-II.\nList – I\n(i) Financial Break-even-point\n(ii) Cost-Volume-Profit Analysis\n(iii) Internal Rate of Return\n(iv) Net Operating Income Approach\nList – II\n(a) Rate of discount at which NPV is zero.\n(b) Cost of capital remains the same for different degrees of financial leverage.\n(c) Analysis to study relationship among fixed costs, variable costs, sales volume and profits.\n(d) The minimum level of EBIT needed to satisfy all fixed financial charges.\nCodes :\n    (a)  (b)  (c)  (d)",
+   "options": [
+    "(iii) (iv) (ii) (i)",
+    "(i) (ii) (iii) (iv)",
+    "(iv) (iii) (i) (ii)",
+    "(i) (ii) (iv) (iii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The discount rate at which NPV is zero is the IRR (a-iii); a constant overall cost of capital regardless of leverage is the Net Operating Income approach (b-iv); studying fixed costs, variable costs, volume and profit is CVP analysis (c-ii); and the minimum EBIT to cover fixed financial charges is the financial break-even point (d-i).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Codes are headed (a)-(d) (List-II) and list the matching List-I numerals. Parser had shifted Q33's text into this entry; fixed from PDF."
+  },
+  {
+   "number": 35,
+   "page": 12,
+   "text": "Assertion (A) : The focus of working capital management revolves around managing the operating cycle of the working capital.\nReason (R) : It is because the concept is useful to ascertain the requirements of cash to meet the operating expenses of a going concern.\nCodes :",
+   "options": [
+    "Both (A) and (R) are true, but (R) is not the explanation of working capital management.",
+    "Both(A) and (R) are false.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Working capital management centres on the operating cycle (conversion of cash into inventory, receivables and back into cash), so (A) is true; and the operating cycle concept is indeed used to estimate the cash needed for operating expenses of a going concern, so (R) is also true. Of the codes printed, only (A) states that both are true.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The printed options omit the usual 'R is the correct explanation' code; option (A) wording is reproduced as printed."
+  },
+  {
+   "number": 36,
+   "page": 12,
+   "text": "Which of the following terms, includes the task, duties and responsibilities of a particular job ?",
+   "options": [
+    "Job Evaluation",
+    "Job Enrichment",
+    "Job Analysis",
+    "Job Enlargement"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Job analysis is the systematic study of a job to determine its tasks, duties, responsibilities and the skills required, producing the job description and job specification. Job evaluation rates the relative worth of jobs, while enrichment and enlargement are job design techniques.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 12,
+   "text": "Match the following lists and indicate the correct pairing :\nList – I\n1. Simple Ranking\n2. Paired Comparison\n3. 360-Degree Appraisal\n4. Graphic Rating\nList – II\na Evaluation by Superiors, Peers and Subordinates.\nb Order of rating from best to worst.\nc Standardised quantitative rating.\nd Comparing ratings to one another.\nThe correct pairing is\n    1  2  3  4",
+   "options": [
+    "b d a c",
+    "a b c d",
+    "c d a b",
+    "d a b c"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Simple ranking orders employees from best to worst (1-b); paired comparison compares each employee with every other (2-d); 360-degree appraisal uses evaluations by superiors, peers and subordinates (3-a); and graphic rating scales give standardised quantitative ratings (4-c).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 12,
+   "text": "In which method of performance appraisal, the evaluator keeps a written record of significant events and how difficult employees behaved during such events ?",
+   "options": [
+    "Field Review Method",
+    "BARS Method",
+    "Critical Incidents Method",
+    "Assessment Centre Method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In the critical incidents method the appraiser records notable examples of an employee's good or poor behaviour in key events during the appraisal period and uses them for evaluation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 12,
+   "text": "In connection with HRD, what is incorrect ?",
+   "options": [
+    "It is a reactive function.",
+    "It develops total organisation.",
+    "It focuses on autonomous work groups.",
+    "It is an integrated system."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key is (D) 'It is an integrated system'. HRD is described in the literature as a planned, proactive, integrated system of interrelated sub-systems that develops the whole organisation, which makes 'It is a reactive function' the statement that is incorrect.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "HRD is standardly characterised as a proactive (not reactive) function and as an integrated system, so (A) appears to be the incorrect statement; the official key (D) looks doubtful.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 12,
+   "text": "In which method of training, job conditions are duplicated with equipments and machines which are identical with those used at the work place ?",
+   "options": [
+    "On the job training",
+    "Apprenticeship training",
+    "Vestibule training",
+    "Internship training"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Vestibule training is conducted in a separate area set up to replicate the actual work environment with the same equipment and machines, so trainees learn without disrupting production.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 12,
+   "text": "Which one of the following techniques is used by the Commercial Banks in India to measure the risk arising from trading activity ?",
+   "options": [
+    "Network Analysis",
+    "Sensitivity Analysis",
+    "Value at risk methodology",
+    "E.V.A."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Banks measure market risk in their trading book using Value at Risk (VaR), which estimates the maximum loss over a given horizon at a given confidence level; RBI guidelines and Basel norms use VaR-based measures for trading risk.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 12,
+   "text": "Which of the following schemes introduced by NABARD is intended to provide credit to farmers ?",
+   "options": [
+    "Rural Infrastructure Development Fund",
+    "Kisan Credit Card",
+    "Micro-Finance",
+    "Co-Operative Development Fund"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Kisan Credit Card scheme (1998), designed by NABARD on the recommendation of the R.V. Gupta Committee, provides timely and adequate short-term credit to farmers. RIDF finances rural infrastructure, and the Co-operative Development Fund strengthens co-operative institutions.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 14,
+   "text": "Which one of the following is a recent E-Banking initiative in Commercial Banks in India ?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "NECS",
+    "NET Banking"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "National Electronic Clearing Service (NECS), introduced by RBI in 2008 for centralised bulk electronic transactions, was the most recent of the listed initiatives at the time; RTGS (2004), NEFT (2005) and internet banking were older.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 14,
+   "text": "Which of the following fee-based services are provided by IDBI ?\n(i) Credit syndication\n(ii) Corporate trustee services\n(iii) Custodial services\n(iv) Foreign services\nIdentify the correct code :\nCodes :",
+   "options": [
+    "(i), (ii) and (iv)",
+    "(i) and (ii)",
+    "(ii), (iii) and (iv)",
+    "(iii) and (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives (i), (ii) and (iv). IDBI's fee-based services include loan/credit syndication, corporate trustee (debenture trusteeship) services and foreign (forex and related) services, in addition to merchant banking.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Answer depends on how IDBI described its fee-based services at the time; accepted on the basis of the official key."
+  },
+  {
+   "number": 45,
+   "page": 14,
+   "text": "SIDBI provides financial assistance in the following forms :\n(i) Bills financing\n(ii) Project financing\n(iii) Re-finance assistance\n(iv) Resource support to institutions\nWhich of the following sequence is correct ?",
+   "options": [
+    "(i), (iii), (iv) and (ii)",
+    "(ii), (iv), (i) and (iii)",
+    "(iii), (i), (iv) and (ii)",
+    "(iv), (i), (iii) and (ii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives (iii), (i), (iv) and (ii). SIDBI's assistance began mainly as indirect refinance to primary lending institutions, followed by bills (re)discounting, resource support to state-level institutions and then direct project finance, so the key's order reflects how its assistance channels are usually listed.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": "The stem does not say what the 'sequence' is based on (chronology or volume of assistance), so the basis of the keyed order (C) is unclear.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 14,
+   "text": "BOP problems in India cannot be attributed only to",
+   "options": [
+    "Large trade deficit",
+    "Increase in invisible surplus",
+    "Sensitive behaviour of foreign creditors, including NRI foreign-currency depositors.",
+    "The declining role of concessional external finance."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "India's balance-of-payments difficulties arose from large trade deficits, volatile NRI deposits and creditor confidence, and reduced concessional aid. An increase in the invisibles surplus actually eases BOP pressure, so it cannot be a cause.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "page": 14,
+   "text": "Arrange the stages in anti-dumping investigation process in right sequence.\n(i) Initiation\n(ii) Preliminary screening\n(iii) Rejection of unsubstantiated information\n(iv) Provisional findings\n(v) Final findings and measures\n(vi) Permitting the exporting country to modify the practices\nCodes :",
+   "options": [
+    "(i), (ii), (iii), (iv), (vi), (v)",
+    "(i), (ii), (iv), (iii), (vi), (v)",
+    "(ii), (iv), (iii), (i), (vi), (v)",
+    "(ii), (iii), (i), (vi), (iv), (v)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "An anti-dumping petition is first screened, unsubstantiated applications are rejected, and only then is an investigation formally initiated. The exporters are given an opportunity to modify their practices (price undertakings) before provisional findings, and the process ends with final findings and measures, giving (ii), (iii), (i), (vi), (iv), (v).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 14,
+   "text": "A situation where any advantage given by one member of the WTO to another member is extended to all WTO members is referred to as",
+   "options": [
+    "Trade Diversion",
+    "Inter Regional Principle",
+    "Most Favoured Nation",
+    "Least Traded Nation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Most-Favoured-Nation principle (GATT Article I) requires that any advantage, favour or privilege granted by a WTO member to one country be extended immediately and unconditionally to all other members.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 14,
+   "text": "The collapse of which of the following systems is related to the Triffin Paradox ?",
+   "options": [
+    "Gold Standard",
+    "Exchange rate mechanism (in 1992)",
+    "Bretton Woods",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Robert Triffin pointed out that under Bretton Woods the US had to run deficits to supply dollar reserves to the world, which would eventually undermine confidence in the dollar's gold convertibility. This dilemma contributed to the collapse of the Bretton Woods system in 1971-73.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 14,
+   "text": "Which of the following is/are the assumptions of the Law of One Price ?\n(i) Restriction on the movement of goods between countries.\n(ii) No transportation costs.\n(iii) No tariffs",
+   "options": [
+    "Both (i) and (ii)",
+    "Only (i)",
+    "Both (ii) and (iii)",
+    "(i), (ii) and (iii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The Law of One Price holds that identical goods sell for the same price across countries (in a common currency) when there are no transport costs, tariffs or other trade barriers. Restriction on the movement of goods contradicts it, so only (ii) and (iii) are assumptions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

@@ -1,0 +1,3536 @@
+{
+"paperId": "ugc-2015-12-p1-p",
+"catalog": {
+"id": "ugc-2015-12-p1-p",
+"examId": "ugc-net",
+"cycleId": "ugc-2015-12",
+"cycle": "December 2015",
+"year": 2015,
+"month": 12,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "P",
+"otherSets": [
+"Q",
+"R",
+"S"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_dec2015.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2015-12-p1-p-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Greater the handicap of the students coming to the educational institutions, greater the demand on the :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Family"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Society"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Teacher"
+},
+{
+"id": "D",
+"label": "4",
+"text": "State"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.1",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The more handicapped or disadvantaged the students entering an institution are, the more effort, patience and adaptation is demanded of the teacher, who deals with them directly in the classroom. Family, society and the State have roles, but the question is about demands within the educational institution.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "What are the characteristics of Continuous and Comprehensive Evaluation ?\n(a) It increases the workload on students by taking multiple tests.\n(b) It replaces marks with grades.\n(c) It evaluates every aspect of the student.\n(d) It helps in reducing examination phobia.\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.2",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "CCE, as introduced in Indian schools, used grades instead of marks, evaluated scholastic and co-scholastic aspects of the student, and aimed to reduce examination stress and phobia, so (b), (c) and (d) are its characteristics. Increasing student workload through multiple tests is not an intended characteristic, so codes containing (a) are wrong.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following attributes denote great strengths of a teacher ?\n(a) Full-time active involvement in the institutional management\n(b) Setting examples\n(c) Willingness to put assumptions to the test\n(d) Acknowledging mistakes\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.3",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Setting an example, being willing to test one's own assumptions and acknowledging mistakes are marks of a strong, reflective teacher. Full-time involvement in institutional management takes a teacher away from teaching and is not regarded as a core strength, so codes containing (a) are excluded.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which one of the following statements is correct in the context of multiple - choice type questions ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "They are more objective than true-false type questions."
+},
+{
+"id": "B",
+"label": "2",
+"text": "They are less objective than essay type questions."
+},
+{
+"id": "C",
+"label": "3",
+"text": "They are more subjective than short-answer type questions."
+},
+{
+"id": "D",
+"label": "4",
+"text": "They are more subjective than true-false type questions."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.4",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Multiple-choice questions are objective-type items like true-false items, but because they offer several options they reduce the effect of guessing and are considered more objective and reliable than true-false questions. They are more, not less, objective than essay questions, so options (2), (3) and (4) are incorrect.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q005",
+"number": 5,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "As Chairman of an independent commission on education, Jacques Delors report to UNESCO was titled :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "International Commission on Education Report"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Millennium Development Report"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Learning : The Treasure Within"
+},
+{
+"id": "D",
+"label": "4",
+"text": "World Declaration on Education for All"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.5",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The 1996 report of the International Commission on Education for the Twenty-first Century, chaired by Jacques Delors, was titled 'Learning: The Treasure Within'. It proposed the four pillars of learning: to know, to do, to live together and to be.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q006",
+"number": 6,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "What are required for good teaching ?\n(a) Diagnosis\n(b) Remedy\n(c) Direction\n(d) Feedback\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a) and (b)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.6",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Good teaching involves diagnosing learners' difficulties, providing remedies, giving direction or guidance, and offering feedback on progress. All four elements contribute, so the code with (a), (b), (c) and (d) is suggested.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following statements is not true in the context of participatory research ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "It recognizes knowledge as power."
+},
+{
+"id": "B",
+"label": "2",
+"text": "It emphasises on people as experts."
+},
+{
+"id": "C",
+"label": "3",
+"text": "It is a collective process of enquiry."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Its sole purpose is production of knowledge."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.7",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Participatory research is a collective enquiry that treats people as experts on their own situation and sees knowledge as a source of power for social change. Its purpose goes beyond producing knowledge to action and empowerment, so saying its 'sole purpose is production of knowledge' is not true.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following statements is true in the context of the testing of a hypothesis ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "It is only the alternative hypothesis, that can be tested."
+},
+{
+"id": "B",
+"label": "2",
+"text": "It is only the null hypothesis, that can be tested."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both, the alternative and the null hypotheses can be tested."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both, the alternative and the null hypotheses cannot be tested."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.8",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In statistical hypothesis testing it is the null hypothesis that is directly tested: we decide whether to reject or not reject it. The alternative hypothesis is accepted only indirectly when the null is rejected.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q009",
+"number": 9,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following are the basic rules of APA style of referencing format ?\n(a) Italicize titles of shorter works such as journal articles or essays\n(b) Invert authors' names (last name first)\n(c) Italicize titles of longer works such as books and journals\n(d) Alphabetically index reference list\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.9",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "APA style lists authors surname first, italicises titles of longer works such as books and journals, and arranges the reference list alphabetically. Titles of shorter works such as articles are not italicised, so statement (a) is wrong.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q010",
+"number": 10,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following are the characteristics of a seminar ?\n(a) It is a form of academic instruction.\n(b) It involves questioning, discussion and debates.\n(c) It involves large groups of individuals.\n(d) It needs involvement of skilled persons.\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(b) and (c)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.10",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A seminar is a form of academic instruction that involves questioning, discussion and debate, and needs skilled or knowledgeable participants to lead and contribute. Seminars are usually held with small groups, so statement (c) about large groups is incorrect.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q011",
+"number": 11,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "A researcher is interested in studying the prospects of a particular political party in an urban\narea. What tool should he prefer for the study ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Rating scale"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Interview"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Questionnaire"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Schedule"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.11",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In an urban area most respondents are literate and widely spread, so a questionnaire that they fill in themselves is an efficient way to gauge opinion on a party's prospects. A schedule (filled in by the researcher) or interviews are better suited to illiterate respondents or in-depth study. Some sources prefer 'schedule' here, so this suggested answer is uncertain.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2015-12-p1-p-q012",
+"number": 12,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Ethical norms in research do not involve guidelines for :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Thesis format"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Copyright"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Patenting policy"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Data sharing policies"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.12",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Research ethics covers copyright, patenting policy, data sharing, plagiarism, consent and similar issues of honesty and fairness. Thesis format is a matter of presentation style set by institutions, not an ethical norm.",
+"topicId": "ugc-p1-u02-c06-t01",
+"chapterId": "ugc-p1-u02-c06",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q013",
+"number": 13,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "comprehension",
+"text": "When confronted with signing a big card, the author felt like \"a rabbit in the headlight\". What does this phrase mean ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "A state of confusion"
+},
+{
+"id": "B",
+"label": "2",
+"text": "A state of pleasure"
+},
+{
+"id": "C",
+"label": "3",
+"text": "A state of anxiety"
+},
+{
+"id": "D",
+"label": "4",
+"text": "A state of pain"
+}
+],
+"passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.13",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A 'rabbit in the headlights' is someone so startled that they freeze and cannot decide what to do. In the passage the author is 'torn between' several options and 'overwhelmed by the myriad options', which points to confusion. Anxiety is also part of the feeling, but the passage stresses being unable to choose.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q014",
+"number": 14,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "comprehension",
+"text": "According to the author, which one is not the most creative outlet of pursuit ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Handwriting"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Photography"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Sketching"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Reading"
+}
+],
+"passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.14",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The last paragraph names handwriting as one of the most creative outlets, comparable to sketching, painting and photography. Reading is not mentioned, so it is the one that is not described as a creative outlet.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q015",
+"number": 15,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "comprehension",
+"text": "The entire existence of the author revolves round :\n(a) Computer\n(b) Mobile phone\n(c) Typewriter\nIdentify the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(b) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a) and (b) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b) and (c) only"
+}
+],
+"passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.15",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The author says his entire existence is 'tap letters into computer' and his shopping lists are kept on his phone, so his life revolves around the computer and the mobile phone. A typewriter is not mentioned anywhere in the passage.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q016",
+"number": 16,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "comprehension",
+"text": "How many teens, as per the Bic survey, do not own a pen ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "800"
+},
+{
+"id": "B",
+"label": "2",
+"text": "560"
+},
+{
+"id": "C",
+"label": "3",
+"text": "500"
+},
+{
+"id": "D",
+"label": "4",
+"text": "100"
+}
+],
+"passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.16",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Bic poll covered 1,000 teens and found that one in 10 do not own a pen. One-tenth of 1,000 is 100. The figures 800 and 560 come from other statistics in the passage.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q017",
+"number": 17,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "comprehension",
+"text": "What is the main concern of the author ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "That the teens use social networks for communication."
+},
+{
+"id": "B",
+"label": "2",
+"text": "That the teens use mobile phones."
+},
+{
+"id": "C",
+"label": "3",
+"text": "That the teens use computer."
+},
+{
+"id": "D",
+"label": "4",
+"text": "That the teens have forgotten the art of handwriting."
+}
+],
+"passage": "I did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write : \"Good luck, best, Joel\".\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is \"tap letters into computer\". My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years - old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\nBic, have you heard of mobile phones ? Have you heard of e-mail, facebook and snap chatting ? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\"Handwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.\"",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.17",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The author's main worry is the loss of handwriting: he himself has forgotten how to write, the survey shows teens rarely use pens, and he ends by calling handwriting a creative art form that deserves importance. The use of phones, computers and social networks is the cause he describes, not the concern itself.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q018",
+"number": 18,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "The main objectives of student evaluation of teachers are :\n(a) To gather information about student weaknesses.\n(b) To make teachers take teaching seriously.\n(c) To help teachers adopt innovative methods of teaching.\n(d) To identify the areas of further improvement in teacher traits.\nIdentify the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b), (c) and (d) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b) and (c) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a) only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.18",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Student evaluation of teachers gives feedback on teaching, so its aims are to make teachers take teaching seriously, encourage innovative methods and identify areas where teachers can improve. Gathering information about student weaknesses is not the purpose of students evaluating their teachers.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q019",
+"number": 19,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Using the central point of the classroom communication as the beginning of a dynamic pattern of ideas is referred to as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Systemisation"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Problem - orientation"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Idea protocol"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Mind mapping"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.19",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Mind mapping starts from a central idea and branches out into related ideas in a dynamic, radiating pattern. Systemisation and problem orientation do not describe this technique, and 'idea protocol' is not a standard term.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q020",
+"number": 20,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Aspects of the voice, other than the speech are known as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Physical language"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Personal language"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Para language"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Delivery language"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.20",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Paralanguage refers to vocal features beyond the words themselves, such as pitch, tone, volume, pace and pauses. The other options are not standard terms for these vocal cues.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q021",
+"number": 21,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Every type of communication is affected by its :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Reception"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Transmission"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Non-regulation"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Context"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.21",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "All communication takes place in a context (physical, social, cultural and psychological) that shapes how messages are sent and understood. Reception and transmission are stages of the process rather than what affects every type of communication.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q022",
+"number": 22,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Attitudes, actions and appearances in the context of classroom communication are considered as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Verbal"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Non-verbal"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Impersonal"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Irrational"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.22",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Attitudes, actions and appearance communicate meaning without words, so they belong to non-verbal communication. Verbal communication uses spoken or written words.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q023",
+"number": 23,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Most often, the teacher - student communication is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Spurious"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Critical"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Utilitarian"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Confrontational"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.23",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Most teacher-student communication serves a practical, purposeful end such as explaining content, giving instructions or checking learning, so it is described as utilitarian. It is not normally spurious or confrontational, and 'critical' describes only some exchanges.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2015-12-p1-p-q024",
+"number": 24,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "In a classroom, a communicator's trust level is determined by :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "the use of hyperbole"
+},
+{
+"id": "B",
+"label": "2",
+"text": "the change of voice level"
+},
+{
+"id": "C",
+"label": "3",
+"text": "the use of abstract concepts"
+},
+{
+"id": "D",
+"label": "4",
+"text": "eye contact"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.24",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Eye contact signals honesty, confidence and attention, so it strongly affects how far listeners trust a speaker. Hyperbole and abstract concepts tend to reduce credibility or clarity.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q025",
+"number": 25,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "The next term in the series\n2, 5, 10, 17, 26, 37, ___?___ is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "50"
+},
+{
+"id": "B",
+"label": "2",
+"text": "57"
+},
+{
+"id": "C",
+"label": "3",
+"text": "62"
+},
+{
+"id": "D",
+"label": "4",
+"text": "72 1 rd"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.25",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The terms are n^2 + 1 for n = 1, 2, 3, ...: 1+1, 4+1, 9+1, 16+1, 25+1, 36+1. The next term is 49+1 = 50 (the differences 3, 5, 7, 9, 11 continue with 13).",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q026",
+"number": 26,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "A group of 210 students appeared in some test. The mean of 1/3rd of students is found to be 60. The mean of the remaining students is found to be 78. The mean of the whole group will be :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "80"
+},
+{
+"id": "B",
+"label": "2",
+"text": "76"
+},
+{
+"id": "C",
+"label": "3",
+"text": "74"
+},
+{
+"id": "D",
+"label": "4",
+"text": "72"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.26",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "One-third of 210 is 70 students with mean 60 (total 4200), and the remaining 140 have mean 78 (total 10920). The overall mean is (4200 + 10920)/210 = 15120/210 = 72.",
+"topicId": "ugc-p1-u05-c03-t03",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q027",
+"number": 27,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Anil after travelling 6 km towards East from his house realized that he has travelled in a wrong direction. He turned and travelled 12 km towards West, turned right and travelled 8 km to reach his office. The straight distance of the office from his house is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "20 km"
+},
+{
+"id": "B",
+"label": "2",
+"text": "14 km"
+},
+{
+"id": "C",
+"label": "3",
+"text": "12 km"
+},
+{
+"id": "D",
+"label": "4",
+"text": "10 km"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.27",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "After 6 km east and 12 km west, Anil is 6 km west of his house. Turning right while facing west means heading north, so he goes 8 km north. The straight-line distance is the square root of (6^2 + 8^2) = 10 km.",
+"topicId": "ugc-p1-u05-c03-t03",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q028",
+"number": 28,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "The next term in the series :\nB2E, D5H, F12K, H27N, ___?___ is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "J56I"
+},
+{
+"id": "B",
+"label": "2",
+"text": "I62Q"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Q62J"
+},
+{
+"id": "D",
+"label": "4",
+"text": "J58Q"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.28",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "First letters go B, D, F, H, J (+2) and last letters E, H, K, N, Q (+3). The numbers follow 2x2+1=5, 5x2+2=12, 12x2+3=27, so next is 27x2+4=58. The term is J58Q.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q029",
+"number": 29,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "A party was held in which a grandmother, father, mother, four sons, their wives and one son and two daughters to each of the sons were present. The number of females present in the party is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "12"
+},
+{
+"id": "B",
+"label": "2",
+"text": "14"
+},
+{
+"id": "C",
+"label": "3",
+"text": "18"
+},
+{
+"id": "D",
+"label": "4",
+"text": "24"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.29",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The females are the grandmother (1), the mother (1), the four sons' wives (4) and two daughters for each of the four sons (8). Total = 1 + 1 + 4 + 8 = 14.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q030",
+"number": 30,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "P and Q are brothers. R and S are sisters. The son of P is brother of S. Q is related to R as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Son"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Brother"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Uncle"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Father"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.30",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Since P's son is the brother of S, the sisters R and S are P's daughters. Q is P's brother, so Q is R's uncle.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q031",
+"number": 31,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Consider the argument given below :\n'Pre - employment testing of teachers is quite fair because doctors, architects and engineers who are now employed had to face such a testing.'\nWhat type of argument it is ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Deductive"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Analogical"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Psychological"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Biological"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.31",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The argument concludes that testing teachers is fair because similar professions are tested; reasoning from similarity between cases is argument by analogy. It is not deductive, because the conclusion does not follow necessarily from the premises.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q032",
+"number": 32,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Among the following propositions two are related in such a way that they can both be true although they cannot both be false. Which are those propositions ?\nSelect the correct code. Propositions :\n(a) Some priests are cunning.\n(b) No priest is cunning.\n(c) All priests are cunning.\n(d) Some priests are not cunning.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(c) and (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a) and (c)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.32",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Subcontrary propositions (I and O) can both be true but cannot both be false. 'Some priests are cunning' (I) and 'Some priests are not cunning' (O) are subcontraries. (b) and (c) are contraries, which cannot both be true.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q033",
+"number": 33,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "A Cluster of propositions with a structure that exhibits some inference is called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "An inference"
+},
+{
+"id": "B",
+"label": "2",
+"text": "An argument"
+},
+{
+"id": "C",
+"label": "3",
+"text": "An explanation"
+},
+{
+"id": "D",
+"label": "4",
+"text": "A valid argument"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.33",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An argument is a group of propositions in which one (the conclusion) is claimed to follow from the others (the premises), i.e. it exhibits an inference. An inference is the reasoning process itself, and a valid argument is only one kind of argument.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q034",
+"number": 34,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "assertion-reason",
+"text": "Consider the following assertion (A) and reason (R) and select the correct code given below :\n(A) : No man is perfect.\n(R) : Some men are not perfect.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true but (R) does not provide sufficient reason for (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true and (R) provides sufficient reason for (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.34",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Both statements are taken as true. By the square of opposition, the O proposition 'Some men are not perfect' follows from the E proposition 'No man is perfect', but not the other way round, so (R) cannot be sufficient reason for (A). Hence both are true but (R) does not provide sufficient reason for (A).",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q035",
+"number": 35,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "A definition that has a meaning that is deliberately assigned to some symbol is called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Lexical"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Precising"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Stipulative"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Persuasive"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.35",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A stipulative definition deliberately assigns a meaning to a new or existing symbol. A lexical definition reports existing usage, and a precising definition reduces the vagueness of a term.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q036",
+"number": 36,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "If the proposition 'No men are honest' is taken to be false which of the following proposition/ propositions can be claimed certainly to be true ?\nPropositions :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "All men are honest"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Some men are honest"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Some men are not honest"
+},
+{
+"id": "D",
+"label": "4",
+"text": "No honest person is man"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.36",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'No men are honest' is an E proposition; its contradictory is the I proposition 'Some men are honest'. If E is false, its contradictory must be true. The truth of the A and O propositions remains undetermined, and option (4) is equivalent to the false E proposition.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q037",
+"number": 37,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "di",
+"text": "Which decade registered the maximum growth rate (%) of population ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "1961-71"
+},
+{
+"id": "B",
+"label": "2",
+"text": "1971-81"
+},
+{
+"id": "C",
+"label": "3",
+"text": "1991-2001"
+},
+{
+"id": "D",
+"label": "4",
+"text": "2001-2011"
+}
+],
+"passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.37",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Decadal growth rates are 1951-61: 5%, 1961-71: 14.29%, 1971-81: 12.5%, 1981-91: 11.11%, 1991-2001: 6.67% and 2001-11: 9.38%. The highest is 1961-71.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q038",
+"number": 38,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "di",
+"text": "Average decadal growth rate (%) of population is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "~ 12.21%"
+},
+{
+"id": "B",
+"label": "2",
+"text": "~ 9.82%"
+},
+{
+"id": "C",
+"label": "3",
+"text": "~ 6.73%"
+},
+{
+"id": "D",
+"label": "4",
+"text": "~ 5%"
+}
+],
+"passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.38",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The six decadal growth rates (5, 14.29, 12.5, 11.11, 6.67 and 9.38%) add up to about 58.94%, so their average is about 9.82%.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q039",
+"number": 39,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "di",
+"text": "Based on the average decadal growth rate, what will be the population in the year 2021 ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "40.34 million"
+},
+{
+"id": "B",
+"label": "2",
+"text": "38.49 million"
+},
+{
+"id": "C",
+"label": "3",
+"text": "37.28 million"
+},
+{
+"id": "D",
+"label": "4",
+"text": "36.62 million"
+}
+],
+"passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.39",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Applying the average decadal growth of about 9.82% to the 2011 population of 35 million gives 35 x 1.0982 = about 38.44 million. The nearest option is 38.49 million; the others are clearly further away.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q040",
+"number": 40,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "di",
+"text": "In the year 1951, what was the power availability per person ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "100 W"
+},
+{
+"id": "B",
+"label": "2",
+"text": "200 W"
+},
+{
+"id": "C",
+"label": "3",
+"text": "400 W"
+},
+{
+"id": "D",
+"label": "4",
+"text": "500 W"
+}
+],
+"passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.40",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In 1951 power production was 10 GW = 10,000 million watt and population was 20 million. Per person availability = 10,000/20 = 500 W.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q041",
+"number": 41,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "di",
+"text": "In which decade, the average power availability per person was maximum ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "1981-1991"
+},
+{
+"id": "B",
+"label": "2",
+"text": "1991-2001"
+},
+{
+"id": "C",
+"label": "3",
+"text": "2001-2011"
+},
+{
+"id": "D",
+"label": "4",
+"text": "1971-1981"
+}
+],
+"passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.41",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Per person availability rises every decade: about 1481 W in 1981, 1667 W in 1991, 2500 W in 2001 and 2857 W in 2011. So the decade 2001-2011 has the highest average availability per person.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q042",
+"number": 42,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "di",
+"text": "By what percentage (%) the power production increased from 1951 to 2011 ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "100%"
+},
+{
+"id": "B",
+"label": "2",
+"text": "300%"
+},
+{
+"id": "C",
+"label": "3",
+"text": "600%"
+},
+{
+"id": "D",
+"label": "4",
+"text": "900%"
+}
+],
+"passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country.\nYear | Population (million) | Electrical Power Production (GW)*\n1951 | 20 | 10\n1961 | 21 | 20\n1971 | 24 | 25\n1981 | 27 | 40\n1991 | 30 | 50\n2001 | 32 | 80\n2011 | 35 | 100\n* 1 GW = 1000 million watt\nBased on the above table, answer the questions from Sl. No. 37 to 42.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.42",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Production rose from 10 GW to 100 GW, an increase of 90 GW. As a percentage of the 1951 level this is 90/10 x 100 = 900%. 1000% would be the 2011 level as a percentage of 1951, not the increase.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q043",
+"number": 43,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "NMEICT stands for :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "National Mission on Education through ICT"
+},
+{
+"id": "B",
+"label": "2",
+"text": "National Mission on E-governance through ICT"
+},
+{
+"id": "C",
+"label": "3",
+"text": "National Mission on E-commerce through ICT"
+},
+{
+"id": "D",
+"label": "4",
+"text": "National Mission on E-learning through ICT"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.43",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "NMEICT is the National Mission on Education through Information and Communication Technology, an MHRD scheme launched in 2009 to use ICT in higher education. It supported initiatives such as e-content development and campus connectivity.",
+"topicId": "ugc-p1-u08-c03-t01",
+"chapterId": "ugc-p1-u08-c03",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q044",
+"number": 44,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following is an instant messaging application ?\n(a) WhatsApp\n(b) Google Talk\n(c) Viber\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b) and (c) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b) and (c)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.44",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "WhatsApp, Google Talk and Viber all let users exchange messages in real time over the internet, so all three are instant messaging applications.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q045",
+"number": 45,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "In a Computer a byte generally consists of :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "4 bits"
+},
+{
+"id": "B",
+"label": "2",
+"text": "8 bits"
+},
+{
+"id": "C",
+"label": "3",
+"text": "16 bits"
+},
+{
+"id": "D",
+"label": "4",
+"text": "10 bits"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.45",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A byte is a group of 8 bits; 4 bits form a nibble. One byte usually stores one character.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q046",
+"number": 46,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following is not an input device ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Microphone"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Keyboard"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Joystick"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Monitor"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.46",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A monitor displays output from the computer. Microphones, keyboards and joysticks send data into the computer, so they are input devices.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q047",
+"number": 47,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following is an open source software ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "MS Word"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Windows"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Mozilla Firefox"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Acrobat Reader"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.47",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Mozilla Firefox is released under an open source licence. MS Word, Windows and Acrobat Reader are proprietary products (Acrobat Reader is free to use but not open source).",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q048",
+"number": 48,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following enables us to send the same letter to different persons in MS Word ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Mail join"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Mail copy"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Mail insert"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Mail merge"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.48",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Mail Merge in MS Word combines one standard letter with a list of names and addresses to produce personalised copies for many recipients. The other options are not MS Word features.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q049",
+"number": 49,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Inside rural homes, the source/sources of Nitrogen Oxide Pollution may be :\n(a) Unvented gas stoves\n(b) Wood stoves\n(c) Kerosene heaters\nChoose the correct code :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b) only"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(b) and (c) only"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b) only"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b) and (c)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.49",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Nitrogen oxides form during high-temperature combustion, so unvented gas stoves, wood stoves and kerosene heaters can all release NOx indoors. All three are possible sources.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q050",
+"number": 50,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following pollutants can cause cancer in humans ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Pesticides"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Mercury"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Lead"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Ozone"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.50",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Many pesticides (for example some organochlorines) are known or suspected human carcinogens. Mercury and lead are mainly known as neurotoxins, and ozone mainly harms the respiratory system, so pesticides are the best answer.",
+"topicId": "ugc-p1-u09-c03-t03",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q051",
+"number": 51,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "assertion-reason",
+"text": "Assertion (A) : People population control measures do not necessarily help in checking environmental degradation.\nReason (R) : The relationship between population growth and environmental degradation is rather complex.\nChoose the correct answer from the following :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is true but (R) is false."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is false but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.51",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Environmental degradation depends not only on population but also on consumption levels (affluence) and technology, so controlling population alone does not necessarily check it. This is so precisely because the link between population growth and degradation is complex, so (R) explains (A).",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q052",
+"number": 52,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following phenomena is not a natural hazard ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Wildfire"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Lightning"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Landslide"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Chemical contamination"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.52",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Wildfires, lightning and landslides arise from natural processes and are natural hazards (wildfires can also be human-caused). Chemical contamination is caused by human activity, so it is a man-made (technological) hazard.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q053",
+"number": 53,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "As part of National Climate Change Policy, Indian government is planning to raise the installed capacity of renewable energy by the year 2030 to :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "175 GW"
+},
+{
+"id": "B",
+"label": "2",
+"text": "200 GW"
+},
+{
+"id": "C",
+"label": "3",
+"text": "250 GW"
+},
+{
+"id": "D",
+"label": "4",
+"text": "350 GW"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.53",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In 2015 India announced a target of 175 GW of renewable energy capacity, the figure usually linked with this question, so 175 GW is suggested. That target was actually for 2022; for 2030 India pledged a 40% non-fossil share of capacity in its 2015 climate commitment (INDC). The year in the question therefore makes it unclear.",
+"topicId": "ugc-p1-u09-c06-t01",
+"chapterId": "ugc-p1-u09-c06",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2015-12-p1-p-q054",
+"number": 54,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "At present, in terms of per capita energy consumption (kWh/year), identify the correct sequence.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Brazil > Russia > China > India"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Russia > China > India > Brazil"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Russia > China > Brazil > India"
+},
+{
+"id": "D",
+"label": "4",
+"text": "China > Russia > Brazil > India"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.54",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Around the time of the exam, per capita energy (electricity) use was highest in Russia, then China, then Brazil, with India far lower. So Russia > China > Brazil > India. India had the lowest figure, which rules out option (2).",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q055",
+"number": 55,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following are the objectives of Rashtriya Uchchatar Shiksha Abhiyan (RUSA) ?\n(a) To improve the overall quality of state institutions.\n(b) To ensure adequate availability of quality faculty.\n(c) To create new institutions through upgradation of existing autonomous colleges.\n(d) To downgrade universities with poor infrastructure into autonomous colleges.\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.55",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "RUSA (2013) aims to improve the overall quality of state institutions, ensure enough quality faculty and create new institutions, including by upgrading autonomous colleges into universities. Downgrading universities is not one of its objectives, so (d) is wrong.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q056",
+"number": 56,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "The grounds on which discrimination in admission to educational institutions is constitutionally prohibited are :\n(a) Religion\n(b) Sex\n(c) Place of birth\n(d) Nationality\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.56",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Articles 15 and 29(2) prohibit discrimination on grounds such as religion, race, caste, sex, language and place of birth. Nationality is not one of the prohibited grounds, so (a), (b) and (c) is the suggested code.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2015-12-p1-p-q057",
+"number": 57,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which of the following statements are correct about Lok Sabha ?\n(a) The Constitution puts a limit on the size of the Lok Sabha.\n(b) The size and shape of the Parliamentary Constituencies is determined by the Election Commission.\n(c) First - past - the Post electoral system is followed.\n(d) The Speaker of Lok Sabha does not have a casting vote in case of an equality of votes.\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (c)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b) and (c)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(a), (b), (c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.57",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Constitution (Article 81) fixes the maximum strength of the Lok Sabha, and elections use the first-past-the-post system, so (a) and (c) are correct. Constituencies are drawn by the Delimitation Commission, not the Election Commission, and the Speaker does have a casting vote when votes are tied, so (b) and (d) are false.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q058",
+"number": 58,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Public Order as an item in the Constitution figures in :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "the Union List"
+},
+{
+"id": "B",
+"label": "2",
+"text": "the State List"
+},
+{
+"id": "C",
+"label": "3",
+"text": "the Concurrent List"
+},
+{
+"id": "D",
+"label": "4",
+"text": "the Residuary Powers"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.58",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'Public order' is Entry 1 of the State List in the Seventh Schedule, so it is a state subject. Police is also in the State List.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q059",
+"number": 59,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "The term of office of the Advocate General of a State is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "4 years"
+},
+{
+"id": "B",
+"label": "2",
+"text": "5 years"
+},
+{
+"id": "C",
+"label": "3",
+"text": "6 years or 65 years of age whichever is earlier"
+},
+{
+"id": "D",
+"label": "4",
+"text": "not fixed"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.59",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under Article 165 the Advocate General holds office during the pleasure of the Governor. The Constitution fixes no term, so the tenure is not fixed.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2015-12-p1-p-q060",
+"number": 60,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2015-12-p1-p",
+"year": 2015,
+"cycle": "December 2015",
+"type": "mcq",
+"text": "Which among the following States has the highest number of seats in the Lok Sabha ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Maharashtra"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Rajasthan"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Tamil Nadu"
+},
+{
+"id": "D",
+"label": "4",
+"text": "West Bengal"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2015, Paper I, Set P, Q.60",
+"url": "https://ugcnetonline.in/question_papers/Dec%202015/Paper%201/Paper%20I%20P%20Set.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Maharashtra has 48 Lok Sabha seats, second only to Uttar Pradesh. West Bengal has 42, Tamil Nadu 39 and Rajasthan 25.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-22 (English pages)",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 60
+}
+}

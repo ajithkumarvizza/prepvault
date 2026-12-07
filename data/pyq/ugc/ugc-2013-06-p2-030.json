@@ -1,0 +1,2827 @@
+{
+"paperId": "ugc-2013-06-p2-030",
+"catalog": {
+"id": "ugc-2013-06-p2-030",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-06",
+"cycle": "June 2013 (30 June 2013)",
+"year": 2013,
+"month": 6,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "30",
+"subjectName": "English",
+"subjectId": "ugc-p2-030",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2013.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2013_3006.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2013-06-p2-030-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In Pinter’s Birthday Party, Stanley is given a birthday present. What is it ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A toy"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A piano"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A drum"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A violin"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Act One of The Birthday Party, Meg gives Stanley a toy drum as his birthday present. He beats it wildly at the end of the act, signalling his breakdown.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "How does Lord Jim end ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Jim is shot through the chest by Doramin."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Jim kills himself with a last unflinching glance."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Jim answers “the call of exalted egoism” and betrays Jewel."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Jim surrenders himself to Doramin."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "After Dain Waris is killed through Gentleman Brown's treachery, Jim goes to Doramin to take responsibility. Doramin shoots him through the chest, and Jim dies with a 'proud and unflinching glance'. The novel ends with his death by Doramin's shot.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Option D (Jim surrenders himself to Doramin) is also literally true of the ending, since Jim gives himself up before he is shot. The key's choice of A, the final event, is defensible."
+},
+{
+"id": "ugc-2013-06-p2-030-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "“Where I lacked a political purpose, I wrote lifeless books.” To which of the following authors can we attribute the above admission ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Graham Greene"
+},
+{
+"id": "B",
+"label": "B",
+"text": "George Orwell"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Charles Morgan"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Evelyn Waugh"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The sentence comes from George Orwell's essay 'Why I Write' (1946). There he says that when he lacked a political purpose he wrote 'lifeless books' and was betrayed into purple passages.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Modernism has been described as being concerned with “disenchantment of our culture with culture itself”. Who is the critic ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Stephen Spender"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Malcolm Bradbury"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lionel Trilling"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Joseph Frank"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Lionel Trilling, in 'On the Teaching of Modern Literature' (collected in Beyond Culture), described modern literature as expressing 'the disenchantment of our culture with culture itself'. He saw this as the defining adversarial impulse of modernism.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "“Only that film, which fluttered on the grate,\nStill flutters there, the sole unquiet thing.”\nThe above lines are quoted from",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "“Tintern Abbey Revisited”"
+},
+{
+"id": "B",
+"label": "B",
+"text": "“Michael”"
+},
+{
+"id": "C",
+"label": "C",
+"text": "“Frost at Midnight”"
+},
+{
+"id": "D",
+"label": "D",
+"text": "“This Lime-Tree Bower, My Prison”"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Coleridge's 'Frost at Midnight' the poet sits by the fire, and the 'film' (a flake of soot) fluttering on the grate is the only moving thing in the silent cottage. Coleridge calls it a 'companionable form'.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following modern poems employs ottava rima ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "“Among School Children”"
+},
+{
+"id": "B",
+"label": "B",
+"text": "“In Praise of Limestone”"
+},
+{
+"id": "C",
+"label": "C",
+"text": "“The Wild Swans at Coole”"
+},
+{
+"id": "D",
+"label": "D",
+"text": "“The Shield of Achilles”"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Yeats's 'Among School Children' is written in eight-line stanzas rhyming abababcc, which is ottava rima. Yeats used the form in several late poems, such as 'Sailing to Byzantium'. The other poems use different stanza forms.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "John Dryden in his heroic tragedy All for Love takes the story of Shakespeare’s",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Troilus and Cressida"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Merchant of Venice"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Antony and Cleopatra"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Measure for Measure"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Dryden's All for Love, or the World Well Lost (1677) retells the story of Antony and Cleopatra. It reshapes the material to follow the neoclassical unities, setting the whole action in Alexandria on the last day of the lovers' lives.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q008",
+"number": 8,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "sequence",
+"text": "Arrange the following works in the order in which they appear. Identify the correct code :\nI. No Longer at Ease\nII. Things Fall apart\nIII. A Man of the People\nIV. Arrow of God\nThe correct combination according to the code is :\nCode :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "III, IV, II, I"
+},
+{
+"id": "B",
+"label": "B",
+"text": "IV, III, I, II"
+},
+{
+"id": "C",
+"label": "C",
+"text": "II, I, IV, III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, II, III, IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Achebe's novels appeared in this order: Things Fall Apart (1958), No Longer at Ease (1960), Arrow of God (1964) and A Man of the People (1966). This gives II, I, IV, III.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q009",
+"number": 9,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Samuel Pepys kept his diary from",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1660 to 1669"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1649 to 1660"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1662 to 1689"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1660 to 1689"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Pepys began his diary on 1 January 1660 and gave it up on 31 May 1669, because he feared his eyesight was failing.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q010",
+"number": 10,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In the Defence of Poetry, what did Sydney attribute to poetry ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A magical power whereby poetry plays tricks on the reader."
+},
+{
+"id": "B",
+"label": "B",
+"text": "A divine power whereby poetry transmits a message from God to the reader."
+},
+{
+"id": "C",
+"label": "C",
+"text": "A moral power whereby poetry encourages the reader to evaluate virtuous models."
+},
+{
+"id": "D",
+"label": "D",
+"text": "A realistic power that cannot be made to seem like mere illusion and trickery."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Sidney argues that poetry teaches and delights. By presenting 'speaking pictures' of virtue and vice, it moves readers to admire and imitate virtuous models, which makes the poet superior to the philosopher and the historian. This is a moral power.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Printed 'Sydney' (for Sidney) is kept as in the PDF."
+},
+{
+"id": "ugc-2013-06-p2-030-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "An Epistle to Dr. Arbuthnot presents portraits of the following contemporary individuals :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Addison and Lord Hervey"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Dryden and Rochester"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Swift and Steele"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Smollett and Defoe"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Pope's Epistle to Dr Arbuthnot (1735) contains two famous satiric portraits. 'Atticus' is Joseph Addison and 'Sporus' is Lord John Hervey.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q012",
+"number": 12,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "match",
+"text": "Match the following authors with their works :\nList – A (Authors) / List – B (Works)\nI. Alice Walker — 1. Invisible Man\nII. Ralph Ellison — 2. The Color Purple\nIII. Richard Wright — 3. Their Eyes Were Watching God\nIV. Zora Neale Hurston — 4. Native Son\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2  1  3  4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3  4  2  1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4  3  1  2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1  2  4  3"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "This question was dropped in the official key. The correct matching is Walker – The Color Purple (2), Ellison – Invisible Man (1), Wright – Native Son (4) and Hurston – Their Eyes Were Watching God (3), which gives 2 1 4 3. That combination is not among the printed options.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Dropped in the official key: none of the printed codes matches the correct answer (2 1 4 3)."
+},
+{
+"id": "ugc-2013-06-p2-030-q013",
+"number": 13,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of these plays by Shakespeare does not use ‘cross-dressing’ as a device ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "As You Like It"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Julius Caeser"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Cymbeline"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Two Gentlemen of Verona"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Rosalind (As You Like It), Imogen (Cymbeline) and Julia (The Two Gentlemen of Verona) all disguise themselves as young men. Julius Caesar has no such disguise.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'Julius Caeser' spelling is kept as printed."
+},
+{
+"id": "ugc-2013-06-p2-030-q014",
+"number": 14,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following works cannot be categorised under postcolonial theory ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Nation and Narration"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Orientalism"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Discipline and Punish"
+},
+{
+"id": "D",
+"label": "D",
+"text": "White Mythologies"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Discipline and Punish (1975) is Michel Foucault's study of the prison and disciplinary power, not a postcolonial text. Nation and Narration (Bhabha), Orientalism (Said) and White Mythologies (Robert Young) are core postcolonial works.",
+"unitId": "ugc-p2-030-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q015",
+"number": 15,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Locke’s Essay Concerning Human Understanding is a classic statement of _________ Philosophy.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Aesthetic"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Empiricist"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Nationalist"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Realist"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Locke's Essay (1690) rejects innate ideas. It holds that all knowledge comes from experience through sensation and reflection, with the mind starting as a 'tabula rasa'. This is the classic statement of British empiricism.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q016",
+"number": 16,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "“Power circulates in all directions, to and from all social levels, at all times.” Who said this ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Edward Said"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Michel Foucault"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Jacques Derrida"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Roland Barthes"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The idea that power is not held from above but circulates through the whole social body, as a net-like, capillary force, is Michel Foucault's. It appears in works such as Power/Knowledge and The History of Sexuality.",
+"unitId": "ugc-p2-030-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q017",
+"number": 17,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following is not written by an Australian Aboriginal writer ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Kath Walker"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Peter Carey"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Robert Bropho"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Jack Davis"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Peter Carey, author of Oscar and Lucinda and True History of the Kelly Gang, is a white Australian novelist. Kath Walker (Oodgeroo Noonuccal), Robert Bropho and Jack Davis are Aboriginal writers.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q018",
+"number": 18,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Sir Thomas Wyatt and the Earl of Surrey jointly brought out Tottel’s Miscellany during the Renaissance. Identify the name of the Earl of Surrey from the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Thomas Lodge"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Thomas Nashe"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Thomas Sackville"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Henry Howard"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Earl of Surrey was Henry Howard (c. 1517–1547). His poems and Wyatt's were printed in Richard Tottel's Songes and Sonettes (Tottel's Miscellany, 1557).",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The stem says Wyatt and Surrey 'jointly brought out' the Miscellany; in fact the printer Richard Tottel published it after their deaths. This does not affect the answer."
+},
+{
+"id": "ugc-2013-06-p2-030-q019",
+"number": 19,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "match",
+"text": "Match the following lists :\nList – I (Novelists) / List – I (Novels)\nI. Margaret Laurence — 1. Surfacing\nII. Margaret Atwood — 2. The Stone Angel\nIII. Sinclair Ross — 3. Medicine River\nIV. Thomas King — 4. As for Me and My House\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1  4  3  2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3  2  1  4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4  3  2  1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2  1  4  3"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The correct matches are Margaret Laurence – The Stone Angel (2), Margaret Atwood – Surfacing (1), Sinclair Ross – As for Me and My House (4) and Thomas King – Medicine River (3). This gives 2 1 4 3.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The second list heading is printed as 'List – I' (sic)."
+},
+{
+"id": "ugc-2013-06-p2-030-q020",
+"number": 20,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The dramatic structure of Restoration comedies combines in it the features of\nI. The Elizabethan Theatre\nII. The Neoclassical Theatre of Italy and France\nIII. The Irish Theatre\nIV. The Greek Theatre\nThe correct combination according to the code is :\nCode :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and IV are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "III and IV are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "II and III are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "I and II are correct."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Restoration comedy built on native Elizabethan and Jacobean comedy, especially Jonson's comedy of humours and Fletcher's comedy. It also absorbed neoclassical influences from French (Molière) and Italian theatre that came in with the returning court. Irish and Greek theatre were not formative.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q021",
+"number": 21,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which American poet wrote : “I sound my barbaric yawp over the roofs of the world” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Robert Lowell"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Walt Whitman"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Wallace Stevens"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Langston Hughes"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The line comes from section 52 of Walt Whitman's 'Song of Myself' in Leaves of Grass.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q022",
+"number": 22,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The etymological meaning of the word “trope” is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "gesture"
+},
+{
+"id": "B",
+"label": "B",
+"text": "turning"
+},
+{
+"id": "C",
+"label": "C",
+"text": "mirror"
+},
+{
+"id": "D",
+"label": "D",
+"text": "desire"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'Trope' comes from the Greek tropos, meaning 'a turn' or 'turning'. A trope is a figure that turns a word away from its literal meaning.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q023",
+"number": 23,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Who among the following English poets defined poetic imagination as “a repetition in the finite mind of the eternal act of creation in the infinite ‘I AM’ ” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Blake"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Wordsworth"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Coleridge"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Shelley"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In chapter XIII of Biographia Literaria (1817), Coleridge defines the primary imagination as 'a repetition in the finite mind of the eternal act of creation in the infinite I AM'.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q024",
+"number": 24,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Little Nell is a character in Dickens’",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "David Copperfield"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Old Curiosity Shop"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Bleak House"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Great Expectations"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Little Nell Trent is the heroine of The Old Curiosity Shop (1840–41). Her death was one of the most famous scenes in Victorian fiction.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q025",
+"number": 25,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "match",
+"text": "Match the following :\nList – A (Schools/Concept of Criticism) / List – B (Critics)\nI. Formalism — 1. John Crow Ransom\nII. New Critics — 2. The Jungians\nIII. Psychological Theory of the Value of Literature — 3. Victor Shklovsky\nIV. Literary art as archetypal image — 4. I.A. Richards\nThe correct combination according to the code is :\nCode :\n      I  II  III  IV",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3  1  4  2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2  4  1  3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4  1  2  3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "3  2  1  4"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Victor Shklovsky is a leading Russian Formalist (3). John Crowe Ransom named and led the New Criticism (1). I.A. Richards proposed a psychological theory of value in Principles of Literary Criticism (4). Archetypal criticism grows out of Jungian psychology (2). This gives 3 1 4 2.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'John Crow Ransom' (for John Crowe Ransom) is kept as printed."
+},
+{
+"id": "ugc-2013-06-p2-030-q026",
+"number": 26,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In the late seventeenth century a “Battle of Books” erupted between which two groups ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Cavaliers and Roundheads"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Abolitionists and Enthusiasts for slaves"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Champions of Ancient and Modern Learning"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Welsh and the Scots"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The 'Battle of the Books' was the English phase of the Quarrel of the Ancients and the Moderns. Sir William Temple championed ancient learning, and William Wotton and Richard Bentley defended the moderns. Swift satirised the quarrel in The Battle of the Books (1704).",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q027",
+"number": 27,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "“Everything that man esteems\nEndures a moment or a day\nLove’s pleasure drives his love away…”\nIn the above quote the last line is an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "allusion"
+},
+{
+"id": "B",
+"label": "B",
+"text": "pleonasm"
+},
+{
+"id": "C",
+"label": "C",
+"text": "paradox"
+},
+{
+"id": "D",
+"label": "D",
+"text": "zeugma"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The lines are from Yeats's 'Two Songs from a Play'. The statement that love's own pleasure destroys love is a seemingly self-contradictory truth, which is a paradox.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q028",
+"number": 28,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "match",
+"text": "Match the author with the work :\nList – I (Authors) / List – II (Works)\nI. Kingsely Amis — 1. Saturday and Sunday Morning\nII. Allan Silletoe — 2. The Golden Note Book\nIII. Doris Lessing — 3. The Left Bank\nIV. Jean Rhys — 4. Lucky Jim\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3  4  1  2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4  1  2  3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2  3  1  4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1  2  3  4"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The correct matches are Kingsley Amis – Lucky Jim (4), Alan Sillitoe – Saturday Night and Sunday Morning (1), Doris Lessing – The Golden Notebook (2) and Jean Rhys – The Left Bank and Other Stories (3). This gives 4 1 2 3.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Spellings 'Kingsely Amis', 'Allan Silletoe' and the title 'Saturday and Sunday Morning' (for Saturday Night and Sunday Morning) are kept as printed."
+},
+{
+"id": "ugc-2013-06-p2-030-q029",
+"number": 29,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In which of Hardy’s novels does the character Abel Whittle appear ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Far from the Madding Crowd"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Return of the Native"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A Pair of Blue Eyes"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Mayor of Casterbridge"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Abel Whittle is the labourer in The Mayor of Casterbridge whom Henchard humiliates. He later looks after the dying Henchard and reports his death and his will.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q030",
+"number": 30,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The phrase “dark Satanic mills” has become the most famous description of the force at the centre of the industrial revolution. The phrase was used by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "William Wordsworth"
+},
+{
+"id": "B",
+"label": "B",
+"text": "William Blake"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Thomas Carlyle"
+},
+{
+"id": "D",
+"label": "D",
+"text": "John Ruskin"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'Among these dark Satanic Mills' is a line from the preface poem to William Blake's Milton, a Poem, the lyric now known as 'Jerusalem'.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q031",
+"number": 31,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "“Five miles meandering with a mazy motion\nThrough wood and dale the scared river ran.”\nWhere does this ‘sacred river’ directly run to ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A lifeless ocean"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The caverns measureless"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A fountain"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The waves"
+}
+],
+"passage": null,
+"answer": [
+"A",
+"B"
+],
+"acceptAny": true,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In Coleridge's 'Kubla Khan', the river Alph meanders five miles and 'Then reached the caverns measureless to man, / And sank in tumult to a lifeless ocean'. The river runs directly to the measureless caverns, and only through them to the lifeless ocean. There is no official key for this question, so this is a suggested answer.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "No official key in the data. 'scared river' (for 'sacred river') is a misprint in the PDF and is kept as printed."
+},
+{
+"id": "ugc-2013-06-p2-030-q032",
+"number": 32,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Who is the twentieth century poet, a winner of the Nobel Prize for literature who rejected the label “British” though he has always written in English rather than his regional language ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Douglas Dunn"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Seamus Heaney"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Geoffrey Hill"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Philip Larkin"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Seamus Heaney, Nobel laureate in 1995, objected to being included in The Penguin Book of Contemporary British Poetry. In 'An Open Letter' (1983) he wrote that 'my passport's green'. He wrote in English, not Irish.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q033",
+"number": 33,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following statements best describes Sir Thomas Browne’s Religio Medici ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "It is a story of conversion or providential experiences."
+},
+{
+"id": "B",
+"label": "B",
+"text": "It emphasizes Browne’s love of mystery and wonder."
+},
+{
+"id": "C",
+"label": "C",
+"text": "It is full of angst, melancholy and dread of death."
+},
+{
+"id": "D",
+"label": "D",
+"text": "It reports the facts of Browne’s life."
+}
+],
+"passage": null,
+"answer": [
+"A",
+"B"
+],
+"acceptAny": true,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Religio Medici (1643) is a meditative statement of a physician's faith rather than a conversion narrative or an autobiography. Browne delights in religious mystery: 'I love to lose myself in a mystery, to pursue my reason to an O altitudo!'. There is no official key for this question, so this is a suggested answer.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "No official key in the data."
+},
+{
+"id": "ugc-2013-06-p2-030-q034",
+"number": 34,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following characters from Eliot’s Waste Land is not correctly mentioned ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The typist"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Madam Sosostris"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Merchant from Eugenides"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Young Man Carbuncular"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In The Waste Land the character is 'Mr. Eugenides, the Smyrna merchant'. 'The Merchant from Eugenides' is therefore wrongly given. The typist, Madame Sosostris and the young man carbuncular are named correctly in substance.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'Madam Sosostris' is printed for Madame Sosostris."
+},
+{
+"id": "ugc-2013-06-p2-030-q035",
+"number": 35,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following best describes the general feeling expressed in literature during the last decade of the Victorian era ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Studied melancholy and aestheticism"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The triumph of science and morbidity"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sincere earnestness and Protestant zeal"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Raucous celebration combined with paranoid interpretation"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The 1890s ('the yellow nineties') were dominated by Aestheticism and Decadence: Wilde, Pater's influence, Dowson, Lionel Johnson and The Yellow Book. Their characteristic mood is a cultivated, studied melancholy and art-for-art's-sake aestheticism.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q036",
+"number": 36,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which poem by Shelley bears the alternative title, “The Spirit of Solitude” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Mont Blanc"
+},
+{
+"id": "B",
+"label": "B",
+"text": "“Hymn to Intellectual Beauty”"
+},
+{
+"id": "C",
+"label": "C",
+"text": "“Adonais”"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Alastor"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Shelley's poem of 1816 is titled Alastor; or, The Spirit of Solitude.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q037",
+"number": 37,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which tale in The Canterbury Tales uses the tradition of the Beast Fable ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Knight’s Tale"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Monk’s Tale"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Nun’s Priest’s Tale"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Miller’s Tale"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Nun's Priest's Tale, the story of Chauntecleer, Pertelote and the fox, is a mock-heroic beast fable drawn from the Reynard tradition.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q038",
+"number": 38,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "At the end of Sons and Lovers Paul Morel",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "sets off in quest of life away from his mother."
+},
+{
+"id": "B",
+"label": "B",
+"text": "considers the option of committing suicide."
+},
+{
+"id": "C",
+"label": "C",
+"text": "joins his elder brother William in London."
+},
+{
+"id": "D",
+"label": "D",
+"text": "embraces a Schopenhauer – like nihilism."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "After his mother's death, Paul is tempted to follow her into darkness. In the final paragraph he turns away and walks 'towards the faintly humming, glowing town', choosing life away from her. William had already died earlier in the novel.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q039",
+"number": 39,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "When you say “I love her eyes, her hair, her nose, her cheeks, her lips” you are using a rhetorical device of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Enumeration"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Antanagoge"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Parataxis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Hypotaxis"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Listing the parts or details of a subject one after another is enumeration. Antanagoge balances a negative with a positive. Parataxis and hypotaxis describe how clauses are joined.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q040",
+"number": 40,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "match",
+"text": "The following are two lists of plays and characters. Match them.\nList – I (Plays) / List – II (Characters)\nI. Women Beware Women — 1. Malevole\nII. The Malcontent — 2. Beatrice\nIII. The City Madam — 3. Bianca\nIV. The Changeling — 4. Doll Tearsheet\nWhich is the correct combination according to the code :\nCode :\n      I  II  III  IV",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3  1  4  2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2  1  2  4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1  2  3  4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4  3  2  1"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Bianca is the heroine of Middleton's Women Beware Women (3). Malevole is Marston's Malcontent (1). Beatrice-Joanna is the heroine of Middleton and Rowley's The Changeling (2). The only remaining pairing is The City Madam with item 4, giving 3 1 4 2.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Doll Tearsheet is actually a character in Shakespeare's Henry IV, Part 2, not in Massinger's The City Madam, so item III–4 is flawed. Option A is still the only code consistent with the other three matches."
+},
+{
+"id": "ugc-2013-06-p2-030-q041",
+"number": 41,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "With Bacon the essay form is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "an intimate, personal confession"
+},
+{
+"id": "B",
+"label": "B",
+"text": "witty and boldly imagistic"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the aphoristic expression of accumulated public wisdom"
+},
+{
+"id": "D",
+"label": "D",
+"text": "homely and vulgar"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Unlike Montaigne's personal essays, Bacon's Essays are terse, impersonal and aphoristic. They condense worldly and civic wisdom into memorable maxims.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q042",
+"number": 42,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Evelyn Waugh’s Trilogy published together as Sword of Honour is about",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The English at War"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The English Aristocracy"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Irish question"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Scottish nationalism"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Sword of Honour combines Men at Arms, Officers and Gentlemen and Unconditional Surrender. It follows Guy Crouchback through the Second World War, so it is about the English at war.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q043",
+"number": 43,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Who coined the phrase “The Two Nations” to describe the disparity in Britain between the rich and the poor ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Charles Dickens"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Thomas Carlyle"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Benjamin Disraeli"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Frederick Engels"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Benjamin Disraeli's novel Sybil, or The Two Nations (1845) describes the rich and the poor as two nations with no intercourse or sympathy between them.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q044",
+"number": 44,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Milton introduces Satan and the fallen angels in the Book I of Paradise Lost. Two of the chief devils reappear in Book II. They are\nI. Moloch\nII. Clemos\nIII. Belial\nIV. Thamuz\nThe correct combination according to the code is\nCode :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and IV are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I and III are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "I and II are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "II and III are correct."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In the infernal council of Book II, Moloch argues for open war and Belial for ignoble ease, followed by Mammon and Beelzebub. Chemos and Thammuz are named only in the catalogue of devils in Book I.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "'Clemos' (for Chemos) is kept as printed."
+},
+{
+"id": "ugc-2013-06-p2-030-q045",
+"number": 45,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "When Chaucer describes the Friar as a “noble pillar of order”, he is using",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "irony"
+},
+{
+"id": "B",
+"label": "B",
+"text": "simile"
+},
+{
+"id": "C",
+"label": "C",
+"text": "understatement"
+},
+{
+"id": "D",
+"label": "D",
+"text": "personification"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the General Prologue, Huberd the Friar is corrupt: he arranges marriages for women he has seduced and flatters the rich. Calling him 'a noble post' or pillar of his order is therefore ironic.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q046",
+"number": 46,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "John Osborne’s Look Back in Anger is an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "drawing room comedy"
+},
+{
+"id": "B",
+"label": "B",
+"text": "kitchen-sink drama"
+},
+{
+"id": "C",
+"label": "C",
+"text": "absurd drama"
+},
+{
+"id": "D",
+"label": "D",
+"text": "melodrama"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Look Back in Anger (1956) is set in a shabby Midlands flat and gives voice to Jimmy Porter's working-class frustration. It is the founding work of 'kitchen-sink' realism and the 'Angry Young Men' movement.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q047",
+"number": 47,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which character in Jane Eyre uses religion to justify cruelty ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Blanche Ingram"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Mr. Brocklehurst"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sir John Rivers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Eliza Reed"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Mr. Brocklehurst, the hypocritical treasurer of Lowood School, starves and humiliates the girls in the name of Christian mortification while his own family lives in luxury.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q048",
+"number": 48,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which Romantic poet defined a slave as ‘a person perverted into a thing’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Blake"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Coleridge"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Keats"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Shelley"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Coleridge, who wrote and lectured against the slave trade, described a slave as 'a person perverted into a thing'. The phrase is in keeping with his distinction between persons and things.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q049",
+"number": 49,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "John Suckling belongs to the group of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Metaphysical poets"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Cavalier poets"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Neo-classical poets"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Religious poets"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Sir John Suckling was a courtier of Charles I. He is grouped with Lovelace, Carew and Herrick as one of the Cavalier poets.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-030-q050",
+"number": 50,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2013-06-p2-030",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Sir Thomas More creates the character of a traveller into whose mouth the account of Utopia is put. His name is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Michael"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Raphael"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Henry"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Thomas"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (English), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-30-13-II%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Utopia (1516) the description of the island is given by the traveller Raphael Hythloday, whose surname means roughly 'speaker of nonsense'.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2013-06-p2-030-key",
+"paperId": "ugc-2013-06-p2-030",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2013_3006_updatekeys/SC030_II.pdf",
+"answers": {
+"1": "C",
+"2": "A",
+"3": "B",
+"4": "C",
+"5": "C",
+"6": "A",
+"7": "C",
+"8": "C",
+"9": "A",
+"10": "C",
+"11": "A",
+"12": "*",
+"13": "B",
+"14": "C",
+"15": "B",
+"16": "B",
+"17": "B",
+"18": "D",
+"19": "D",
+"20": "D",
+"21": "B",
+"22": "B",
+"23": "C",
+"24": "B",
+"25": "A",
+"26": "C",
+"27": "C",
+"28": "B",
+"29": "D",
+"30": "B",
+"31": "A,B",
+"32": "B",
+"33": "A,B",
+"34": "C",
+"35": "A",
+"36": "D",
+"37": "C",
+"38": "A",
+"39": "A",
+"40": "A",
+"41": "C",
+"42": "A",
+"43": "C",
+"44": "B",
+"45": "A",
+"46": "B",
+"47": "B",
+"48": "B",
+"49": "B",
+"50": "B"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-7",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

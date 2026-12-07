@@ -1,0 +1,3490 @@
+{
+"paperId": "ugc-2013-12-p1-w",
+"catalog": {
+"id": "ugc-2013-12-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-12",
+"cycle": "December 2013",
+"year": 2013,
+"month": 12,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_december2013.php",
+"answerKeyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_december2013.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "raw",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2013-12-p1-w-q001",
+"number": 1,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which is the main objective of research ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "To review the literature"
+},
+{
+"id": "B",
+"label": "B",
+"text": "To summarize what is already known"
+},
+{
+"id": "C",
+"label": "C",
+"text": "To get an academic degree"
+},
+{
+"id": "D",
+"label": "D",
+"text": "To discover new facts or to make fresh interpretation of known facts"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Research aims to add to knowledge: it discovers new facts or reinterprets known facts in a fresh way. Reviewing literature and summarising known work are only steps within research, and a degree is a by-product, not its objective.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q002",
+"number": 2,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Sampling error decreases with the",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "decrease in sample size"
+},
+{
+"id": "B",
+"label": "B",
+"text": "increase in sample size"
+},
+{
+"id": "C",
+"label": "C",
+"text": "process of randomization"
+},
+{
+"id": "D",
+"label": "D",
+"text": "process of analysis"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Sampling error is the gap between a sample statistic and the population value; it shrinks as the sample size grows because a larger sample represents the population better. Decreasing the sample size increases the error, and randomisation reduces bias rather than sampling error as such.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q003",
+"number": 3,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The principles of fundamental research are used in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "action research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "applied research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "philosophical research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "historical research"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Applied research takes the principles and theories produced by fundamental (basic/pure) research and uses them to solve practical problems. Action research is aimed at improving a local practice and is not defined by applying fundamental principles.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q004",
+"number": 4,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Users who use media for their own ends are identified as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Passive audience"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Active audience"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Positive audience"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Negative audience"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The 'active audience' idea (uses and gratifications approach) holds that people choose and use media to satisfy their own needs. A passive audience is one that simply absorbs media messages, as assumed in older 'hypodermic needle' models.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q005",
+"number": 5,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Classroom communication can be described as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Exploration"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Institutionalisation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Unsignified narration"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Discourse"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Classroom communication is a structured, purposeful exchange of ideas between teacher and students, which is best described as discourse. 'Exploration' or 'institutionalisation' describe only parts of what happens, and classroom talk is not unsignified narration.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q006",
+"number": 6,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Ideological codes shape our collective",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Productions"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Perceptions"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Consumptions"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Creations"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In semiotics, ideological codes (such as individualism or nationalism) organise how a society makes sense of signs, so they shape our collective perceptions. They are interpretive frameworks, not acts of production, consumption or creation.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In communication, myths have power, but are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "uncultural."
+},
+{
+"id": "B",
+"label": "B",
+"text": "insignificant."
+},
+{
+"id": "C",
+"label": "C",
+"text": "imprecise."
+},
+{
+"id": "D",
+"label": "D",
+"text": "unpreferred."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Myths (in the semiotic sense used by Roland Barthes) carry strong cultural power, but their meanings are vague and open to interpretation, i.e. imprecise. They are deeply cultural and significant, so 'uncultural' and 'insignificant' are wrong.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The first multi-lingual news agency of India was",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Samachar"
+},
+{
+"id": "B",
+"label": "B",
+"text": "API"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hindustan Samachar"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Samachar Bharati"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Hindustan Samachar, founded in 1948, is regarded as India's first multi-lingual news agency, distributing news in Indian languages. Samachar Bharati came later, and 'Samachar' was the short-lived merged agency of the Emergency period.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Organisational communication can also be equated with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "intra-personal communication."
+},
+{
+"id": "B",
+"label": "B",
+"text": "inter-personal communication."
+},
+{
+"id": "C",
+"label": "C",
+"text": "group communication."
+},
+{
+"id": "D",
+"label": "D",
+"text": "mass communication."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Communication inside an organisation takes place among members of a defined group working toward shared goals, so it is equated with group communication. Mass communication addresses large, anonymous audiences, and intra-personal communication happens within one person.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "If two propositions having the same subject and predicate terms are such that one is the denial of the other, the relationship between them is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Contradictory"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Contrary"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sub-contrary"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sub-alternation"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the traditional square of opposition, two propositions with the same subject and predicate where one denies the other (e.g. A and O, E and I) are contradictories: they cannot both be true or both false. Contraries (A and E) can both be false, so they are not simple denials of each other.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Ananya and Krishna can speak and follow English. Bulbul can write and speak Hindi as Archana does. Archana talks with Ananya also in Bengali. Krishna can not follow Bengali. Bulbul talks with Ananya in Hindi. Who can speak and follow English, Hindi and Bengali ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Archana"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Bulbul"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ananya"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Krishna"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Ananya speaks English (given), is spoken to in Bengali by Archana and in Hindi by Bulbul, so she uses all three languages. Krishna cannot follow Bengali, and nothing shows Archana or Bulbul knows English.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q012",
+"number": 12,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "A stipulative definition may be said to be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Always true"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Always false"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sometimes true, sometimes false"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Neither true nor false"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A stipulative definition assigns a meaning to a term by proposal or decision (e.g. a new technical term). Because it is a proposal rather than a report of usage, it is neither true nor false; a lexical (reportive) definition, by contrast, can be true or false.",
+"topicId": "ugc-p1-u06-c01-t02",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q013",
+"number": 13,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "When the conclusion of an argument follows from its premise/premises conclusively, the argument is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Circular argument"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Inductive argument"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Deductive argument"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Analogical argument"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A deductive argument claims that its conclusion follows necessarily (conclusively) from its premises. An inductive argument claims only that the conclusion is probable, and a circular argument assumes what it sets out to prove.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q014",
+"number": 14,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Saturn and Mars are planets like the earth. They borrow light from the Sun and moves around the Sun as the Earth does. So those planets are inhabited by various orders of creatures as the earth is. What type of argument is contained in the above passage ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Deductive"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Astrological"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Analogical"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Mathematical"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The argument infers that Saturn and Mars are inhabited because they resemble the Earth in other respects (being planets, borrowing sunlight, orbiting the Sun). Inferring a further similarity from known similarities is an argument from analogy, not a deduction.",
+"topicId": "ugc-p1-u06-c03-t01",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q015",
+"number": 15,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Given below are two premises. Four conclusions are drawn from those two premises in four codes. Select the code that states the conclusion validly drawn.\nPremises :\n(i) All saints are religious. (major)\n(ii) Some honest persons are saints. (minor)\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "All saints are honest."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Some saints are honest."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Some honest persons are religious."
+},
+{
+"id": "D",
+"label": "D",
+"text": "All religious persons are honest."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "With 'All saints are religious' and 'Some honest persons are saints', the honest persons who are saints must also be religious, so 'Some honest persons are religious' follows validly (an AII syllogism). 'Some saints are honest' is just the converse of the minor premise rather than the conclusion linking the two premises, and the universal conclusions do not follow.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "di",
+"text": "Find out the region that contributed around 20 percent of the total foreign tourist arrivals in India in 2009.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Western Europe"
+},
+{
+"id": "B",
+"label": "B",
+"text": "North America"
+},
+{
+"id": "C",
+"label": "C",
+"text": "South Asia"
+},
+{
+"id": "D",
+"label": "D",
+"text": "South East Asia"
+}
+],
+"passage": "Following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.\nNumber of Foreign Tourist Arrivals\nRegion | 2007 | 2008 | 2009\nWestern Europe | 1686083 | 1799525 | 1610086\nNorth America | 1007276 | 1027297 | 1024469\nSouth Asia | 982428 | 1051846 | 982633\nSouth East Asia | 303475 | 332925 | 348495\nEast Asia | 352037 | 355230 | 318292\nWest Asia | 171661 | 215542 | 201110\nTotal FTAs in India | 5081504 | 5282603 | 5108579",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "20% of the 2009 total (5,108,579) is about 1,021,716. North America's 2009 arrivals were 1,024,469, which is about 20.05% of the total. Western Europe was about 31.5% and South Asia about 19.2%.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "di",
+"text": "Which of the following regions has recorded the highest negative growth rate of foreign tourist arrivals in India in 2009 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Western Europe"
+},
+{
+"id": "B",
+"label": "B",
+"text": "North America"
+},
+{
+"id": "C",
+"label": "C",
+"text": "South Asia"
+},
+{
+"id": "D",
+"label": "D",
+"text": "West Asia"
+}
+],
+"passage": "Following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.\nNumber of Foreign Tourist Arrivals\nRegion | 2007 | 2008 | 2009\nWestern Europe | 1686083 | 1799525 | 1610086\nNorth America | 1007276 | 1027297 | 1024469\nSouth Asia | 982428 | 1051846 | 982633\nSouth East Asia | 303475 | 332925 | 348495\nEast Asia | 352037 | 355230 | 318292\nWest Asia | 171661 | 215542 | 201110\nTotal FTAs in India | 5081504 | 5282603 | 5108579",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Growth in 2009 over 2008: Western Europe (1,799,525 to 1,610,086) fell by about 10.5%, South Asia about 6.6%, West Asia about 6.7% and North America about 0.3%. So Western Europe recorded the highest negative growth among the options.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "di",
+"text": "Find out the region that has been showing declining trend in terms of share of foreign tourist arrivals in India in 2008 and 2009.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Western Europe"
+},
+{
+"id": "B",
+"label": "B",
+"text": "South East Asia"
+},
+{
+"id": "C",
+"label": "C",
+"text": "East Asia"
+},
+{
+"id": "D",
+"label": "D",
+"text": "West Asia"
+}
+],
+"passage": "Following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.\nNumber of Foreign Tourist Arrivals\nRegion | 2007 | 2008 | 2009\nWestern Europe | 1686083 | 1799525 | 1610086\nNorth America | 1007276 | 1027297 | 1024469\nSouth Asia | 982428 | 1051846 | 982633\nSouth East Asia | 303475 | 332925 | 348495\nEast Asia | 352037 | 355230 | 318292\nWest Asia | 171661 | 215542 | 201110\nTotal FTAs in India | 5081504 | 5282603 | 5108579",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "East Asia's share of total arrivals fell from about 6.9% (2007) to 6.7% (2008) and 6.2% (2009), a decline in both years. Western Europe and West Asia rose in 2008 before falling, and South East Asia's share rose in both years.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q019",
+"number": 19,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "di",
+"text": "Identify the region that has shown hyper growth rate of foreign tourist arrivals than the growth rate of the total FTAs in India in 2008.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Western Europe"
+},
+{
+"id": "B",
+"label": "B",
+"text": "North America"
+},
+{
+"id": "C",
+"label": "C",
+"text": "South Asia"
+},
+{
+"id": "D",
+"label": "D",
+"text": "East Asia"
+}
+],
+"passage": "Following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.\nNumber of Foreign Tourist Arrivals\nRegion | 2007 | 2008 | 2009\nWestern Europe | 1686083 | 1799525 | 1610086\nNorth America | 1007276 | 1027297 | 1024469\nSouth Asia | 982428 | 1051846 | 982633\nSouth East Asia | 303475 | 332925 | 348495\nEast Asia | 352037 | 355230 | 318292\nWest Asia | 171661 | 215542 | 201110\nTotal FTAs in India | 5081504 | 5282603 | 5108579",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Total FTAs grew by about 4.0% in 2008. South Asia grew by about 7.1% (982,428 to 1,051,846), the fastest among the listed regions. Western Europe (about 6.7%) also beat the total, but North America (about 2%) and East Asia (about 0.9%) did not.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Western Europe (about 6.7%) also grew faster than total FTAs (about 4.0%) in 2008; South Asia (about 7.1%) is only the highest of the listed options."
+},
+{
+"id": "ugc-2013-12-p1-w-q020",
+"number": 20,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The post-industrial society is designated as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Information society"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Technology society"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Mediated society"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Non-agricultural society"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Thinkers such as Daniel Bell described the post-industrial society as one where information and knowledge, rather than manufacturing, are the main economic resource, hence 'information society'. The other labels are not the standard designation.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q021",
+"number": 21,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The initial efforts for internet based communication was for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Commercial communication"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Military purposes"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Personal interaction"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Political campaigns"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Internet grew out of ARPANET, funded by the US Department of Defense's Advanced Research Projects Agency in the late 1960s, so the initial effort was for military purposes. Commercial and personal uses came much later.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q022",
+"number": 22,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Internal communication within institutions is done through",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "LAN"
+},
+{
+"id": "B",
+"label": "B",
+"text": "WAN"
+},
+{
+"id": "C",
+"label": "C",
+"text": "EBB"
+},
+{
+"id": "D",
+"label": "D",
+"text": "MMS"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A Local Area Network (LAN) connects computers within a building or campus, so it serves internal communication within an institution. A WAN links networks over large geographic distances, and MMS is a mobile messaging service.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q023",
+"number": 23,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Virtual reality provides",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Sharp pictures"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Individual audio"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Participatory experience"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Preview of new films"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Virtual reality creates a computer-simulated, immersive environment that the user can interact with, so it provides a participatory experience. Sharp pictures or individual audio alone do not make an experience 'virtual reality'.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q024",
+"number": 24,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The first virtual university of India came up in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Andhra Pradesh"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Maharashtra"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Uttar Pradesh"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Tamil Nadu"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Tamil Nadu Virtual University, set up in Tamil Nadu in the early 2000s, is widely cited as India's first virtual university. The other states did not host the first such university.",
+"topicId": "ugc-p1-u08-c03-t01",
+"chapterId": "ugc-p1-u08-c03",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q025",
+"number": 25,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "sequence",
+"text": "Arrange the following books in chronological order in which they appeared. Use the code given below :\n(i) Limits to Growth\n(ii) Silent Spring\n(iii) Our Common Future\n(iv) Resourceful Earth\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (iii), (iv), (ii)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(ii), (iii), (i), (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(ii), (i), (iii), (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i), (ii), (iii), (iv)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "This question was dropped in the official key. The publication years are Silent Spring (1962), Limits to Growth (1972), The Resourceful Earth (1984) and Our Common Future (1987), so the correct order (ii), (i), (iv), (iii) does not appear among the codes. Option (C) comes closest but places Our Common Future before Resourceful Earth.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q026",
+"number": 26,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which one of the following continents is at a greater risk of desertification ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Africa"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Asia"
+},
+{
+"id": "C",
+"label": "C",
+"text": "South America"
+},
+{
+"id": "D",
+"label": "D",
+"text": "North America"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Africa is the continent most at risk of desertification: a large share of its land is drylands, especially in the Sahel bordering the Sahara. Asia also has large affected areas, but Africa is usually cited as the most vulnerable.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q027",
+"number": 27,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "“Women are closer to nature than men.” What kind of perspective is this ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Realist"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Essentialist"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Feminist"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Deep ecology"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Claiming that women are by their very nature closer to nature treats this as an inherent, fixed essence of womanhood, which is an essentialist view (associated with some strands of eco-feminism). Feminism as a whole includes many critics of this claim, so 'feminist' is not the precise label.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q028",
+"number": 28,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which one of the following is not a matter a global concern in the removal of tropical forests ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Their ability to absorb the chemicals that contribute to depletion of ozone layer."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Their role in maintaining the oxygen and carbon balance of the earth."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Their ability to regulate surface and air temperatures, moisture content and reflectivity."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Their contribution to the biological diversity of the planet."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Tropical forests matter globally for the carbon and oxygen balance, for regulating temperature, moisture and reflectivity, and for biodiversity. They do not absorb the chemicals (such as CFCs) that deplete the ozone layer, so (A) is not a valid concern.",
+"topicId": "ugc-p1-u09-c02-t01",
+"chapterId": "ugc-p1-u09-c02",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q029",
+"number": 29,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The most comprehensive approach to address the problems of man-environment interaction is one of the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Natural Resource Conservation Approach"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Urban-industrial Growth Oriented Approach"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Rural-agricultural Growth Oriented Approach"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Watershed Development Approach"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The watershed development approach treats a natural drainage unit as a whole, integrating soil, water, vegetation, agriculture and people's livelihoods, which makes it the most comprehensive. Resource conservation alone, or growth-oriented urban/rural approaches, address only parts of the man-environment problem.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q030",
+"number": 30,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The major source of the pollutant gas, carbon mono-oxide (CO), in urban areas is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Thermal power sector"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Transport sector"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Industrial sector"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Domestic sector"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Carbon monoxide comes from incomplete combustion of fuels, and in cities the largest source is vehicle exhaust, i.e. the transport sector. Thermal power plants emit mainly CO2, SO2 and particulates.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q031",
+"number": 31,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In a fuel cell driven vehicle, the energy is obtained from the combustion of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Methane"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hydrogen"
+},
+{
+"id": "C",
+"label": "C",
+"text": "LPG"
+},
+{
+"id": "D",
+"label": "D",
+"text": "CNG"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Fuel-cell vehicles generate electricity from hydrogen reacting with oxygen, producing only water as a by-product. Strictly this is an electrochemical reaction rather than combustion, but among the options hydrogen is clearly the fuel.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q032",
+"number": 32,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which one of the following Councils has been disbanded in 2013 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Distance Education Council (DEC)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "National Council for Teacher Education (NCTE)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "National Council of Educational Research and Training (NCERT)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "National Assessment and Accreditation Council (NAAC)"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Distance Education Council (DEC), which functioned under IGNOU, was dissolved in 2013 and its regulatory role passed to the UGC (Distance Education Bureau). NCTE, NCERT and NAAC continued to function.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q033",
+"number": 33,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following statements are correct about the National Assessment and Accreditation Council ?\n1. It is an autonomous institution.\n2. It is tasked with the responsibility of assessing and accrediting institutions of higher education.\n3. It is located in Delhi.\n4. It has regional offices.\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 and 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1 and 2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1, 2 and 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2, 3 and 4"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "NAAC is an autonomous body set up by the UGC (1994) to assess and accredit higher education institutions, so statements 1 and 2 are correct. It is headquartered in Bengaluru, not Delhi, and the official key does not accept the regional-offices statement.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q034",
+"number": 34,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The power of the Supreme Court of India to decide disputes between two or more States falls under its",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Advisory Jurisdiction"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Appellate Jurisdiction"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Original Jurisdiction"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Writ Jurisdiction"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under Article 131, disputes between the Centre and States or between States can be heard only by the Supreme Court as a court of first instance, which is its original jurisdiction. Appellate jurisdiction concerns appeals from lower courts, and advisory jurisdiction concerns Presidential references.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q035",
+"number": 35,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following statements are correct ?\n1. There are seven Union Territories in India.\n2. Two Union Territories have Legislative Assemblies\n3. One Union Territory has a High Court.\n4. One Union Territory is the capital of two States.\nSelect the correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 and 3 only"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2 and 4 only"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2, 3 and 4 only"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1, 2, 3 and 4"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "As of 2013, India had seven Union Territories; Delhi and Puducherry had legislative assemblies; Delhi had its own High Court; and Chandigarh was the capital of Punjab and Haryana. All four statements were correct at the time of the exam (the number of UTs has changed since 2019).",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q036",
+"number": 36,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following statements are correct about the Central Information Commission ?\n1. The Central Information Commission is a statutory body.\n2. The Chief Information Commissioner and other Information Commissioners are appointed by the President of India.\n3. The Commission can impose a penalty upto a maximum of ₹ 25,000/-\n4. It can punish an errant officer.\nSelect the correct answer from the codes given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 and 2 only"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1, 2 and 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1, 2 and 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2, 3 and 4"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The CIC was created under the Right to Information Act, 2005 (statutory body); its members are appointed by the President; and it can impose a penalty of up to ₹25,000 on a defaulting information officer. It cannot itself punish an officer departmentally; it can only recommend disciplinary action.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q037",
+"number": 37,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Who among the following conducted the CNN-IBN – The Hindu 2013 Election Tracker Survey across 267 constituencies in 18 States ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Centre for the Study of Developing Societies (CSDS)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Association for Democratic Reforms (ADR)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "CNN and IBN"
+},
+{
+"id": "D",
+"label": "D",
+"text": "CNN, IBN and The Hindu"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The CNN-IBN – The Hindu Election Tracker surveys of 2013 were conducted by the Lokniti programme of the Centre for the Study of Developing Societies (CSDS), Delhi. The media houses only commissioned and published the survey, and ADR works on electoral transparency rather than opinion polling.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q038",
+"number": 38,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In certain code TEACHER is written as VGCEJGT. The code of CHILDREN will be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "EKNJFTGP"
+},
+{
+"id": "B",
+"label": "B",
+"text": "EJKNFTGP"
+},
+{
+"id": "C",
+"label": "C",
+"text": "KNJFGTP"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of these"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each letter of TEACHER is shifted two places forward (T→V, E→G, A→C, ...). Applying +2 to C H I L D R E N gives E J K N F T G P, which is option (B).",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q039",
+"number": 39,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "A person has to buy both apples and mangoes. The cost of one apple is ₹ 7/- whereas that of a mango is ₹ 5/-. If the person has ₹ 38, the number of apples he can buy is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "We need 7a + 5m = 38 with a and m at least 1. Trying a = 1, 2, 3 leaves 31, 24, 17, none divisible by 5; a = 4 leaves 10, giving 2 mangoes. So he buys 4 apples (assuming he spends the full ₹38).",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q040",
+"number": 40,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "A man pointing to a lady said, “The son of her only brother is the brother of my wife”. The lady is related to the man as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Mother’s sister"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Grand mother"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Mother-in-law"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sister of Father-in-law"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The son of the lady's only brother is the brother of the man's wife, so the lady's brother is the wife's father, i.e. the man's father-in-law. Hence the lady is the sister of the man's father-in-law.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q041",
+"number": 41,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In this series\n6, 4, 1, 2, 2, 8, 7, 4, 2, 1, 5, 3, 8, 6, 2, 2, 7, 1, 4, 1, 3, 5, 8, 6, how many pairs of successive numbers have a difference of 2 each ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "5"
+},
+{
+"id": "C",
+"label": "C",
+"text": "6"
+},
+{
+"id": "D",
+"label": "D",
+"text": "8"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key is (C) 6. Counting adjacent pairs whose difference is 2 gives 6-4, 4-2, 5-3, 8-6, 1-3, 3-5 and the final 8-6. That is 7 pairs if every adjacent pair is counted, so the key matches only if one of the 8-6 pairs is left out; treat this item with caution.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "A direct count of successive pairs differing by 2 gives 7 (6-4, 4-2, 5-3, 8-6, 1-3, 3-5, 8-6), which is not among the options; the key gives 6."
+},
+{
+"id": "ugc-2013-12-p1-w-q042",
+"number": 42,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The mean marks obtained by a class of 40 students is 65. The mean marks of half of the students is found to be 45. The mean marks of the remaining students is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "85"
+},
+{
+"id": "B",
+"label": "B",
+"text": "60"
+},
+{
+"id": "C",
+"label": "C",
+"text": "70"
+},
+{
+"id": "D",
+"label": "D",
+"text": "65"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Total marks = 40 × 65 = 2600. Half the class (20 students) scored 20 × 45 = 900, leaving 1700 for the other 20 students, whose mean is 1700 ÷ 20 = 85.",
+"topicId": "ugc-p1-u05-c03-t03",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q043",
+"number": 43,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Anil is twice as old as Sunita. Three years ago, he was three times as old as Sunita. The present age of Anil is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "6 years"
+},
+{
+"id": "B",
+"label": "B",
+"text": "8 years"
+},
+{
+"id": "C",
+"label": "C",
+"text": "12 years"
+},
+{
+"id": "D",
+"label": "D",
+"text": "16 years"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Let Sunita be S, so Anil is 2S. Three years ago 2S − 3 = 3(S − 3), giving S = 6. Anil's present age is 12 years.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q044",
+"number": 44,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Which of the following is a social network ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "amazon.com"
+},
+{
+"id": "B",
+"label": "B",
+"text": "eBay"
+},
+{
+"id": "C",
+"label": "C",
+"text": "gmail.com"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Twitter"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Twitter is a social networking/microblogging service where users follow one another and share posts. Amazon and eBay are e-commerce sites, and Gmail is an e-mail service.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q045",
+"number": 45,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The population information is called parameter while the corresponding sample information is known as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Universe"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Inference"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sampling design"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Statistics"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A measure describing a population is a parameter, while the corresponding measure computed from a sample is a statistic. The sample statistic is used to estimate the population parameter.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q046",
+"number": 46,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "comprehension",
+"text": "The outlook for conservation heritage changed",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "after the establishment of the International Centre for the Study of the Preservation and Restoration of Cultural Property."
+},
+{
+"id": "B",
+"label": "B",
+"text": "after training the specialists in the field."
+},
+{
+"id": "C",
+"label": "C",
+"text": "after extending UNESCO’s assistance to the educational institutions."
+},
+{
+"id": "D",
+"label": "D",
+"text": "after ASI’s measures to protect the monuments."
+}
+],
+"passage": "Read the following passage carefully and answer questions 46 to 51 :\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO’s assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based : It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage opens by saying heritage conservation practices improved worldwide after ICCROM (the International Centre for the Study of the Preservation and Restoration of Cultural Property) was set up with UNESCO's help in 1959. Training of specialists is mentioned as one of ICCROM's achievements, not as the turning point.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q047",
+"number": 47,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "comprehension",
+"text": "The inter-government organization was appreciated because of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "increasing number of members to 126."
+},
+{
+"id": "B",
+"label": "B",
+"text": "imparting training to professionals and sharing technical expertise."
+},
+{
+"id": "C",
+"label": "C",
+"text": "consistent investment in conservation."
+},
+{
+"id": "D",
+"label": "D",
+"text": "its proactive role in renovation and restoration."
+}
+],
+"passage": "Read the following passage carefully and answer questions 46 to 51 :\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO’s assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based : It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage credits the organisation for training more than 4,000 professionals, providing practice standards and sharing technical expertise. Its 126 members are just a fact about it, and consistent investment is a lesson for India rather than the reason for the praise.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q048",
+"number": 48,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "comprehension",
+"text": "Indian conservation movement will be successful if there would be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Financial support from the Government of India."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Non-governmental organisations role and participation in the conservation movement."
+},
+{
+"id": "C",
+"label": "C",
+"text": "consistent investment, rigorous attention, and dedicated research and dissemination of awareness for conservation."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Archaeological Survey of India’s meaningful assistance."
+}
+],
+"passage": "Read the following passage carefully and answer questions 46 to 51 :\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO’s assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based : It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage lists 'consistent investment, rigorous attention, and dedicated research and dissemination' as the positive lessons for the Indian conservation movement. Government funding or ASI's help is not singled out as the condition for success.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q049",
+"number": 49,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "comprehension",
+"text": "As per the surveys of historical monuments in India, there is very small number of protected monuments. As per given the total number of monuments and enlisted number of protected monuments, percentage comes to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "10 percent"
+},
+{
+"id": "B",
+"label": "B",
+"text": "11 percent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "12 percent"
+},
+{
+"id": "D",
+"label": "D",
+"text": "13 percent"
+}
+],
+"passage": "Read the following passage carefully and answer questions 46 to 51 :\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO’s assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based : It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "There are 6,600 protected monuments and over 60,000 other heritage structures, about 66,600 in all. 6,600 ÷ 66,600 is roughly 9.9%, i.e. about 10 percent.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q050",
+"number": 50,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "comprehension",
+"text": "What should India learn from Europe to conserve our cultural heritage ?\n(i) There should be significant budget provision to conserve our cultural heritage.\n(ii) Establish dedicated labs and training institutions.\n(iii) Force the government to provide sufficient funds.\n(iv) Conservation should be made part of mainstream research and engineering institutes.\nChoose correct answer from the codes given below :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii), (iii), (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i), (ii), (iv)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i), (ii)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i), (iii), (iv)"
+}
+],
+"passage": "Read the following passage carefully and answer questions 46 to 51 :\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO’s assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based : It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key is (B): (i), (ii) and (iv). The passage cites Italy's significant budget provision and Europe's practice of making conservation part of mainstream research and engineering institutes; dedicated labs and training are presented as steps to meet India's shortage. 'Forcing the government' (iii) is never suggested.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "In the passage, dedicated labs and training institutions (ii) are India's current emphasis, not a European lesson; only (i) (Italy's budgets) and (iv) are clearly attributed to Europe."
+},
+{
+"id": "ugc-2013-12-p1-w-q051",
+"number": 51,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "comprehension",
+"text": "INTACH is known for its contribution for conservation of our cultural heritage. The full form of INTACH is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "International Trust for Art and Cultural Heritage."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Intra-national Trust for Art and Cultural Heritage"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Integrated Trust for Art and Cultural Heritage"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indian National Trust for Art and Cultural Heritage"
+}
+],
+"passage": "Read the following passage carefully and answer questions 46 to 51 :\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO’s assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based : It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage itself names the 'Indian National Trust for Art and Cultural Heritage', whose acronym is INTACH. The other expansions are invented variants.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q052",
+"number": 52,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "While delivering lecture if there is some disturbance in the class, a teacher should",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "keep quiet for a while and then continue."
+},
+{
+"id": "B",
+"label": "B",
+"text": "punish those causing disturbance."
+},
+{
+"id": "C",
+"label": "C",
+"text": "motivate to teach those causing disturbance."
+},
+{
+"id": "D",
+"label": "D",
+"text": "not bother of what is happening in the class."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A good teacher deals with disturbance positively by motivating the disturbing students to engage with learning (the Hindi version reads 'motivate them to learn'). Punishment or ignoring the disturbance does not address the cause and harms the classroom climate.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q053",
+"number": 53,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Effective teaching is a function of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Teacher’s satisfaction."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Teacher’s honesty and commitment."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Teacher’s making students learn and understand."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Teacher’s liking for professional excellence."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Teaching is effective only when students actually learn and understand; effectiveness is judged by learning outcomes. The teacher's satisfaction, honesty or liking for excellence are desirable qualities but are not the measure of effective teaching.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q054",
+"number": 54,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The most appropriate meaning of learning is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Acquisition of skills"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Modification of behaviour"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Personal adjustment"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Inculcation of knowledge"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Learning is most broadly defined as a relatively permanent modification of behaviour resulting from experience. Acquiring skills or knowledge are particular forms of learning, all of which show up as changed behaviour.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q055",
+"number": 55,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "sequence",
+"text": "Arrange the following teaching process in order :\n(i) Relate the present knowledge with previous one\n(ii) Evaluation\n(iii) Reteaching\n(iv) Formulating instructional objectives\n(v) Presentation of instructional materials",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i), (ii), (iii), (iv), (v)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(ii), (i), (iii), (iv), (v)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(v), (iv), (iii), (i), (ii)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(iv), (i), (v), (ii), (iii)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Teaching begins by formulating instructional objectives (iv), then relating new content to previous knowledge (i), presenting the instructional material (v), evaluating learning (ii) and finally reteaching where needed (iii). Only code (D) follows this order.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q056",
+"number": 56,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "CIET stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Centre for Integrated Education and Technology"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Central Institute for Engineering and Technology"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Central Institute for Education Technology"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Centre for Integrated Evaluation Techniques."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "CIET is the Central Institute of Educational Technology, a constituent unit of NCERT in New Delhi that produces educational media; the booklet's option reads 'Central Institute for Education Technology'. The other expansions are distractors.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q057",
+"number": 57,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "Teacher’s role at higher education level is to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "provide information to students."
+},
+{
+"id": "B",
+"label": "B",
+"text": "promote self learning in students."
+},
+{
+"id": "C",
+"label": "C",
+"text": "encourage healthy competition among students."
+},
+{
+"id": "D",
+"label": "D",
+"text": "help students to solve their problems."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "At the higher education level, learners are adults expected to become independent, so the teacher's main role is to promote self-learning. Simply providing information or solving students' problems for them does not build that independence.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q058",
+"number": 58,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "The Verstehen School of Understanding was popularised by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "German Social Scientists"
+},
+{
+"id": "B",
+"label": "B",
+"text": "American Philosophers"
+},
+{
+"id": "C",
+"label": "C",
+"text": "British Academicians"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Italian Political Analysts"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Verstehen' (German for interpretive understanding) was developed by German social scientists, notably Max Weber and earlier Wilhelm Dilthey. It stresses understanding social action from the actor's own point of view.",
+"topicId": "ugc-p1-u02-c01-t02",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q059",
+"number": 59,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "sequence",
+"text": "The sequential operations in scientific research are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Co-variation, Elimination of Spurious Relations, Generalisation, Theorisation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Generalisation, Co-variation, Theorisation, Elimination of Spurious Relations"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Theorisation, Generalisation, Elimination of Spurious Relations, Co-variation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Elimination of Spurious Relations, Theorisation, Generalisation, Co-variation."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Scientific explanation proceeds by first establishing co-variation between variables, then eliminating spurious relations, then generalising the finding and finally building theory. The other sequences put theorisation or generalisation before the evidence has been established.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-12-p1-w-q060",
+"number": 60,
+"page": 15,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2013-12-p1-w",
+"year": 2013,
+"cycle": "December 2013",
+"type": "mcq",
+"text": "In sampling, the lottery method is used for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Interpretation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Theorisation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Conceptualisation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Randomisation"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET December 2013, Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/question_papers/Dec2013_paper-I/W-00-13.pdf",
+"keyUrl": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"page": 15
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The lottery method (drawing names or numbers by chance) gives every unit an equal chance of selection, so it is used for randomisation in simple random sampling. It is not a tool for interpretation or theory building.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2013-12-p1-w-key",
+"paperId": "ugc-2013-12-p1-w",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/updated_keys/D2013_updatedkeys_after_grievances/Paper-I_Set-W.pdf",
+"answers": {
+"1": "D",
+"51": "D",
+"2": "B",
+"52": "C",
+"3": "B",
+"53": "C",
+"4": "B",
+"54": "B",
+"5": "D",
+"55": "D",
+"6": "B",
+"56": "C",
+"7": "C",
+"57": "B",
+"8": "C",
+"58": "A",
+"9": "C",
+"59": "A",
+"10": "A",
+"60": "D",
+"11": "C",
+"12": "D",
+"13": "C",
+"14": "C",
+"15": "C",
+"16": "B",
+"17": "A",
+"18": "C",
+"19": "C",
+"20": "A",
+"21": "B",
+"22": "A",
+"23": "C",
+"24": "D",
+"25": "*",
+"26": "A",
+"27": "B",
+"28": "A",
+"29": "D",
+"30": "B",
+"31": "B",
+"32": "A",
+"33": "B",
+"34": "C",
+"35": "D",
+"36": "C",
+"37": "A",
+"38": "B",
+"39": "D",
+"40": "D",
+"41": "C",
+"42": "A",
+"43": "C",
+"44": "D",
+"45": "D",
+"46": "A",
+"47": "B",
+"48": "C",
+"49": "A",
+"50": "B"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "1-16",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 3,
+"badTopic": 0,
+"suggested": 0
+}
+}

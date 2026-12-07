@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2009-12-p1-w",
+ "reviewedPages": "3-22",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The University which telecasts interaction educational programmes through its own channel is",
+   "options": [
+    "Osmania University",
+    "University of Pune",
+    "Annamalai University",
+    "Indira Gandhi National Open University (IGNOU)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c03-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c03",
+   "difficulty": "easy",
+   "explanation": "IGNOU runs its own educational TV channel, Gyan Darshan, and the interactive Gyan Vani radio service, through which it telecasts interactive programmes such as teleconferences. The other universities did not have their own channel.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "Which of the following skills are needed for present day teacher to adjust effectively with the classroom teaching ?\n1. Knowledge of technology\n2. Use of technology in teaching learning\n3. Knowledge of students' needs\n4. Content mastery",
+   "options": [
+    "1 & 3",
+    "2 & 3",
+    "2, 3 & 4",
+    "2 & 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "An effective present-day teacher must actually use technology in teaching-learning (not merely know about it), understand students' needs and have mastery over content. Option (C) combines all three practical skills; the other options leave out at least one essential element.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Who has signed an MOU for Accreditation of Teacher Education Institutions in India ?",
+   "options": [
+    "NAAC and UGC",
+    "NCTE and NAAC",
+    "UGC and NCTE",
+    "NCTE and IGNOU"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "The National Council for Teacher Education (NCTE) and the National Assessment and Accreditation Council (NAAC) signed an MoU (2002) under which NAAC assesses and accredits teacher education institutions. UGC is a funding and regulatory body, not a party to this MoU.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "The primary duty of the teacher is to",
+   "options": [
+    "raise the intellectual standard of the students",
+    "improve the physical standard of the students",
+    "help all round development of the students",
+    "imbibe value system in the students"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "easy",
+   "explanation": "Education aims at the all-round (intellectual, physical, social, emotional and moral) development of the learner, so this is the teacher's primary duty. The other options each cover only one aspect of development.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "Micro teaching is more effective",
+   "options": [
+    "during the preparation for teaching-practice",
+    "during the teaching-practice",
+    "after the teaching-practice",
+    "always"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "medium",
+   "explanation": "Micro-teaching is a scaled-down teaching technique used to train pupil-teachers in specific skills before they face real classes. It is therefore most effective during the preparation for teaching practice.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "What quality the students like the most in a teacher ?",
+   "options": [
+    "Idealist philosophy",
+    "Compassion",
+    "Discipline",
+    "Entertaining"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Students value a teacher who is caring, empathetic and understanding, i.e. compassionate. Discipline and an entertaining style may help, but compassion is the quality most consistently liked by students.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "A null hypothesis is",
+   "options": [
+    "when there is no difference between the variables",
+    "the same as research hypothesis",
+    "subjective in nature",
+    "when there is difference between the variables"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "A null hypothesis (H0) states that there is no difference or no relationship between the variables; it is what statistical tests try to reject. The research (alternative) hypothesis states that a difference exists, so (B) and (D) are wrong.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "The research which is exploring new facts through the study of the past is called",
+   "options": [
+    "Philosophical research",
+    "Historical research",
+    "Mythological research",
+    "Content analysis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "Historical research studies past events, records and sources to discover new facts and interpret them. Philosophical research examines concepts and values, not past events.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "Action research is",
+   "options": [
+    "An applied research",
+    "A research carried out to solve immediate problems",
+    "A longitudinal research",
+    "Simulative research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "Action research is carried out by practitioners to solve immediate, practical problems in their own setting (e.g. a classroom). It is short-term, not longitudinal or simulative; though applied in nature, its defining feature is solving immediate problems.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "The process not needed in Experimental Researches is",
+   "options": [
+    "Observation",
+    "Manipulation",
+    "Controlling",
+    "Content Analysis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "Experimental research requires manipulation of the independent variable, control of extraneous variables and observation of the effect. Content analysis is a technique for analysing documents and communication, not a step of an experiment.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "Manipulation is always a part of",
+   "options": [
+    "Historical research",
+    "Fundamental research",
+    "Descriptive research",
+    "Experimental research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "Deliberate manipulation of the independent variable is the defining feature of experimental research. Historical and descriptive research study events or conditions as they are, without manipulating them.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Which correlation co-efficient best explains the relationship between creativity and intelligence ?",
+   "options": [
+    "1.00",
+    "0.6",
+    "0.5",
+    "0.3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t02",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "hard",
+   "explanation": "Studies generally find only a low positive correlation between intelligence and creativity: high creativity needs a certain level of intelligence, but high intelligence does not guarantee creativity. A coefficient of about 0.3 reflects this weak relationship; 1.00 would mean a perfect relationship. Different sources quote different values, so this is a low-confidence suggestion.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "Which heading is more appropriate to assign to the above passage ?",
+   "options": [
+    "Wavell's Journal",
+    "Role of Muslim League",
+    "I.N.A. Trials",
+    "Red Fort Prisoners"
+   ],
+   "passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The whole passage is about the British decision to try I.N.A. prisoners publicly, the Red Fort trial, the public reaction and its effect on the army. 'I.N.A. Trials' covers this; Wavell's Journal and the Muslim League are only mentioned in passing.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "The trial of P.K. Sehgal, Shah Nawaz and Gurbaksh Singh Dhillon symbolises",
+   "options": [
+    "communal harmony",
+    "threat to all religious persons",
+    "threat to persons fighting for the freedom",
+    "British reaction against the natives"
+   ],
+   "passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The three accused were a Hindu, a Muslim and a Sikh tried together, and the passage stresses that the sympathy for them 'cuts across communal barriers'. The trial therefore became a symbol of communal harmony.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "I.N.A. stands for",
+   "options": [
+    "Indian National Assembly",
+    "Indian National Association",
+    "Inter-national Association",
+    "Indian National Army"
+   ],
+   "passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "I.N.A. is the Indian National Army, formed to fight British rule and led by Subhas Chandra Bose; the Red Fort trials were of its officers.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "'There has seldom been a matter which has attracted so much Indian Public Interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.'\nWho sympathises to whom and against whom ?",
+   "options": [
+    "Muslims sympathised with Shah Nawaz against the British",
+    "Hindus sympathised with P.K. Sehgal against the British",
+    "Sikhs sympathised with Gurbaksh Singh Dhillon against the British",
+    "Indians sympathised with the persons who were to be trialled"
+   ],
+   "passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "Because the sympathy 'cuts across communal barriers', it was not Hindus, Muslims or Sikhs sympathising only with their co-religionists. Indians as a whole sympathised with all the accused who were to be tried.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "The majority of people waiting for trial outside the Red Fort and criticising Jinnah were the",
+   "options": [
+    "Hindus",
+    "Muslims",
+    "Sikhs",
+    "Hindus and Muslims both"
+   ],
+   "passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "B. Shiva Rao reported that a majority of the men awaiting trial in the Red Fort were Muslim and that some of them were bitter that Jinnah kept the Pakistan controversy alive. So the answer is Muslims.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "The sympathy of Indian soldiers in uniform with the released I.N.A. prisoners at Lahore indicates",
+   "options": [
+    "Feeling of Nationalism and Fraternity",
+    "Rebellious nature of Indian soldiers",
+    "Simply to participate in the reception party",
+    "None of the above"
+   ],
+   "passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "Soldiers of the British Indian Army openly attending a reception for released I.N.A. men showed that the nationalist I.N.A. spirit and a sense of brotherhood were spreading to the army, which is why the British were nervous. It reflects nationalism and fraternity rather than mere participation in a party.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "The country which has the distinction of having the two largest circulated newspapers in the world is",
+   "options": [
+    "Great Britain",
+    "The United States",
+    "Japan",
+    "China"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "medium",
+   "explanation": "Japan's Yomiuri Shimbun and Asahi Shimbun were the two largest-circulated newspapers in the world at the time of this exam, each with daily circulations of around 8-10 million copies.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "The chronological order of non-verbal communication is",
+   "options": [
+    "Signs, symbols, codes, colours",
+    "Symbols, codes, signs, colours",
+    "Colours, signs, codes, symbols",
+    "Codes, colours, symbols, signs"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "hard",
+   "explanation": "In the evolution of human non-verbal communication, simple signs came first, followed by symbols, then organised codes, with the use of colours as a later refinement. This sequence matches option (A). The ordering is not standard textbook content, so the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "Which of the following statements is not connected with communication ?",
+   "options": [
+    "Medium is the message.",
+    "The world is an electronic cocoon.",
+    "Information is power.",
+    "Telepathy is technological."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "medium",
+   "explanation": "'The medium is the message' (Marshall McLuhan), 'the world is an electronic cocoon' and 'information is power' are well-known ideas about communication and media. Telepathy is supposed mind-to-mind contact without any medium, so calling it technological has nothing to do with communication theory.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "Communication becomes circular when",
+   "options": [
+    "the decoder becomes an encoder",
+    "the feedback is absent",
+    "the source is credible",
+    "the channel is clear"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "In the circular (e.g. Osgood-Schramm) model, the receiver decodes the message and then becomes an encoder by sending feedback, so the roles keep alternating. Without feedback communication is linear, so (B) is the opposite.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "The site that played a major role during the terrorist attack on Mumbai (26/11) in 2008 was",
+   "options": [
+    "Orkut",
+    "Facebook",
+    "Amazon.com",
+    "Twitter"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "medium",
+   "explanation": "During the 26/11 Mumbai attacks, Twitter was widely used by eyewitnesses to post real-time updates, appeals for blood donors and helpline numbers, and it was noted worldwide as a key information source. Orkut and Facebook were less central at the time.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "Assertion (A) : For an effective classroom communication at times it is desirable to use the projection technology.\nReason (R) : Using the projection technology facilitates extensive coverage of course contents.",
+   "options": [
+    "Both (A) and (R) are true, and (R) is the correct explanation.",
+    "Both (A) and (R) are true, but (R) is not the correct explanation.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "medium",
+   "explanation": "Projection technology (slides, projectors) is useful at times for effective classroom communication, so (A) is true. It also lets the teacher present more content clearly in less time, which explains why it is desirable, so (R) is true and explains (A). Some argue that coverage is not the main reason for effective communication, which would make (B) the answer, so confidence is low.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "January 1, 1995 was a Sunday. What day of the week lies on January 1, 1996 ?",
+   "options": [
+    "Sunday",
+    "Monday",
+    "Wednesday",
+    "Saturday"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c01-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c01",
+   "difficulty": "easy",
+   "explanation": "1995 is not a leap year, so it has 365 days = 52 weeks + 1 odd day. Therefore 1 January 1996 falls one day after Sunday, i.e. on Monday.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "When an error of 1% is made in the length and breadth of a rectangle, the percentage error (%) in the area of a rectangle will be",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "Area = length × breadth, so with both 1% too large the area becomes 1.01 × 1.01 = 1.0201 times, an error of about 2% (2.01%). If one error were positive and the other negative the error would be nearly 0, but the usual reading is the same-direction error, giving 2.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "The next number in the series 2, 5, 9, 19, 37, ? will be",
+   "options": [
+    "74",
+    "75",
+    "76",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "Each term is double the previous one, alternately plus 1 and minus 1: 2×2+1=5, 5×2-1=9, 9×2+1=19, 19×2-1=37, so the next is 37×2+1=75.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "There are 10 true-false questions in an examination. Then these questions can be answered in",
+   "options": [
+    "20 ways",
+    "100 ways",
+    "240 ways",
+    "1024 ways"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "Each question can be answered in 2 ways (true or false), and the choices are independent, so the total number of ways is 2^10 = 1024.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "What will be the next term in the following ?\nDCXW, FEVU, HGTS, ?",
+   "options": [
+    "AKPO",
+    "ABYZ",
+    "JIRQ",
+    "LMRS"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The first pair moves forward by two letters each time (DC, FE, HG, so next JI) and the second pair moves backward by two (XW, VU, TS, so next RQ). The next term is JIRQ.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "Three individuals X, Y, Z hired a car on a sharing basis and paid Rs. 1,040. They used it for 7, 8, 11 hours, respectively. What are the charges paid by Y ?",
+   "options": [
+    "Rs. 290",
+    "Rs. 320",
+    "Rs. 360",
+    "Rs. 440"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "The fare is shared in the ratio of hours used, 7 : 8 : 11 (total 26 parts). One part = 1040 ÷ 26 = Rs. 40, so Y pays 8 × 40 = Rs. 320.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "Deductive argument involves",
+   "options": [
+    "sufficient evidence",
+    "critical thinking",
+    "seeing logical relations",
+    "repeated observation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "medium",
+   "explanation": "Deduction draws a conclusion that follows necessarily from the premises, so it rests on seeing the logical relations between propositions. Repeated observation and gathering sufficient evidence belong to inductive reasoning.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "Inductive reasoning is based on or presupposes",
+   "options": [
+    "uniformity of nature",
+    "God created the world",
+    "unity of nature",
+    "laws of nature"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "Induction generalises from observed cases to unobserved ones, which is justified only if nature behaves uniformly (the same cause produces the same effect). This principle of the uniformity of nature, together with causation, is the formal ground of induction (J.S. Mill).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "To be critical, thinking must be",
+   "options": [
+    "practical",
+    "socially relevant",
+    "individually satisfying",
+    "analytical"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "Critical thinking means examining claims and arguments carefully by analysing evidence, assumptions and reasoning. It must therefore be analytical; being practical, socially relevant or satisfying is not what makes thinking critical.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Which of the following is an analogous statement ?",
+   "options": [
+    "Man is like God",
+    "God is great",
+    "Gandhiji is the Father of the Nation",
+    "Man is a rational being."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "medium",
+   "explanation": "An analogy draws a likeness between two different things, and 'Man is like God' explicitly compares man to God. The other statements simply attribute a quality or title to a subject; (C) is a metaphorical title rather than a stated comparison.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "How many persons would be reading at least two newspapers ?",
+   "options": [
+    "23",
+    "25",
+    "27",
+    "29"
+   ],
+   "passage": "Questions from 35 - 36 are based on the following diagram in which there are three intersecting circles. H representing The Hindu, I representing Indian Express and T representing The Times of India. A total of 50 persons were surveyed and the number in the Venn diagram indicates the number of persons reading the newspapers.\n[Venn diagram — numbers as printed in the regions: H only 3 | I only 4 | H and I only 12 | H, I and T 2 | H and T only 8 | I and T only 5 | T only 6 | outside all circles 10]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Persons reading at least two papers lie in the overlapping regions: 12 (H and I) + 8 (H and T) + 5 (I and T) + 2 (all three) = 27.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 36,
+   "text": "How many persons would be reading almost two newspapers ?",
+   "options": [
+    "23",
+    "25",
+    "27",
+    "48"
+   ],
+   "passage": "Questions from 35 - 36 are based on the following diagram in which there are three intersecting circles. H representing The Hindu, I representing Indian Express and T representing The Times of India. A total of 50 persons were surveyed and the number in the Venn diagram indicates the number of persons reading the newspapers.\n[Venn diagram — numbers as printed in the regions: H only 3 | I only 4 | H and I only 12 | H, I and T 2 | H and T only 8 | I and T only 5 | T only 6 | outside all circles 10]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "medium",
+   "explanation": "'Almost two' is evidently meant as 'at most two'. Everyone except the 2 persons reading all three papers reads at most two (including the 10 who read none), so 50 - 2 = 48. If non-readers were excluded the figure would be 38, which is not an option.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here. 'almost' is printed as such; it is read here as 'at most'."
+  },
+  {
+   "number": 37,
+   "text": "Which of the following graphs does not represent regular (periodic) behaviour of the variable f(t) ?\n[Four graphs of f(t) against t, numbered 1 to 4 — see original page]",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "passage": null,
+   "figure": true,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c02-t01",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Graphs 1 (a wave), 2 (a triangular wave) and 4 (a square wave) repeat the same pattern at regular intervals and are periodic. Graph 3 stays at +1, dips to 0 once and returns, without repeating, so it does not show periodic behaviour.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "In which year total number of patients registered in hospital X and hospital Y was the maximum ?",
+   "options": [
+    "2003",
+    "2004",
+    "2005",
+    "2006"
+   ],
+   "passage": "Study the following graph and answer the questions 38 to 40 :\n[Line graph: No. of Patients Registered vs Years, hospital X and hospital Y; values read from the plotted points]\nYear | hospital X | hospital Y\n2001 | 8,000 | 6,000\n2002 | 10,000 | 4,000\n2003 | 8,000 | 6,000\n2004 | 4,000 | 6,000\n2005 | 12,000 | 4,000\n2006 | 2,000 | 4,000",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Totals (X + Y) are 14,000 in 2003, 10,000 in 2004, 16,000 in 2005 and 6,000 in 2006. The maximum, 16,000, is in 2005.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 39,
+   "text": "What is the maximum dispersion in the registration of patients in the two hospitals in a year ?",
+   "options": [
+    "8000",
+    "6000",
+    "4000",
+    "2000"
+   ],
+   "passage": "Study the following graph and answer the questions 38 to 40 :\n[Line graph: No. of Patients Registered vs Years, hospital X and hospital Y; values read from the plotted points]\nYear | hospital X | hospital Y\n2001 | 8,000 | 6,000\n2002 | 10,000 | 4,000\n2003 | 8,000 | 6,000\n2004 | 4,000 | 6,000\n2005 | 12,000 | 4,000\n2006 | 2,000 | 4,000",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Taking dispersion as the gap between the two hospitals in the same year, the largest gap is in 2005: 12,000 (X) - 4,000 (Y) = 8,000. In other years the gap is 6,000 or less.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 40,
+   "text": "In which year there was maximum decrease in registration of patients in hospital X ?",
+   "options": [
+    "2003",
+    "2004",
+    "2005",
+    "2006"
+   ],
+   "passage": "Study the following graph and answer the questions 38 to 40 :\n[Line graph: No. of Patients Registered vs Years, hospital X and hospital Y; values read from the plotted points]\nYear | hospital X | hospital Y\n2001 | 8,000 | 6,000\n2002 | 10,000 | 4,000\n2003 | 8,000 | 6,000\n2004 | 4,000 | 6,000\n2005 | 12,000 | 4,000\n2006 | 2,000 | 4,000",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Hospital X fell from 12,000 in 2005 to 2,000 in 2006, a drop of 10,000, the largest decrease. The drop in 2004 (8,000 to 4,000) was only 4,000, and 2005 was an increase.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 41,
+   "text": "Which of the following sources of data is not based on primary data collection ?",
+   "options": [
+    "Census of India",
+    "National Sample Survey",
+    "Statistical Abstracts of India",
+    "National Family Health Survey"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t01",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "easy",
+   "explanation": "The Census, NSS and NFHS collect data directly from households through enumeration or surveys, i.e. primary data. The Statistical Abstract of India compiles figures already collected by various agencies, so it is a secondary source.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "Which of the four data sets have more dispersion ?\n(A) 88 91 90 92 89 91\n(B) 0 1 1 0 –1 –2\n(C) 3 5 2 4 1 5\n(D) 0 5 8 10 –2 –8",
+   "options": [
+    "88 91 90 92 89 91",
+    "0 1 1 0 –1 –2",
+    "3 5 2 4 1 5",
+    "0 5 8 10 –2 –8"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "easy",
+   "explanation": "Dispersion measures how spread out values are. Set D ranges from -8 to 10 (range 18), while the others have ranges of only 4 or 3, so D clearly has the most dispersion. Large values (as in A) do not by themselves mean large spread.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Which of the following is not related to information security on the Internet ?",
+   "options": [
+    "Data Encryption",
+    "Water marking",
+    "Data Hiding",
+    "Information Retrieval"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Encryption, digital watermarking and data hiding (steganography) are techniques for protecting information. Information retrieval is about searching for and fetching information, not securing it.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Which is the largest unit of storage among the following ?",
+   "options": [
+    "Terabyte",
+    "Megabyte",
+    "Kilobyte",
+    "Gigabyte"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "The order is kilobyte < megabyte < gigabyte < terabyte, each about 1024 times the previous. So the terabyte is the largest.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "bit stands for",
+   "options": [
+    "binary information term",
+    "binary digit",
+    "binary tree",
+    "Bivariate Theory"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "'Bit' is short for binary digit, the smallest unit of data, which can be 0 or 1.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Which one of the following is not a linear data structure ?",
+   "options": [
+    "Array",
+    "Binary Tree",
+    "Queue",
+    "Stack"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Arrays, queues and stacks store elements in a sequence, so they are linear. A binary tree is hierarchical (each node can have two children), so it is non-linear.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Which one of the following is not a network device ?",
+   "options": [
+    "Router",
+    "Switch",
+    "Hub",
+    "CPU"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Routers, switches and hubs connect computers and forward data in a network. The CPU is the processing unit inside a computer, not a networking device.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "A compiler is used to convert the following to object code which can be executed",
+   "options": [
+    "High-level language",
+    "Low-level language",
+    "Assembly language",
+    "Natural language"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "A compiler translates a program written in a high-level language (such as C) into object/machine code. Assembly language is translated by an assembler, not a compiler.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "The great Indian Bustard bird is found in",
+   "options": [
+    "Thar Desert of Rajasthan",
+    "Coastal regions of India",
+    "Malabar Coast",
+    "Delta regions"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "easy",
+   "explanation": "The Great Indian Bustard lives in dry grasslands and semi-arid regions, and its main surviving population is in the Thar desert of Rajasthan (e.g. Desert National Park). It is not a coastal or delta bird.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "The Sagarmanthan National Park has been established to preserve the eco-system of which mountain peak ?",
+   "options": [
+    "Kanchenjunga",
+    "Mount Everest",
+    "Annapurna",
+    "Dhaulavira"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "easy",
+   "explanation": "Sagarmatha National Park in Nepal (a UNESCO World Heritage Site) protects the ecosystem around Mount Everest, which is called Sagarmatha in Nepali.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "Maximum soot is released from",
+   "options": [
+    "Petrol vehicles",
+    "CNG vehicles",
+    "Diesel vehicles",
+    "Thermal Power Plants"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Soot (black carbon) comes from incomplete combustion, and diesel engines are the classic major source, emitting far more particulate soot than petrol or CNG vehicles. Thermal power plants mainly emit fly ash, SO2 and NOx; some sources nevertheless argue for them, so confidence is medium.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "Surface Ozone is produced from",
+   "options": [
+    "Transport sector",
+    "Cement plants",
+    "Textile industry",
+    "Chemical industry"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Ground-level (surface) ozone is a secondary pollutant formed when nitrogen oxides and volatile organic compounds react in sunlight. Vehicle exhaust from the transport sector is the largest source of these precursors.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "Which one of the following non-conventional energy sources can be exploited most economically ?",
+   "options": [
+    "Solar",
+    "Wind",
+    "Geo-thermal",
+    "Ocean Thermal Energy Conversion (OTEC)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "Around the time of the exam, wind power had the lowest generation cost among non-conventional sources in India and was the most widely installed. Solar power was then considerably more expensive, and geothermal and OTEC were at experimental or very limited stages.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "The most recurring natural hazard in India is",
+   "options": [
+    "Earthquakes",
+    "Floods",
+    "Landslides",
+    "Volcanoes"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "easy",
+   "explanation": "Floods occur in India almost every year during the monsoon, and a large part of the country is flood-prone. Earthquakes and landslides are serious but less frequent, and active volcanoes are almost absent (Barren Island being an exception).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "The recommendation of National Knowledge Commission for the establishment of 1500 Universities is to",
+   "options": [
+    "create more teaching jobs",
+    "ensure increase in student enrolment in higher education",
+    "replace or substitute the privately managed higher education institutions by public institutions",
+    "enable increased movement of students from rural areas to urban areas"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "The National Knowledge Commission (chaired by Sam Pitroda) recommended about 1500 universities by 2015 so that India could raise its gross enrolment ratio in higher education to at least 15%. The aim was expanding access, not jobs or replacing private institutions.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "According to Article 120 of the Constitution of India, the business in Parliament shall be transacted in",
+   "options": [
+    "English only",
+    "Hindi only",
+    "English and Hindi both",
+    "All the languages included in Eighth Schedule of the Constitution"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Article 120 provides that business in Parliament shall be transacted in Hindi or in English; the presiding officer may permit a member who cannot express himself in either to speak in his mother tongue. So both Hindi and English are the languages of Parliament.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "Which of the following is more interactive and student centric ?",
+   "options": [
+    "Seminar",
+    "Workshop",
+    "Lecture",
+    "Group Discussion"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "medium",
+   "explanation": "In a group discussion every student actively participates and exchanges views, making it highly interactive and student-centred. A lecture is teacher-centred, and a seminar is often dominated by a presenter.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "The Parliament in India is composed of",
+   "options": [
+    "Lok Sabha & Rajya Sabha",
+    "Lok Sabha, Rajya Sabha & Vice President",
+    "Lok Sabha, Rajya Sabha & President",
+    "Lok Sabha, Rajya Sabha with their Secretariats"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Under Article 79, Parliament consists of the President and the two Houses, the Council of States (Rajya Sabha) and the House of the People (Lok Sabha). The Vice-President chairs the Rajya Sabha but is not part of Parliament.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "The enrolment in higher education in India is contributed both by Formal System of Education and by System of Distance Education. Distance education contributes",
+   "options": [
+    "50% of formal system",
+    "25% of formal system",
+    "10% of the formal system",
+    "Distance education system's contribution is not taken into account while considering the figures of enrolment in higher education"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c03-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c03",
+   "difficulty": "hard",
+   "explanation": "Around the late 2000s, open and distance learning accounted for roughly a fifth to a quarter of higher education enrolment in India, so 25% is the closest figure. Distance enrolment is counted in national enrolment figures, which rules out (D). Exact figures varied by source and year.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "Assertion (A) : The U.G.C. Academic Staff Colleges came into existence to improve the quality of teachers.\nReason (R) : University and college teachers have to undergo both orientation and refresher courses.",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation.",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A).",
+    "(A) is correct and (R) is false.",
+    "(A) is false and (R) is correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "UGC set up Academic Staff Colleges (from 1987, following the National Policy on Education 1986) to improve the quality of university and college teachers through orientation programmes for new teachers and refresher courses for serving teachers. Both statements are true and the courses are the means by which ASCs improve quality, so (A) is suggested. Some argue that R only states a requirement and does not explain why ASCs were created, which would make (B) the answer.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

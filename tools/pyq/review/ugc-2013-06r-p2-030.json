@@ -1,0 +1,1307 @@
+{
+ "paperId": "ugc-2013-06r-p2-030",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-7",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "In the following cluster of poems by Shelley, which one has the voyage motif ?",
+   "options": [
+    "“Adonais”",
+    "The Revolt of Islam",
+    "“Ode to the West Wind”",
+    "Alastor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Shelley's Alastor, or The Spirit of Solitude (1816) follows a Poet who sets out on a long, solitary voyage by boat in search of an ideal vision, so the voyage motif is central to it. Adonais is a pastoral elegy, and the other two poems lack a voyage structure.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "In Sydney’s sonnet sequence, Astrophil and Stella, the final sonnet (#108)",
+   "options": [
+    "brings no resolution",
+    "ends in joy",
+    "brings a definite resolution",
+    "promises another sonnet sequence"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Sonnet 108, the last of Sidney's Astrophil and Stella, ends with Astrophil still caught between joy and grief over Stella: the sequence closes without resolving his frustrated desire.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "Who among the following English writers opposed the Licensing Act of 1643 ?",
+   "options": [
+    "John Milton",
+    "Thomas Browne",
+    "Andrew Marvell",
+    "Abraham Cowley"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "John Milton attacked Parliament's Licensing Order of 1643 (pre-publication censorship of printing) in Areopagitica (1644), his celebrated defence of the freedom of the press.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Who claimed : “I have not published a single paper that is not written in a spirit of benevolence and with a love of mankind” ?",
+   "options": [
+    "Pope",
+    "Dryden",
+    "Swift",
+    "Addison"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Joseph Addison made this claim about his periodical essays in The Spectator, which aimed to improve manners and morals in a benevolent, good-humoured spirit.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "A protagonist writes a letter of confession, but it gets lost under the carpet only to be found on the wedding day. Who is the protagonist ?",
+   "options": [
+    "Bathsheba",
+    "Lucetta",
+    "Sue",
+    "Tess"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Hardy's Tess of the d'Urbervilles, Tess slips a letter confessing her past under Angel Clare's door, but it goes under the carpet; she finds it unread on the wedding day.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "In an age of pressurized happiness, we sometimes grow insensitive to subtle joys. The italicised words are an example of",
+   "options": [
+    "a transferred epithet",
+    "a simile",
+    "a metaphor",
+    "a hyperbaton"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In a transferred epithet (hypallage) an adjective is shifted from the thing it properly qualifies to another word: 'pressurized' really describes the people or the age, not the happiness itself.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "text": "In Graham Greene’s Brighton Rock, Hale is murdered with the help of ‘brighton rock’ which is",
+   "options": [
+    "a kind of sugar-candy",
+    "a form of grenade",
+    "a baton",
+    "a kind of rock"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Brighton rock is the hard stick of sugar candy sold at the seaside resort. In Greene's novel a stick of rock is linked to Hale's murder, and the candy, with its lettering running all through, becomes a symbol of unchanging nature.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 2,
+   "text": "Which poet among this group does not belong to the ‘Auden Generation’ group of poets ?",
+   "options": [
+    "Stephen Spender",
+    "Alun Lewis",
+    "Cecil Day Lewis",
+    "Louis Macneice"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The 'Auden Generation' (the 'Pylon poets' or MacSpaunday) were W. H. Auden, Stephen Spender, Cecil Day Lewis and Louis MacNeice. Alun Lewis was a Welsh poet of the Second World War and not part of this group.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 2,
+   "text": "In Lord of the Flies which character comes to realize that the ‘beast’ is actually the evil inside the boys themselves and it is that which is breaking things up ?",
+   "options": [
+    "Jack",
+    "Simon",
+    "Roger",
+    "Ralph"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Golding's Lord of the Flies, Simon realises (in his encounter with the Lord of the Flies) that the 'beast' is not an external creature but the evil within the boys themselves.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 3,
+   "text": "Which text exemplifies the anti-Victorian feeling prevalent in the early twentieth century ?\nCode :\nI. Eminent Victorians\nII. Jungle Book\nIII. Philistine Victorians\nIV. The Way of All Flesh\nThe correct combination according to the code is",
+   "options": [
+    "II and IV are correct.",
+    "I and IV are correct.",
+    "III and IV are correct.",
+    "II and III are correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Lytton Strachey's Eminent Victorians (1918) debunked Victorian heroes, and Samuel Butler's The Way of All Flesh (published 1903) attacked Victorian family life and religious hypocrisy. Both express the early twentieth-century reaction against Victorianism; Kipling's Jungle Book does not.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "page": 3,
+   "text": "What event allowed mainstream British theatre companies to commission and perform work that was politically, socially and sexually controversial without fear of censorship ?",
+   "options": [
+    "The abolition of the Lord Chamberlain’s office in 1968.",
+    "The illegal performance of works by Howard Brenton and Edward Bond.",
+    "The collapse of liberal humanist consensus in the late 1960s.",
+    "A combined appeal to the Queen by a group of London dramatists."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The Theatres Act 1968 abolished the Lord Chamberlain's power to license plays. This ended stage censorship in Britain and allowed companies to stage politically and sexually controversial work.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 3,
+   "text": "The Wife of Bath’s philosophy of marriage shows that she",
+   "options": [
+    "is a strong person with keen awareness of her own rights.",
+    "tends to say one thing and do the opposite.",
+    "cares only for pleasure, not for right and wrong.",
+    "trusts thought too much instead of feeling."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In her Prologue the Wife of Bath argues from experience for female 'maistrie' (sovereignty) in marriage, showing herself to be a strong person keenly aware of her own rights.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 3,
+   "text": "Which of the following characters is killed in Achebe’s Things Fall Apart in conformity with an African tribal custom ?",
+   "options": [
+    "Okonkwo",
+    "Obierika",
+    "Ikemefuna",
+    "Nwoye"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Things Fall Apart the Oracle of the Hills and Caves decrees that Ikemefuna, the boy given to Umuofia as compensation, must be killed, and Okonkwo himself strikes the fatal blow.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "page": 3,
+   "text": "“We will do it, I tell you; we will do it.” The repetition of a phrase is",
+   "options": [
+    "Antiphrasis",
+    "Diacope",
+    "Aposiopesis",
+    "Enumeratio"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Diacope is the repetition of a word or phrase with one or more intervening words, as in 'we will do it, I tell you; we will do it'. Antiphrasis is ironic use of a word in the opposite sense, and aposiopesis is breaking off mid-sentence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 3,
+   "text": "Find the poet who is the odd one in the group :",
+   "options": [
+    "Wallace Stevens",
+    "Robert Lowell",
+    "Sylvia Plath",
+    "Anne Sexton"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Robert Lowell, Sylvia Plath and Anne Sexton are the leading American Confessional poets. Wallace Stevens, an earlier modernist poet of imagination and abstraction, is the odd one out.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 3,
+   "text": "Which one of the following characters in Shakespeare’s Tempest is associated with the Earth ?",
+   "options": [
+    "Ferdinand",
+    "Ariel",
+    "Caliban",
+    "Prospero"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Caliban, the 'thing of darkness' whom Prospero addresses as 'Thou earth', is associated with the element of earth, while Ariel is associated with air (and fire).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 3,
+   "text": "In the Advancement of Learning Bacon attempted a preliminary survey of the entire field of learning, by analyzing the principal obstacles to its advancement. Identify from among the following choices the one that he did not mention as an obstacle :",
+   "options": [
+    "Rhetoric",
+    "Medieval scholasticism",
+    "Inductive method",
+    "Pseudo sciences"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In The Advancement of Learning Bacon criticises the 'distempers' of learning, such as excessive concern with rhetoric and words, scholastic disputation and pseudo-sciences. The inductive method is what he himself advocated, so he did not treat it as an obstacle.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 4,
+   "text": "Who among this group of young male characters in Jane Austen’s novels is not sent to the University for education ?",
+   "options": [
+    "Tom Bertram",
+    "John Thorpe",
+    "James Morland",
+    "Henry Tilney"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The official key gives Henry Tilney of Northanger Abbey. John Thorpe and James Morland are presented as Oxford friends in the same novel, and Tom Bertram is the heir in Mansfield Park; the key treats Henry Tilney as the one not sent to university.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Could not independently confirm from the novels which character is never described as attending university; explanation follows the official key."
+  },
+  {
+   "number": 19,
+   "page": 4,
+   "text": "Charles Dickens caricatured utilitarian thinking with telling directness in his portrayal of",
+   "options": [
+    "Paul Dombey",
+    "Thomas Gradgrind",
+    "Philip Pirrip",
+    "Harold Skimpole"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Thomas Gradgrind in Hard Times, with his insistence on 'Facts' and calculation, is Dickens's caricature of utilitarian thinking.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 4,
+   "text": "Which one of the following playwrights will not be covered under the category / term ‘Theatre of the Absurd’ ?",
+   "options": [
+    "Jean Genet",
+    "Jean Giraudoux",
+    "Samuel Beckett",
+    "Eugene Ionesco"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Martin Esslin's 'Theatre of the Absurd' covers Beckett, Ionesco, Genet, Adamov and others. Jean Giraudoux was an earlier French dramatist of a more poetic, classical style and is not classed among the absurdists.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 4,
+   "text": "The following are two lists of lines from poems and their titles. Match them :\nList – I (Lines from poems)\nI. “The squat pen rests as snug as a gun.”\nII. “A serious house on serious earth it is.”\nIII. “Time held me green and dying.”\nIV. “I hold creation in my foot.”\nList – II (Titles of poems)\n1. “Church Going”\n2. “Hawk-Roosting”\n3. “Digging”\n4. “Fern Hill”\nWhich is the correct combination according to the above code ?",
+   "options": [
+    "I-4, II-1, III-2, IV-3",
+    "I-2, II-3, III-4, IV-1",
+    "I-1, II-2, III-3, IV-4",
+    "I-3, II-1, III-4, IV-2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "'The squat pen rests; snug as a gun' is from Heaney's 'Digging'; 'A serious house on serious earth it is' from Larkin's 'Church Going'; 'Time held me green and dying' from Dylan Thomas's 'Fern Hill'; and 'I hold Creation in my foot' from Ted Hughes's 'Hawk Roosting', giving 3, 1, 4, 2.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Lists and code table rebuilt from the page image (the parser lost one value from each code); codes written as pairings."
+  },
+  {
+   "number": 22,
+   "page": 4,
+   "text": "_________ is the use of words whose pronunciation imitates the sound the word describes.",
+   "options": [
+    "Alliteration",
+    "Onomatopoeia",
+    "Oxymoron",
+    "Enthymeme"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Onomatopoeia is the use of words whose sound imitates what they denote (buzz, hiss, murmur). Alliteration is repetition of initial consonants, oxymoron joins contradictory terms, and enthymeme is a syllogism with a suppressed premise.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 4,
+   "text": "Arrange the following books in the order in which they appeared. Use the code given below :\nI. The Dictionary of the English Language\nII. The History of Rasselas\nIII. The Vanity of Human Wishes\nIV. Lives of the English Poets\nWhich is the correct combination according to the above code ?\nCode :",
+   "options": [
+    "III, I, II, IV",
+    "I, II, III, IV",
+    "IV, III, II, I",
+    "II, III, I, IV"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Samuel Johnson's works appeared as The Vanity of Human Wishes (1749), A Dictionary of the English Language (1755), Rasselas (1759) and Lives of the English Poets (1779–81), i.e. III, I, II, IV.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "page": 4,
+   "text": "Arrange the following forms in the order in which they appeared. Use the code given below :\nI. commedia dell’arte\nII. confessional poetry\nIII. agitprop\nIV. picaresque novel\nThe correct combination is :\nCode :",
+   "options": [
+    "IV, I, II, III",
+    "I, IV, III, II",
+    "II, IV, I, III",
+    "I, III, IV, II"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": null,
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Commedia dell'arte arose in sixteenth-century Italy, the picaresque novel began with Lazarillo de Tormes (1554), agitprop theatre emerged in Soviet Russia in the 1920s, and confessional poetry belongs to late-1950s America, giving I, IV, III, II.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 4,
+   "text": "Which of the following poems deals with neighbourly relations ?",
+   "options": [
+    "“Birches”",
+    "“Home Burial”",
+    "“Mending Wall”",
+    "“Stopping by Woods on a Snowy Evening”"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Robert Frost's 'Mending Wall' describes two neighbours repairing the wall between their farms and questions the saying 'Good fences make good neighbors'.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 5,
+   "text": "The following are two lists of writers and their works. Match them :\nList – I (Writers)\nI. Katherine Susannah Prichard\nII. Colin Johnson\nIII. Sally Morgan\nIV. Jack Davis\nList – II (Works)\n1. Barungin\n2. My Place\n3. Wild Cat Falling\n4. Coonardoo\nWhich is the correct combination according to the above code ?",
+   "options": [
+    "I-3, II-2, III-1, IV-4",
+    "I-4, II-3, III-2, IV-1",
+    "I-2, II-1, III-4, IV-3",
+    "I-1, II-4, III-3, IV-2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Katharine Susannah Prichard wrote Coonardoo (1929); Colin Johnson (Mudrooroo) wrote Wild Cat Falling (1965); Sally Morgan wrote the memoir My Place (1987); and Jack Davis wrote the play Barungin (1988), giving 4, 3, 2, 1.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Lists and code table rebuilt from the page image (the parser lost values from the codes); codes written as pairings."
+  },
+  {
+   "number": 27,
+   "page": 5,
+   "text": "How does John Stuart Mill define ‘happiness’ ?",
+   "options": [
+    "Doing what one wants to do",
+    "Leading a fulfilling life",
+    "Pleasure and the absence of pain",
+    "Virtuous activity"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Utilitarianism Mill defines happiness as 'pleasure, and the absence of pain', and unhappiness as pain and the privation of pleasure.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 5,
+   "text": "“Had we but world enough, and time,\nThis coyness, lady, were no crime …\nBut at my back I always hear\nTime’s winged chariot hurrying near.”\nAndrew Marvell in these lines emphasizes the theme of",
+   "options": [
+    "love",
+    "love and transience",
+    "love and political passion",
+    "love and flattery"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In 'To His Coy Mistress' the speaker woos the lady (love) while stressing that life is short and 'Time's winged chariot' is approaching (transience), the carpe diem theme.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 5,
+   "text": "The following are two lists of dramatists and their plays. Match them :\nList – I (Dramatists)\nI. George Etheredge\nII. William Wycherley\nIII. John Vanbrugh\nIV. William Congreve\nList – II (Plays)\n1. The Country Wife\n2. The Man of Mode\n3. The Double Dealer\n4. The Provok’d Wife\nThe correct combination is :",
+   "options": [
+    "I-2, II-3, III-4, IV-1",
+    "I-3, II-2, III-1, IV-4",
+    "I-4, II-3, III-2, IV-1",
+    "I-2, II-1, III-4, IV-3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Restoration comedies: Etherege's The Man of Mode (1676), Wycherley's The Country Wife (1675), Vanbrugh's The Provok'd Wife (1697) and Congreve's The Double Dealer (1693), giving 2, 1, 4, 3.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Lists and code table rebuilt from the page image (the parser scrambled the codes); codes written as pairings."
+  },
+  {
+   "number": 30,
+   "page": 5,
+   "text": "The following are two lists of writers and their works. Match them :\nList – I (Writers)\nI. Uma Parameswaran\nII. Bharati Mukherjee\nIII. Michael Ondaatje\nIV. Cyril Dabydeen\nList – II (Works)\n1. Drums of My Flesh\n2. Trishanku\n3. Jasmine\n4. Anil’s Ghost\nWhich is the correct combination according to the above code ?",
+   "options": [
+    "I-1, II-3, III-2, IV-4",
+    "I-3, II-4, III-1, IV-2",
+    "I-2, II-3, III-4, IV-1",
+    "I-4, II-1, III-3, IV-2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Uma Parameswaran wrote Trishanku; Bharati Mukherjee wrote Jasmine (1989); Michael Ondaatje wrote Anil's Ghost (2000); and Cyril Dabydeen wrote Drums of My Flesh (2005), giving 2, 3, 4, 1.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Lists and code table rebuilt from the page image (the parser lost values from the codes); codes written as pairings."
+  },
+  {
+   "number": 31,
+   "page": 5,
+   "text": "Dryden’s dramatization of Paradise Lost is entitled",
+   "options": [
+    "All for Love",
+    "The State of Innocence",
+    "Annus Mirabilis",
+    "Religio Medici"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Dryden adapted Paradise Lost as a rhymed opera, The State of Innocence, and Fall of Man (1677). All for Love is his version of Antony and Cleopatra, and Religio Medici is by Sir Thomas Browne.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 6,
+   "text": "Two pioneering feminist tracts, Kate Millet’s Sexual Politics and Germaine Greer’s The Female Eunuch were published in",
+   "options": [
+    "1969",
+    "1968",
+    "1970",
+    "1967"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Kate Millett's Sexual Politics and Germaine Greer's The Female Eunuch were both published in 1970 and became foundational texts of second-wave feminism.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 6,
+   "text": "Who defined poetry as ‘the best words in the best order’ ?",
+   "options": [
+    "Wordsworth",
+    "Coleridge",
+    "Keats",
+    "Shelley"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Coleridge, in his Table Talk (1827), contrasted prose as 'words in their best order' with poetry as 'the best words in the best order'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "page": 6,
+   "text": "What did Thomas Carlyle mean by “Close thy Byron; open thy Goethe” ?",
+   "options": [
+    "Britain’s pre-eminence as a global power will depend on mastery of foreign languages.",
+    "Abandon the introspection of the Romantics and turn to the higher moral purpose found in Goethe.",
+    "Even a foreign author is better than a home-grown scoundrel.",
+    "Leave England and emigrate to Germany."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In Sartor Resartus Carlyle urged readers to turn from Byronic self-absorbed Romantic despair to Goethe's ideal of renunciation, work and higher moral purpose.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "page": 6,
+   "text": "Conrad’s Heart of Darkness presents two conflicting discourses present in his own culture. Identify the two discourses from the following :",
+   "options": [
+    "Modernism and anti-colonialism",
+    "Modernism and structuralism",
+    "Anti-colonialism and Eurocentricism",
+    "Material culturalism and tribalism"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Heart of Darkness exposes the brutality of Belgian imperialism (an anti-colonial strand) while still representing Africa and Africans through a Eurocentric lens, as Achebe famously argued. The text thus holds both discourses in tension.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 6,
+   "text": "Who among the following poets defined free verse as playing tennis without a net ?",
+   "options": [
+    "Robert Frost",
+    "Ezra Pound",
+    "Philip Larkin",
+    "William Carlos Williams"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Robert Frost famously remarked that writing free verse is like 'playing tennis without a net', expressing his preference for metre and form.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 6,
+   "text": "Christopher Marlowe wrote all the following plays except",
+   "options": [
+    "Tamburlaine the Great",
+    "The Jew of Malta",
+    "Richard III",
+    "Edward II"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Tamburlaine the Great, The Jew of Malta and Edward II are by Christopher Marlowe, whereas Richard III is by Shakespeare.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 6,
+   "text": "According to Barthes, a text which draws attention to its artifice, to the ways in which it is structured, is called",
+   "options": [
+    "writerly text",
+    "aesthetic text",
+    "readerly text",
+    "formal text"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In S/Z Barthes distinguishes the 'readerly' (lisible) text, which is consumed passively, from the 'writerly' (scriptible) text, which foregrounds its own construction and invites the reader to produce meaning. The official key treats the text that draws attention to its own artifice as writerly.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 6,
+   "text": "Which of the following descriptions is not applicable to Pope’s The Rape of the Lock ?",
+   "options": [
+    "A mock heroic poem",
+    "Written in heroic couplets",
+    "Pope’s tribute to Queen Anne",
+    "Produced in two versions, consisting of 2 and 5 cantos"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Rape of the Lock is a mock-heroic poem in heroic couplets, first published in two cantos (1712) and then expanded to five (1714). It was written to reconcile two families after the Petre–Fermor quarrel, not as a tribute to Queen Anne.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 6,
+   "text": "From the following list, choose the work which is not written by E.M. Forster :",
+   "options": [
+    "Where Angels Fear to Tread",
+    "Maurice",
+    "A Room of One’s Own",
+    "The Longest Journey"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Where Angels Fear to Tread, Maurice and The Longest Journey are novels by E. M. Forster. A Room of One's Own (1929) is Virginia Woolf's feminist essay.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 7,
+   "text": "The ‘Vulgate Bible’ was prepared to make the Bible available to",
+   "options": [
+    "the ecclesiastics",
+    "the elite class",
+    "the courtiers",
+    "the common men"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": null,
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "St Jerome's Latin translation of the Bible (late 4th century) was called the Vulgate (versio vulgata, the 'common version') because it rendered scripture in the common Latin of the time, making it accessible to ordinary people.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 7,
+   "text": "Literary works such as Charles Dickens’s David Copperfield, Samuel Butler’s The Way of All Flesh and James Joyce’s A Portrait of the Artist as a Young Man provide examples of which following novelistic form ?",
+   "options": [
+    "Nouveau roman or new novel",
+    "Epistolary novel",
+    "Bildugsroman",
+    "Historical novel"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "David Copperfield, The Way of All Flesh and A Portrait of the Artist as a Young Man trace a protagonist's growth from childhood to maturity. That makes them examples of the Bildungsroman, the novel of formation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'Bildugsroman' in option (C) is a misprint for Bildungsroman; kept as printed."
+  },
+  {
+   "number": 43,
+   "page": 7,
+   "text": "“I fall upon the thorns of life ! I bleed !” expresses a pathetic cry of a wounded heart from “Ode to the West Wind” by Shelley. The poem consists of",
+   "options": [
+    "fourteen line terza rima stanzas",
+    "four-lined stanza characterized by swift action",
+    "a particular rhyme scheme in a villanelle",
+    "an unstressed syllable followed by a stressed one"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "'Ode to the West Wind' consists of five fourteen-line sections, each made of four terza rima tercets (aba bcb cdc ded) and a closing couplet.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 7,
+   "text": "In the Fall of Hyperion Keats’s Muse figure is",
+   "options": [
+    "Thea",
+    "Moneta",
+    "Lamia",
+    "Calliope"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In The Fall of Hyperion: A Dream, the poet-dreamer is tested and guided by Moneta, the veiled priestess who acts as Keats's Muse figure (identified with Mnemosyne).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "page": 7,
+   "text": "What literary work best captures a sense of the political turmoil particularly regarding the issue of religion just after the Restoration ?",
+   "options": [
+    "Gay’s Beggar’s Opera",
+    "Butler’s Hudibras",
+    "Pope’s Dunciad",
+    "Dryden’s Absalom and Achitophel"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key gives Dryden's Absalom and Achitophel (1681). It allegorises the Exclusion Crisis and the Popish Plot, the political–religious turmoil over a Catholic succession after the Restoration.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "Butler's Hudibras (1663–78), a satire on Puritan religious zeal written immediately after the Restoration, arguably fits 'just after the Restoration ... the issue of religion' better than Absalom and Achitophel (1681); the key is debatable.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 7,
+   "text": "Who among the Victorian authors has described himself/herself as an agnostic ?",
+   "options": [
+    "Matthew Arnold",
+    "Charles Dickens",
+    "George Eliot",
+    "Thomas Hardy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "George Eliot, who translated Strauss and Feuerbach and lost her Christian faith early, described herself as an agnostic, in keeping with the Victorian crisis of faith.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "page": 7,
+   "text": "Preface to Frantz Fanon’s The Wretched of the Earth was written by",
+   "options": [
+    "Aime Cesaire",
+    "Ania Loomba",
+    "Jean Paul Sartre",
+    "Edward Said"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Jean-Paul Sartre wrote the famous preface to Frantz Fanon's The Wretched of the Earth (Les Damnés de la Terre, 1961).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 7,
+   "text": "Who among the following theorists formulated the concept of the utile dulci, profit combined with delight ?",
+   "options": [
+    "Plato",
+    "Aristotle",
+    "Horace",
+    "Longinus"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In the Ars Poetica Horace says the poet who mixes the useful with the sweet (utile dulci) wins every vote, delighting the reader while instructing.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 7,
+   "text": "Out of the four humours of the body, the Jacobeans thought of themselves as specially prone to",
+   "options": [
+    "choler",
+    "blood",
+    "phlegm",
+    "melancholy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": null,
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Jacobean England was preoccupied with melancholy (black bile), the humour most associated with scholars, malcontents and wits, as seen in Hamlet, the malcontent figures of revenge tragedy and Burton's Anatomy of Melancholy (1621).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 7,
+   "text": "Who among the following Romantic poets ended his life, lauded and respected as ‘The Sage of Highgate’ ?",
+   "options": [
+    "William Blake",
+    "S.T. Coleridge",
+    "P.B. Shelley",
+    "William Wordsworth"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In his last years Coleridge lived at Highgate with Dr James Gillman, where admirers visited him as 'the Sage of Highgate'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

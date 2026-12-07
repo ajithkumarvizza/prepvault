@@ -1,0 +1,1307 @@
+{
+ "paperId": "ugc-2012-06-p2-030",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-7",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "To refer to the unresolvable difficulties a text may open up, Derrida makes use of the term :",
+   "options": [
+    "aporia",
+    "difference",
+    "erasure",
+    "supplement"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In deconstruction, 'aporia' (Greek for an impassable path) names the undecidable impasse or self-contradiction a text opens up, which cannot be resolved. Différance, sous rature (erasure) and the supplement are other Derridean terms, but they describe deferral of meaning, writing under erasure and the logic of addition/substitution respectively.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "Who, among the following English playwrights, scripted the film Shakespeare in Love ?",
+   "options": [
+    "Harold Pinter",
+    "Alan Bennett",
+    "Caryl Churchill",
+    "Tom Stoppard"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The screenplay of Shakespeare in Love (1998) was written by Marc Norman and Tom Stoppard, and won the Academy Award for Best Original Screenplay. Pinter, Bennett and Churchill did not write it.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "Arrange the following in the chronological order :\n1. Mary Wollstonecraft’s Vindication of the Rights of Women\n2. Lyrical Ballads\n3. French Revolution\n4. Percy’s Reliques of Ancient English Poetry",
+   "options": [
+    "4, 3, 1, 2",
+    "3, 2, 1, 2",
+    "1, 2, 4, 3",
+    "2, 1, 3, 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Percy’s Reliques appeared in 1765, the French Revolution began in 1789, Wollstonecraft’s A Vindication of the Rights of Woman was published in 1792 and Lyrical Ballads in 1798. Hence the order is 4, 3, 1, 2.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser missed the options and merged item 4 into Q4; restored from PDF."
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Which of the following employs a narrative structure in which the main action is relayed at second hand through an enclosing frame story ?",
+   "options": [
+    "Sons and Lovers",
+    "Ulysses",
+    "The Power and the Glory",
+    "Heart of Darkness"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Conrad’s Heart of Darkness, an unnamed narrator aboard the Nellie reports Marlow’s tale of his Congo journey, so the main action reaches the reader at second hand through a frame narrative. The other novels do not use an enclosing frame story.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser had merged Q3's last item and options into this stem; corrected."
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "The Irish Dramatic Movement was heralded by such figures as",
+   "options": [
+    "W. B. Yeats, Lady Gregory and Edward Martyn",
+    "Jonathan Swift and his contemporaries",
+    "H. Drummond, Edward Irving and John Ervine",
+    "Oscar Wilde and his contemporaries"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Irish Literary Theatre (1899), which grew into the Abbey Theatre, was founded by W. B. Yeats, Lady Gregory and Edward Martyn (with George Moore), launching the Irish Dramatic Movement.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser dropped 'and his' from options B and D; corrected."
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Which poem by Chaucer was written on the death of Blanche, Wife of John of Gaunt ?",
+   "options": [
+    "Troilus and Criseyde",
+    "The House of Fame",
+    "The Book of Duchess",
+    "The Legend of Good Women"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Book of the Duchess, an early dream-vision elegy, commemorates Blanche of Lancaster, wife of John of Gaunt, who died in 1368. The other works are not elegies for Blanche.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "text": "The Tragedy of Ferrex and Porrex is the other title of",
+   "options": [
+    "Gorboduc",
+    "Ralph Roister Doister",
+    "Damon and Pythias",
+    "Lamentable Tragedy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Gorboduc (1561) by Thomas Sackville and Thomas Norton, the first English tragedy in blank verse, was also printed as The Tragedy of Ferrex and Porrex, after the two sons of King Gorboduc.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 2,
+   "text": "Who of the following poets is Australian ?",
+   "options": [
+    "Austin Clarke",
+    "Judith Wright",
+    "Edwin Muir",
+    "Derek Walcott"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Judith Wright (1915–2000) was a major Australian poet and environmental activist. Austin Clarke was Irish, Edwin Muir Scottish and Derek Walcott St Lucian.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser garbled the stem; corrected."
+  },
+  {
+   "number": 9,
+   "page": 3,
+   "text": "“He found it [English] brick and left it marble”, remarked one great writer on another. Who were they ?",
+   "options": [
+    "Milton on Shakespeare",
+    "Dryden on Milton",
+    "Johnson on Dryden",
+    "Jonson on Shakespeare"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In his Life of Dryden (Lives of the Poets), Samuel Johnson applied to Dryden the saying about Augustus and Rome: he found English poetry brick and left it marble, praising Dryden’s refinement of the language and versification.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 3,
+   "text": "Who, among the following, is a Nobel Laureate ?",
+   "options": [
+    "Tony Morrison",
+    "Seamus Heaney",
+    "Ted Hughes",
+    "Geoffrey Hill"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Seamus Heaney won the Nobel Prize in Literature in 1995. Ted Hughes and Geoffrey Hill never won it. Option A, if read as Toni Morrison (Nobel 1993), would also be a laureate, but it is printed as 'Tony Morrison'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "No official key in the parsed data. Option A as printed ('Tony Morrison') looks like a misspelling of Toni Morrison, who is also a Nobel laureate (1993), so the question is ambiguous; B is the safest answer."
+  },
+  {
+   "number": 11,
+   "page": 3,
+   "text": "Match List-I with List-II :\nList – I\nI. “Because I could not stop for death…”\nII. “O Captain ! My Captain!”\nIII. “Two roads diverged in a wood….”\nIV. “So much depends /upon”\nList – II\na. Robert Frost\nb. William Carlos Williams\nc. Emily Dickinson\nd. Walt Whitman\nThe correctly matched series would be :",
+   "options": [
+    "I-d; II-c; III-b; IV-a",
+    "I-a; II-b; III-c; IV-d",
+    "I-b; II-a; III-d; IV-c",
+    "I-c; II-d; III-a; IV-b"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "“Because I could not stop for Death” is by Emily Dickinson, “O Captain! My Captain!” by Walt Whitman, “The Road Not Taken” (“Two roads diverged in a wood”) by Robert Frost, and “The Red Wheelbarrow” (“so much depends / upon”) by William Carlos Williams. So I-c, II-d, III-a, IV-b.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Stem printed as a two-column List-I/List-II table without the words 'Match List-I with List-II'; lists kept as printed."
+  },
+  {
+   "number": 12,
+   "page": 3,
+   "text": "The predominant tone and thrust of Jonathan Swift’s “A Modest Proposal” are",
+   "options": [
+    "comic",
+    "solemn",
+    "hortatory",
+    "irony"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A Modest Proposal (1729) is sustained irony: its mock-serious proposal that the poor Irish sell their children as food satirises English exploitation and Irish misgovernment. Its solemn surface is itself part of the ironic strategy.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 3,
+   "text": "I sit in one of the dives\nOn Fifty Second Street,\nUncertain and afraid\nAs the clever hopes expire\nOf a low dishonest decade.\nSo begins Auden’s “September 1, 1939”. What is the meaning of the word in italics ?",
+   "options": [
+    "bench",
+    "night club",
+    "house",
+    "park"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A 'dive' is slang for a cheap, disreputable bar or night club. Auden wrote the poem in a bar on 52nd Street in New York, famous for its jazz clubs, as war broke out in Europe.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The italicised word in the PDF is 'dives'."
+  },
+  {
+   "number": 14,
+   "page": 3,
+   "text": "C. K. Ogden and I. A. Richards were reputed in the 1930s for introducing",
+   "options": [
+    "Practical Criticism",
+    "New Criticism",
+    "Standard English Project",
+    "Basic English Project"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Basic English, a simplified English of about 850 words for international communication, was devised by C. K. Ogden in the 1930s and actively promoted by I. A. Richards. Practical Criticism (1929) was Richards’s own work, not a joint 1930s project with Ogden.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "page": 3,
+   "text": "In which of the following works does Mrs. Malaprop appear ?",
+   "options": [
+    "The Rivals",
+    "She Stoops to Conquer",
+    "The Mysteries of Udolpho",
+    "The Way of the World"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Mrs. Malaprop, whose comic misuse of words gave us 'malapropism', is a character in Sheridan’s comedy The Rivals (1775).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 3,
+   "text": "Which of the following statements about Christopher Marlowe are true ?\nI. Edward II was written in the last year of Marlowe’s life.\nII. Many critics consider Doctor Faustus to be Marlowe’s best play.\nIII. His Spanish Tragedy comes a close second.\nIV. Marlowe was less educated than Shakespeare.",
+   "options": [
+    "I and II are true.",
+    "II and III are true.",
+    "II and IV are true.",
+    "III and IV are true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Doctor Faustus is widely regarded as Marlowe’s finest play, and Edward II is generally dated to the final period of his life (c. 1592–93). The Spanish Tragedy is by Thomas Kyd, not Marlowe, and Marlowe, a Cambridge MA, was better educated than Shakespeare, so III and IV are false. Only option A remains.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 4,
+   "text": "“Art for Art’s Sake” became a rallying cry for",
+   "options": [
+    "the Aesthetes",
+    "the Symbolists",
+    "the Imagists",
+    "the Art Noveau School"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "'Art for Art’s Sake' (l’art pour l’art) became the slogan of the late-nineteenth-century Aesthetic Movement in England, associated with Pater, Wilde and Whistler, which held that art needs no moral or social justification.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 4,
+   "text": "Confessions of an English Opium Eater is a literary work by",
+   "options": [
+    "S. T. Coleridge",
+    "P. B. Shelley",
+    "Thomas De Quincey",
+    "Lord Byron"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Confessions of an English Opium-Eater (1821) is Thomas De Quincey’s autobiographical account of his laudanum addiction. Coleridge was also an opium addict, but he did not write this work.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "page": 4,
+   "text": "Which of the following statements about The Canterbury Tales is true ?",
+   "options": [
+    "“The General Prologue’ is appended to The Canterbury Tales.",
+    "In all, Chaucer tells thirty tales in this work.",
+    "The Canterbury Tales remained unfinished at the time of its author’s death.",
+    "The Wife of Bath, The Clerk, Sir Gawain and The Franklin are characters and tale-tellers in this work."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Canterbury Tales was left unfinished at Chaucer’s death in 1400: the Prologue plans about 120 tales, but only 24 survive. The General Prologue opens the work rather than being appended, and Sir Gawain is not one of the pilgrims.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 4,
+   "text": "Who, among the following, was a Catholic novelist, an Intelligence Officer, a film critic and set his fictions in far-away places wrecked by political conflicts ?",
+   "options": [
+    "Anthony Powell",
+    "Evelyn Waugh",
+    "William Golding",
+    "Graham Greene"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Graham Greene, a Catholic convert, worked for MI6 during the Second World War and was film critic for The Spectator. He set his novels in troubled places such as Mexico, Vietnam, Haiti and West Africa ('Greeneland').",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 4,
+   "text": "Match List-I with List-II :\nList – I\n1. Good sense is the body of poetic genius\n2. Poetry is the breath and a finer spirit of all knowledge.\n3. Literary criticism is a description and evaluation of its object\n4. Nature never set forth the earth in as rich a tapestry as diverse poets have done\nList – II\nI. Brooks, “The Formalist Critic”\nII. Sidney, Defence/ An Apology for Poetry\nIII. Wordsworth, Preface to Lyrical Ballads\nIV. Coleridge, Biographia Literaria\nCodes : 1 2 3 4",
+   "options": [
+    "IV III I II",
+    "II IV III I",
+    "III II I IV",
+    "IV II I III"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "'Good sense is the body of poetic genius' is from Coleridge’s Biographia Literaria (ch. XIV); 'the breath and finer spirit of all knowledge' is Wordsworth’s Preface to Lyrical Ballads; 'Literary criticism is a description and evaluation of its object' opens Cleanth Brooks’s 'The Formalist Critic'; and Nature’s world is 'brazen' while poets deliver a golden one in Sidney’s Apology. Hence IV, III, I, II.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Printed as a table without a 'Match' instruction or 'Codes' label; options are the List-II numerals for items 1, 2, 3, 4. Parser had scrambled List-II into option D; corrected."
+  },
+  {
+   "number": 22,
+   "page": 4,
+   "text": "In which of the following travel books does Mark Twain give an account of his visit to India ?",
+   "options": [
+    "A Tramp Abroad",
+    "Roughing It",
+    "The Innocents Abroad",
+    "Following the Equator"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Following the Equator (1897) records Twain’s 1895–96 lecture tour through Australia, India and South Africa. A Tramp Abroad covers Europe, Roughing It the American West, and The Innocents Abroad Europe and the Holy Land.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 4,
+   "text": "William Blake’s famous poems such as “London”, “The Sick Rose”, and “The Tyger” appear in",
+   "options": [
+    "Songs of Innocence",
+    "Songs of Experience",
+    "The Marriage of Heaven and Hell",
+    "Vision of the Daughters of Albion"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "“London”, “The Sick Rose” and “The Tyger” belong to Songs of Experience (1794), the darker counterpart to Songs of Innocence (1789).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "page": 5,
+   "text": "Who among the following English artists illustrated the novels of Dickens and Scott ?",
+   "options": [
+    "Richard Hogarth",
+    "Joshua Reynolds",
+    "George Cruishank",
+    "John Tennial"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "George Cruikshank (spelt 'Cruishank' in the paper) illustrated Dickens’s Sketches by Boz and Oliver Twist and also produced illustrations for Scott’s novels. Hogarth and Reynolds belonged to the eighteenth century, and John Tenniel is best known for illustrating Alice in Wonderland.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Names printed as misspelt in the PDF ('Cruishank', 'Tennial', 'Richard Hogarth'); kept as printed."
+  },
+  {
+   "number": 25,
+   "page": 5,
+   "text": "The last of Gulliver’s Travels is to",
+   "options": [
+    "The Land of the Houyhnhnms",
+    "The Land of Homosapiens",
+    "The Land of the Hurricanes",
+    "The Newfound Land"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Gulliver’s fourth and final voyage, in Part IV, is to the Country of the Houyhnhnms, the rational horses who rule over the brutish Yahoos.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 5,
+   "text": "Madam Merle is a character in",
+   "options": [
+    "The Great Gatsby",
+    "The Portrait of a Lady",
+    "The Jungle",
+    "The Heart is a Lonely Hunter"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Madame Merle is the worldly schemer in Henry James’s The Portrait of a Lady (1881). She arranges Isabel Archer’s marriage to Gilbert Osmond and is later revealed to be the mother of Osmond’s daughter Pansy.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 5,
+   "text": "In which of the following scenes of The Waste Land do we have a departure from Standard English ?",
+   "options": [
+    "The typist scene",
+    "The pub scene",
+    "The hyacinth garden scene",
+    "The Chapel Perilous scene"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The pub scene at the end of 'A Game of Chess' is told in a working-class London voice with colloquial, non-standard speech ('When Lil’s husband got demobbed, I said...'), punctuated by the barman’s 'HURRY UP PLEASE ITS TIME'.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 5,
+   "text": "The words “If it were done when tis done, then twere well / It were done quickly…” are uttered by",
+   "options": [
+    "Hamlet",
+    "Lear",
+    "Othello",
+    "Macbeth"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "These lines open Macbeth’s soliloquy in Act I, Scene vii, where he hesitates over murdering Duncan.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 5,
+   "text": "John Dryden’s Absalom and Achotophel a",
+   "options": [
+    "religious tract",
+    "political allegory",
+    "comic verse epic",
+    "comedy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Absalom and Achitophel (1681) is a political satire in heroic couplets. It allegorises the Exclusion Crisis through the biblical revolt of Absalom, with Monmouth as Absalom, Shaftesbury as Achitophel and Charles II as David.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Stem printed as is ('Achotophel a'; the verb 'is' is missing in the PDF). Parser had dropped 'and' from the stem and appended it to option D; corrected."
+  },
+  {
+   "number": 30,
+   "page": 5,
+   "text": "The term ‘the comedy of menace’ is associated with the early plays of",
+   "options": [
+    "Arnold Wesker",
+    "John Arden",
+    "Harold Pinter",
+    "David Hare"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The critic Irving Wardle coined 'comedy of menace' in 1958 for Harold Pinter’s early plays, such as The Birthday Party and The Room, where comic dialogue coexists with a vague, threatening menace.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 5,
+   "text": "Examine the following statements and identify one of them which is not true.",
+   "options": [
+    "Rudyard Kipling died in the year 1936.",
+    "He was born in India but schooled in England.",
+    "He returned to India as a police constable in Burma.",
+    "He is the author of Jungle Book and Barrack Room Ballads."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Kipling (1865–1936) was born in Bombay and schooled in England at the United Services College. He returned to India in 1882 as a journalist on the Civil and Military Gazette in Lahore, not as a policeman; it was George Orwell who served in the police in Burma.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 5,
+   "text": "What is the correct combination of the following ?\nI. Balachandra Rajan — a. The Tamarind Tree\nII. R. K. Narayan — b. The Coffer Dams\nIII. Kamala Markandaya — c. The Dark Dancer\nIV. Romen Basu — d. The Dark Room",
+   "options": [
+    "I – c; II – d; III – b; IV – b",
+    "I – d; II – a; III – b; IV – c",
+    "I – c; II – a; III – d; IV – b",
+    "I – d; II – c; III – a; IV – b"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Balachandra Rajan wrote The Dark Dancer (1958), R. K. Narayan The Dark Room (1938) and Kamala Markandaya The Coffer Dams (1969), which leaves The Tamarind Tree for Romen Basu. Option A gives the correct first three pairs (I-c, II-d, III-b), matching the official key.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "Option A as printed ends 'IV – b' (repeating b), apparently a misprint for 'IV – a'. No option is fully correct as printed, though A is plainly the intended answer.",
+   "verified": true,
+   "reviewNotes": "Option A's 'IV – b' confirmed as printed in the PDF image."
+  },
+  {
+   "number": 33,
+   "page": 5,
+   "text": "Name the poet who chooses his successor and the successor-poet whom Dryden satirises in his famous poem.",
+   "options": [
+    "James Shirley and Chris Shirley",
+    "Henry Treece and Charles Triesten",
+    "Richard Flecknoe and Thomas Shadwell",
+    "Thomas Percy and Samuel Pepys"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Mac Flecknoe (1682), the dull poet Richard Flecknoe, monarch of Nonsense, names Thomas Shadwell as his successor. Through this mock-heroic device Dryden satirises Shadwell.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "page": 6,
+   "text": "“If______ comes, can_______ be far behind ?” (Shelley, “Ode to the West Wind”)",
+   "options": [
+    "winter, spring",
+    "autumn, summer",
+    "wind, rains",
+    "spring, winter"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The ode ends with the hopeful question “O Wind, / If Winter comes, can Spring be far behind?”",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "page": 6,
+   "text": "The following passages are the very first lines of well-known works. Match the lines and the works :\nI. Let us go then, you and I…..\nII. Call me Ishmael…..\nIII. When shall we three meet again ?\nIV. He disappeared in the dead of winter\nV. I wish either….begot me …..\na. Moby Dick\nb. Macbeth\nc. “The Love Song of J. Alfred Prufrock”\nd. Tristram Shandy\ne. “In Memory of W. B. Yeats”",
+   "options": [
+    "I-c; II-a; III-b; IV-e; V-d",
+    "I-e; II-b; III-a; IV-c; V-d",
+    "I-b; II-a; III-d; IV-e; V-c",
+    "I-b; II-e; III-d; IV-c; V-a"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "“Let us go then, you and I” opens Prufrock; “Call me Ishmael” opens Moby-Dick; “When shall we three meet again” is the Witches’ opening line in Macbeth; “He disappeared in the dead of winter” opens Auden’s “In Memory of W. B. Yeats”; and “I wish either my father or my mother...had minded what they were about when they begot me” opens Tristram Shandy.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 6,
+   "text": "Which of the following is not a revenge tragedy ?",
+   "options": [
+    "Hamlet",
+    "The Duchess of Malfi",
+    "Volpone",
+    "Gorboduc"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Volpone (1606) is Ben Jonson’s satiric comedy about greed. Hamlet and The Duchess of Malfi are revenge tragedies, and Gorboduc, with its Senecan bloodshed and vengeance, is treated as an early forerunner of the type.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 6,
+   "text": "What is a neologism ?",
+   "options": [
+    "A word with roots in a native language",
+    "A word whose meaning changes with every renewed use",
+    "A word newly coined or used in a new sense",
+    "An obsession with new words and phrases"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A neologism is a newly coined word or expression, or an existing word given a new sense.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 6,
+   "text": "Which of the following is not true of Edward Said’s Orientalism ?",
+   "options": [
+    "Makes use of Foucault’s concept of discursive formulation",
+    "Is one of the founding texts of Postcolonial theory",
+    "Makes use of Barthes’s concept of writerly text",
+    "Utilises the Gramscian notion of hegemony"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Orientalism (1978), a founding text of postcolonial theory, draws on Foucault’s notion of discourse and Gramsci’s concept of hegemony. Barthes’s 'writerly text' (from S/Z) is not part of its framework.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 6,
+   "text": "Thomas Love Peacock classified poetry into 4 periods. They are :",
+   "options": [
+    "carbon, gold, silver and brass",
+    "brass, silver, gold and diamond",
+    "iron, gold, silver and brass",
+    "gold, platinum, silver and diamond"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In The Four Ages of Poetry (1820), Peacock describes a cycle of an age of iron, then gold, silver and brass. Shelley’s Defence of Poetry was written in reply.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser displaced 'silver and' from option D into Q40's stem; corrected."
+  },
+  {
+   "number": 40,
+   "page": 6,
+   "text": "Which among the following novels has more than one ending ?",
+   "options": [
+    "Lucky Jim",
+    "The Prime of Jean Brodie",
+    "The French Lieutenant’s Woman",
+    "The Clockwork Orange"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "John Fowles’s The French Lieutenant’s Woman (1969) famously offers alternative endings: a conventional Victorian one and two later endings in which Charles and Sarah’s fate differs.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 6,
+   "text": "“You have seen how a man was made a slave; you shall see how a slave was made a man” is an example of",
+   "options": [
+    "Bathos",
+    "Epistrophe",
+    "Chiasmus",
+    "Anti-climax"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Chiasmus reverses the order of key terms in two parallel clauses (A-B / B-A): 'man... slave' / 'slave... man'. The sentence is from Frederick Douglass’s Narrative.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 7,
+   "text": "Which of the following statements is NOT correct ?",
+   "options": [
+    "Chaucer used the rhyme royal, a stanzaic form in some of his major poems.",
+    "Chaucer was the author of The Legend of Good Women.",
+    "Chaucer wrote in English when the court poetry of his day was written in Anglo-Norman and Latin.",
+    "Chaucer wrote The Book Named the Governor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Boke Named the Governour (1531) is a treatise on education by Sir Thomas Elyot, not Chaucer. Chaucer did use rhyme royal (Troilus and Criseyde, Parliament of Fowls) and wrote The Legend of Good Women.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 7,
+   "text": "Material feminism studies inequality in terms of",
+   "options": [
+    "only gender",
+    "only class",
+    "both class and gender",
+    "only patriarchy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Materialist feminism analyses women’s oppression through the intersection of capitalism and patriarchy, studying inequality in terms of both class and gender rather than gender alone.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 7,
+   "text": "Who among the following is not an Irish writer ?",
+   "options": [
+    "Oscar Wilde",
+    "Oliver Goldsmith",
+    "Edmund Burke",
+    "Thomas Gray"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Thomas Gray, author of the 'Elegy Written in a Country Churchyard', was born in London. Wilde, Goldsmith and Burke were all born in Ireland.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "page": 7,
+   "text": "Entries in The Diary of Samuel Pepys begins after",
+   "options": [
+    "The Restoration",
+    "The Glorious Revolution",
+    "The Reformation",
+    "The French Revolution"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Pepys kept his diary from January 1660 to May 1669, beginning just before and running through the Restoration of Charles II. It is therefore associated with the Restoration period, long before the Glorious Revolution of 1688.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 7,
+   "text": "In a poem, a line may either be end-stopped or",
+   "options": [
+    "rhymed",
+    "broken",
+    "accented",
+    "run-on"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A line whose sense and syntax pause at its end is end-stopped. One whose sense runs on into the next line without pause is a run-on line (enjambment).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "page": 7,
+   "text": "Which of the following poets wrote the essay “Naipaul’s India and Mine” ?",
+   "options": [
+    "Kamala Das",
+    "R. Parthasarthy",
+    "A. K. Ramanujam",
+    "Nissim Ezekiel"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Nissim Ezekiel wrote 'Naipaul’s India and Mine' (1965) as a rejoinder to V. S. Naipaul’s An Area of Darkness.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 7,
+   "text": "Match the following :\nI. James Joyce — 1. Peter Ackroyd\nII. T. S. Eliot — 2. James Boswell\nIII. Life of Johnson — 3. Samuel Johnson\nIV. Lives of Poets — 4. Richard Ellman",
+   "options": [
+    "I-3, II-4, III-1, IV-2",
+    "I-4, II-1, III-2, IV-3",
+    "I-1, II-2, III-3, IV-4",
+    "I-2, II-3, III-1, IV-4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-030-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Richard Ellmann wrote the standard biography James Joyce (1959) and Peter Ackroyd wrote T. S. Eliot (1984). The Life of Samuel Johnson is by James Boswell, and Lives of the Poets is by Samuel Johnson. Hence I-4, II-1, III-2, IV-3.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser lost all four options; restored from PDF."
+  },
+  {
+   "number": 49,
+   "page": 7,
+   "text": "“The pen is mightier than the sword” is an example of",
+   "options": [
+    "simile",
+    "image",
+    "conceit",
+    "metonymy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Here 'pen' stands for writing or ideas and 'sword' for military force. Each object substitutes for something closely associated with it, which is metonymy.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 7,
+   "text": "An epilogue is",
+   "options": [
+    "prefixed to a text which it introduces.",
+    "suffixed to a text which it sums up or extends.",
+    "a piece of writing or speech that formally begins a book.",
+    "a piece of writing or speech that bears no relation to the text at hand."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-030-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "An epilogue comes at the end of a literary work or play. It rounds the work off by summing up, commenting on or extending it, as opposed to a prologue or preface, which comes before.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+  "configVersion": 1,
+  "exams": [
+    {
+      "id": "ugc-net",
+      "name": "UGC NET",
+      "authority": "National Testing Agency (NTA) on behalf of UGC",
+      "officialUrl": "https://ugcnet.nta.ac.in/",
+      "color": "teal",
+      "tracks": [
+        { "id": "ugc-net-main", "name": "UGC NET (JRF / Assistant Professor / PhD admission)", "priority": 1, "subjects": ["ugc-p1", "ugc-p2-*"] }
+      ]
+    },
+    {
+      "id": "rbi-grade-b",
+      "name": "RBI Grade B",
+      "authority": "Reserve Bank of India — RBI Services Board",
+      "officialUrl": "https://opportunities.rbi.org.in/",
+      "color": "purple",
+      "tracks": [
+        { "id": "rbi-general", "name": "Grade B (DR) — General", "priority": 1, "subjects": ["rbi-ga", "rbi-eng", "rbi-qa", "rbi-ra", "rbi-esi", "rbi-ewr", "rbi-fm"] },
+        { "id": "rbi-depr", "name": "Grade B (DR) — DEPR", "priority": 2, "subjects": [], "note": "Economics and English papers. Paper configuration must be entered from the official DEPR notification before use." },
+        { "id": "rbi-dsim", "name": "Grade B (DR) — DSIM", "priority": 3, "subjects": [], "note": "Statistics and English papers. Paper configuration must be entered from the official DSIM notification before use." }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ugc-net-cbt-2024",
+      "examId": "ugc-net",
+      "trackId": "ugc-net-main",
+      "name": "UGC NET CBT — Paper 1 + Paper 2 (single sitting)",
+      "notification": "NTA Information Bulletin (pattern in use since June 2019; one 180-minute session)",
+      "effectiveFrom": "2019-06",
+      "effectiveTo": null,
+      "verification": "compiled-from-information-bulletin-needs-reverification",
+      "durationMin": 180,
+      "sectionalTiming": false,
+      "sections": [
+        { "id": "p1", "name": "Paper 1", "subjectRef": "ugc-p1", "questions": 50, "marksPerQuestion": 2, "negativeMarks": 0, "timeMin": null },
+        { "id": "p2", "name": "Paper 2", "subjectRef": "ugc-p2-*", "questions": 100, "marksPerQuestion": 2, "negativeMarks": 0, "timeMin": null }
+      ],
+      "unansweredMarks": 0,
+      "notes": "Correct +2, incorrect 0, unanswered 0. No negative marking."
+    },
+    {
+      "id": "ugc-net-p1-only",
+      "examId": "ugc-net",
+      "trackId": "ugc-net-main",
+      "name": "UGC NET — Paper 1 only (practice, proportional time)",
+      "notification": "Derived from ugc-net-cbt-2024 for sectional practice",
+      "effectiveFrom": "2019-06",
+      "effectiveTo": null,
+      "verification": "derived-practice-pattern",
+      "durationMin": 60,
+      "sectionalTiming": false,
+      "sections": [
+        { "id": "p1", "name": "Paper 1", "subjectRef": "ugc-p1", "questions": 50, "marksPerQuestion": 2, "negativeMarks": 0, "timeMin": null }
+      ],
+      "unansweredMarks": 0,
+      "notes": "Practice pattern: the official exam is one 180-minute sitting for both papers; 60 minutes is a proportional practice allowance."
+    },
+    {
+      "id": "rbi-gen-p1-2024",
+      "examId": "rbi-grade-b",
+      "trackId": "rbi-general",
+      "name": "RBI Grade B General — Phase 1 (objective, sectional timing)",
+      "notification": "RBI Grade B (DR) General notifications, 2023–2025 cycles",
+      "effectiveFrom": "2023",
+      "effectiveTo": null,
+      "verification": "compiled-from-notification-needs-reverification",
+      "durationMin": 120,
+      "sectionalTiming": true,
+      "sections": [
+        { "id": "ga", "name": "General Awareness", "subjectRef": "rbi-ga", "questions": 80, "marksPerQuestion": 1, "negativeMarks": 0.25, "timeMin": 25 },
+        { "id": "ra", "name": "Reasoning", "subjectRef": "rbi-ra", "questions": 60, "marksPerQuestion": 1, "negativeMarks": 0.25, "timeMin": 45 },
+        { "id": "en", "name": "English Language", "subjectRef": "rbi-eng", "questions": 30, "marksPerQuestion": 1, "negativeMarks": 0.25, "timeMin": 25 },
+        { "id": "qa", "name": "Quantitative Aptitude", "subjectRef": "rbi-qa", "questions": 30, "marksPerQuestion": 1, "negativeMarks": 0.25, "timeMin": 25 }
+      ],
+      "unansweredMarks": 0,
+      "notes": "Penalty of one-fourth of the marks assigned for each wrong answer. 200 marks, 120 minutes with sectional timing."
+    },
+    {
+      "id": "rbi-gen-p2-esi-2024",
+      "examId": "rbi-grade-b",
+      "trackId": "rbi-general",
+      "name": "RBI Grade B General — Phase 2 Paper I: ESI (objective part)",
+      "notification": "RBI Grade B (DR) General notifications, 2023–2025 cycles",
+      "effectiveFrom": "2023",
+      "effectiveTo": null,
+      "verification": "compiled-from-notification-needs-reverification",
+      "durationMin": 30,
+      "sectionalTiming": false,
+      "sections": [
+        { "id": "esi-obj", "name": "ESI — Objective", "subjectRef": "rbi-esi", "questions": 30, "marksPerQuestion": 1.6667, "negativeMarks": 0.4167, "timeMin": null }
+      ],
+      "unansweredMarks": 0,
+      "notes": "Paper I is 100 marks: 50 objective (30 min) + 50 descriptive (90 min). Per-question marks shown are approximate; enter exact values from the notification you are preparing for. Descriptive part is practised in Descriptive Answer Practice."
+    },
+    {
+      "id": "rbi-gen-p2-fm-2024",
+      "examId": "rbi-grade-b",
+      "trackId": "rbi-general",
+      "name": "RBI Grade B General — Phase 2 Paper III: F&M (objective part)",
+      "notification": "RBI Grade B (DR) General notifications, 2023–2025 cycles",
+      "effectiveFrom": "2023",
+      "effectiveTo": null,
+      "verification": "compiled-from-notification-needs-reverification",
+      "durationMin": 30,
+      "sectionalTiming": false,
+      "sections": [
+        { "id": "fm-obj", "name": "F&M — Objective", "subjectRef": "rbi-fm", "questions": 30, "marksPerQuestion": 1.6667, "negativeMarks": 0.4167, "timeMin": null }
+      ],
+      "unansweredMarks": 0,
+      "notes": "Paper III is 100 marks: 50 objective (30 min) + 50 descriptive (90 min). Verify per-question marks against the notification."
+    }
+  ]
+}

@@ -1,0 +1,1305 @@
+{
+ "paperId": "ugc-2012-12-p2-087",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-7",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "Consider the circuit shown below. In a certain steady state, Y is at logical ‘l’. What are possible values of A, B, C ?",
+   "options": [
+    "A = 0, B = 0, C = 1",
+    "A = 0, B = C = 1",
+    "A = 1, B = C = 0",
+    "A = B = 1, C = 1"
+   ],
+   "passage": null,
+   "figure": true,
+   "type": "diagram",
+   "unitId": "ugc-p2-087-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The circuit feeds the output f back into a NAND gate with A; that NAND output and B drive a second NAND, whose output is ANDed with C to give f. With A = 0, B = 0, C = 1 (option A), the first NAND gives 1, the second NAND gives NAND(1, 0) = 1, and the AND gate gives 1, so an output of 1 is self-consistent. Any case with C = 0 forces the output to 0, and A = 0, B = C = 1 gives NAND(1, 1) = 0 at the second gate, so the output is 0.",
+   "suggestedAnswer": [
+    "A",
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "Option D (A = B = C = 1) is also a consistent steady state: the first NAND gives NAND(1,1) = 0, the second gives NAND(0,1) = 1, and AND(1,1) = 1. So the official answer A is not the only possible set of values.",
+   "verified": true,
+   "reviewNotes": "The question says Y but the output in the figure is labelled f. The figure (gate circuit with feedback) cannot be reproduced as text."
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "The worst case time complexity of AVL tree is better in comparison to binary search tree for",
+   "options": [
+    "Search and Insert Operations",
+    "Search and Delete Operations",
+    "Insert and Delete Operations",
+    "Search, Insert and Delete Operations"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "An AVL tree stays height-balanced, so its height is O(log n) and search, insert and delete all take O(log n) in the worst case. An unbalanced binary search tree can turn into a chain, so all three operations take O(n) in the worst case. AVL is better for all three operations.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "The GSM network is divided into the following three major systems :",
+   "options": [
+    "SS, BSS, OSS",
+    "BSS, BSC, MSC",
+    "CELL, BSC, OSS",
+    "SS, CELL, MSC"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A GSM network has three major systems: the Switching System (SS, which includes the MSC, HLR and VLR), the Base Station System (BSS, which includes the BSC and BTS), and the Operation and Support System (OSS). The BSC, MSC and cells are parts of these systems, not systems in their own right.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "The power set of the set {φ} is",
+   "options": [
+    "{φ}",
+    "{φ, {φ}}",
+    "{0}",
+    "{0, φ, {φ}}"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The power set of a set with one element has 2 subsets: the empty set φ and the set itself. For {φ}, these are φ and {φ}, so the power set is {φ, {φ}}.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser lost the φ symbols and all four options; they were restored from the PDF."
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "If the disk head is located initially at 32, find the number of disk moves required with FCFS if the disk queue of I/O blocks requests are 98, 37, 14, 124, 65, 67.",
+   "options": [
+    "239",
+    "310",
+    "321",
+    "325"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "FCFS serves the requests in arrival order: 32→98 (66), 98→37 (61), 37→14 (23), 14→124 (110), 124→65 (59), 65→67 (2). The total head movement is 66 + 61 + 23 + 110 + 59 + 2 = 321 cylinders.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Component level design is concerned with",
+   "options": [
+    "Flow oriented analysis",
+    "Class based analysis",
+    "Both of the above",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In Pressman's analysis-to-design mapping, component-level design comes from the class-based elements (class diagrams, CRC models) and the flow-oriented elements (data flow diagrams, processing narratives) of the analysis model. So it is concerned with both.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "text": "The ‘C’ language is",
+   "options": [
+    "Context free language",
+    "Context sensitive language",
+    "Regular language",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The syntax of C is specified by a context-free grammar (BNF), and compilers parse it with context-free parsing methods. The official key therefore treats C as a context-free language.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "Strictly speaking, rules such as 'declare a variable before use' cannot be expressed by a context-free grammar, so C as a full language is often called context-sensitive. Option B is defensible, but the key's reading (A) is the conventional textbook answer.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 2,
+   "text": "The Mobile Application Protocol (MAP) typically runs on top of which protocol ?",
+   "options": [
+    "SNMP (Simple Network Management Protocol)",
+    "SMTP (Simple Mail Transfer Protocol)",
+    "SS7 (Signalling System 7)",
+    "HTTP (Hyper Text Transfer Protocol)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The GSM Mobile Application Part (MAP) is an SS7 application-layer protocol. It runs over TCAP/SCCP in the Signalling System 7 stack and is used between the MSC, HLR and VLR for mobility management.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "page": 3,
+   "text": "If a packet arrive with an M-bit value is ‘l’ and a fragmentation offset value ‘0’, then it is ______ fragment.",
+   "options": [
+    "First",
+    "Middle",
+    "Last",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In IPv4, M (more fragments) = 1 means more fragments follow, and a fragment offset of 0 means this fragment holds the start of the datagram. Together they identify the first fragment.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 3,
+   "text": "The number of bit strings of length eight that will either start with a 1 bit or end with two bits 00 shall be",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "160"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "By inclusion–exclusion: 2^7 = 128 strings start with 1, 2^6 = 64 strings end with 00, and 2^5 = 32 strings do both. So 128 + 64 − 32 = 160.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "page": 3,
+   "text": "In compiler design ‘reducing the strength’ refers to",
+   "options": [
+    "reducing the range of values of input variables.",
+    "code optimization using cheaper machine instructions.",
+    "reducing efficiency of program.",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Strength reduction is a code optimization that replaces a costly operation with an equivalent cheaper one. Examples are replacing multiplication by repeated addition in loops, or x*2 by a shift or x+x.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 3,
+   "text": "In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of register ?",
+   "options": [
+    "Absolute",
+    "Indirect",
+    "Immediate",
+    "Index"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In index (displacement) addressing, the effective address is a constant from the instruction plus the contents of a register (EA = X + [R]). Absolute addressing puts the address itself in the instruction, indirect addressing reads the address from memory, and immediate addressing puts the operand itself in the instruction.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "page": 3,
+   "text": "Which of the following is true ?",
+   "options": [
+    "A relation in BCNF is always in 3NF.",
+    "A relation in 3NF is always in BCNF.",
+    "BCNF and 3NF are same.",
+    "A relation in BCNF is not in 3NF."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "BCNF is a stricter form of 3NF: every determinant must be a candidate key. So every BCNF relation is also in 3NF, but a 3NF relation need not be in BCNF.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "page": 3,
+   "text": "Given memory partitions of 100 K, 500 K, 200 K, 300 K and 600 K (in order) and processes of 212 K, 417 K, 112 K, and 426 K (in order), using the first-fit algorithm, in which partition would the process requiring 426 K be placed ?",
+   "options": [
+    "500 K",
+    "200 K",
+    "300 K",
+    "600 K"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "This question was dropped in the official key. With first fit, 212 K goes to the 500 K partition, 417 K to the 600 K partition and 112 K to the next hole that fits it. No remaining hole (100 K, 300 K, and the 288 K/183 K/88 K leftovers) can hold 426 K, so the process must wait and none of the options is correct.",
+   "suggestedAnswer": [],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Dropped in the official key; suggestedAnswer is left empty because no option is correct."
+  },
+  {
+   "number": 15,
+   "page": 3,
+   "text": "What is the size of the Unicode character in Windows Operating System ?",
+   "options": [
+    "8-Bits",
+    "16-Bits",
+    "32-Bits",
+    "64-Bits"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Windows stores Unicode text as UTF-16, and its wide character type (WCHAR/wchar_t) is 16 bits. So a Unicode character in the Windows API is 16 bits.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "page": 3,
+   "text": "In which tree, for every node the height of its left subtree and right subtree differ almost by one ?",
+   "options": [
+    "Binary search tree",
+    "AVL tree",
+    "Threaded Binary Tree",
+    "Complete Binary Tree"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "An AVL tree is a height-balanced binary search tree: at every node, the heights of the left and right subtrees differ by at most one (balance factor −1, 0 or +1).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "page": 3,
+   "text": "The design issue of Datalink Layer in OSI Reference Model is",
+   "options": [
+    "Framing",
+    "Representation of bits",
+    "Synchronization of bits",
+    "Connection control"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Framing is a core design issue of the data link layer, which divides the bit stream from the physical layer into frames. Representation of bits and bit synchronization are physical-layer issues.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 3,
+   "text": "Given the following expressions of a grammar\nE → E * F / F + E / F\nF → F – F / id\nWhich of the following is true ?",
+   "options": [
+    "* has higher precedence than +",
+    "– has higher precedence than *",
+    "+ and – have same precedence",
+    "+ has higher precedence than *"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In a grammar, an operator generated at a deeper level (closer to id) binds more tightly. '–' is produced by F, which sits below E, so '–' has higher precedence than both '*' and '+'. '*' and '+' are both produced at the same level E, so they have equal precedence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser dropped the first production and the arrows; restored from the PDF ('/' is printed for alternation)."
+  },
+  {
+   "number": 19,
+   "page": 4,
+   "text": "The maturity levels used to measure a process are",
+   "options": [
+    "Initial, Repeatable, Defined, Managed, Optimized.",
+    "Primary, Secondary, Defined, Managed, Optimized.",
+    "Initial, Stating, Defined, Managed, Optimized.",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The SEI Capability Maturity Model has five maturity levels: Initial, Repeatable, Defined, Managed and Optimizing.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 4,
+   "text": "The problem of indefinite blockage of low-priority jobs in general priority scheduling algorithm can be solved using :",
+   "options": [
+    "Parity bit",
+    "Aging",
+    "Compaction",
+    "Timer"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Priority scheduling can cause starvation, where a low-priority process waits forever. Aging solves this by gradually raising the priority of processes that have waited a long time.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 4,
+   "text": "Which API is used to draw a circle ?",
+   "options": [
+    "Circle ( )",
+    "Ellipse ( )",
+    "Round Rect ( )",
+    "Pie ( )"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The Windows GDI has no Circle() function. A circle is drawn with Ellipse() using a square bounding rectangle, because a circle is an ellipse with equal axes.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "page": 4,
+   "text": "In DML, RECONNCT command cannot be used with",
+   "options": [
+    "OPTIONAL Set",
+    "FIXED Set",
+    "MANDATOR Set",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "In the CODASYL (network model) DML, a member record in a FIXED set can never be moved to another owner, so RECONNECT cannot be used with it. RECONNECT is allowed for MANDATORY sets (the record moves to another occurrence of the same set) and for OPTIONAL sets.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'RECONNCT' and 'MANDATOR' are spelled this way in the PDF."
+  },
+  {
+   "number": 23,
+   "page": 4,
+   "text": "Coaxial cables are categorized by Radio Government rating are adapted for specialized functions. Category RG-59 with impedance 75 Ω used for",
+   "options": [
+    "Cable TV",
+    "Ethernet",
+    "Thin Ethernet",
+    "Thick Ethernet"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "RG-59 is 75 Ω coaxial cable used for cable TV. RG-58 (50 Ω) is used for thin Ethernet and RG-11 (50 Ω) for thick Ethernet.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser dropped the Ω symbol and attached stray text ('command') to option D."
+  },
+  {
+   "number": 24,
+   "page": 4,
+   "text": "RAD stands for ______.",
+   "options": [
+    "Rapid and Design",
+    "Rapid Aided Development",
+    "Rapid Application Development",
+    "Rapid Application Design"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "RAD stands for Rapid Application Development, an incremental process model with a very short development cycle.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 4,
+   "text": "Suppose that someone starts with a chain letter. Each person who receives the letter is asked to send it on to 4 other people. Some people do this, while some do not send any letter. How many people have seen the letter, including the first person, if no one receives more than one letter and if the chain letter ends after there have been 100 people who read it but did not send it out ? Also find how many people sent out the letter ?",
+   "options": [
+    "122 & 22",
+    "111 & 11",
+    "133 & 33",
+    "144 & 44"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The chain forms a full 4-ary tree with 100 leaves (people who did not send the letter). For a full m-ary tree, the number of internal vertices is i = (l − 1)/(m − 1) = 99/3 = 33, so 33 people sent the letter. The total number of vertices is n = mi + 1 = 133, so 133 people saw it.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 4,
+   "text": "A hash function f defined as f (key) = key mod 13, with linear probing is used to insert keys 55, 58, 68, 91, 27, 145. What will be the location of 79 ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "This question was dropped in the official key. The keys hash to 55→3, 58→6, 68→3 (probes to 4), 91→0, 27→1 and 145→2. Key 79 hashes to 1, and linear probing finds slots 1, 2, 3 and 4 occupied, so 79 goes to location 5, which is not among the options.",
+   "suggestedAnswer": [],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Dropped in the official key; no option is correct, so suggestedAnswer is empty. The parser lost options B and C; restored from the PDF."
+  },
+  {
+   "number": 27,
+   "page": 4,
+   "text": "Which of the following is true while converting CFG to LL(I) grammar ?",
+   "options": [
+    "Remove left recursion alone",
+    "Factoring grammar alone",
+    "Both of the above",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "To make a grammar suitable for LL(1) (printed 'LL(I)') predictive parsing, you must both remove left recursion and left-factor the grammar, so that a single lookahead symbol chooses a unique production.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "page": 5,
+   "text": "Identify the Risk factors which are associated with Electronic payment system.",
+   "options": [
+    "Fraudulent use of Credit Cards.",
+    "Sending Credit Card details over internet.",
+    "Remote storage of Credit Card details.",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Electronic payment systems face all three risks: fraudulent use of card numbers, interception of card details sent over the Internet, and compromise of card details stored on remote merchant or processor servers.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 5,
+   "text": "Which of the following are two special functions that are meant for handling exception, that occur during exception handling itself ?",
+   "options": [
+    "Void terminate ( ) and Void unexpected ( )",
+    "Non void terminate ( ) and void unexpected ( )",
+    "Void terminate ( ) and non void unexpected ( )",
+    "Non void terminate ( ) and non void unexpected ( )"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In C++, two special functions handle failures of the exception-handling mechanism itself: void terminate() (called, for example, when an exception is thrown during stack unwinding or is not caught) and void unexpected() (called when an exception specification is violated). Both return void.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 5,
+   "text": "Which of the following memory allocation scheme suffers from external fragmentation ?",
+   "options": [
+    "Segmentation",
+    "Pure demand paging",
+    "Swapping",
+    "Paging"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Segmentation allocates variable-sized blocks of memory, so free memory gets broken into scattered holes that may be too small to use: external fragmentation. Paging uses fixed-size frames, so it suffers only from internal fragmentation.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 5,
+   "text": "Basis path testing falls under",
+   "options": [
+    "system testing",
+    "white box testing",
+    "black box testing",
+    "unit testing"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Basis path testing (McCabe) is a white-box technique. It uses the cyclomatic complexity of the program's control-flow graph to derive a set of linearly independent paths to test.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 5,
+   "text": "The User Work Area (UWA) is a set of Program variables declared in the host program to communicate the contents of individual records between",
+   "options": [
+    "DBMS & the Host record",
+    "Host program and Host record",
+    "Host program and DBMS",
+    "Host program and Host language"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In the network (CODASYL) model, the User Work Area is a set of program variables in the host program. Records are passed through it between the application program and the DBMS: the DBMS places retrieved records there, and the program places records there for storage.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 5,
+   "text": "Consider the tree given below :\nUsing the property of eccentricity of a vertex, find every vertex that is the centre of the given tree.",
+   "options": [
+    "d & h",
+    "c & k",
+    "g, b, c, h, i, m",
+    "c & h"
+   ],
+   "passage": null,
+   "figure": true,
+   "type": "diagram",
+   "unitId": "ugc-p2-087-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The centre of a tree is the set of vertices with minimum eccentricity. In the figure, c connects to the branches a–b, e–d and f–g, and h connects to i–j, k–l and m–n, with c adjacent to h. Both c and h have eccentricity 3 (for example, c to j is c–h–i–j), and every other vertex has a larger eccentricity, so the centres are c and h.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The tree diagram cannot be reproduced as text. Edges read from the figure: a–b, b–c, e–d, d–c, f–g, g–c, c–h, h–i, i–j, h–k, k–l, h–m, m–n."
+  },
+  {
+   "number": 34,
+   "page": 5,
+   "text": "The maximum number of keys stored in a B-tree of order m and depth d is",
+   "options": [
+    "md + 1 – 1",
+    "(md+1 – 1) / (m – 1)",
+    "(m – 1) (md + 1 – 1)",
+    "(md – 1) / (m – 1)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "This question was dropped in the official key, probably because the exponents were printed on the baseline ('md + 1' instead of m^(d+1)). The intended result is that a B-tree of order m has at most m − 1 keys in each node and m^k nodes at level k. Over levels 0..d this gives (m − 1)(1 + m + … + m^d) = m^(d+1) − 1 keys, which is option A as intended.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Dropped in the official key. Options are transcribed as printed; B and D are printed as fractions, and the exponents (m^(d+1), m^d) appear to have been lost in printing. The parser merged the options."
+  },
+  {
+   "number": 35,
+   "page": 5,
+   "text": "Which of the following is the most powerful parring method ?",
+   "options": [
+    "LL(I)",
+    "Canonical LR",
+    "SLR",
+    "LALR"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Canonical LR(1) parsing accepts the largest class of grammars among these methods: LL(1) ⊂ LR(1), and SLR ⊂ LALR ⊂ canonical LR. So canonical LR is the most powerful.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'parring' and 'LL(I)' are printed this way in the PDF."
+  },
+  {
+   "number": 36,
+   "page": 6,
+   "text": "In UNIX, which of the following command is used to set the task priority ?",
+   "options": [
+    "init",
+    "nice",
+    "kill",
+    "PS"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The nice command runs a process with a changed scheduling priority (nice value); renice changes the priority of a running process. init is the first process, kill sends signals and ps lists processes.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 6,
+   "text": "AES is a round cipher based on the Rijndal Algorithm that uses a 128-bit block of data. AES has three different configurations. ______ rounds with a key size of 128 bits, ______ rounds with a key size of 192 bits and ______ rounds with a key size of 256 bits.",
+   "options": [
+    "5, 7, 15",
+    "10, 12, 14",
+    "5, 6, 7",
+    "20, 12, 14"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "AES (Rijndael) uses 10 rounds with a 128-bit key, 12 rounds with a 192-bit key and 14 rounds with a 256-bit key.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "page": 6,
+   "text": "Match the following IC families with their basic circuits :\na. TTL — 1. NAND\nb. ECL — 2. NOR\nc. CMOS — 3. Inverter\nCode :\na b c",
+   "options": [
+    "1 2 3",
+    "3 2 1",
+    "2 3 1",
+    "2 1 3"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-087-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The basic gate of the TTL family is the NAND gate, the basic gate of ECL is the OR/NOR gate, and the basic CMOS circuit is the inverter. So a-1, b-2, c-3.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Options are the printed code rows (the List-II numbers for a, b, c)."
+  },
+  {
+   "number": 39,
+   "page": 6,
+   "text": "Match the following with respect to C++ data types :\na. User defined type — 1. Qualifier\nb. Built in type — 2. Union\nc. Derived type — 3. Void\nd. Long double — 4. Pointer\nCode :\na b c d",
+   "options": [
+    "2 3 4 1",
+    "3 1 4 2",
+    "4 1 2 3",
+    "3 4 1 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-087-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In C++, a union is a user-defined type, void is a built-in type, and a pointer is a derived type. In 'long double', 'long' acts as a qualifier (modifier) on double. So a-2, b-3, c-4, d-1.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Options are the printed code rows (the List-II numbers for a, b, c, d)."
+  },
+  {
+   "number": 40,
+   "page": 6,
+   "text": "Given an empty stack, after performing push (1), push (2), Pop, push (3), push (4), Pop, Pop, push(5), Pop, what is the value of the top of the stack ?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Tracing the stack: [1] → [1,2] → pop → [1] → [1,3] → [1,3,4] → pop → [1,3] → pop → [1] → [1,5] → pop → [1]. The top of the stack is 1.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "page": 6,
+   "text": "Enumeration is a process of",
+   "options": [
+    "Declaring a set of numbers",
+    "Sorting a list of strings",
+    "Assigning a legal values possible for a variable",
+    "Sequencing a list of operators"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "An enumeration (enum) lists the legal values a variable of that type may take, as named constants. So enumeration is the process of assigning the possible legal values for a variable.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "page": 6,
+   "text": "Which of the following mode declaration is used in C++ to open a file for input ?",
+   "options": [
+    "ios : : app",
+    "in : : ios",
+    "ios : : file",
+    "ios : : in"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "ios::in opens a file for reading (input). ios::app opens a file for appending output, and 'in::ios' and 'ios::file' are not valid modes.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 6,
+   "text": "Data Encryption Techniques are particularly used for ______.",
+   "options": [
+    "protecting data in Data Communication System.",
+    "reduce Storage Space Requirement.",
+    "enhances Data Integrity.",
+    "decreases Data Integrity."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Encryption protects the confidentiality of data, especially while it travels over communication networks where it can be intercepted. It does not reduce storage space, which is the job of compression.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 6,
+   "text": "Let L be a set accepted by a non-deterministic finite automaton. The number of states in non-deterministic finite automaton is |Q|. The maximum number of states in equivalent finite automaton that accepts L is",
+   "options": [
+    "|Q|",
+    "2|Q|",
+    "2^|Q| – 1",
+    "2^|Q|"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The subset construction builds a DFA whose states are subsets of the NFA's state set Q. There are 2^|Q| such subsets, so the equivalent DFA has at most 2^|Q| states.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Options C and D have |Q| as a superscript in the PDF; written here as 2^|Q|."
+  },
+  {
+   "number": 45,
+   "page": 7,
+   "text": "What is the result of the following expression ?\n(1 & 2) + (3 & 4)",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "& is bitwise AND. 1 & 2 = 01 & 10 = 0, and 3 & 4 = 011 & 100 = 0. So the result is 0 + 0 = 0.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser lost options B and C; restored from the PDF."
+  },
+  {
+   "number": 46,
+   "page": 7,
+   "text": "Back propagation is a learning technique that adjusts weights in the neural network by propagating weight changes.",
+   "options": [
+    "Forward from source to sink",
+    "Backward from sink to source",
+    "Forward from source to hidden nodes",
+    "Backward from since to hidden nodes"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u10",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Backpropagation computes the error at the output layer (sink) and propagates the error gradients backward through the hidden layers towards the input layer (source), adjusting the weights along the way.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "'since' in option D is printed this way in the PDF (presumably 'sink')."
+  },
+  {
+   "number": 47,
+   "page": 7,
+   "text": "Match the following :\na. TTL — 1. High fan out\nb. ECL — 2. Low propagation delay\nc. CMOS — 3. High power dissipation\nCode :\na b c",
+   "options": [
+    "3 2 1",
+    "1 2 3",
+    "1 3 2",
+    "3 1 2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-087-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "ECL is the fastest logic family (lowest propagation delay), and CMOS has very high fan-out because its inputs draw almost no current. Of the remaining property, TTL is matched with high power dissipation relative to CMOS, giving a-3, b-2, c-1.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser merged Q47's code table with Q48–Q50; separated here. Options are the printed code rows (the List-II numbers for a, b, c). ECL actually dissipates the most power of the three, but no option pairs ECL with both 2 and 3."
+  },
+  {
+   "number": 48,
+   "page": 7,
+   "text": "______ is an “umbrella” activity that is applied throughout the software engineering process.",
+   "options": [
+    "Debugging",
+    "Testing",
+    "Designing",
+    "Software quality assurance"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Pressman describes software quality assurance as an umbrella activity that applies throughout the software process, alongside project tracking, risk management and configuration management. Debugging, testing and design are framework activities that happen at particular stages.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser missed this question (merged into Q47). The parsed data has no official key for it, so the answer is the reviewer's own."
+  },
+  {
+   "number": 49,
+   "page": 7,
+   "text": "Identify the operation which is commutative but not associative ?",
+   "options": [
+    "OR",
+    "NOR",
+    "EX-OR",
+    "NAND"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "OR and EX-OR are both commutative and associative. NOR and NAND are commutative but not associative; for example, NOR(NOR(1,0),0) = 1 but NOR(1,NOR(0,0)) = 0. So both B and D fit the description.",
+   "suggestedAnswer": [
+    "B",
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": "Both NOR (B) and NAND (D) are commutative but not associative, so the question has two correct options. No official key is available in the parsed data.",
+   "verified": true,
+   "reviewNotes": "The parser missed this question (merged into Q47). The PDF line reads 'Identify the operation which is commutative...' with 'is' set at the end of the first line. The parsed data has no official key, so the answer is the reviewer's own."
+  },
+  {
+   "number": 50,
+   "page": 7,
+   "text": "Given a Relation POSITION (Posting-No, Skill), then query to retrieve all distinct pairs of posting-nos. requiring skill is",
+   "options": [
+    "Select p.posting-No, p.posting-No\nfrom position p\nwhere p.skill = p.skill\nand p.posting-No < p.posting-No",
+    "Select p1.posting-No, p2.posting-No\nfrom position p1, position p2\nwhere p1.skill = p2.skill",
+    "Select p1.posting-No, p2.posting-No\nfrom position p1, position p2\nwhere p1.skill = p2.skill\nand p1.posting-No < p2.posting-No",
+    "Select p1.posting-No, p2.posting-No\nfrom position p1, position p2\nwhere p1.skill = p2.skill\nand p1.posting-No = p2.posting-No"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-087-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Pairing postings that need the same skill requires a self-join of POSITION on skill. The condition p1.posting-No < p2.posting-No removes pairs of a posting with itself and keeps only one of the mirrored pairs (x, y) and (y, x), so each distinct pair is listed once.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The parser missed this question's number (merged into Q47). The parsed data has no official key, so the answer is the reviewer's own."
+  }
+ ]
+}

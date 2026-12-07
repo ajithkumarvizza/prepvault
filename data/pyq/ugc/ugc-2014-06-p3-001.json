@@ -1,0 +1,4193 @@
+{
+"paperId": "ugc-2014-06-p3-001",
+"catalog": {
+"id": "ugc-2014-06-p3-001",
+"examId": "ugc-net",
+"cycleId": "ugc-2014-06",
+"cycle": "June 2014",
+"year": 2014,
+"month": 6,
+"paper": "Paper III",
+"paperCode": "III",
+"subjectCode": "01",
+"subjectName": "Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics",
+"subjectId": "ugc-p2-001",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2014.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2014.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 75,
+"maxMarks": 150,
+"durationMin": 120
+},
+"parseMode": "columns",
+"issues": [
+"parsed 74 of 75 questions"
+],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2014-06-p3-001-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following are the basic assumptions of cardinal utility analysis ?\nI. Utility is a measurable and quantifiable entity.\nII. Marginal utility of money changes with changes in real income.\nIII. Utilities derived from various goods are inter-dependent.\nIV. The use of introspective method in judging the behaviour of marginal utility.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I and III are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "I and IV are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, III and IV are correct."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Cardinal utility analysis assumes utility can be measured in cardinal units (I) and that the consumer's own introspection reveals how marginal utility behaves (IV). It also assumes the marginal utility of money is constant and that utilities of different goods are independent, so II and III are not its assumptions.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Engel Curve denotes",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "various amounts of a good which a consumer would be willing to purchase at various price levels."
+},
+{
+"id": "B",
+"label": "B",
+"text": "various amounts of a good which a consumer would be willing to purchase at various income levels."
+},
+{
+"id": "C",
+"label": "C",
+"text": "various amounts of a good purchased when the price of its substitutes tend to rise."
+},
+{
+"id": "D",
+"label": "D",
+"text": "the relationship between income effect and substitution effect."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An Engel curve shows the quantity of a good the consumer buys at different levels of income, holding prices constant. It is derived from the income-consumption curve, not from price changes.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A producer is said to be operating with excess capacity",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "when he produces an output greater than that given by the minimum Average Total Cost"
+},
+{
+"id": "B",
+"label": "B",
+"text": "when he produces an output greater than at given by the maximum Average Total Cost"
+},
+{
+"id": "C",
+"label": "C",
+"text": "When he produces an output equal to that given by the minimum Average Total Cost"
+},
+{
+"id": "D",
+"label": "D",
+"text": "When he produces an output smaller than that given by the Minimum Average Total Cost"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Excess capacity means the firm produces less than the output at which average total cost is at its minimum, as under monopolistic competition where the tangency with the downward-sloping demand curve lies to the left of minimum ATC.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "assertion-reason",
+"text": "Assertion (A) : Harvey Leibenstein asserted that marginal conditions required for economic efficiency are not usually satisfied in practice.\nReason (R) : People are not fully motivated towards maximization or minimization.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is correct, but (R) is not correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both (A) and (R) are correct, but (R) is incorrect explanation of (A)."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(R) is correct, but (A) is incorrect."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In his X-efficiency theory Leibenstein argued that firms usually do not operate at the efficiency frontier. He traced this to the fact that people (managers and workers) are not fully motivated to maximise or minimise, so R explains A.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A graphical illustration used to explain efficiency conditions and demonstrates how the allocations of some goods and resources can be improved through exchange is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "production possibility curves"
+},
+{
+"id": "B",
+"label": "B",
+"text": "social indifference curves"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Edgeworth box diagram"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Phillips curve"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Edgeworth box diagram shows the allocation of given quantities of two goods (or inputs) between two parties and shows how exchange can move the allocation onto the contract curve, where Pareto efficiency conditions hold.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match the following :\nList – I | List – II\na. A double Kaldor-Hicks Test | 1. A. Bergson\nb. Compensation Principle | 2. K.J. Arrow\nc. Social Welfare function | 3. T. Scitovsky\nd. Impossibility theorem | 4. Kaldor-Hicks\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "4 1 3 2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 4 1 2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3 4 2 1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4 3 2 1"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Scitovsky proposed the double (reversal) Kaldor-Hicks test; the compensation principle is due to Kaldor and Hicks; the social welfare function was introduced by Bergson; and the impossibility theorem is Arrow's. This gives a-3, b-4, c-1, d-2.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The oligopoly model in which the businessman assumes that his competitors output are fixed and simultaneously decide how much to produce is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Cournot oligopoly model"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Stackelberg oligopoly model"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Chamberlin’s oligopoly model"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Bertrand oligopoly model"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the Cournot duopoly model each firm takes its rival's output as fixed and chooses its own output simultaneously. In the Stackelberg model one firm leads, and in the Bertrand model firms choose prices.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "According to Game Theory, if increased advertising, raises costs more than revenues and the profits of both firms decline, we have a",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Positive-sum game"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Non zero-sum game"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Zero-sum game"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Negative-sum game"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "If increased advertising raises costs more than revenues so that the profits of both firms fall, the players' combined payoff falls. This is a negative-sum game.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Arrows impossibility theorem implies",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Any social decision rule should not violates the requirements of rational choice."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Any social decision rule must violate atleast one of the requirements of rational choice."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Any social decision rule must violate all the requirements of rational choice."
+},
+{
+"id": "D",
+"label": "D",
+"text": "It is impossible to violate social decision rules."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Arrow showed that no social decision rule can satisfy all of his reasonable conditions (unrestricted domain, Pareto principle, independence of irrelevant alternatives, non-dictatorship) at once. So any rule must violate at least one of the requirements of rational social choice.",
+"unitId": "ugc-p2-001-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "‘Bandwagon effect’ is found in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Relative Income hypothesis"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Permanent Income hypothesis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Life cycle Hypothesis"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Absolute Income hypothesis"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Duesenberry's relative income hypothesis holds that a household's consumption depends on that of others (the demonstration or bandwagon effect) and on its own past peak income. The bandwagon effect is therefore associated with the relative income hypothesis.",
+"unitId": "ugc-p2-001-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Let the consumption function in life cycle hypothesis be represented as\nC = (w/(w + e)) ȳ\nwhere e = number of post retirement years of living.\nȳ = average annual income during the working period\nThen Marginal Propensity to Consume (MPC) is represented by the equation :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(1/(w + e)) (Σy)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(w/(w + e)) (∂ȳ/∂y)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(w/(w + e)) (ȳ/y)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Consumption depends on average lifetime income ȳ, spread over the w + e years of remaining life. The MPC out of current income y is the derivative of C with respect to y, (w/(w + e))(∂ȳ/∂y): the share w/(w + e) multiplied by how far current income raises average income.",
+"unitId": "ugc-p2-001-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Complete the statements given in List – I with there given in List – II :\nList – I | List – II\na. Instantaneous adjustment of income with investment spending occurs in | 1. MPC is smaller\nb. Consumption lags income by one period in | 2. increase in investment expenditure is once-for-all\nc. Value of investment multiplier is zero when | 3. state multiplier\nd. Major portion of multiplier is realized in fewer periods when | 4. dynamic multiplier\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3 4 1 2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 4 2 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4 3 1 2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2 3 1 4"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Instantaneous adjustment is assumed in the static (comparative static) multiplier, while a one-period consumption lag gives the dynamic or period multiplier. A once-for-all rise in investment raises income only temporarily, so its long-run multiplier effect is zero. With a smaller MPC the multiplier is small and most of it is realised in a few periods. This gives a-3, b-4, c-2, d-1.",
+"unitId": "ugc-p2-001-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q013",
+"number": 13,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "assertion-reason",
+"text": "Assertion (A) : The individual speculative demand for money is a discontinuous one.\nReason (R) : Because the aggregate speculative demand for money function is smooth downward sloping with liquidity trap at extremely low interest rates.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both (A) and (R) are correct but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is correct, but (R) is incorrect."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(A) is incorrect, but (R) is correct."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In Keynes's theory each individual holds either all bonds or all money depending on whether the rate is above or below his critical rate, so individual speculative demand is a discontinuous step function. The aggregate demand is smooth and downward sloping, with a liquidity trap, because critical rates differ across people. Both are true, but the smoothness of the aggregate does not explain the discontinuity of the individual curve.",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q014",
+"number": 14,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Transaction Cost is also called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Shoe Leather Cost"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Menu Cost"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Opportunity Cost of holding cash"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key treats transaction cost as shoe-leather cost: the cost of the extra trips to the bank and the time spent managing cash when people economise on money holdings. Menu cost is the cost of changing prices.",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q015",
+"number": 15,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Given the consumption function, C = 0.8Y, and the investment function I = 102 – 0.2i, then the IS-curve is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Y = 500 – 10i"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Y = 450 – i"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Y = 510 – i"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Y = 505 – 2i"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Goods-market equilibrium requires Y = C + I = 0.8Y + 102 − 0.2i. So 0.2Y = 102 − 0.2i, which gives the IS curve Y = 510 − i.",
+"unitId": "ugc-p2-001-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match the premise given in List – I with that in List – II :\nList – I | List – II\na. Price expectations are static | 1. Okun’s law\nb. Price expectations are adaptive | 2. Phillips Curve\nc. People do not make systematic errors | 3. Natural Rate of unemployment hypothesis\nd. Deviations of output from its natural rate is inversely related to the deviation of unemployment rate from its natural level | 4. Rational expectations hypothesis\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2 3 4 1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4 3 2 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1 3 4 2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4 2 1 3"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The original Phillips curve implicitly assumes static price expectations; Friedman–Phelps's natural-rate hypothesis uses adaptive expectations; the rational expectations hypothesis assumes people make no systematic errors; and Okun's law relates the output gap inversely to the unemployment gap. So a-2, b-3, c-4, d-1.",
+"unitId": "ugc-p2-001-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Given that the increment in aggregate demand (Y) per unit of time, t, is given by the equation\n[∂Y/∂t]d = (1/(1 – MPC)) [∂I/∂t]\nand the increment in supply of output is represented by the equation\n[∂Y/∂t]s = σ ∂k/∂t\nWhere MPC = Marginal Propensity to Consume, ∂I/∂t & ∂k/∂t are change in investment & capital stock respectively, per unit of time, then the capacity creating effect or Domar effect of investment following goods market equilibrium equals",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "σ (1 – MPC)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "σ (1/(1 – MPC))"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(1/σ) (1 – MPC)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(1/σ) · (1/(1 – MPC))"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the Domar model, capacity grows by σ times net investment (∂k/∂t = I), while demand grows by the multiplier times the change in investment. Setting the two equal gives (∂I/∂t)/I = σ(1 – MPC) = σs. This is the rate at which investment must grow for the capacity created to be fully used.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "When the aggregate supply schedule is positively sloped, continuous increases in the nominal money supply, ceteris parilus, result in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "No change in the price level and proportional increases in real output."
+},
+{
+"id": "B",
+"label": "B",
+"text": "No change in real output and proportional increases in the price level."
+},
+{
+"id": "C",
+"label": "C",
+"text": "An increase in the price level and real output."
+},
+{
+"id": "D",
+"label": "D",
+"text": "An increase in the price level and a decrease in real output."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "With an upward-sloping aggregate supply curve, a rise in nominal money shifts aggregate demand to the right and moves the economy along the supply curve. Both the price level and real output rise; neither is fully unchanged.",
+"unitId": "ugc-p2-001-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q019",
+"number": 19,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "“Golden Age” as per Mrs. Joan Robinson is (where ∆N/N is growth rate of population and ∆K/K is growth rate of capital)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "∆N/N = ∆K/K"
+},
+{
+"id": "B",
+"label": "B",
+"text": "∆N/N > ∆K/K"
+},
+{
+"id": "C",
+"label": "C",
+"text": "∆N/N < ∆K/K"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Joan Robinson called it a 'golden age' when the economy grows at a steady rate with full employment, so that the capital stock grows at the same rate as the labour force: ∆K/K = ∆N/N.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q020",
+"number": 20,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A technical change is neutral if MPK/MPL remains unchanged at constant K/L ratio :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Harrod"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hicks"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Solow"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Kaldor"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Hicks-neutral technical progress leaves the ratio of marginal products MPK/MPL (the marginal rate of technical substitution) unchanged at a constant capital-labour ratio. Harrod neutrality instead holds the capital-output ratio constant at a given rate of profit, and Solow neutrality holds the labour-output ratio constant.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q021",
+"number": 21,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Concept of disembodied technical change is associated with\nI. Abramovitz\nII. Kaldor\nIII. Kendrick\nIV. Solow",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II"
+},
+{
+"id": "B",
+"label": "B",
+"text": "III and IV"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, III and IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "II, III and IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Disembodied technical change (the 'residual' in output growth that is not due to inputs) is associated with the growth-accounting work of Abramovitz, Kendrick and Solow. Kaldor is known instead for the technical progress function, in which technical progress is embodied in capital accumulation.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q022",
+"number": 22,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Joan Robinson’s growth model deals with\nI. Desired growth rate\nII. Possible growth rate\nIII. Natural growth rate\nIV. Warranted growth rate\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and III"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II and IV"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I and II"
+},
+{
+"id": "D",
+"label": "D",
+"text": "III and IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Joan Robinson's growth model uses the desired rate of accumulation (the rate firms wish to achieve) and the possible rate (the rate allowed by the inflation barrier). Natural and warranted growth rates are Harrod's concepts.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q023",
+"number": 23,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "assertion-reason",
+"text": "Assertion (A) : To Marx, it is surplus labour that lead to capital accumulation.\nReason (R) : The difference between actual labour and subsistence labour that a labourer puts in for which he receives nothing is surplus labour.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(A) is correct, but (R) is not the correct reason for (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is correct and (R) is incorrect."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both (A) and (R) are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (R) are incorrect."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "For Marx, capitalists appropriate the surplus value created by surplus labour and reinvest it, which drives capital accumulation. Surplus labour is the labour time beyond what is needed to produce the worker's subsistence, for which he is not paid. Both statements are correct, as the official key holds.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q024",
+"number": 24,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "sequence",
+"text": "Arrange the “Structural Development Processes” in a sequential order :\nI. Resource Allocation Processes\nII. Accumulation Process\nIII. Distributional Processes\nIV. Demographic Processes\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I, IV, II, III"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II, I, IV, III"
+},
+{
+"id": "C",
+"label": "C",
+"text": "III, II, I, IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "IV, III, I, II"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In Chenery and Syrquin's 'Patterns of Development', structural change is grouped into accumulation processes, resource allocation processes, and then demographic and distributional processes. This order is II, I, IV, III.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match the items in List – I with List – II :\nList – I | List – II\na. MPL is zero in overpopulated economies | 1. Gunnar Myrdal\nb. Two gap model | 2. J.E. Mead\nc. Critical growth rate | 3. Arthur Lewis\nd. Backwash effects | 4. Hollis Chenery & others\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 3 4 2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 4 2 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2 1 3 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4 2 1 3"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Lewis's model of surplus labour assumes zero marginal product of labour in overpopulated economies; the two-gap model is due to Chenery and Strout; the critical growth rate is attributed in the key to J.E. Meade; and backwash effects are Myrdal's concept. So a-3, b-4, c-2, d-1.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q026",
+"number": 26,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match the items in List – I with List – II :\nList – I | List – II\na. Learning by doing | 1. Kaldor\nb. Biased Technical Progress | 2. Karl Sax\nc. Co-efficient of sensitivity of income distribution | 3. Kenneth J. Arrow\nd. Theory of Demographic Transition : Four stages of Population growth | 4. Joan Robinson\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3 4 1 2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1 3 2 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2 1 4 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4 2 3 1"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Learning by doing is Arrow's model; Joan Robinson analysed biased technical progress; the coefficient of sensitivity of income distribution appears in Kaldor's distribution-based growth model; and Karl Sax described demographic transition in four stages. So a-3, b-4, c-1, d-2.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q027",
+"number": 27,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "assertion-reason",
+"text": "Assertion (A) : Solow model is a major improvement over Harrod-Domar Model.\nReason (R) : Solow built a model of long run growth without the assumption of fixed proportion in production.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(A) is correct, but (R) is not the correct reason of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "(A) is not correct, but (R) is correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both (A) and (R) are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both (A) and (R) are not correct."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Solow replaced the Harrod-Domar assumption of fixed factor proportions with a production function that allows substitution between capital and labour. This removes the 'knife-edge' instability, so the model is an improvement and the reason is correct.",
+"unitId": "ugc-p2-001-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q028",
+"number": 28,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The concentrations effect explained in Peacock-Wiseman hypothesis implies",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "public expenditure does not increase in smooth and continuous manner"
+},
+{
+"id": "B",
+"label": "B",
+"text": "public expenditure increases the necessity of increased revenue"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the Central Government’s economic activity to grow faster than that of subnational Governments"
+},
+{
+"id": "D",
+"label": "D",
+"text": "absolute level of public expenditure increases"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Peacock and Wiseman's concentration effect is the tendency for the economic activity of the central government to grow faster than that of state and local governments, especially after social upheavals. The displacement effect, by contrast, describes the step-like rise in spending.",
+"unitId": "ugc-p2-001-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q029",
+"number": 29,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A tax imposed upon monopoly profits",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "can be shifted forward"
+},
+{
+"id": "B",
+"label": "B",
+"text": "can be shifted backward"
+},
+{
+"id": "C",
+"label": "C",
+"text": "can be shifted both forward and backward"
+},
+{
+"id": "D",
+"label": "D",
+"text": "cannot be shifted"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A monopolist already sets the profit-maximising price and output, where MR = MC. A lump-sum tax on profits does not change MR or MC, so price and output stay the same and the tax cannot be shifted.",
+"unitId": "ugc-p2-001-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q030",
+"number": 30,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The plan expenditure on Revenue Account of the Union Government includes\nI. Economic Services\nII. Social and community services\nIII. Grants-in-aid to States and Union Territories\nIV. Loans and Advances to finance public enterprises\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, II and III are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, II and IV are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, II, III and IV are correct."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the Union budget classification of the time, plan expenditure on revenue account covered economic services, social and community services, and plan grants to States and Union Territories. Loans and advances to public enterprises are capital-account items.",
+"unitId": "ugc-p2-001-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q031",
+"number": 31,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Debt obligations of Government of India (Government liabilities)\nI. State Provident Funds\nII. Small Savings\nIII. Reserve Funds and Deposits\nIV. Consolidated Fund of India\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "II and III are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, II and III are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "II, III and IV are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, III and IV are correct."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The Union government's liabilities in the public account include State Provident Funds, small savings deposits, and reserve funds and deposits. The Consolidated Fund of India is the government's main account, not a debt obligation.",
+"unitId": "ugc-p2-001-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q032",
+"number": 32,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "sequence",
+"text": "Identify the chronology of the following Committees on tax reforms in India :\nI. Committee on Taxation of Agricultural Income and Wealth\nII. Kaldor Proposal for Tax Reform in India\nIII. Taskforces on Direct and Indirect Taxes\nIV. Direct Taxes Administration Enquiry Committee\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "II, I, IV, III"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II, IV, I, III"
+},
+{
+"id": "C",
+"label": "C",
+"text": "II, III, I, IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, III, IV, II"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Kaldor's proposals for Indian tax reform came in 1956, the Direct Taxes Administration Enquiry Committee in 1958–59, the K.N. Raj Committee on Taxation of Agricultural Income and Wealth in 1972, and the Kelkar task forces on direct and indirect taxes in 2002. The order is II, IV, I, III.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q033",
+"number": 33,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following are the role of Finance Commissions in India ?\nI. To make recommendations on the distribution of tax proceeds between Centre and States.\nII. To make Recommendations on levying, removing or restructuring of taxes.\nIII. To recommend Grants-in-aid under Article 275 of the Constitution\nIV. To recommend plan and other grants under Article 282 of the Constitution\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II are correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I and III are correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, III and IV are correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "All are correct."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Under Article 280, the Finance Commission recommends how net tax proceeds are shared between the Centre and the States and the grants-in-aid to States under Article 275. Discretionary plan grants under Article 282 and decisions on levying or restructuring taxes are outside its mandate.",
+"unitId": "ugc-p2-001-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q034",
+"number": 34,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Under a managed floating exchange rate system, the nation’s monetary authorities intervene in foreign exchange markets to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "smooth out short-run and long-run fluctuations in exchange rates"
+},
+{
+"id": "B",
+"label": "B",
+"text": "keep exchange rates fixed among a group of nations"
+},
+{
+"id": "C",
+"label": "C",
+"text": "smooth out short-run fluctuations in exchange rates"
+},
+{
+"id": "D",
+"label": "D",
+"text": "keep exchange rates flexible"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under managed floating, the exchange rate is mainly market-determined, but the monetary authorities intervene to smooth out short-run fluctuations without trying to resist long-run trends.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q035",
+"number": 35,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Euro currency market is a part of a larger global market known as Eurodollar market.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Above statement is correct."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Above statement is not correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Above statement is partially correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Above statement is partially incorrect."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The relationship is the other way round: the Eurodollar market (dollar deposits held outside the US) is part of the larger Eurocurrency market, which covers deposits in any currency held outside its country of issue. So the statement is not correct.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q036",
+"number": 36,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match the following :\nList – I | List – II\na. WTO | 1. Provide finance to correct disequilibrium in balance of payments.\nb. IMF | 2. Generally forbids the use of quantitative restrictions in trade.\nc. SAARC | 3. Sanction of soft loans\nd. IDA | 4. Promotes trade among South Asian Countries\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 2 3 4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2 3 4 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2 1 4 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "3 2 4 1"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The WTO (like GATT) generally prohibits quantitative restrictions on trade; the IMF provides finance to correct balance-of-payments disequilibrium; SAARC promotes trade among South Asian countries; and IDA, the World Bank's soft-loan window, gives concessional loans. So a-2, b-1, c-4, d-3.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q037",
+"number": 37,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A sudden shift from import tariffs to free trade may induce short term unemployment in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "import competing industries"
+},
+{
+"id": "B",
+"label": "B",
+"text": "industries that are only exporters"
+},
+{
+"id": "C",
+"label": "C",
+"text": "industries that sell domestically as well as export"
+},
+{
+"id": "D",
+"label": "D",
+"text": "industries that neither import nor export"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Removing tariffs exposes import-competing industries to cheaper foreign goods. Their output falls and workers are laid off until resources shift to export or other sectors, so short-term unemployment arises there.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q038",
+"number": 38,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The immediate cause for the collapse of the Bretton woods system was",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the expectation that the U.S.A. would soon be forced to devalue the dollar"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the massive flight of liquid capital from the U.S.A."
+},
+{
+"id": "C",
+"label": "C",
+"text": "the attempt by three small European Central Banks to convert part of their dollar holding into gold at the Federal Reserve Bank."
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In Salvatore's account, the collapse of Bretton Woods in 1971 followed from expectations that the US would devalue the dollar, the resulting massive flight of liquid capital from the US, and attempts by some European central banks to convert dollars into gold at the Federal Reserve. All three together made up the immediate cause.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q039",
+"number": 39,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A feasible effect of international trade is that",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a monopoly in the home market becomes an oligopoly in the world market"
+},
+{
+"id": "B",
+"label": "B",
+"text": "an oligopoly in the home market becomes a monopoly in the world market"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a purely competitive firm in the home market becomes an oligopolist"
+},
+{
+"id": "D",
+"label": "D",
+"text": "a purely competitive firm in the home market becomes a monopolist"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Opening to trade exposes a firm that is a monopolist at home to foreign rivals. It then becomes one of a few sellers, an oligopolist, in the world market. Trade increases competition rather than reducing it.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q040",
+"number": 40,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The European Union has achieved all of the following, except",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "adopted a common fiscal policy for member nations"
+},
+{
+"id": "B",
+"label": "B",
+"text": "established a common system of agricultural price supports"
+},
+{
+"id": "C",
+"label": "C",
+"text": "disbanded all tariffs between its member countries"
+},
+{
+"id": "D",
+"label": "D",
+"text": "levied common tariffs on products imported from non-members"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The EU set up a customs union, with internal tariffs removed and a common external tariff, and a common agricultural policy with price supports. It has not adopted a common fiscal policy: taxation and budgets remain with member states.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q041",
+"number": 41,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A Foreign Trade Zone (FTZ) is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a regional area within which trade with foreign nations is allowed"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a free trade agreement among several nations"
+},
+{
+"id": "C",
+"label": "C",
+"text": "designed to promote exports by deferring import duties on intermediate inputs and waving such duties if the final product is re-exported rather than sold domestically"
+},
+{
+"id": "D",
+"label": "D",
+"text": "designed to limit exports of manufactured goods by placing import taxes on goods made within the zone"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A foreign trade zone is an area where imported intermediate inputs can enter without paying customs duty. Duties are deferred, and waived if the final product is re-exported rather than sold domestically. The aim is to promote exports.",
+"unitId": "ugc-p2-001-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q042",
+"number": 42,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The formula that shows the correct relationship between\nI. The supply of high powered money (H)\nII. The currency (C)\nIII. The money supply (M)\nIV. Required Reserves (RR)\nV. Excess Reserves (ER)\nVI. Demand deposits (D), is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "M/H = (D + C)/(C + RR + ER)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "H/M = (D + C)/(C + RR + ER)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "M/(D + C) = (C + RR + ER)/H"
+},
+{
+"id": "D",
+"label": "D",
+"text": "H/M = (C + RR + ER)/D"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Money supply is M = C + D and high-powered money is H = C + RR + ER. So the money multiplier is M/H = (D + C)/(C + RR + ER).",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q043",
+"number": 43,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following will act as the ‘lender of intermediate resort’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "RBI"
+},
+{
+"id": "B",
+"label": "B",
+"text": "NABARD"
+},
+{
+"id": "C",
+"label": "C",
+"text": "SBI"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives SBI. In Indian banking literature the RBI is the lender of last resort, while the State Bank of India, as the largest commercial bank and banker to other banks, is described as the 'lender of intermediate resort'.",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q044",
+"number": 44,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "According to Gurley and shaw, the various substitutes of currency and commercial bank demand deposits should be assigned different weights according to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "their degree of replacement"
+},
+{
+"id": "B",
+"label": "B",
+"text": "their degree of substitutability"
+},
+{
+"id": "C",
+"label": "C",
+"text": "their share in the money market"
+},
+{
+"id": "D",
+"label": "D",
+"text": "their share in money supply"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Gurley and Shaw argued that near-money assets issued by non-bank financial intermediaries are close substitutes for money. In measuring money they should be weighted according to their degree of substitutability with currency and demand deposits.",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q045",
+"number": 45,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "assertion-reason",
+"text": "Assertion (A) : Primary financial markets deals in new financial claims.\nReason (R) : It mobilises savings and supplies new capital to the business units.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both (A) and (R) are correct and (R) is not a correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The primary (new issues) market deals in newly issued securities. Because it handles fresh claims, it channels savings directly into new capital for business, so the official key treats R as explaining A.",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q046",
+"number": 46,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Margin requirement specified under which instruments of monetary policy ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Variable Reserve Requirement"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Statutory Liquidity Requirement"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Selective Credit Controls"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Open Market Operations"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Margin requirements, the gap between a loan and the value of the security pledged, are a selective (qualitative) credit control. They regulate credit for particular purposes rather than the overall volume of credit.",
+"unitId": "ugc-p2-001-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q047",
+"number": 47,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "As per Micro, Small and Medium Enterprise Development Act, 2006, Medium Enterprises are defined as those with investments :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "< 25 lakhs"
+},
+{
+"id": "B",
+"label": "B",
+"text": "25 lakhs to 5 crores"
+},
+{
+"id": "C",
+"label": "C",
+"text": "5 crores to 10 crores"
+},
+{
+"id": "D",
+"label": "D",
+"text": "> 10 crores"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under the MSMED Act, 2006, a medium manufacturing enterprise was one with investment in plant and machinery of more than Rs 5 crore and up to Rs 10 crore. Micro meant up to Rs 25 lakh and small Rs 25 lakh to 5 crore.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q048",
+"number": 48,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Theory of Industrial Location is associated with the names of\nI. Losch\nII. Weber\nIII. Christaller\nIV. Lerner\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I & II"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I only"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, II and III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, II, III and IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The theory of industrial location is associated with Alfred Weber (least-cost location), August Lösch (market areas) and Walter Christaller (central place theory). Lerner is known for the Lerner index of monopoly power, not location theory.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q049",
+"number": 49,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The Committees related to industrial licensing policy are\nI. Arjun Sengupta Committee\nII. D.G. Karve Committee\nIII. Subimal Dutt Committee\nIV. R.K. Hazari Committee\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II and III"
+},
+{
+"id": "C",
+"label": "C",
+"text": "III and IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, II and III"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Industrial licensing policy was reviewed by the R.K. Hazari Committee (1967) and the Industrial Licensing Policy Inquiry Committee headed by Subimal Dutt (1969). The D.G. Karve Committee dealt with village and small industries, and the Arjun Sengupta Committee with public sector enterprises.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q050",
+"number": 50,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which Industrial Policy Resolution gave the public sector a strategic role in the Indian Economy ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1948"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1956"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1977"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1980"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Industrial Policy Resolution of 1956 reserved Schedule A industries for the state. It gave the public sector the strategic, commanding-heights role in line with the socialistic pattern of society.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q051",
+"number": 51,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Average industrial growth rate during Tenth Plan period was",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "5.3%"
+},
+{
+"id": "B",
+"label": "B",
+"text": "8.8%"
+},
+{
+"id": "C",
+"label": "C",
+"text": "10.2%"
+},
+{
+"id": "D",
+"label": "D",
+"text": "15.3%"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.51",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives 8.8%. Industrial growth picked up strongly in the later years of the Tenth Plan (2002–07), and the period average is reported as about 8–9% per year.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q052",
+"number": 52,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Suggest the correct choices about the nature of the Environmental Economics :\nI. Nature of Market failure is similar to public goods under public finance.\nII. Willingness to pay can be negative.\nIII. It deals for items which are not used.\nIV. It deals for items which are used.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I, II, III & IV"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, II & III"
+},
+{
+"id": "C",
+"label": "C",
+"text": "II, III & IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "II & IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.52",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key gives II, III and IV. Environmental valuation uses willingness to pay, which can be negative for environmental 'bads'. It covers non-use values (existence and option values) as well as use values. The key does not accept statement I as describing environmental economics.",
+"unitId": "ugc-p2-001-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q053",
+"number": 53,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following methods would be used for estimation of price change of a house due to either pollution or good environment like existence of park and scenic beauty ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hedonic Method"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Contingent Valuation Method"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Externality Effects"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.53",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The hedonic pricing method uses differences in house prices to infer the value of environmental attributes such as pollution, parks or scenic views. Contingent valuation instead asks people directly what they are willing to pay.",
+"unitId": "ugc-p2-001-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q054",
+"number": 54,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "In a life table which of the following does not fit ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "There are eight columns in a life table."
+},
+{
+"id": "B",
+"label": "B",
+"text": "It tells the age-specific mortality rate."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Age-specific birth rate can be derived from a life table."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Age-specific life expectancy can be estimated"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.54",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A life table records mortality: age-specific death probabilities, survivors, person-years lived and life expectancy at each age, usually in about eight columns. It has no information on fertility, so age-specific birth rates cannot be derived from it.",
+"unitId": "ugc-p2-001-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q055",
+"number": 55,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Optimum theory of population tells about the relationship between",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Population and food supply"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Population and overall resources"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Dependent population and working population"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Present population and growth rate of population"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.55",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The optimum theory of population (Cannan, Robbins) relates the size of the population to the country's overall resources and technology. The optimum is the population at which per capita income is at its maximum.",
+"unitId": "ugc-p2-001-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q056",
+"number": 56,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "What is meant by ‘population neutralism’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Impact of population growth on economic growth is negligible."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Growth rate of population is hovering around stationary population."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Impact of population growth on food supply is neutral."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Due to population growth, change in age structure is almost neutral."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.56",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Population neutralism is the view, backed by cross-country studies, that population growth has no significant net effect, positive or negative, on economic growth.",
+"unitId": "ugc-p2-001-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q057",
+"number": 57,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "What is the essence of wage goods model explained by Professor P.R. Brahmananda in the Indian economy context ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "It tells about low wage rate in the agriculture."
+},
+{
+"id": "B",
+"label": "B",
+"text": "It tells about low wage rate for labour in the economy."
+},
+{
+"id": "C",
+"label": "C",
+"text": "It tells about shift of labour from agriculture to industry."
+},
+{
+"id": "D",
+"label": "D",
+"text": "It tells about the impact of the shortage of food items on the wage rate and growth rate of the economy."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.57",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Brahmananda and Vakil's wage-goods model holds that the supply of wage goods, mainly food, is the binding constraint on development in India. Food shortages push up wages and limit employment and the rate of growth.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q058",
+"number": 58,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match the highest crop production states given in List – I with List – II from the given code :\nList – I (States) | List – II (Highest crop production)\na. West Bengal | 1. Total course cereals\nb. Uttar Pradesh | 2. Rice\nc. Maharashtra | 3. Potato\nd. Gujarat | 4. Groundnut\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2 3 1 4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3 2 1 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4 2 3 1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1 3 4 2"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.58",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "At the time, West Bengal led in rice, Uttar Pradesh in potato, Maharashtra in coarse cereals, and Gujarat in groundnut. So a-2, b-3, c-1, d-4.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q059",
+"number": 59,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "About minimum support price, find out the correct combinations :\nI. If market price is higher, farmers will sell to the government.\nII. It ensures minimum assured price for the produce of the farmers.\nIII. It helps in food security mission.\nIV. This is highly rewarding to farmers because they earn huge profits on their produce.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I, II & IV"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II, III & IV"
+},
+{
+"id": "C",
+"label": "C",
+"text": "II & III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "II & IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.59",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The minimum support price guarantees farmers a floor price for their produce (II). Procurement at MSP builds the buffer stocks used for food security (III). Farmers sell to the government only when the market price falls below MSP, and MSP does not guarantee huge profits, so I and IV are wrong.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q060",
+"number": 60,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the followings have been important in growth of rice and wheat output in India after initiating green revolution programme ?\nI. Changes in cropping pattern\nII. Improved yields\nIII. Crop insurance\nIV. Increased area under cultivation\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "II, III & IV"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, II & IV"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, II & III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, III & IV"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.60",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key credits post-Green Revolution growth in rice and wheat output to changes in cropping pattern, higher yields from HYV seeds, irrigation and fertiliser, and expansion of the area under these crops. Crop insurance played no significant role.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q061",
+"number": 61,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "‘Green agriculture’ involves",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "organic farming and emphasis on horticulture"
+},
+{
+"id": "B",
+"label": "B",
+"text": "avoiding pesticides, chemical fertilizers while focussing on horticulture and floriculture"
+},
+{
+"id": "C",
+"label": "C",
+"text": "integrated pest management, integrated nutrient supply and integrated natural resource management"
+},
+{
+"id": "D",
+"label": "D",
+"text": "emphasis on food crops, horticulture and floriculture"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.61",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Green agriculture refers to sustainable farming that combines integrated pest management, integrated nutrient supply (mixing organic and chemical sources) and integrated management of natural resources such as soil and water.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q062",
+"number": 62,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The average cost function is given as AC = (1/3)x² – 10x + 9. The level of output at which average cost is equal to marginal cost is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "18"
+},
+{
+"id": "B",
+"label": "B",
+"text": "12"
+},
+{
+"id": "C",
+"label": "C",
+"text": "15"
+},
+{
+"id": "D",
+"label": "D",
+"text": "21"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.62",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "TC = x·AC = x³/3 – 10x² + 9x, so MC = x² – 20x + 9. Setting AC = MC gives (2/3)x² = 10x, so x = 15, which is where AC is at its minimum.",
+"unitId": "ugc-p2-001-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q063",
+"number": 63,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The demand and supply functions are given as : Pα = 30 – 5x and Ps = 3x – 10 respectively (x = quantity). The consumer surplus is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "125"
+},
+{
+"id": "B",
+"label": "B",
+"text": "– 62.5"
+},
+{
+"id": "C",
+"label": "C",
+"text": "62.5"
+},
+{
+"id": "D",
+"label": "D",
+"text": "–125"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.63",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Equilibrium is where 30 – 5x = 3x – 10, so x = 5 and P = 5. Consumer surplus is the area under the demand curve above price: ½ × 5 × (30 – 5) = 62.5.",
+"unitId": "ugc-p2-001-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q064",
+"number": 64,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The linear programming problem specified as\nMax : Z = 3x1 + 5x2 + 10x3\nSub to: x1 + x2 + x3 ≤ 100\n9x1 + x2 + 8x3 ≤ 95\nx1 + 8x2 + 3x3 ≤ 60\n2x1 + 7x2 + x3 ≤ 150\nand x1 ≥ 0, x2 < 0 and x3 > 0 has",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a feasible solution"
+},
+{
+"id": "B",
+"label": "B",
+"text": "an optimal solution"
+},
+{
+"id": "C",
+"label": "C",
+"text": "multiple solutions"
+},
+{
+"id": "D",
+"label": "D",
+"text": "no solutions"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.64",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key gives 'no solutions'. The reasoning behind it is that the conditions x2 < 0 and x3 > 0 violate the standard non-negativity requirements (≥ 0) of a linear programming problem. So the problem as specified is not a proper LP and has no admissible solution.",
+"unitId": "ugc-p2-001-u04",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "The constraints admit feasible points (e.g. x1 = 0, x2 = –1, x3 = 1), so 'no solutions' is literally false. Because the strict inequalities x2 < 0 and x3 > 0 mean the supremum (x2 → 0) is never attained, the problem has no optimal solution, and option A (a feasible solution) appears mathematically correct."
+},
+{
+"id": "ugc-2014-06-p3-001-q065",
+"number": 65,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The estimated regression equation of a firm producing scooter tyres is :\nln y = – 3.56 + 0.31 ln X1 – 0.05 ln X2 + 0.53 ln X3 + 0.37 ln X4, R̄² = 0.89 (Y = output and X1 to X4 are factor inputs).\nAssuming that all the estimated parameters are statistically significant from zero, the firm has",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "constant returns to scale"
+},
+{
+"id": "B",
+"label": "B",
+"text": "decreasing returns to scale"
+},
+{
+"id": "C",
+"label": "C",
+"text": "increasing returns to scale"
+},
+{
+"id": "D",
+"label": "D",
+"text": "neutral returns to scale"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.65",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In a log-linear (Cobb-Douglas) production function the slope coefficients are output elasticities, and their sum gives returns to scale. 0.31 – 0.05 + 0.53 + 0.37 = 1.16 > 1, so the firm has increasing returns to scale.",
+"unitId": "ugc-p2-001-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q066",
+"number": 66,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The test statistic used to test the significance of the adjusted coefficient of multiple determination (R̄²) is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "t–test"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Z–test"
+},
+{
+"id": "C",
+"label": "C",
+"text": "χ²–test"
+},
+{
+"id": "D",
+"label": "D",
+"text": "F–test"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.66",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The overall significance of a multiple regression, and so of R² and R̄², is tested with the F statistic F = [R²/(k – 1)]/[(1 – R²)/(n – k)]. The t-test is used for individual coefficients.",
+"unitId": "ugc-p2-001-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q067",
+"number": 67,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Given that the CES production function as :\nY = A[αL^(–β) + (1 – α) K^(–β)]^(–γ/β)\nMatch List – I with List – II and select the answer from the codes given below :\nList – I | List – II\na. A | 1. Factor intensity\nb. α | 2. Elasticity of substitution\nc. β | 3. Factor homogeneity\nd. γ | 4. Efficiency parameter\nCodes :\n   a b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 4 2 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2 4 1 3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1 2 3 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1 4 3 2"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.67",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "This question was dropped in the official key. In the CES function, A is the efficiency parameter, α the distribution (factor-intensity) parameter, β the substitution parameter that determines the elasticity of substitution, and γ the degree of homogeneity. That is a-4, b-1, c-2, d-3, which matches none of the codes.",
+"unitId": "ugc-p2-001-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q068",
+"number": 68,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The technique used to estimate the over-identified system of simultaneous equations is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "ordinary least squares"
+},
+{
+"id": "B",
+"label": "B",
+"text": "maximum likelihood"
+},
+{
+"id": "C",
+"label": "C",
+"text": "limited information maximum likelihood"
+},
+{
+"id": "D",
+"label": "D",
+"text": "two stage least squares"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.68",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "For over-identified equations indirect least squares gives no unique estimates, so two-stage least squares is the standard method. It replaces endogenous regressors with their fitted values from the reduced form.",
+"unitId": "ugc-p2-001-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q069",
+"number": 69,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following assumptions are required to show the consistency, unbiasedness and efficiency of the OLS estimates\nI. E (νt) = 0\nII. Var (νt) = σ²\nIII. cov (νt, νt – j) = 0 for all values of j ≠ 0\nIV. νt ~ N(0, σ²)\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "II and IV only."
+},
+{
+"id": "B",
+"label": "B",
+"text": "I and III only."
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, II and III only."
+},
+{
+"id": "D",
+"label": "D",
+"text": "All the above four"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.69",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The official key includes all four assumptions. Zero mean, homoscedasticity and no autocorrelation give unbiasedness, consistency and BLUE efficiency (Gauss–Markov). Normality of the errors is added so that OLS is efficient among all unbiased estimators (it coincides with maximum likelihood) and so that the usual t and F tests are valid.",
+"unitId": "ugc-p2-001-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q070",
+"number": 70,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The sources of auto correlation among the following are :\nI. Omitted explanatory variables\nII. Interpolation in the statistical observation\nIII. Mis-specification of the true random term ‘ν’\nIV. Economic variables to move together over time\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II only"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I, II and III only"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, III and IV only"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.70",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key lists omitted explanatory variables, interpolation or smoothing of data, and mis-specification of the true random term as sources of autocorrelation. These are the standard textbook (Koutsoyiannis) list.",
+"unitId": "ugc-p2-001-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q071",
+"number": 71,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "sequence",
+"text": "Arrange the following sub-sectors of the services sector of the Indian economy in ascending order of their contributions to the GDP in recent years :\nI. Trade, hotels and restaurants\nII. Transport, storage and communication\nIII. Financing, insurance, real estate and business services\nIV. Community, social and personal services\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I, II, III, IV"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II, IV, III, I"
+},
+{
+"id": "C",
+"label": "C",
+"text": "II, I, III, IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I, III, IV, II"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.71",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the national accounts of the time, transport, storage and communication had the smallest share among these services, followed by community, social and personal services, then financing, insurance, real estate and business services, with trade, hotels and restaurants the largest. The ascending order is II, IV, III, I.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q072",
+"number": 72,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following can be linked with those providing method for estimating black money in India ?\nI. Kaldor’s approach\nII. NIPFP method\nIII. O.P. Chopra’s method\nIV. Arjun Sengupta\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I, II & III"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II, III & IV"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I, III & IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I & II"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.72",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Estimates of black money in India were made by Kaldor (1956), by the NIPFP (1985) and by O.P. Chopra using a monetary approach. Arjun Sengupta is associated with reports on the unorganised sector, not black-money estimation.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q073",
+"number": 73,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "What is the share of single lane/intermediate lane in the total length of National Highways ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "12 percent"
+},
+{
+"id": "B",
+"label": "B",
+"text": "15 percent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "22 percent"
+},
+{
+"id": "D",
+"label": "D",
+"text": "29 percent"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.73",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key gives 22 percent. This figure comes from the Economic Survey data of the time on National Highways by lane width.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p3-001-q074",
+"number": 74,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "During which year, gross domestic savings of the public sector turned negative in the Indian economy ?\nI. 1990 – 91\nII. 1995 – 96\nIII. 1999 – 2000\nIV. 2002 – 2003\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II and III"
+},
+{
+"id": "C",
+"label": "C",
+"text": "III and IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I and IV"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.74",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Public sector saving in India was negative from about 1998–99 to 2002–03, mainly because of large government dissaving after the Fifth Pay Commission. So it was negative in 1999–2000 and 2002–03 but positive in 1990–91 and 1995–96.",
+"unitId": "ugc-p2-001-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"examId": "ugc-net",
+"subjectId": "ugc-p2-001",
+"paperId": "ugc-2014-06-p3-001",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"id": "ugc-2014-06-p3-001-q075",
+"number": 75,
+"page": 22,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"added-in-review"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper III (Economics / Rural Economics /Co-operation / Demography / Development Planning/ Development Studies / Econometrics/ Applied Economics/Development Eco./Business Economics), Set —, Q.75",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-III/J-01-14-III.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"page": 22
+},
+"text": "What has been the projected investment ratio for the infrastructure development for the Eleventh Five Year Plan of India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "5.43 percent"
+},
+{
+"id": "B",
+"label": "B",
+"text": "6.53 percent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "7.60 percent"
+},
+{
+"id": "D",
+"label": "D",
+"text": "9.34 percent"
+}
+],
+"passage": null,
+"unitId": "ugc-p2-001-u10",
+"difficulty": "medium",
+"explanation": "The Eleventh Plan projected infrastructure investment to rise from about 5% of GDP to about 9% by 2011–12, which averages about 7.6% of GDP over the Plan period.",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Missed by the parser (its text was merged into Q74); transcribed from page 22.",
+"verification": "verified-against-pdf"
+}
+],
+"answerKey": {
+"id": "ugc-2014-06-p3-001-key",
+"paperId": "ugc-2014-06-p3-001",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2014_2906_updatekeys/SC01_III.pdf",
+"answers": {
+"1": "C",
+"51": "B",
+"2": "B",
+"52": "C",
+"3": "D",
+"53": "A",
+"4": "A",
+"54": "C",
+"5": "C",
+"55": "B",
+"6": "B",
+"56": "A",
+"7": "A",
+"57": "D",
+"8": "D",
+"58": "A",
+"9": "B",
+"59": "C",
+"10": "A",
+"60": "B",
+"11": "B",
+"61": "C",
+"12": "B",
+"62": "C",
+"13": "B",
+"63": "C",
+"14": "A",
+"64": "D",
+"15": "C",
+"65": "C",
+"16": "A",
+"66": "D",
+"17": "A",
+"67": "*",
+"18": "C",
+"68": "D",
+"19": "A",
+"69": "D",
+"20": "B",
+"70": "B",
+"21": "C",
+"71": "B",
+"22": "C",
+"72": "A",
+"23": "C",
+"73": "C",
+"24": "B",
+"74": "C",
+"25": "B",
+"75": "C",
+"26": "A",
+"27": "C",
+"28": "C",
+"29": "D",
+"30": "B",
+"31": "B",
+"32": "B",
+"33": "B",
+"34": "C",
+"35": "B",
+"36": "C",
+"37": "A",
+"38": "D",
+"39": "A",
+"40": "A",
+"41": "C",
+"42": "A",
+"43": "C",
+"44": "B",
+"45": "A",
+"46": "C",
+"47": "C",
+"48": "C",
+"49": "C",
+"50": "B"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-22",
+"reviewed": 75,
+"verified": 75,
+"added": 1,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

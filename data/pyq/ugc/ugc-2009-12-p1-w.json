@@ -1,0 +1,3559 @@
+{
+"paperId": "ugc-2009-12-p1-w",
+"catalog": {
+"id": "ugc-2009-12-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2009-12",
+"cycle": "December 2009",
+"year": 2009,
+"month": 12,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_dec2009.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2009-12-p1-w-q001",
+"number": 1,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The University which telecasts interaction educational programmes through its own channel is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Osmania University"
+},
+{
+"id": "B",
+"label": "B",
+"text": "University of Pune"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Annamalai University"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indira Gandhi National Open University (IGNOU)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "IGNOU runs its own educational TV channel, Gyan Darshan, and the interactive Gyan Vani radio service, through which it telecasts interactive programmes such as teleconferences. The other universities did not have their own channel.",
+"topicId": "ugc-p1-u08-c03-t01",
+"chapterId": "ugc-p1-u08-c03",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q002",
+"number": 2,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following skills are needed for present day teacher to adjust effectively with the classroom teaching ?\n1. Knowledge of technology\n2. Use of technology in teaching learning\n3. Knowledge of students' needs\n4. Content mastery",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1 & 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2 & 3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2, 3 & 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2 & 4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "An effective present-day teacher must actually use technology in teaching-learning (not merely know about it), understand students' needs and have mastery over content. Option (C) combines all three practical skills; the other options leave out at least one essential element.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q003",
+"number": 3,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Who has signed an MOU for Accreditation of Teacher Education Institutions in India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "NAAC and UGC"
+},
+{
+"id": "B",
+"label": "B",
+"text": "NCTE and NAAC"
+},
+{
+"id": "C",
+"label": "C",
+"text": "UGC and NCTE"
+},
+{
+"id": "D",
+"label": "D",
+"text": "NCTE and IGNOU"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The National Council for Teacher Education (NCTE) and the National Assessment and Accreditation Council (NAAC) signed an MoU (2002) under which NAAC assesses and accredits teacher education institutions. UGC is a funding and regulatory body, not a party to this MoU.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q004",
+"number": 4,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The primary duty of the teacher is to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "raise the intellectual standard of the students"
+},
+{
+"id": "B",
+"label": "B",
+"text": "improve the physical standard of the students"
+},
+{
+"id": "C",
+"label": "C",
+"text": "help all round development of the students"
+},
+{
+"id": "D",
+"label": "D",
+"text": "imbibe value system in the students"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Education aims at the all-round (intellectual, physical, social, emotional and moral) development of the learner, so this is the teacher's primary duty. The other options each cover only one aspect of development.",
+"topicId": "ugc-p1-u01-c01-t01",
+"chapterId": "ugc-p1-u01-c01",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q005",
+"number": 5,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Micro teaching is more effective",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "during the preparation for teaching-practice"
+},
+{
+"id": "B",
+"label": "B",
+"text": "during the teaching-practice"
+},
+{
+"id": "C",
+"label": "C",
+"text": "after the teaching-practice"
+},
+{
+"id": "D",
+"label": "D",
+"text": "always"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Micro-teaching is a scaled-down teaching technique used to train pupil-teachers in specific skills before they face real classes. It is therefore most effective during the preparation for teaching practice.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q006",
+"number": 6,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "What quality the students like the most in a teacher ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Idealist philosophy"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Compassion"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Discipline"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Entertaining"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Students value a teacher who is caring, empathetic and understanding, i.e. compassionate. Discipline and an entertaining style may help, but compassion is the quality most consistently liked by students.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "A null hypothesis is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "when there is no difference between the variables"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the same as research hypothesis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "subjective in nature"
+},
+{
+"id": "D",
+"label": "D",
+"text": "when there is difference between the variables"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A null hypothesis (H0) states that there is no difference or no relationship between the variables; it is what statistical tests try to reject. The research (alternative) hypothesis states that a difference exists, so (B) and (D) are wrong.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The research which is exploring new facts through the study of the past is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Philosophical research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Historical research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Mythological research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Content analysis"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Historical research studies past events, records and sources to discover new facts and interpret them. Philosophical research examines concepts and values, not past events.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Action research is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "An applied research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A research carried out to solve immediate problems"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A longitudinal research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Simulative research"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Action research is carried out by practitioners to solve immediate, practical problems in their own setting (e.g. a classroom). It is short-term, not longitudinal or simulative; though applied in nature, its defining feature is solving immediate problems.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q010",
+"number": 10,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The process not needed in Experimental Researches is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Observation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Manipulation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Controlling"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Content Analysis"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Experimental research requires manipulation of the independent variable, control of extraneous variables and observation of the effect. Content analysis is a technique for analysing documents and communication, not a step of an experiment.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q011",
+"number": 11,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Manipulation is always a part of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Historical research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Fundamental research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Descriptive research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Experimental research"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Deliberate manipulation of the independent variable is the defining feature of experimental research. Historical and descriptive research study events or conditions as they are, without manipulating them.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which correlation co-efficient best explains the relationship between creativity and intelligence ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1.00"
+},
+{
+"id": "B",
+"label": "B",
+"text": "0.6"
+},
+{
+"id": "C",
+"label": "C",
+"text": "0.5"
+},
+{
+"id": "D",
+"label": "D",
+"text": "0.3"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Studies generally find only a low positive correlation between intelligence and creativity: high creativity needs a certain level of intelligence, but high intelligence does not guarantee creativity. A coefficient of about 0.3 reflects this weak relationship; 1.00 would mean a perfect relationship. Different sources quote different values, so this is a low-confidence suggestion.",
+"topicId": "ugc-p1-u02-c02-t02",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-12-p1-w-q013",
+"number": 13,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "comprehension",
+"text": "Which heading is more appropriate to assign to the above passage ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Wavell's Journal"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Role of Muslim League"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I.N.A. Trials"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Red Fort Prisoners"
+}
+],
+"passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The whole passage is about the British decision to try I.N.A. prisoners publicly, the Red Fort trial, the public reaction and its effect on the army. 'I.N.A. Trials' covers this; Wavell's Journal and the Muslim League are only mentioned in passing.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q014",
+"number": 14,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "comprehension",
+"text": "The trial of P.K. Sehgal, Shah Nawaz and Gurbaksh Singh Dhillon symbolises",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "communal harmony"
+},
+{
+"id": "B",
+"label": "B",
+"text": "threat to all religious persons"
+},
+{
+"id": "C",
+"label": "C",
+"text": "threat to persons fighting for the freedom"
+},
+{
+"id": "D",
+"label": "D",
+"text": "British reaction against the natives"
+}
+],
+"passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The three accused were a Hindu, a Muslim and a Sikh tried together, and the passage stresses that the sympathy for them 'cuts across communal barriers'. The trial therefore became a symbol of communal harmony.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q015",
+"number": 15,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "comprehension",
+"text": "I.N.A. stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Indian National Assembly"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Indian National Association"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Inter-national Association"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indian National Army"
+}
+],
+"passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "I.N.A. is the Indian National Army, formed to fight British rule and led by Subhas Chandra Bose; the Red Fort trials were of its officers.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q016",
+"number": 16,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "comprehension",
+"text": "'There has seldom been a matter which has attracted so much Indian Public Interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.'\nWho sympathises to whom and against whom ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Muslims sympathised with Shah Nawaz against the British"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hindus sympathised with P.K. Sehgal against the British"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sikhs sympathised with Gurbaksh Singh Dhillon against the British"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indians sympathised with the persons who were to be trialled"
+}
+],
+"passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Because the sympathy 'cuts across communal barriers', it was not Hindus, Muslims or Sikhs sympathising only with their co-religionists. Indians as a whole sympathised with all the accused who were to be tried.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q017",
+"number": 17,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "comprehension",
+"text": "The majority of people waiting for trial outside the Red Fort and criticising Jinnah were the",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hindus"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Muslims"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sikhs"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Hindus and Muslims both"
+}
+],
+"passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "B. Shiva Rao reported that a majority of the men awaiting trial in the Red Fort were Muslim and that some of them were bitter that Jinnah kept the Pakistan controversy alive. So the answer is Muslims.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "comprehension",
+"text": "The sympathy of Indian soldiers in uniform with the released I.N.A. prisoners at Lahore indicates",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Feeling of Nationalism and Fraternity"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Rebellious nature of Indian soldiers"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Simply to participate in the reception party"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": "The decisive shift in British Policy really came about under mass pressure in the autumn and winter of 1945 to 46 – the months which Perderel Moon while editing Wavell's Journal has perceptively described as 'The Edge of a Volcano'. Very foolishly, the British initially decided to hold public trials of several hundreds of the 20,000 I.N.A. prisoners (as well as dismissing from service and detaining without trial no less than 7,000). They compounded the folly by holding the first trial in the Red Fort, Delhi in November 1945, and putting on the dock together a Hindu, a Muslim and a Sikh (P.K. Sehgal, Shah Nawaz, Gurbaksh Singh Dhillon). Bhulabhai Desai, Tejbahadur Sapru and Nehru appeared for the defence (the latter putting on his barrister's gown after 25 years), and the Muslim League also joined the countrywide protest. On 20 November, an Intelligence Bureau note admitted that \"there has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy … this particular brand of sympathy cuts across communal barriers.' A journalist (B. Shiva Rao) visiting the Red Fort prisoners on the same day reported that 'There is not the slightest feeling among them of Hindu and Muslim … A majority of the men now awaiting trial in the Red Fort is Muslim. Some of these men are bitter that Mr. Jinnah is keeping alive a controversy about Pakistan.' The British became extremely nervous about the I.N.A. spirit spreading to the Indian Army, and in January the Punjab Governor reported that a Lahore reception for released I.N.A. prisoners had been attended by Indian soldiers in uniform.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Soldiers of the British Indian Army openly attending a reception for released I.N.A. men showed that the nationalist I.N.A. spirit and a sense of brotherhood were spreading to the army, which is why the British were nervous. It reflects nationalism and fraternity rather than mere participation in a party.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q019",
+"number": 19,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The country which has the distinction of having the two largest circulated newspapers in the world is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Great Britain"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The United States"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Japan"
+},
+{
+"id": "D",
+"label": "D",
+"text": "China"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Japan's Yomiuri Shimbun and Asahi Shimbun were the two largest-circulated newspapers in the world at the time of this exam, each with daily circulations of around 8-10 million copies.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q020",
+"number": 20,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The chronological order of non-verbal communication is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Signs, symbols, codes, colours"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Symbols, codes, signs, colours"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Colours, signs, codes, symbols"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Codes, colours, symbols, signs"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the evolution of human non-verbal communication, simple signs came first, followed by symbols, then organised codes, with the use of colours as a later refinement. This sequence matches option (A). The ordering is not standard textbook content, so the suggestion is low-confidence.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-12-p1-w-q021",
+"number": 21,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following statements is not connected with communication ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Medium is the message."
+},
+{
+"id": "B",
+"label": "B",
+"text": "The world is an electronic cocoon."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Information is power."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Telepathy is technological."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'The medium is the message' (Marshall McLuhan), 'the world is an electronic cocoon' and 'information is power' are well-known ideas about communication and media. Telepathy is supposed mind-to-mind contact without any medium, so calling it technological has nothing to do with communication theory.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q022",
+"number": 22,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Communication becomes circular when",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the decoder becomes an encoder"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the feedback is absent"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the source is credible"
+},
+{
+"id": "D",
+"label": "D",
+"text": "the channel is clear"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the circular (e.g. Osgood-Schramm) model, the receiver decodes the message and then becomes an encoder by sending feedback, so the roles keep alternating. Without feedback communication is linear, so (B) is the opposite.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q023",
+"number": 23,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The site that played a major role during the terrorist attack on Mumbai (26/11) in 2008 was",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Orkut"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Facebook"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Amazon.com"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Twitter"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "During the 26/11 Mumbai attacks, Twitter was widely used by eyewitnesses to post real-time updates, appeals for blood donors and helpline numbers, and it was noted worldwide as a key information source. Orkut and Facebook were less central at the time.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q024",
+"number": 24,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "assertion-reason",
+"text": "Assertion (A) : For an effective classroom communication at times it is desirable to use the projection technology.\nReason (R) : Using the projection technology facilitates extensive coverage of course contents.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are true, and (R) is the correct explanation."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both (A) and (R) are true, but (R) is not the correct explanation."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is true, but (R) is false."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(A) is false, but (R) is true."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Projection technology (slides, projectors) is useful at times for effective classroom communication, so (A) is true. It also lets the teacher present more content clearly in less time, which explains why it is desirable, so (R) is true and explains (A). Some argue that coverage is not the main reason for effective communication, which would make (B) the answer, so confidence is low.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-12-p1-w-q025",
+"number": 25,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "January 1, 1995 was a Sunday. What day of the week lies on January 1, 1996 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Sunday"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Monday"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Wednesday"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Saturday"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "1995 is not a leap year, so it has 365 days = 52 weeks + 1 odd day. Therefore 1 January 1996 falls one day after Sunday, i.e. on Monday.",
+"topicId": "ugc-p1-u05-c01-t01",
+"chapterId": "ugc-p1-u05-c01",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q026",
+"number": 26,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "When an error of 1% is made in the length and breadth of a rectangle, the percentage error (%) in the area of a rectangle will be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "0"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Area = length × breadth, so with both 1% too large the area becomes 1.01 × 1.01 = 1.0201 times, an error of about 2% (2.01%). If one error were positive and the other negative the error would be nearly 0, but the usual reading is the same-direction error, giving 2.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q027",
+"number": 27,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "sequence",
+"text": "The next number in the series 2, 5, 9, 19, 37, ? will be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "74"
+},
+{
+"id": "B",
+"label": "B",
+"text": "75"
+},
+{
+"id": "C",
+"label": "C",
+"text": "76"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Each term is double the previous one, alternately plus 1 and minus 1: 2×2+1=5, 5×2-1=9, 9×2+1=19, 19×2-1=37, so the next is 37×2+1=75.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q028",
+"number": 28,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "There are 10 true-false questions in an examination. Then these questions can be answered in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "20 ways"
+},
+{
+"id": "B",
+"label": "B",
+"text": "100 ways"
+},
+{
+"id": "C",
+"label": "C",
+"text": "240 ways"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1024 ways"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each question can be answered in 2 ways (true or false), and the choices are independent, so the total number of ways is 2^10 = 1024.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q029",
+"number": 29,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "sequence",
+"text": "What will be the next term in the following ?\nDCXW, FEVU, HGTS, ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "AKPO"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ABYZ"
+},
+{
+"id": "C",
+"label": "C",
+"text": "JIRQ"
+},
+{
+"id": "D",
+"label": "D",
+"text": "LMRS"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The first pair moves forward by two letters each time (DC, FE, HG, so next JI) and the second pair moves backward by two (XW, VU, TS, so next RQ). The next term is JIRQ.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q030",
+"number": 30,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Three individuals X, Y, Z hired a car on a sharing basis and paid Rs. 1,040. They used it for 7, 8, 11 hours, respectively. What are the charges paid by Y ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Rs. 290"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Rs. 320"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Rs. 360"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Rs. 440"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The fare is shared in the ratio of hours used, 7 : 8 : 11 (total 26 parts). One part = 1040 ÷ 26 = Rs. 40, so Y pays 8 × 40 = Rs. 320.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q031",
+"number": 31,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Deductive argument involves",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "sufficient evidence"
+},
+{
+"id": "B",
+"label": "B",
+"text": "critical thinking"
+},
+{
+"id": "C",
+"label": "C",
+"text": "seeing logical relations"
+},
+{
+"id": "D",
+"label": "D",
+"text": "repeated observation"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Deduction draws a conclusion that follows necessarily from the premises, so it rests on seeing the logical relations between propositions. Repeated observation and gathering sufficient evidence belong to inductive reasoning.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q032",
+"number": 32,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Inductive reasoning is based on or presupposes",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "uniformity of nature"
+},
+{
+"id": "B",
+"label": "B",
+"text": "God created the world"
+},
+{
+"id": "C",
+"label": "C",
+"text": "unity of nature"
+},
+{
+"id": "D",
+"label": "D",
+"text": "laws of nature"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Induction generalises from observed cases to unobserved ones, which is justified only if nature behaves uniformly (the same cause produces the same effect). This principle of the uniformity of nature, together with causation, is the formal ground of induction (J.S. Mill).",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q033",
+"number": 33,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "To be critical, thinking must be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "practical"
+},
+{
+"id": "B",
+"label": "B",
+"text": "socially relevant"
+},
+{
+"id": "C",
+"label": "C",
+"text": "individually satisfying"
+},
+{
+"id": "D",
+"label": "D",
+"text": "analytical"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Critical thinking means examining claims and arguments carefully by analysing evidence, assumptions and reasoning. It must therefore be analytical; being practical, socially relevant or satisfying is not what makes thinking critical.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q034",
+"number": 34,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following is an analogous statement ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Man is like God"
+},
+{
+"id": "B",
+"label": "B",
+"text": "God is great"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Gandhiji is the Father of the Nation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Man is a rational being."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "An analogy draws a likeness between two different things, and 'Man is like God' explicitly compares man to God. The other statements simply attribute a quality or title to a subject; (C) is a metaphorical title rather than a stated comparison.",
+"topicId": "ugc-p1-u06-c03-t01",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q035",
+"number": 35,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "di",
+"text": "How many persons would be reading at least two newspapers ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "23"
+},
+{
+"id": "B",
+"label": "B",
+"text": "25"
+},
+{
+"id": "C",
+"label": "C",
+"text": "27"
+},
+{
+"id": "D",
+"label": "D",
+"text": "29"
+}
+],
+"passage": "Questions from 35 - 36 are based on the following diagram in which there are three intersecting circles. H representing The Hindu, I representing Indian Express and T representing The Times of India. A total of 50 persons were surveyed and the number in the Venn diagram indicates the number of persons reading the newspapers.\n[Venn diagram — numbers as printed in the regions: H only 3 | I only 4 | H and I only 12 | H, I and T 2 | H and T only 8 | I and T only 5 | T only 6 | outside all circles 10]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Persons reading at least two papers lie in the overlapping regions: 12 (H and I) + 8 (H and T) + 5 (I and T) + 2 (all three) = 27.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2009-12-p1-w-q036",
+"number": 36,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "di",
+"text": "How many persons would be reading almost two newspapers ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "23"
+},
+{
+"id": "B",
+"label": "B",
+"text": "25"
+},
+{
+"id": "C",
+"label": "C",
+"text": "27"
+},
+{
+"id": "D",
+"label": "D",
+"text": "48"
+}
+],
+"passage": "Questions from 35 - 36 are based on the following diagram in which there are three intersecting circles. H representing The Hindu, I representing Indian Express and T representing The Times of India. A total of 50 persons were surveyed and the number in the Venn diagram indicates the number of persons reading the newspapers.\n[Venn diagram — numbers as printed in the regions: H only 3 | I only 4 | H and I only 12 | H, I and T 2 | H and T only 8 | I and T only 5 | T only 6 | outside all circles 10]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Almost two' is evidently meant as 'at most two'. Everyone except the 2 persons reading all three papers reads at most two (including the 10 who read none), so 50 - 2 = 48. If non-readers were excluded the figure would be 38, which is not an option.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here. 'almost' is printed as such; it is read here as 'at most'."
+},
+{
+"id": "ugc-2009-12-p1-w-q037",
+"number": 37,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following graphs does not represent regular (periodic) behaviour of the variable f(t) ?\n[Four graphs of f(t) against t, numbered 1 to 4 — see original page]",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Graphs 1 (a wave), 2 (a triangular wave) and 4 (a square wave) repeat the same pattern at regular intervals and are periodic. Graph 3 stays at +1, dips to 0 once and returns, without repeating, so it does not show periodic behaviour.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t01",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q038",
+"number": 38,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "di",
+"text": "In which year total number of patients registered in hospital X and hospital Y was the maximum ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2003"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2004"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2005"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2006"
+}
+],
+"passage": "Study the following graph and answer the questions 38 to 40 :\n[Line graph: No. of Patients Registered vs Years, hospital X and hospital Y; values read from the plotted points]\nYear | hospital X | hospital Y\n2001 | 8,000 | 6,000\n2002 | 10,000 | 4,000\n2003 | 8,000 | 6,000\n2004 | 4,000 | 6,000\n2005 | 12,000 | 4,000\n2006 | 2,000 | 4,000",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Totals (X + Y) are 14,000 in 2003, 10,000 in 2004, 16,000 in 2005 and 6,000 in 2006. The maximum, 16,000, is in 2005.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2009-12-p1-w-q039",
+"number": 39,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "di",
+"text": "What is the maximum dispersion in the registration of patients in the two hospitals in a year ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "8000"
+},
+{
+"id": "B",
+"label": "B",
+"text": "6000"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4000"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2000"
+}
+],
+"passage": "Study the following graph and answer the questions 38 to 40 :\n[Line graph: No. of Patients Registered vs Years, hospital X and hospital Y; values read from the plotted points]\nYear | hospital X | hospital Y\n2001 | 8,000 | 6,000\n2002 | 10,000 | 4,000\n2003 | 8,000 | 6,000\n2004 | 4,000 | 6,000\n2005 | 12,000 | 4,000\n2006 | 2,000 | 4,000",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Taking dispersion as the gap between the two hospitals in the same year, the largest gap is in 2005: 12,000 (X) - 4,000 (Y) = 8,000. In other years the gap is 6,000 or less.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2009-12-p1-w-q040",
+"number": 40,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "di",
+"text": "In which year there was maximum decrease in registration of patients in hospital X ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2003"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2004"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2005"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2006"
+}
+],
+"passage": "Study the following graph and answer the questions 38 to 40 :\n[Line graph: No. of Patients Registered vs Years, hospital X and hospital Y; values read from the plotted points]\nYear | hospital X | hospital Y\n2001 | 8,000 | 6,000\n2002 | 10,000 | 4,000\n2003 | 8,000 | 6,000\n2004 | 4,000 | 6,000\n2005 | 12,000 | 4,000\n2006 | 2,000 | 4,000",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Hospital X fell from 12,000 in 2005 to 2,000 in 2006, a drop of 10,000, the largest decrease. The drop in 2004 (8,000 to 4,000) was only 4,000, and 2005 was an increase.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The booklet also prints, on pages 16-18, a separate passage (on London's population growth) with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+},
+{
+"id": "ugc-2009-12-p1-w-q041",
+"number": 41,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following sources of data is not based on primary data collection ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Census of India"
+},
+{
+"id": "B",
+"label": "B",
+"text": "National Sample Survey"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Statistical Abstracts of India"
+},
+{
+"id": "D",
+"label": "D",
+"text": "National Family Health Survey"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Census, NSS and NFHS collect data directly from households through enumeration or surveys, i.e. primary data. The Statistical Abstract of India compiles figures already collected by various agencies, so it is a secondary source.",
+"topicId": "ugc-p1-u07-c01-t01",
+"chapterId": "ugc-p1-u07-c01",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q042",
+"number": 42,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the four data sets have more dispersion ?\n(A) 88 91 90 92 89 91\n(B) 0 1 1 0 –1 –2\n(C) 3 5 2 4 1 5\n(D) 0 5 8 10 –2 –8",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "88 91 90 92 89 91"
+},
+{
+"id": "B",
+"label": "B",
+"text": "0 1 1 0 –1 –2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3 5 2 4 1 5"
+},
+{
+"id": "D",
+"label": "D",
+"text": "0 5 8 10 –2 –8"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Dispersion measures how spread out values are. Set D ranges from -8 to 10 (range 18), while the others have ranges of only 4 or 3, so D clearly has the most dispersion. Large values (as in A) do not by themselves mean large spread.",
+"topicId": "ugc-p1-u07-c01-t02",
+"chapterId": "ugc-p1-u07-c01",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q043",
+"number": 43,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following is not related to information security on the Internet ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Data Encryption"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Water marking"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Data Hiding"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Information Retrieval"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Encryption, digital watermarking and data hiding (steganography) are techniques for protecting information. Information retrieval is about searching for and fetching information, not securing it.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q044",
+"number": 44,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which is the largest unit of storage among the following ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Terabyte"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Megabyte"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Kilobyte"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Gigabyte"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The order is kilobyte < megabyte < gigabyte < terabyte, each about 1024 times the previous. So the terabyte is the largest.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q045",
+"number": 45,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "bit stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "binary information term"
+},
+{
+"id": "B",
+"label": "B",
+"text": "binary digit"
+},
+{
+"id": "C",
+"label": "C",
+"text": "binary tree"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Bivariate Theory"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'Bit' is short for binary digit, the smallest unit of data, which can be 0 or 1.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q046",
+"number": 46,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which one of the following is not a linear data structure ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Array"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Binary Tree"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Queue"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Stack"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Arrays, queues and stacks store elements in a sequence, so they are linear. A binary tree is hierarchical (each node can have two children), so it is non-linear.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q047",
+"number": 47,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which one of the following is not a network device ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Router"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Switch"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hub"
+},
+{
+"id": "D",
+"label": "D",
+"text": "CPU"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Routers, switches and hubs connect computers and forward data in a network. The CPU is the processing unit inside a computer, not a networking device.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q048",
+"number": 48,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "A compiler is used to convert the following to object code which can be executed",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "High-level language"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Low-level language"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Assembly language"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Natural language"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A compiler translates a program written in a high-level language (such as C) into object/machine code. Assembly language is translated by an assembler, not a compiler.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q049",
+"number": 49,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The great Indian Bustard bird is found in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Thar Desert of Rajasthan"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Coastal regions of India"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Malabar Coast"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Delta regions"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Great Indian Bustard lives in dry grasslands and semi-arid regions, and its main surviving population is in the Thar desert of Rajasthan (e.g. Desert National Park). It is not a coastal or delta bird.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q050",
+"number": 50,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The Sagarmanthan National Park has been established to preserve the eco-system of which mountain peak ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Kanchenjunga"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Mount Everest"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Annapurna"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Dhaulavira"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Sagarmatha National Park in Nepal (a UNESCO World Heritage Site) protects the ecosystem around Mount Everest, which is called Sagarmatha in Nepali.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q051",
+"number": 51,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Maximum soot is released from",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Petrol vehicles"
+},
+{
+"id": "B",
+"label": "B",
+"text": "CNG vehicles"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Diesel vehicles"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Thermal Power Plants"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Soot (black carbon) comes from incomplete combustion, and diesel engines are the classic major source, emitting far more particulate soot than petrol or CNG vehicles. Thermal power plants mainly emit fly ash, SO2 and NOx; some sources nevertheless argue for them, so confidence is medium.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q052",
+"number": 52,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Surface Ozone is produced from",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Transport sector"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Cement plants"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Textile industry"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Chemical industry"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Ground-level (surface) ozone is a secondary pollutant formed when nitrogen oxides and volatile organic compounds react in sunlight. Vehicle exhaust from the transport sector is the largest source of these precursors.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q053",
+"number": 53,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which one of the following non-conventional energy sources can be exploited most economically ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Solar"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Wind"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Geo-thermal"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Ocean Thermal Energy Conversion (OTEC)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Around the time of the exam, wind power had the lowest generation cost among non-conventional sources in India and was the most widely installed. Solar power was then considerably more expensive, and geothermal and OTEC were at experimental or very limited stages.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q054",
+"number": 54,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The most recurring natural hazard in India is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Earthquakes"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Floods"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Landslides"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Volcanoes"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Floods occur in India almost every year during the monsoon, and a large part of the country is flood-prone. Earthquakes and landslides are serious but less frequent, and active volcanoes are almost absent (Barren Island being an exception).",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q055",
+"number": 55,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The recommendation of National Knowledge Commission for the establishment of 1500 Universities is to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "create more teaching jobs"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ensure increase in student enrolment in higher education"
+},
+{
+"id": "C",
+"label": "C",
+"text": "replace or substitute the privately managed higher education institutions by public institutions"
+},
+{
+"id": "D",
+"label": "D",
+"text": "enable increased movement of students from rural areas to urban areas"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The National Knowledge Commission (chaired by Sam Pitroda) recommended about 1500 universities by 2015 so that India could raise its gross enrolment ratio in higher education to at least 15%. The aim was expanding access, not jobs or replacing private institutions.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q056",
+"number": 56,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "According to Article 120 of the Constitution of India, the business in Parliament shall be transacted in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "English only"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hindi only"
+},
+{
+"id": "C",
+"label": "C",
+"text": "English and Hindi both"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All the languages included in Eighth Schedule of the Constitution"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Article 120 provides that business in Parliament shall be transacted in Hindi or in English; the presiding officer may permit a member who cannot express himself in either to speak in his mother tongue. So both Hindi and English are the languages of Parliament.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q057",
+"number": 57,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "Which of the following is more interactive and student centric ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Seminar"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Workshop"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lecture"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Group Discussion"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In a group discussion every student actively participates and exchanges views, making it highly interactive and student-centred. A lecture is teacher-centred, and a seminar is often dominated by a presenter.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-12-p1-w-q058",
+"number": 58,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The Parliament in India is composed of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Lok Sabha & Rajya Sabha"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Lok Sabha, Rajya Sabha & Vice President"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lok Sabha, Rajya Sabha & President"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Lok Sabha, Rajya Sabha with their Secretariats"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under Article 79, Parliament consists of the President and the two Houses, the Council of States (Rajya Sabha) and the House of the People (Lok Sabha). The Vice-President chairs the Rajya Sabha but is not part of Parliament.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-12-p1-w-q059",
+"number": 59,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "mcq",
+"text": "The enrolment in higher education in India is contributed both by Formal System of Education and by System of Distance Education. Distance education contributes",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "50% of formal system"
+},
+{
+"id": "B",
+"label": "B",
+"text": "25% of formal system"
+},
+{
+"id": "C",
+"label": "C",
+"text": "10% of the formal system"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Distance education system's contribution is not taken into account while considering the figures of enrolment in higher education"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Around the late 2000s, open and distance learning accounted for roughly a fifth to a quarter of higher education enrolment in India, so 25% is the closest figure. Distance enrolment is counted in national enrolment figures, which rules out (D). Exact figures varied by source and year.",
+"topicId": "ugc-p1-u10-c03-t01",
+"chapterId": "ugc-p1-u10-c03",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-12-p1-w-q060",
+"number": 60,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-12-p1-w",
+"year": 2009,
+"cycle": "December 2009",
+"type": "assertion-reason",
+"text": "Assertion (A) : The U.G.C. Academic Staff Colleges came into existence to improve the quality of teachers.\nReason (R) : University and college teachers have to undergo both orientation and refresher courses.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both (A) and (R) are true and (R) is the correct explanation."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Both (A) and (R) are correct but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "C",
+"text": "(A) is correct and (R) is false."
+},
+{
+"id": "D",
+"label": "D",
+"text": "(A) is false and (R) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET December 2009, Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/pdf2/D-0009%20Set-W.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "UGC set up Academic Staff Colleges (from 1987, following the National Policy on Education 1986) to improve the quality of university and college teachers through orientation programmes for new teachers and refresher courses for serving teachers. Both statements are true and the courses are the means by which ASCs improve quality, so (A) is suggested. Some argue that R only states a requirement and does not explain why ASCs were created, which would make (B) the answer.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "3-22",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 60
+}
+}

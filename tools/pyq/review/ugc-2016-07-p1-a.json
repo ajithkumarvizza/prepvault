@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2016-07-p1-a",
+ "reviewedPages": "2-22 (English pages)",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Select the alternative which consists of positive factors contributing to effectiveness of teaching :\nList of factors :\n(a) Teacher’s knowledge of the subject.\n(b) Teacher’s socio-economic background.\n(c) Communication skill of the teacher.\n(d) Teacher’s ability to please the students.\n(e) Teacher’s personal contact with students.\n(f) Teacher’s competence in managing and monitoring the classroom transactions.\nCodes :",
+   "options": [
+    "(b), (c) and (d)",
+    "(c), (d) and (f)",
+    "(b), (d) and (e)",
+    "(a), (c) and (f)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Subject knowledge, communication skill and competence in managing and monitoring classroom transactions all directly improve teaching effectiveness, so (a), (c) and (f) is correct. A teacher's socio-economic background and the ability to please students are not positive factors, which rules out the other codes.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "The use of teaching aids is justified on the grounds of",
+   "options": [
+    "attracting students’ attention in the class room.",
+    "minimising indiscipline problems in the classroom.",
+    "optimising learning outcomes of students.",
+    "effective engagement of students in learning tasks."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "medium",
+   "explanation": "The ultimate justification for any teaching aid is that it improves (optimises) students' learning outcomes. Attracting attention and engaging students are means to that end, and reducing indiscipline is a side benefit, not the main ground.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Assertion (A) : The purpose of higher education is to promote critical and creative thinking abilities among students.\nReason (R) : These abilities ensure job placements.\nChoose the correct answer from the following code :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "(A) is true but (R) is false.",
+    "(A) is false but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u10-c03-t02",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c03",
+   "difficulty": "medium",
+   "explanation": "Promoting critical and creative thinking is widely accepted as a central purpose of higher education, so (A) is true. These abilities may improve employability, but they do not 'ensure' job placement, so (R) is false.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "Match the items of the first set with that of the second set in respect of evaluation system. Choose the correct code :\nSet – I | Set – II\na. Formative evaluation | i. Evaluating cognitive and co-cognitive aspects with regularity\nb. Summative evaluation | ii. Tests and their interpretations based on a group and certain yardsticks\nc. Continuous and comprehensive evaluation | iii. Grading the final learning outcomes\nd. Norm and criterion referenced tests | iv. Quizzes and discussions\nCodes :\na b c d",
+   "options": [
+    "iv iii i ii",
+    "i ii iii iv",
+    "iii iv ii i",
+    "i iii iv ii"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "easy",
+   "explanation": "Formative evaluation happens during teaching through quizzes and discussions (iv); summative evaluation grades final learning outcomes (iii); CCE evaluates cognitive and co-cognitive aspects regularly (i); norm- and criterion-referenced tests are interpreted against a group or a fixed yardstick (ii). This gives a-iv, b-iii, c-i, d-ii.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "A researcher intends to explore the effect of possible factors for the organization of effective mid-day meal interventions. Which research method will be most appropriate for this study ?",
+   "options": [
+    "Historical method",
+    "Descriptive survey method",
+    "Experimental method",
+    "Ex-post-facto method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "hard",
+   "explanation": "Exploring which factors are linked with effective mid-day meal programmes as they currently run calls for collecting data from many schools or sites, which is a descriptive survey. An ex-post-facto design is a close alternative because the factors cannot be manipulated, so this suggested answer is uncertain. Experimental and historical methods clearly do not fit.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "Which of the following is an initial mandatory requirement for pursuing research ?",
+   "options": [
+    "Developing a research design",
+    "Formulating a research question",
+    "Deciding about the data analysis procedure",
+    "Formulating a research hypothesis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "Research begins with identifying a problem and formulating a research question; the design, hypotheses and analysis plan all follow from it. Hypotheses are not even required in every study (e.g. exploratory research), so they are not the initial mandatory step.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "The format of thesis writing is the same as in",
+   "options": [
+    "preparation of a research paper/article",
+    "writing of seminar presentation",
+    "a research dissertation",
+    "presenting a workshop / conference paper"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "easy",
+   "explanation": "A thesis and a research dissertation follow essentially the same format (preliminary pages, chapters on introduction, review, method, results and discussion, references, appendices). Research papers, seminar presentations and conference papers are shorter and follow different formats.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "In qualitative research paradigm, which of the following features may be considered critical ?",
+   "options": [
+    "Data collection with standardised research tools.",
+    "Sampling design with probability sample techniques.",
+    "Data collection with bottom-up empirical evidences.",
+    "Data gathering to take place with top-down systematic evidences."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t02",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "medium",
+   "explanation": "Qualitative research is inductive: it builds understanding from the bottom up, starting from field-based empirical evidence. Standardised tools, probability sampling and top-down (deductive) evidence are features of the quantitative paradigm.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "From the following list of statements identify the set which has negative implications for ‘research ethics’ :\n(i) A researcher critically looks at the findings of another research.\n(ii) Related studies are cited without proper references.\n(iii) Research findings are made the basis for policy making.\n(iv) Conduct of practitioner is screened in terms of reported research evidences.\n(v) A research study is replicated with a view to verify the evidences from other researches.\n(vi) Both policy making and policy implementing processes are regulated in terms of preliminary studies.\nCodes :",
+   "options": [
+    "(i), (ii) and (iii)",
+    "(ii), (iii) and (iv)",
+    "(ii), (iv) and (vi)",
+    "(i), (iii) and (v)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c06-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c06",
+   "difficulty": "hard",
+   "explanation": "Citing related studies without proper references (ii) is plainly unethical. Screening practitioners' conduct only against reported evidence (iv) and regulating both policy making and implementation on the basis of merely preliminary studies (vi) can also be harmful misuses of research. Critical review (i), replication (v) and evidence-based policy (iii) are good practices, so (ii), (iv) and (vi) is suggested.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "In a research on the effect of child-rearing practices on stress-proneness of children in completing school projects, the hypothesis formulated is that ‘child rearing practices do influence stress-proneness’. At the data-analysis stage a null hypothesis is advanced to find out the tenability of research hypothesis. On the basis of the evidence available, the null hypothesis is rejected at 0.01 level of significance. What decision may be warranted in respect of the research hypothesis ?",
+   "options": [
+    "The research hypothesis will also be rejected.",
+    "The research hypothesis will be accepted.",
+    "Both the research hypothesis and the null hypothesis will be rejected.",
+    "No decision can be taken in respect of the research hypothesis."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "The null hypothesis states that child-rearing practices have no influence. Rejecting it at the 0.01 level means the data support the opposite, so the research hypothesis is accepted (retained). Rejecting both hypotheses would be contradictory.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "Which country enjoyed competitive advantages in automobile industry for decades ?",
+   "options": [
+    "South Korea",
+    "Japan",
+    "Mexico",
+    "Malaysia"
+   ],
+   "passage": "In terms of labour, for decades the relatively low cost and high quality of Japanese workers conferred considerable competitive advantage across numerous durable goods and consumer-electronics industries (eg. Machinery, automobiles, televisions, radios). Then labour-based advantages shifted to South Korea, then to Malaysia, Mexico and other nations. Today, China appears to be capitalizing best on the basis of labour. Japanese firms still remain competitive in markets for such durable goods, electronics and other products, but the labour force is no longer sufficient for competitive advantage over manufacturers in other industrializing nations. Such shifting of labour-based advantage is clearly not limited to manufacturing industries. Today, a huge number of IT and service jobs are moving from Europe and North America to India, Singapore, and like countries with relatively well-educated, low-cost workforces possessing technical skills. However, as educational levels and technical skills continue to rise in other countries, India, Singapore, and like nations enjoying labour-based competitive advantage today are likely to find such advantage cannot be sustained through emergence of new competitors.\nIn terms of capital, for centuries the days of gold coins and later even paper money restricted financial flows. Subsequently regional concentrations were formed where large banks, industries and markets coalesced. But today capital flows internationally at rapid speed. Global commerce no longer requires regional interactions among business players. Regional capital concentrations in places such as New York, London and Tokyo still persist, of course, but the capital concentrated there is no longer sufficient for competitive advantage over other capitalists distributed worldwide. Only if an organization is able to combine, integrate and apply its resources (eg. Land, labour, capital, IT) in an effective manner that is not readily imitable by competitors can such an organization enjoy competitive advantage sustainable overtime.\nIn a knowledge-based theory of the firm, this idea is extended to view organizational knowledge as a resource with atleast the same level of power and importance as the traditional economic inputs. An organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge. Semiconductors, genetic engineering, pharmaceuticals, software, military warfare, and like knowledge-intensive competitive arenas provide both time-proven and current examples. Consider semiconductors (e.g. computer chips), which are made principally of sand and common metals. These ubiquitous and powerful electronic devices are designed within common office buildings, using commercially available tools, and fabricated within factories in many industrialized nations. Hence, land is not the key competitive resource in the semiconductor industry.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage opens by saying that for decades Japanese workers gave Japan a competitive advantage in industries including automobiles. South Korea, Malaysia and Mexico gained labour-based advantages only later.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Why labour-based competitive advantages of India and Singapore cannot be sustained in IT and service sectors ?",
+   "options": [
+    "Due to diminishing levels of skill.",
+    "Due to capital-intensive technology making inroads.",
+    "Because of new competitors.",
+    "Because of shifting of labour-based advantage in manufacturing industries."
+   ],
+   "passage": "In terms of labour, for decades the relatively low cost and high quality of Japanese workers conferred considerable competitive advantage across numerous durable goods and consumer-electronics industries (eg. Machinery, automobiles, televisions, radios). Then labour-based advantages shifted to South Korea, then to Malaysia, Mexico and other nations. Today, China appears to be capitalizing best on the basis of labour. Japanese firms still remain competitive in markets for such durable goods, electronics and other products, but the labour force is no longer sufficient for competitive advantage over manufacturers in other industrializing nations. Such shifting of labour-based advantage is clearly not limited to manufacturing industries. Today, a huge number of IT and service jobs are moving from Europe and North America to India, Singapore, and like countries with relatively well-educated, low-cost workforces possessing technical skills. However, as educational levels and technical skills continue to rise in other countries, India, Singapore, and like nations enjoying labour-based competitive advantage today are likely to find such advantage cannot be sustained through emergence of new competitors.\nIn terms of capital, for centuries the days of gold coins and later even paper money restricted financial flows. Subsequently regional concentrations were formed where large banks, industries and markets coalesced. But today capital flows internationally at rapid speed. Global commerce no longer requires regional interactions among business players. Regional capital concentrations in places such as New York, London and Tokyo still persist, of course, but the capital concentrated there is no longer sufficient for competitive advantage over other capitalists distributed worldwide. Only if an organization is able to combine, integrate and apply its resources (eg. Land, labour, capital, IT) in an effective manner that is not readily imitable by competitors can such an organization enjoy competitive advantage sustainable overtime.\nIn a knowledge-based theory of the firm, this idea is extended to view organizational knowledge as a resource with atleast the same level of power and importance as the traditional economic inputs. An organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge. Semiconductors, genetic engineering, pharmaceuticals, software, military warfare, and like knowledge-intensive competitive arenas provide both time-proven and current examples. Consider semiconductors (e.g. computer chips), which are made principally of sand and common metals. These ubiquitous and powerful electronic devices are designed within common office buildings, using commercially available tools, and fabricated within factories in many industrialized nations. Hence, land is not the key competitive resource in the semiconductor industry.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says that as education and technical skills rise in other countries, India and Singapore will find their advantage cannot be sustained 'through emergence of new competitors'. Skill levels are said to be rising elsewhere, not falling in India.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "How can an organisation enjoy competitive advantage sustainable overtime ?",
+   "options": [
+    "Through regional capital flows.",
+    "Through regional interactions among business players.",
+    "By making large banks, industries and markets coalesced.",
+    "By effective use of various instrumentalities."
+   ],
+   "passage": "In terms of labour, for decades the relatively low cost and high quality of Japanese workers conferred considerable competitive advantage across numerous durable goods and consumer-electronics industries (eg. Machinery, automobiles, televisions, radios). Then labour-based advantages shifted to South Korea, then to Malaysia, Mexico and other nations. Today, China appears to be capitalizing best on the basis of labour. Japanese firms still remain competitive in markets for such durable goods, electronics and other products, but the labour force is no longer sufficient for competitive advantage over manufacturers in other industrializing nations. Such shifting of labour-based advantage is clearly not limited to manufacturing industries. Today, a huge number of IT and service jobs are moving from Europe and North America to India, Singapore, and like countries with relatively well-educated, low-cost workforces possessing technical skills. However, as educational levels and technical skills continue to rise in other countries, India, Singapore, and like nations enjoying labour-based competitive advantage today are likely to find such advantage cannot be sustained through emergence of new competitors.\nIn terms of capital, for centuries the days of gold coins and later even paper money restricted financial flows. Subsequently regional concentrations were formed where large banks, industries and markets coalesced. But today capital flows internationally at rapid speed. Global commerce no longer requires regional interactions among business players. Regional capital concentrations in places such as New York, London and Tokyo still persist, of course, but the capital concentrated there is no longer sufficient for competitive advantage over other capitalists distributed worldwide. Only if an organization is able to combine, integrate and apply its resources (eg. Land, labour, capital, IT) in an effective manner that is not readily imitable by competitors can such an organization enjoy competitive advantage sustainable overtime.\nIn a knowledge-based theory of the firm, this idea is extended to view organizational knowledge as a resource with atleast the same level of power and importance as the traditional economic inputs. An organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge. Semiconductors, genetic engineering, pharmaceuticals, software, military warfare, and like knowledge-intensive competitive arenas provide both time-proven and current examples. Consider semiconductors (e.g. computer chips), which are made principally of sand and common metals. These ubiquitous and powerful electronic devices are designed within common office buildings, using commercially available tools, and fabricated within factories in many industrialized nations. Hence, land is not the key competitive resource in the semiconductor industry.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage states that only an organisation that combines, integrates and applies its resources (land, labour, capital, IT) effectively, in a way competitors cannot easily imitate, enjoys sustainable advantage. 'Effective use of various instrumentalities' restates this. Regional capital and interactions are described as no longer sufficient.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "What is required to ensure competitive advantages in specific markets ?",
+   "options": [
+    "Access to capital",
+    "Common office buildings",
+    "Superior knowledge",
+    "Common metals"
+   ],
+   "passage": "In terms of labour, for decades the relatively low cost and high quality of Japanese workers conferred considerable competitive advantage across numerous durable goods and consumer-electronics industries (eg. Machinery, automobiles, televisions, radios). Then labour-based advantages shifted to South Korea, then to Malaysia, Mexico and other nations. Today, China appears to be capitalizing best on the basis of labour. Japanese firms still remain competitive in markets for such durable goods, electronics and other products, but the labour force is no longer sufficient for competitive advantage over manufacturers in other industrializing nations. Such shifting of labour-based advantage is clearly not limited to manufacturing industries. Today, a huge number of IT and service jobs are moving from Europe and North America to India, Singapore, and like countries with relatively well-educated, low-cost workforces possessing technical skills. However, as educational levels and technical skills continue to rise in other countries, India, Singapore, and like nations enjoying labour-based competitive advantage today are likely to find such advantage cannot be sustained through emergence of new competitors.\nIn terms of capital, for centuries the days of gold coins and later even paper money restricted financial flows. Subsequently regional concentrations were formed where large banks, industries and markets coalesced. But today capital flows internationally at rapid speed. Global commerce no longer requires regional interactions among business players. Regional capital concentrations in places such as New York, London and Tokyo still persist, of course, but the capital concentrated there is no longer sufficient for competitive advantage over other capitalists distributed worldwide. Only if an organization is able to combine, integrate and apply its resources (eg. Land, labour, capital, IT) in an effective manner that is not readily imitable by competitors can such an organization enjoy competitive advantage sustainable overtime.\nIn a knowledge-based theory of the firm, this idea is extended to view organizational knowledge as a resource with atleast the same level of power and importance as the traditional economic inputs. An organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge. Semiconductors, genetic engineering, pharmaceuticals, software, military warfare, and like knowledge-intensive competitive arenas provide both time-proven and current examples. Consider semiconductors (e.g. computer chips), which are made principally of sand and common metals. These ubiquitous and powerful electronic devices are designed within common office buildings, using commercially available tools, and fabricated within factories in many industrialized nations. Hence, land is not the key competitive resource in the semiconductor industry.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "According to the knowledge-based view in the passage, 'an organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge'. Common office buildings and common metals are mentioned to show that physical inputs are not the key.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "The passage also mentions about the trend of",
+   "options": [
+    "Global financial flow",
+    "Absence of competition in manufacturing industry",
+    "Regionalisation of capitalists",
+    "Organizational incompatibility"
+   ],
+   "passage": "In terms of labour, for decades the relatively low cost and high quality of Japanese workers conferred considerable competitive advantage across numerous durable goods and consumer-electronics industries (eg. Machinery, automobiles, televisions, radios). Then labour-based advantages shifted to South Korea, then to Malaysia, Mexico and other nations. Today, China appears to be capitalizing best on the basis of labour. Japanese firms still remain competitive in markets for such durable goods, electronics and other products, but the labour force is no longer sufficient for competitive advantage over manufacturers in other industrializing nations. Such shifting of labour-based advantage is clearly not limited to manufacturing industries. Today, a huge number of IT and service jobs are moving from Europe and North America to India, Singapore, and like countries with relatively well-educated, low-cost workforces possessing technical skills. However, as educational levels and technical skills continue to rise in other countries, India, Singapore, and like nations enjoying labour-based competitive advantage today are likely to find such advantage cannot be sustained through emergence of new competitors.\nIn terms of capital, for centuries the days of gold coins and later even paper money restricted financial flows. Subsequently regional concentrations were formed where large banks, industries and markets coalesced. But today capital flows internationally at rapid speed. Global commerce no longer requires regional interactions among business players. Regional capital concentrations in places such as New York, London and Tokyo still persist, of course, but the capital concentrated there is no longer sufficient for competitive advantage over other capitalists distributed worldwide. Only if an organization is able to combine, integrate and apply its resources (eg. Land, labour, capital, IT) in an effective manner that is not readily imitable by competitors can such an organization enjoy competitive advantage sustainable overtime.\nIn a knowledge-based theory of the firm, this idea is extended to view organizational knowledge as a resource with atleast the same level of power and importance as the traditional economic inputs. An organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge. Semiconductors, genetic engineering, pharmaceuticals, software, military warfare, and like knowledge-intensive competitive arenas provide both time-proven and current examples. Consider semiconductors (e.g. computer chips), which are made principally of sand and common metals. These ubiquitous and powerful electronic devices are designed within common office buildings, using commercially available tools, and fabricated within factories in many industrialized nations. Hence, land is not the key competitive resource in the semiconductor industry.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage notes that 'today capital flows internationally at rapid speed' and global commerce no longer needs regional interactions, i.e. a trend of global financial flows. It does not claim that manufacturing lacks competition or that capital is becoming regionalised.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "What does the author lay stress on in the passage ?",
+   "options": [
+    "International commerce",
+    "Labour-Intensive industries",
+    "Capital resource management",
+    "Knowledge-driven competitive advantage"
+   ],
+   "passage": "In terms of labour, for decades the relatively low cost and high quality of Japanese workers conferred considerable competitive advantage across numerous durable goods and consumer-electronics industries (eg. Machinery, automobiles, televisions, radios). Then labour-based advantages shifted to South Korea, then to Malaysia, Mexico and other nations. Today, China appears to be capitalizing best on the basis of labour. Japanese firms still remain competitive in markets for such durable goods, electronics and other products, but the labour force is no longer sufficient for competitive advantage over manufacturers in other industrializing nations. Such shifting of labour-based advantage is clearly not limited to manufacturing industries. Today, a huge number of IT and service jobs are moving from Europe and North America to India, Singapore, and like countries with relatively well-educated, low-cost workforces possessing technical skills. However, as educational levels and technical skills continue to rise in other countries, India, Singapore, and like nations enjoying labour-based competitive advantage today are likely to find such advantage cannot be sustained through emergence of new competitors.\nIn terms of capital, for centuries the days of gold coins and later even paper money restricted financial flows. Subsequently regional concentrations were formed where large banks, industries and markets coalesced. But today capital flows internationally at rapid speed. Global commerce no longer requires regional interactions among business players. Regional capital concentrations in places such as New York, London and Tokyo still persist, of course, but the capital concentrated there is no longer sufficient for competitive advantage over other capitalists distributed worldwide. Only if an organization is able to combine, integrate and apply its resources (eg. Land, labour, capital, IT) in an effective manner that is not readily imitable by competitors can such an organization enjoy competitive advantage sustainable overtime.\nIn a knowledge-based theory of the firm, this idea is extended to view organizational knowledge as a resource with atleast the same level of power and importance as the traditional economic inputs. An organization with superior knowledge can achieve competitive advantage in markets that appreciate the application of such knowledge. Semiconductors, genetic engineering, pharmaceuticals, software, military warfare, and like knowledge-intensive competitive arenas provide both time-proven and current examples. Consider semiconductors (e.g. computer chips), which are made principally of sand and common metals. These ubiquitous and powerful electronic devices are designed within common office buildings, using commercially available tools, and fabricated within factories in many industrialized nations. Hence, land is not the key competitive resource in the semiconductor industry.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage shows that labour and capital no longer give lasting advantage and concludes with the knowledge-based theory of the firm, so its main stress is on knowledge-driven competitive advantage. Labour and capital are discussed only as a lead-up to this point.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "Imagine you are working in an educational institution where people are of equal status. Which method of communication is best suited and normally employed in such a context ?",
+   "options": [
+    "Horizontal communication",
+    "Vertical communication",
+    "Corporate communication",
+    "Cross communication"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "Communication between people of the same rank or status is horizontal (lateral) communication. Vertical communication flows up or down a hierarchy between superiors and subordinates.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "Identify the important element a teacher has to take cognizance of while addressing students in a classroom.",
+   "options": [
+    "Avoidance of proximity",
+    "Voice modulation",
+    "Repetitive pause",
+    "Fixed posture"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Varying pitch, tone and volume (voice modulation) keeps students attentive and helps stress key points. Avoiding proximity, repeated pauses and a fixed posture make classroom communication less effective.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "What are the barriers to effective communication ?",
+   "options": [
+    "Moralising, being judgemental and comments of consolation.",
+    "Dialogue, summary and self-review.",
+    "Use of simple words, cool reaction and defensive attitude.",
+    "Personal statements, eye contact and simple narration."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c03-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c03",
+   "difficulty": "medium",
+   "explanation": "Moralising, being judgemental and offering hollow consolation are classic 'roadblocks' that make the listener defensive and shut down communication. The other options mix barriers with aids such as dialogue, summaries, simple words and eye contact.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "The choice of communication partners is influenced by factors of",
+   "options": [
+    "Proximity, utility, loneliness",
+    "Utility, secrecy, dissonance",
+    "Secrecy, dissonance, deception",
+    "Dissimilarity, dissonance, deviance"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "We tend to choose people to communicate with who are physically or socially close (proximity), who are useful to us (utility), and to seek company to overcome loneliness. Secrecy, dissonance, deception and dissimilarity tend to discourage rather than drive the choice of partners.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "As a teacher, select the best option to ensure your effective presence in the classroom.",
+   "options": [
+    "Use of peer command",
+    "Making aggressive statements",
+    "Adoption of well-established posture",
+    "Being authoritarian"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "A confident, well-established posture is a non-verbal cue that projects authority and keeps students attentive, which gives the teacher an effective presence. Aggressive statements and an authoritarian manner create fear rather than effective presence.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "Every communicator has to experience",
+   "options": [
+    "Manipulated emotions",
+    "Anticipatory excitement",
+    "The issue of homophiles",
+    "Status dislocation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "hard",
+   "explanation": "Before and while communicating, every communicator feels some anticipation or excitement about how the message will be received. Manipulated emotions, homophily issues and status dislocation arise only in particular situations, not for every communicator. This item is ambiguous, so the suggestion has low confidence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "In certain code, SELECTION is coded as QCJCARGML. The code of AMERICANS will be",
+   "options": [
+    "YKCPGAYLQ",
+    "BNFSJDBMR",
+    "QLYAGPCKY",
+    "YQKLCYPAG"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Each letter of SELECTION moves two places back (S->Q, E->C, L->J, ... N->L). Applying -2 to AMERICANS gives A->Y, M->K, E->C, R->P, I->G, C->A, A->Y, N->L, S->Q, i.e. YKCPGAYLQ.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "In the series\n3, 11, 23, 39, 59, ..........\nThe next term will be",
+   "options": [
+    "63",
+    "73",
+    "83",
+    "93"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The differences are 8, 12, 16, 20, increasing by 4 each time. The next difference is 24, so the next term is 59 + 24 = 83.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "Two railway tickets from city A to B and three tickets from city A to C cost ₹ 177. Three tickets from city A to B and two tickets from city A to C cost ₹ 173. The fare for city B from city A will be ₹",
+   "options": [
+    "25",
+    "27",
+    "30",
+    "33"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "Let the fares be B and C: 2B + 3C = 177 and 3B + 2C = 173. Adding gives 5(B + C) = 350, so B + C = 70; subtracting gives B - C = -4. Hence B = 33 and C = 37.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "A person walks 10 m infront and 10 m to the right. Then every time turning to his left, he walks 5, 15 and 15 m respectively. How far is he now from his starting point ?",
+   "options": [
+    "20 m",
+    "15 m",
+    "10 m",
+    "5 m"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t03",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Take the start as (0,0) facing north: 10 m ahead gives (0,10); 10 m to the right gives (10,10). Turning left each time: 5 m north to (10,15), 15 m west to (-5,15), 15 m south to (-5,0). He is 5 m from the starting point.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "A is sister of B. F is daughter of G. C is mother of B. D is father of C. E is mother of D. A is related to D as",
+   "options": [
+    "Grand daughter",
+    "Daughter",
+    "Daughter-in-law",
+    "Sister"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "C is B's mother, and A is B's sister, so C is also A's mother. D is C's father, so A is D's granddaughter. F, G and E are not needed.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "In the series\nAB, EDC, FGHI, ....?...., OPQRST, the missing term is",
+   "options": [
+    "JKLMN",
+    "JMKNL",
+    "NMLKJ",
+    "NMKLJ"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "The alphabet is split into groups of 2, 3, 4, 5, 6 letters written alternately forwards and backwards: AB, EDC (C-E reversed), FGHI, then J-N reversed, then OPQRST. The missing term is NMLKJ.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "Among the following propositions two are related in such a way that one is the denial of the other. Which are those propositions ?\nSelect the correct code :\nPropositions :\n(a) All women are equal to men\n(b) Some women are equal to men\n(c) Some women are not equal to men\n(d) No women are equal to men\nCodes :",
+   "options": [
+    "(a) and (b)",
+    "(a) and (d)",
+    "(c) and (d)",
+    "(a) and (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "A proposition and its denial are contradictories: they differ in both quantity and quality. 'All women are equal to men' (A) and 'Some women are not equal to men' (O) are contradictory. (a) and (d) are contraries, which can both be false, so neither denies the other.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "If the proposition ‘All thieves are poor’ is false, which of the following propositions can be claimed certainly to be true ?\nPropositions :",
+   "options": [
+    "Some thieves are poor.",
+    "Some thieves are not poor.",
+    "No thief is poor.",
+    "No poor person is a thief."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "'All thieves are poor' is an A proposition; its contradictory is the O proposition 'Some thieves are not poor'. If A is false, its contradictory must be true. The I and E propositions remain undetermined.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "Consider the following statement and select the correct code stating the nature of the argument involved in it :\nTo suppose that the earth is the only populated world in the infinite space is as absurd as to assert that in an entire field of millet only one grain will grow.",
+   "options": [
+    "Astronomical",
+    "Anthropological",
+    "Deductive",
+    "Analogical"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "The argument compares the earth among countless worlds to one grain among a field of millet and draws a conclusion from that similarity, so it is an argument by analogy. Its subject matter is astronomical, but its logical form is analogical.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "Select the code which is not correct about Venn diagram :",
+   "options": [
+    "Venn diagram represents propositions as well as classes.",
+    "It can provide clear method of notation.",
+    "It can be either valid or invalid.",
+    "It can provide the direct method of testing the validity."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Validity and invalidity belong to arguments, not to diagrams; a Venn diagram is only a tool for testing validity. So the claim that a Venn diagram 'can be either valid or invalid' is incorrect, while the other statements describe genuine uses of Venn diagrams.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "Select the code which is not correct in the context of deductive argument with two premises :",
+   "options": [
+    "An argument with one true premise, one false premise and a false conclusion may be valid.",
+    "An argument with two true premises and a false conclusion may be valid.",
+    "An argument with one true premise, one false premise and a true conclusion may be valid.",
+    "An argument with two false premises and a false conclusion may be valid."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "A deductive argument is valid only if true premises can never lead to a false conclusion. So an argument with two true premises and a false conclusion cannot be valid. The other combinations can occur in valid arguments.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Given below are two premises and four conclusions are drawn from them (taking singly or together). Select the code that states the conclusions validly drawn.\nPremises : (i) All religious persons are emotional.\n(ii) Ram is a religious person.\nConclusions : (a) Ram is emotional.\n(b) All emotional persons are religious.\n(c) Ram is not a non-religious person.\n(d) Some religious persons are not emotional.\nCodes :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a) only",
+    "(a) and (c) only",
+    "(b) and (c) only"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "medium",
+   "explanation": "From (i) and (ii), 'Ram is emotional' follows directly. 'Ram is not a non-religious person' is the obverse of premise (ii), so it also follows. (b) is an illegitimate conversion of (i), and (d) contradicts (i).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "If the total expenditure of the two companies was ₹ 9 lakh in the year 2012 and the expenditure of A and B were in the ratio 2 : 1, then what was the income of the company A in that year ?",
+   "options": [
+    "₹ 9.2 lakh",
+    "₹ 8.1 lakh",
+    "₹ 7.2 lakh",
+    "₹ 6.0 lakh"
+   ],
+   "passage": "The following table shows the percentage profit (%) earned by two companies A and B during the years 2011-15. Answer questions 35-37 based on the data contained in the table :\nProfit earned by two companies\nYear | Percentage Profit (%) A | Percentage Profit (%) B\n2011 | 20 | 30\n2012 | 35 | 40\n2013 | 45 | 35\n2014 | 40 | 50\n2015 | 25 | 35\nWhere, percent (%) Profit = [(Income – Expenditure) / Expenditure] × 100",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "A's expenditure in 2012 = 2/3 x 9 = ₹ 6 lakh. A's profit that year was 35%, so income = 6 x 1.35 = ₹ 8.1 lakh. ₹ 6.0 lakh is the expenditure, not the income.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "What is the average percentage profit earned by the company B ?",
+   "options": [
+    "35%",
+    "42%",
+    "38%",
+    "40%"
+   ],
+   "passage": "The following table shows the percentage profit (%) earned by two companies A and B during the years 2011-15. Answer questions 35-37 based on the data contained in the table :\nProfit earned by two companies\nYear | Percentage Profit (%) A | Percentage Profit (%) B\n2011 | 20 | 30\n2012 | 35 | 40\n2013 | 45 | 35\n2014 | 40 | 50\n2015 | 25 | 35\nWhere, percent (%) Profit = [(Income – Expenditure) / Expenditure] × 100",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Company B's percentage profits are 30, 40, 35, 50 and 35, which add up to 190. The average is 190/5 = 38%.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "In which year, the percentage profit earned by the company B is less than that of company A ?",
+   "options": [
+    "2012",
+    "2013",
+    "2014",
+    "2015"
+   ],
+   "passage": "The following table shows the percentage profit (%) earned by two companies A and B during the years 2011-15. Answer questions 35-37 based on the data contained in the table :\nProfit earned by two companies\nYear | Percentage Profit (%) A | Percentage Profit (%) B\n2011 | 20 | 30\n2012 | 35 | 40\n2013 | 45 | 35\n2014 | 40 | 50\n2015 | 25 | 35\nWhere, percent (%) Profit = [(Income – Expenditure) / Expenditure] × 100",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Only in 2013 is B's profit (35%) lower than A's (45%). In every other year B's percentage profit is higher than A's.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "Approximately what percentage of the total sample were aged 21-30 ?",
+   "options": [
+    "31%",
+    "23%",
+    "25%",
+    "14%"
+   ],
+   "passage": "The following table shows the number of people in different age groups who responded to a survey about their favourite style of music. Use this information to answer the questions that follow : (Question 38-40) to the nearest whole percentage :\nNumber of people\nStyle of Music ↓ / Age → | (Years) 15-20 | (Years) 21-30 | (Years) 31+\nClassical | 6 | 4 | 17\nPop | 7 | 5 | 5\nRock | 6 | 12 | 14\nJazz | 1 | 4 | 11\nBlues | 2 | 3 | 15\nHip-Hop | 9 | 3 | 4\nAmbient | 2 | 2 | 2",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Column totals are 33 (15-20), 33 (21-30) and 68 (31+), giving 134 respondents. The 21-30 group is 33/134, which is about 24.6%, or 25% to the nearest whole percentage.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "Approximately what percentage of the total sample indicates that Hip-Hop is their favourite style of music ?",
+   "options": [
+    "6%",
+    "8%",
+    "14%",
+    "12%"
+   ],
+   "passage": "The following table shows the number of people in different age groups who responded to a survey about their favourite style of music. Use this information to answer the questions that follow : (Question 38-40) to the nearest whole percentage :\nNumber of people\nStyle of Music ↓ / Age → | (Years) 15-20 | (Years) 21-30 | (Years) 31+\nClassical | 6 | 4 | 17\nPop | 7 | 5 | 5\nRock | 6 | 12 | 14\nJazz | 1 | 4 | 11\nBlues | 2 | 3 | 15\nHip-Hop | 9 | 3 | 4\nAmbient | 2 | 2 | 2",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Hip-Hop was chosen by 9 + 3 + 4 = 16 people out of 134. 16/134 is about 11.9%, i.e. about 12%.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "What percentage of respondents aged 31+ indicated a favourite style other than classical music ?",
+   "options": [
+    "64%",
+    "60%",
+    "75%",
+    "50%"
+   ],
+   "passage": "The following table shows the number of people in different age groups who responded to a survey about their favourite style of music. Use this information to answer the questions that follow : (Question 38-40) to the nearest whole percentage :\nNumber of people\nStyle of Music ↓ / Age → | (Years) 15-20 | (Years) 21-30 | (Years) 31+\nClassical | 6 | 4 | 17\nPop | 7 | 5 | 5\nRock | 6 | 12 | 14\nJazz | 1 | 4 | 11\nBlues | 2 | 3 | 15\nHip-Hop | 9 | 3 | 4\nAmbient | 2 | 2 | 2",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "There are 68 respondents aged 31+, of whom 17 chose classical. The remaining 51 chose other styles, and 51/68 = 75%.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "The statement “the study, design, development, implementation, support or management of computer-based information systems, particularly software applications and computer Hardware” refers to",
+   "options": [
+    "Information Technology (IT)",
+    "Information and Collaborative Technology (ICT)",
+    "Information and Data Technology (IDT)",
+    "Artificial Intelligence (AI)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "This is the standard definition of Information Technology (IT) given by the Information Technology Association of America. ICT stands for Information and Communication Technology, not 'Collaborative', and AI is about machines performing tasks that need intelligence.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "If the binary equivalent of the decimal number 48 is 110000, then the binary equivalent of the decimal number 51 is given by",
+   "options": [
+    "110011",
+    "110010",
+    "110001",
+    "110100"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "51 = 48 + 3, and 3 in binary is 11. Adding it to 110000 gives 110011. 110001 is 49 and 110010 is 50.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "The process of copying files to a CD-ROM is known as",
+   "options": [
+    "Burning",
+    "Zipping",
+    "Digitizing",
+    "Ripping"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Writing (copying) files onto a CD or DVD is called burning. Ripping is the opposite: copying audio or video from a disc to the computer. Zipping compresses files.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "An unsolicited e-mail message sent to many recipients at once is a",
+   "options": [
+    "Worm",
+    "Virus",
+    "Threat",
+    "Spam"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "Unsolicited bulk e-mail sent to many recipients at once is spam. Worms and viruses are malicious programs, which may spread through e-mail but are not defined as unsolicited bulk messages.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "_________ is a type of memory circuitry that holds the computer’s start-up routine.",
+   "options": [
+    "RIM (Read Initial Memory)",
+    "RAM (Random Access Memory)",
+    "ROM (Read Only Memory)",
+    "Cache Memory"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "ROM is non-volatile memory that stores the start-up (boot) routine such as the BIOS, which is kept when power is off. RAM is volatile working memory, and RIM is not a real memory type.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "An ASCII is a character-encoding scheme that is employed by personal computers in order to represent various characters, numbers and control keys that the computer user selects on the keyboard. ASCII is an acronym for",
+   "options": [
+    "American Standard Code for Information Interchange",
+    "American Standard Code for Intelligent Information",
+    "American Standard Code for Information Integrity",
+    "American Standard Code for Isolated Information"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "ASCII stands for American Standard Code for Information Interchange, a character-encoding standard that assigns numeric codes to letters, digits and control characters.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Identify the air pollutant in urban areas which irritates eyes and also respiratory tract of human beings.",
+   "options": [
+    "Particulate matter",
+    "Oxides of nitrogen",
+    "Surface ozone",
+    "Carbon monoxide"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Ground-level (surface) ozone, the main component of photochemical smog in cities, is well known for irritating the eyes and the respiratory tract. Carbon monoxide acts mainly by reducing the blood's oxygen-carrying capacity, and nitrogen oxides mainly affect the lungs, so ozone is the best fit.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which of the following is the largest source of water pollution in major rivers of India ?",
+   "options": [
+    "Untreated sewage",
+    "Agriculture run-off",
+    "Unregulated small scale industries",
+    "Religious practices"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Untreated municipal sewage is the largest source of pollution in India's major rivers, with only a part of urban wastewater treated. Industrial effluents and agricultural run-off are significant but contribute less overall.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "Sustainable development goals have specific targets to be achieved by",
+   "options": [
+    "2022",
+    "2030",
+    "2040",
+    "2050"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c01-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c01",
+   "difficulty": "easy",
+   "explanation": "The 17 Sustainable Development Goals adopted by the UN in 2015 form the 2030 Agenda for Sustainable Development, with most targets set for 2030. The Millennium Development Goals they replaced had a 2015 deadline.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Indian government’s target of producing power from biomass by the year 2022, is",
+   "options": [
+    "50 MW",
+    "25 MW",
+    "15 MW",
+    "10 MW"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "India's renewable energy target of 175 GW by 2022 included 10 GW from biomass power, alongside 100 GW solar, 60 GW wind and 5 GW small hydro. The booklet prints the options in MW, but the intended figure matches '10', so option (4) is suggested.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Options are printed in MW; the actual 2022 biomass target was 10 GW (10,000 MW). Transcribed as printed."
+  },
+  {
+   "number": 51,
+   "text": "Assertion (A) : Conserving our soil resources is critical to human survival.\nReason (R) : Soil is home to many micro-organisms and contains minerals.\nChoose the correct code :",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A).",
+    "(A) is true and (R) is false.",
+    "(A) is false and (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "Both statements are true: soil conservation is vital because soil supports food production and ecosystems, and soil does contain micro-organisms and minerals. However, (R) is a general description of soil rather than the reason it is critical to human survival, so (R) is taken as not the correct explanation of (A). Some sources treat (R) as an explanation, so this is uncertain.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "World Meteorological Organisation's (WMO) objective has been to reduce the number of deaths due to hydrometeorological disasters over the decade 2010-2019 by (with reference to the decade 1994-2003)",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "80%"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "medium",
+   "explanation": "The WMO's disaster risk reduction programme set the goal of halving (a 50% reduction in) deaths from weather-, climate- and water-related disasters in 2010-2019 compared with 1994-2003.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "Which of the following core values among the institutions of higher education are promoted by the NAAC (National Assessment and Accreditation Council) ?\n(a) Contributing to national development.\n(b) Fostering global competencies among the students.\n(c) Inculcating a value system among students and teachers.\n(d) Promoting the optimum utilization of the infrastructure.\nSelect the correct answer from the codes given below :\nCodes :",
+   "options": [
+    "(b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "NAAC's five core values are contributing to national development, fostering global competencies among students, inculcating a value system, promoting the use of technology, and the quest for excellence. Optimum use of infrastructure is not one of them, so (a), (b) and (c) is correct.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "The best way for providing value education is through",
+   "options": [
+    "discussions on scriptural texts",
+    "lectures / discourses on values",
+    "seminars / symposia on values",
+    "mentoring / reflective sessions on values"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c04-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c04",
+   "difficulty": "easy",
+   "explanation": "Values are best developed through personal guidance and reflection, so mentoring and reflective sessions, which help learners internalise values, are the most effective. Lectures, discourses and seminars mainly transmit information about values.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "The National Judicial Appointments Commission (NJAC) has been declared unconstitutional by",
+   "options": [
+    "The Supreme Court of India",
+    "The High Court",
+    "The High Court and the Supreme Court both",
+    "The President of India"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "In October 2015 a five-judge Constitution Bench of the Supreme Court struck down the 99th Constitutional Amendment and the NJAC Act as unconstitutional, restoring the collegium system. No High Court or the President made this ruling.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "Which of the following statements about the Indian political system is/are correct ?\n(a) The President is both Head of the State and Head of the Government.\n(b) Parliament is Supreme.\n(c) The Supreme Court is the guardian of the Constitution.\n(d) The Directive Principles of State Policy are justiciable.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(b), (c) and (d)",
+    "(b) and (c)",
+    "(c) only"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "The Supreme Court is the guardian of the Constitution, so (c) is correct. The President is Head of State while the Prime Minister heads the Government; India has constitutional rather than parliamentary supremacy, since laws are subject to judicial review; and Directive Principles are non-justiciable. So only (c) is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "Which of the following are the fundamental duties ?\n(a) To respect the National Flag.\n(b) To protect and improve the natural environment.\n(c) For a parent to provide opportunities for education to his/her child.\n(d) To protect monuments and places of national importance.\nSelect the correct answer from the codes given :\nCodes :",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (b) and (d)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Article 51A includes respecting the National Flag, protecting and improving the natural environment, and (added in 2002) a parent's or guardian's duty to provide educational opportunities to a child aged 6-14. Protecting monuments of national importance is a Directive Principle under Article 49, not a fundamental duty.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "Which of the following statements are correct in respect of Niti Aayog ?\n(a) It is a constitutional body.\n(b) It is a statutory body.\n(c) It is neither a constitutional body nor a statutory body.\n(d) It is a think-tank.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a) and (d)",
+    "(b) and (d)",
+    "(c) and (d)",
+    "(b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "NITI Aayog was set up in January 2015 by a Union Cabinet resolution, so it is neither constitutional nor statutory. It functions as the government's policy think-tank. Codes with (a) or (b) are therefore wrong.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "A college level assistant professor has planned his/her lectures with an intent to develop cognitive dimensions of students centered on skills of analysis and synthesis. Below, given are two sets of items Set – I consisting of levels of cognitive interchange and Set – II comprising basic requirements for promoting them. Match the two sets and indicate your answer by choosing the correct alternative from the code :\nSet – I (Levels of Cognitive Interchange) | Set – II (Basic requirements for promoting cognitive interchange)\na. Memory level | i. Giving opportunity for discriminating examples and non-examples of a point.\nb. Understanding level | ii. Recording the important points made during the presentations.\nc. Reflective level | iii. Asking the students to discuss various items of information.\n | iv. Critically analyzing the points to be made and discussed.\nCodes :\na b c",
+   "options": [
+    "ii iv i",
+    "iii iv ii",
+    "ii i iv",
+    "i ii iii"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "topicId": "ugc-p1-u01-c01-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "At the memory level, students record and retain important points (ii). At the understanding level, they discriminate examples from non-examples (i). At the reflective level, they critically analyse the points made (iv). This gives a-ii, b-i, c-iv.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "Which set of learner characteristics may be considered helpful in designing effective teaching-learning systems ? Select the correct alternative from the codes given below :\n(i) Prior experience of learners in respect of the subject.\n(ii) Interpersonal relationships of learner’s family friends.\n(iii) Ability of the learners in respect of the subject.\n(iv) Student’s language background.\n(v) Interest of students in following the prescribed dress code.\n(vi) Motivational-orientation of the students.\nCodes :",
+   "options": [
+    "(i), (ii), (iii) and (iv)",
+    "(i), (iii), (iv) and (vi)",
+    "(ii), (iii), (iv) and (v)",
+    "(iii), (iv), (v) and (vi)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c02-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c02",
+   "difficulty": "easy",
+   "explanation": "Learners' prior experience, ability in the subject, language background and motivation all shape how they learn, so they help in designing teaching-learning systems. Relationships among the family's friends and interest in the dress code are irrelevant, which rules out codes containing (ii) or (v).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

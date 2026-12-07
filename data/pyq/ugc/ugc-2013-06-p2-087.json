@@ -1,0 +1,2823 @@
+{
+"paperId": "ugc-2013-06-p2-087",
+"catalog": {
+"id": "ugc-2013-06-p2-087",
+"examId": "ugc-net",
+"cycleId": "ugc-2013-06",
+"cycle": "June 2013 (30 June 2013)",
+"year": 2013,
+"month": 6,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "87",
+"subjectName": "Computer Science and Applications",
+"subjectId": "ugc-p2-087",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2013.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2013_3006.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2013-06-p2-087-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "COCOMO stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "COmposite COst MOdel"
+},
+{
+"id": "B",
+"label": "B",
+"text": "COnstructive COst MOdel"
+},
+{
+"id": "C",
+"label": "C",
+"text": "COnstructive COmposite MOdel"
+},
+{
+"id": "D",
+"label": "D",
+"text": "COmprehensive COnstruction MOdel"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "COCOMO is Barry Boehm's COnstructive COst MOdel (1981), an algorithmic model that estimates software effort and schedule from the estimated size in KLOC.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "match",
+"text": "Match the following :\na. Good quality — i. Program does not fail for a specified time in a given environment\nb. Correctness — ii. Meets the functional requirements\nc. Predictable — iii. Meets both functional and non-functional requirements\nd. Reliable — iv. Process is under statistical control",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "iii ii iv i"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ii iii iv i"
+},
+{
+"id": "C",
+"label": "C",
+"text": "i ii iv iii"
+},
+{
+"id": "D",
+"label": "D",
+"text": "i ii iii iv"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Good quality means the software meets both functional and non-functional requirements (iii); correctness means it meets the functional requirements (ii); a predictable process is one under statistical control (iv); reliability is failure-free operation for a specified time in a given environment (i). This gives a-iii, b-ii, c-iv, d-i.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options are code rows in the order a b c d."
+},
+{
+"id": "ugc-2013-06-p2-087-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "While estimating the cost of software, Lines Of Code (LOC) and Function Points (FP) are used to measure which one of the following ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Length of code"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Size of software"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Functionality of software"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "LOC and FP are both software size metrics: LOC measures size directly by counting source lines, while FP measures size indirectly from delivered functionality. Cost-estimation models such as COCOMO take this size estimate as their main input.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A good software design must have",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "High module coupling, High module cohesion"
+},
+{
+"id": "B",
+"label": "B",
+"text": "High module coupling, Low module cohesion"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Low module coupling, High module cohesion"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Low module coupling, Low module cohesion"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A good modular design keeps modules as independent as possible (low coupling) while each module does one well-defined job (high cohesion). This improves maintainability, reuse and testability.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Cyclometric complexity of a flow graph G with n vertices and e edges is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "V(G) = e+n–2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "V(G) = e–n+2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "V(G) = e+n+2"
+},
+{
+"id": "D",
+"label": "D",
+"text": "V(G) = e–n–2"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "McCabe's cyclomatic complexity of a connected flow graph is V(G) = e − n + 2 (more generally e − n + 2p for p connected components). It equals the number of independent paths and also the number of predicate nodes plus one.",
+"unitId": "ugc-p2-087-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "When the following code is executed what will be the value of x and y ?\nint x = 1, y = 0;\ny = x++;",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2,1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2,2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1,1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1,2"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "x++ is a post-increment: the current value of x (1) is assigned to y first, and then x is incremented to 2. So x = 2 and y = 1.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "How many values can be held by an array A(–1,m;1,m) ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "m"
+},
+{
+"id": "B",
+"label": "B",
+"text": "m²"
+},
+{
+"id": "C",
+"label": "C",
+"text": "m(m+1)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "m(m+2)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The first dimension runs from −1 to m, giving m − (−1) + 1 = m + 2 values, and the second runs from 1 to m, giving m values. The total number of elements is m(m + 2).",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q008",
+"number": 8,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "What is the result of the expression (1&2)+(3/4) ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "0"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In C, 1 & 2 is a bitwise AND: 01 & 10 = 00 = 0. 3/4 is integer division, which truncates to 0. So the result is 0 + 0 = 0.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q009",
+"number": 9,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "How many times the word ‘print’ shall be printed by the following program segment ?\nfor (i=1, i≤2,i++)\nfor (j=1,j≤2,j++)\nfor(k=1,k≤2,k++)\nprintf(\"print/n\")",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "6"
+},
+{
+"id": "D",
+"label": "D",
+"text": "8"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each of the three nested loops runs twice (values 1 and 2), so the innermost printf runs 2 × 2 × 2 = 8 times. The commas in place of semicolons in the for headers are a printing slip; the intended answer assumes normal loops.",
+"unitId": "ugc-p2-087-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Loop conditions are printed with an underlined '<' (i.e. ≤); the for-headers use commas as printed."
+},
+{
+"id": "ugc-2013-06-p2-087-q010",
+"number": 10,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following is not a type of Database Management System ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hierarchical"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Network"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Relational"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sequential"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The classical DBMS data models are hierarchical, network and relational (plus object-oriented). 'Sequential' is a file organisation or access method, not a type of DBMS.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Manager’s salary details are to be hidden from Employee Table. This Technique is called as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Conceptual level Datahiding"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Physical level Datahiding"
+},
+{
+"id": "C",
+"label": "C",
+"text": "External level Datahiding"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Logical level Datahiding"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In the three-schema architecture, the external level (user views) decides which part of the database each user group sees. Hiding the manager's salary from users of the Employee table is done with a view, so it is external-level data hiding.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q012",
+"number": 12,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A Network Schema",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "restricts to one to many relationship"
+},
+{
+"id": "B",
+"label": "B",
+"text": "permits many to many relationship"
+},
+{
+"id": "C",
+"label": "C",
+"text": "stores Data in a Database"
+},
+{
+"id": "D",
+"label": "D",
+"text": "stores Data in a Relation"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The network (CODASYL) model represents data as records linked by sets, so a record can have several owners. This lets it model many-to-many relationships directly, unlike the hierarchical model, which allows only one-to-many (parent-child) links.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q013",
+"number": 13,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which normal form is considered as adequate for usual database design ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2NF"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3NF"
+},
+{
+"id": "C",
+"label": "C",
+"text": "4NF"
+},
+{
+"id": "D",
+"label": "D",
+"text": "5NF"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "For most practical database designs, normalising to 3NF (or BCNF) is considered adequate. It removes partial and transitive dependencies while still allowing a lossless, dependency-preserving decomposition.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q014",
+"number": 14,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "If D₁,D₂, .. ..Dₙ are domains in a relational model, then the relation is a table, which is a subset of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "D₁+D₂+ … +Dₙ"
+},
+{
+"id": "B",
+"label": "B",
+"text": "D₁×D₂× … ×Dₙ"
+},
+{
+"id": "C",
+"label": "C",
+"text": "D₁∪D₂∪ … ∪Dₙ"
+},
+{
+"id": "D",
+"label": "D",
+"text": "D₁–D₂– … –Dₙ"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Formally, a relation over domains D₁ … Dₙ is a set of n-tuples (d₁, …, dₙ) with each dᵢ in Dᵢ. That is, it is a subset of the Cartesian product D₁ × D₂ × … × Dₙ.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q015",
+"number": 15,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following addresses is used to deliver a message to the correct application program running on a host ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Port"
+},
+{
+"id": "B",
+"label": "B",
+"text": "IP"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Logical"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Physical"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The physical (MAC) address delivers a frame hop to hop, and the logical (IP) address delivers a packet to the right host. The port number (transport layer) identifies the process or application on that host.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q016",
+"number": 16,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In ________ substitution, a character in the plaintext is always changed to the same character in the ciphertext, regardless of its position in the text.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "polyalphabetic"
+},
+{
+"id": "B",
+"label": "B",
+"text": "monoalphabetic"
+},
+{
+"id": "C",
+"label": "C",
+"text": "transpositional"
+},
+{
+"id": "D",
+"label": "D",
+"text": "multialphabetic"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In a monoalphabetic substitution cipher (for example, the Caesar cipher), the plaintext-to-ciphertext mapping is fixed, so a given letter always becomes the same ciphertext letter. In polyalphabetic ciphers the mapping depends on position or key.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q017",
+"number": 17,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In classful addressing, the IP address 190.255.254.254 belongs to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Class A"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Class B"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Class C"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Class D"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Class B addresses have a first octet from 128 to 191 (leading bits 10). Since the first octet is 190, the address is Class B.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q018",
+"number": 18,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In hierarchical routing with 4800 routers, what region and cluster sizes should be chosen to minimize the size of the routing table for a three-layer hierarchy ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "10 clusters, 24 regions and 20 routers"
+},
+{
+"id": "B",
+"label": "B",
+"text": "12 clusters, 20 regions and 20 routers"
+},
+{
+"id": "C",
+"label": "C",
+"text": "16 clusters, 12 regions and 25 routers"
+},
+{
+"id": "D",
+"label": "D",
+"text": "15 clusters, 16 regions and 20 routers"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Every option multiplies to 4800. In a three-level hierarchy, each router's table needs about (clusters + regions per cluster + routers per region) entries, and this is smallest when the three factors are close to the cube root of 4800 (about 16.9). The sums are 54, 52, 53 and 51, so option D (15 × 16 × 20) is smallest.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q019",
+"number": 19,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "In IPv4 header, the ______ field is needed to allow the destination host to determine which datagram a newly arrived fragments belongs to.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "identification"
+},
+{
+"id": "B",
+"label": "B",
+"text": "fragment offset"
+},
+{
+"id": "C",
+"label": "C",
+"text": "time to live"
+},
+{
+"id": "D",
+"label": "D",
+"text": "header checksum"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "All fragments of one datagram carry the same 16-bit Identification value, so the destination uses it to group fragments into their datagram. The fragment offset then gives each fragment's position within that datagram.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q020",
+"number": 20,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Given L1=L(a*baa*) and L2=L(ab*). The regular expression corresponding to language L3 = L1/L2 (right quotient) is given by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a*b"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a*baa*"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a*ba*"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "L1/L2 = {x : xy ∈ L1 for some y ∈ L2}. Every string in L1 ends in a, so the only usable y in ab* is y = a. Removing one trailing a from aᵐbaⁿ (n ≥ 1) gives aᵐbaⁿ⁻¹, so L3 = a*ba*.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q021",
+"number": 21,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Given the production rules of a grammar G1 as\nS₁ → AB | aaB\nA → a | Aa\nB → b\nand the production rules of a grammar G2 as\nS₂ → aS₂bS₂ | bS₂aS₂ | λ\nWhich of the following is correct statement ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "G1 is ambiguous and G2 is not ambiguous."
+},
+{
+"id": "B",
+"label": "B",
+"text": "G1 is ambiguous and G2 is ambiguous."
+},
+{
+"id": "C",
+"label": "C",
+"text": "G1 is not ambiguous and G2 is ambiguous."
+},
+{
+"id": "D",
+"label": "D",
+"text": "G1 is not ambiguous and G2 is not ambiguous."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In G1, 'aab' has two leftmost derivations: S₁ ⇒ aaB ⇒ aab, and S₁ ⇒ AB ⇒ AaB ⇒ aaB ⇒ aab. In G2, a string such as 'abab' has two parse trees (for example, aS₂bS₂ with the first S₂ = λ and the second S₂ = ab, or with the first S₂ = ba and the second S₂ = λ). So both grammars are ambiguous.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q022",
+"number": 22,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Given a grammar : S1 → Sc, S → SA | A, A → aSb | ab, there is a rightmost derivation S1 ⇒ Sc ⇒ SAc ⇒ SaSbc\nThus, SaSbc is a right sentential form, and its handle is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "SaS"
+},
+{
+"id": "B",
+"label": "B",
+"text": "bc"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sbc"
+},
+{
+"id": "D",
+"label": "D",
+"text": "aSb"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A handle is the right-hand side that was introduced in the last rightmost-derivation step, so it is the one reduced next in bottom-up parsing. The last step SAc ⇒ SaSbc used A → aSb, so the handle is aSb (reducing it gives SAc).",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "PDF prints 'SAC' in the derivation (capital C); the text follows the grammar, which uses lowercase c."
+},
+{
+"id": "ugc-2013-06-p2-087-q023",
+"number": 23,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The equivalent production rules corresponding to the production rules S → Sα₁ | Sα₂ | β₁ | β₂ is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "S → β₁ | β₂, A → α₁A | α₂A | λ"
+},
+{
+"id": "B",
+"label": "B",
+"text": "S → β₁ | β₂ | β₁A | β₂A, A → α₁A | α₂A"
+},
+{
+"id": "C",
+"label": "C",
+"text": "S → β₁ | β₂, A → α₁A | α₂A"
+},
+{
+"id": "D",
+"label": "D",
+"text": "S → β₁ | β₂ | β₁A | β₂A, A → α₁A | α₂A | λ"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "S → Sα₁ | Sα₂ | β₁ | β₂ generates (β₁ | β₂)(α₁ | α₂)*. Option D generates exactly this language without left recursion: S yields β₁ or β₂ optionally followed by A, and A yields any string in (α₁ | α₂)*. In A and C, S never uses A, and in B, A can never terminate.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q024",
+"number": 24,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Given a Non-deterministic Finite Automation (NFA) with states p and r as initial and final states respectively and transition table as given below :\n\n|   | a | b |\n| p | – | q |\n| q | r | s |\n| r | r | s |\n| s | r | s |\n\nThe minimum number of states required in Deterministic Finite Automation (DFA) equivalent to NFA is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "5"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The automaton is already deterministic, with one missing move (p on a). States q and s behave identically (a → r, b → s, both non-final), so they merge. This leaves p, {q, s} and r: 3 states, if the trap state for the missing move is not counted.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "If a complete DFA with an explicit dead/trap state (for p on input a) is required, the minimum is 4 (option B). The key's answer of 3 holds only when the trap state is not counted."
+},
+{
+"id": "ugc-2013-06-p2-087-q025",
+"number": 25,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which is the correct statement(s) for Non Recursive predictive parser ?\nS1 : First(α) = {t | α ⇒* tβ for some string β} ⇒* tβ\nS2 : Follow(X) = { a | S ⇒* αXaβ for some strings α and β}",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both statements S1 and S2 are incorrect."
+},
+{
+"id": "B",
+"label": "B",
+"text": "S1 is incorrect and S2 is correct."
+},
+{
+"id": "C",
+"label": "C",
+"text": "S1 is correct and S2 is incorrect."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both statements S1 and S2 are correct."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "FIRST(α) is the set of terminals t that can begin a string derived from α (α ⇒* tβ). FOLLOW(X) is the set of terminals a that can appear immediately to the right of X in some sentential form (S ⇒* αXaβ). Both definitions are the standard ones used to build the predictive parsing table, so both statements are correct.",
+"unitId": "ugc-p2-087-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The trailing '⇒* tβ' after S1's set is printed as such in the PDF (apparently a typesetting slip)."
+},
+{
+"id": "ugc-2013-06-p2-087-q026",
+"number": 26,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Given an open address hash table with load factor α < 1, the expected number of probes in a successful search is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Atmost (1/α) ln((1 – α)/α)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Atmost (1/α) ln(1/(1 – α))"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Atleast (1/α) ln(1/(1 – α))"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Atleast (1/α) ln(α/(1 – α))"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Under the uniform hashing assumption, CLRS (Theorem 11.8) shows that a successful search in an open-address table with load factor α < 1 takes at most (1/α) ln(1/(1 − α)) probes on average. An unsuccessful search takes at most 1/(1 − α) probes.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Options are typeset fractions; rewritten in linear form."
+},
+{
+"id": "ugc-2013-06-p2-087-q027",
+"number": 27,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "For a B-tree of height h and degree t, the total CPU time used to insert a node is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "O(h log t)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "O(t log h)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "O(t²h)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "O(th)"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "B-TREE-INSERT visits one node per level, h levels in all, and at each level a split or key insertion can take O(t) CPU time. So the total CPU time is O(th) = O(t logₜ n), while the number of disk accesses is O(h) (CLRS ch. 18).",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q028",
+"number": 28,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The time complexity to build a heap with a list of n numbers is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "O(log n)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "O(n)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "O(n logn)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "O(n²)"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Bottom-up heap construction (BUILD-HEAP) calls heapify on nodes from ⌊n/2⌋ down to 1. Summing the heights, Σ n/2^(h+1) · O(h), gives O(n), not O(n log n).",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q029",
+"number": 29,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The value of postfix expression :\n8 3 4 + – 3 8 2 / + * 2 $ 3 + is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "17"
+},
+{
+"id": "B",
+"label": "B",
+"text": "131"
+},
+{
+"id": "C",
+"label": "C",
+"text": "64"
+},
+{
+"id": "D",
+"label": "D",
+"text": "52"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Evaluate with a stack: 3 + 4 = 7, then 8 − 7 = 1; 8 / 2 = 4, then 3 + 4 = 7; 1 * 7 = 7; 7 $ 2 = 7² = 49 ($ is exponentiation); 49 + 3 = 52.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q030",
+"number": 30,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Consider the following statements for priority queue :\nS1 : It is a data structure in which the intrinsic ordering of the elements does determine the result of its basic operations.\nS2 : The elements of a priority queue may be complex structures that are ordered on one or several fields.\nWhich of the following is correct ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Both S1 and S2 are incorrect."
+},
+{
+"id": "B",
+"label": "B",
+"text": "S1 is correct and S2 is incorrect."
+},
+{
+"id": "C",
+"label": "C",
+"text": "S1 is incorrect and S2 is correct."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Both S1 and S2 are correct."
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In a priority queue, unlike a stack or an ordinary queue, the intrinsic ordering (priority) of the elements decides which element is removed. The elements may be records ordered on one or more key fields. Both statements are taken from the standard textbook definition (Tenenbaum et al.), so both are correct.",
+"unitId": "ugc-p2-087-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q031",
+"number": 31,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Repository of information gathered from multiple sources, storing under unified scheme at a single site is called as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Data mining"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Meta data"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Data warehousing"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Database"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A data warehouse is a repository of information collected from multiple sources and stored under a unified schema at a single site (Han and Kamber's definition). Data mining is the analysis of such data, and metadata is data about data.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q032",
+"number": 32,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The task of correcting and pre processing data is called as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Data streaming"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Data cleaning"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Data mining"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Data storming"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Data cleaning (cleansing) is the preprocessing step that fills missing values, smooths noise and corrects inconsistencies before data are loaded into a warehouse or mined.",
+"unitId": "ugc-p2-087-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q033",
+"number": 33,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Using data p=3, q=11, n=pq, d=7 in RSA algorithm find the cipher text of the given plain text SUZANNE",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "BUTAEEZ"
+},
+{
+"id": "B",
+"label": "B",
+"text": "SUZANNE"
+},
+{
+"id": "C",
+"label": "C",
+"text": "XYZABCD"
+},
+{
+"id": "D",
+"label": "D",
+"text": "ABCDXYZ"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Here n = 33 and z = (p − 1)(q − 1) = 20; e satisfies 7e ≡ 1 (mod 20), so e = 3. Encoding letters as A = 1 … Z = 26 and computing C = Pᵉ mod 33 for S, U, Z, A, N, N, E gives 28, 21, 20, 1, 5, 5, 26 (Tanenbaum's classic example). Reading these as letters, with 28 wrapping to B, gives BUTAEEZ.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q034",
+"number": 34,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The relation “divides” on a set of positive integers is ________.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Symmetric and transitive"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Anti symmetric and transitive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Symmetric only"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Transitive only"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "If a | b and b | a for positive integers, then a = b, so the relation is antisymmetric. If a | b and b | c, then a | c, so it is transitive (it is also reflexive, making it a partial order). It is not symmetric, since 2 | 4 but 4 ∤ 2.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q035",
+"number": 35,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Give as good a big–O estimate as possible for the following functions :\n(nlogn+n²)(n³+2) and (n!+2ⁿ)(n³+log(n²+1))",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "O(n⁵+2n²) & O(n³*n!)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "O(n⁵) & O(n³*2ⁿ)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "O(n⁵) & O(n³* n!)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "O(n⁵+2n²) & O(n³*2ⁿ)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In the first product the dominant terms are n² and n³, so it is O(n⁵). In the second, n! dominates 2ⁿ and n³ dominates log(n² + 1), so it is O(n³ · n!). Option C gives both tight estimates.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q036",
+"number": 36,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A test contains 100 true/false questions. How many different ways can a student answer the questions on the test, if the answer may be left blank also.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "¹⁰⁰P₂"
+},
+{
+"id": "B",
+"label": "B",
+"text": "¹⁰⁰C₂"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2¹⁰⁰"
+},
+{
+"id": "D",
+"label": "D",
+"text": "3¹⁰⁰"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Each question has three possible responses (true, false or blank), chosen independently. By the product rule there are 3¹⁰⁰ ways to answer the test.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q037",
+"number": 37,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following connected simple graph has exactly one spanning tree ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Complete graph"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hamiltonian graph"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Euler graph"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of the above"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A connected graph has exactly one spanning tree only if it is itself a tree (it has no cycles). Hamiltonian and Eulerian graphs on 3 or more vertices contain cycles, and so do complete graphs Kₙ with n ≥ 3. So none of the listed classes qualifies in general.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q038",
+"number": 38,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "How many edges must be removed to produce the spanning forest of a graph with N vertices, M edges and C connected components ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "M+N–C"
+},
+{
+"id": "B",
+"label": "B",
+"text": "M–N–C"
+},
+{
+"id": "C",
+"label": "C",
+"text": "M–N+C"
+},
+{
+"id": "D",
+"label": "D",
+"text": "M+N+C"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A spanning forest of a graph with N vertices and C components has N − C edges (one spanning tree of nᵢ − 1 edges per component). So the number of edges to remove is M − (N − C) = M − N + C.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q039",
+"number": 39,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which of the following shall be a compound proposition involving the propositions p, q and r, that is true when exactly two of the p, q and r are true and is false otherwise ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(p∨q∧¬r) ∨ (p∧q∧r) ∧ (¬p∧q∨r)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(p∧q∨r) ∧ (p∧q∧r) ∨ (¬q∧¬p∧¬r)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(p∧q∧¬r) ∨ (p∧¬q∧r) ∨ (¬p∧q∧r)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(p∨r∧q) ∨ (p∧q∧r) ∨ (¬p∧q∧r)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'Exactly two true' is the disjunction of the three cases: p and q true with r false, p and r true with q false, and q and r true with p false. That is (p∧q∧¬r) ∨ (p∧¬q∧r) ∨ (¬p∧q∧r), option C.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Negation is printed with a '⌉'-like symbol; rendered here as ¬."
+},
+{
+"id": "ugc-2013-06-p2-087-q040",
+"number": 40,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The truth value of the statements :\n∃!xP(x) → ∃xP(x) and ∃!x¬P(x) → ¬∀xP(x), (where the notation ∃!xP(x) denotes the proposition “There exists a unique x such that P(x) is true”) are :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "True and False"
+},
+{
+"id": "B",
+"label": "B",
+"text": "False and True"
+},
+{
+"id": "C",
+"label": "C",
+"text": "False and False"
+},
+{
+"id": "D",
+"label": "D",
+"text": "True and True"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "If exactly one x satisfies P, then at least one does, so the first implication is always true. If exactly one x satisfies ¬P, then P(x) fails for some x, so ∀xP(x) is false and ¬∀xP(x) is true. Both statements are true.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q041",
+"number": 41,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "How many different Boolean functions of degree 4 are there ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2⁴"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2⁸"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2¹²"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2¹⁶"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A Boolean function of degree n has 2ⁿ possible input combinations, and each can map to 0 or 1, so there are 2^(2ⁿ) functions. For n = 4 that is 2¹⁶ = 65536.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q042",
+"number": 42,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A Boolean operator ⊖ is defined as follows :\n1 ⊖ 1 = 1, 1 ⊖ 0 = 0, 0 ⊖ 1 = 0 and 0 ⊖ 0 = 1\nWhat will be the truth value of the expression (x ⊖ y) ⊖ z = x ⊖ (y ⊖ z) ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Always false"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Always true"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sometimes true"
+},
+{
+"id": "D",
+"label": "D",
+"text": "True when x, y, z are all true"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The operator's truth table is that of XNOR (equivalence). XNOR, like XOR, is associative: both (x ⊖ y) ⊖ z and x ⊖ (y ⊖ z) reduce to x ⊕ y ⊕ z. So the equation holds for all x, y, z and is always true.",
+"unitId": "ugc-p2-087-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Operator printed as a circled minus (⊖); pdftotext shows it as 's'."
+},
+{
+"id": "ugc-2013-06-p2-087-q043",
+"number": 43,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Which one of the following is decimal value of a signed binary number 1101010, if it is in 2’s complement form ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "– 42"
+},
+{
+"id": "B",
+"label": "B",
+"text": "– 22"
+},
+{
+"id": "C",
+"label": "C",
+"text": "– 21"
+},
+{
+"id": "D",
+"label": "D",
+"text": "– 106"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The MSB is 1, so the number is negative. Taking the 2's complement of 1101010 (invert to 0010101, then add 1) gives 0010110 = 22, so the value is −22.",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q044",
+"number": 44,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A set of processors P1, P2, ……, Pk can execute in parallel if Bernstein’s conditions are satisfied on a pairwise basis; that is\nP1 || P2 || P3 || ….. || Pk if and only if :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Pi || Pj for all i ≠ j"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Pi || Pj for all i = j+1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Pi || Pj for all i ≤ j"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Pi || Pj for all i ≥ j"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Bernstein's conditions (no flow, anti- or output dependence between the input and output sets) must hold for every pair of distinct processes. So P1 || P2 || … || Pk holds if and only if Pi || Pj for all i ≠ j (Hwang, Advanced Computer Architecture).",
+"unitId": "ugc-p2-087-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q045",
+"number": 45,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "When a mobile telephone physically moves from one to another cell, the base station transfers ownership to the cell getting strongest signal. This process is known as _______.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "handoff"
+},
+{
+"id": "B",
+"label": "B",
+"text": "mobile switching"
+},
+{
+"id": "C",
+"label": "C",
+"text": "mobile routing"
+},
+{
+"id": "D",
+"label": "D",
+"text": "cell switching"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Handoff (handover) is the transfer of an ongoing call from one cell's base station to a neighbouring cell's base station that now receives the strongest signal, as the mobile moves.",
+"unitId": "ugc-p2-087-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q046",
+"number": 46,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "A virtual memory based memory management algorithm partially swaps out a process. This is an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "short term scheduling"
+},
+{
+"id": "B",
+"label": "B",
+"text": "long term scheduling"
+},
+{
+"id": "C",
+"label": "C",
+"text": "medium term scheduling"
+},
+{
+"id": "D",
+"label": "D",
+"text": "mutual exclusion"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The medium-term scheduler reduces the degree of multiprogramming by swapping processes (fully or partially) out of main memory and later back in. The short-term scheduler picks the next ready process for the CPU, and the long-term scheduler admits jobs.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q047",
+"number": 47,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Assuming that the disk head is located initially at 32, find the number of disk moves required with FCFS if the disk queue of I/O block requests are 98, 37, 14, 124, 65, 67 :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "310"
+},
+{
+"id": "B",
+"label": "B",
+"text": "324"
+},
+{
+"id": "C",
+"label": "C",
+"text": "320"
+},
+{
+"id": "D",
+"label": "D",
+"text": "321"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "FCFS services requests in arrival order: 32→98 (66), 98→37 (61), 37→14 (23), 14→124 (110), 124→65 (59), 65→67 (2). The total head movement is 66 + 61 + 23 + 110 + 59 + 2 = 321 cylinders.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q048",
+"number": 48,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Let the page fault service time be 10 millisecond(ms) in a computer with average memory access time being 20 nanosecond(ns). If one page fault is generated for every 10⁶ memory accesses, what is the effective access time for memory ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "21 ns"
+},
+{
+"id": "B",
+"label": "B",
+"text": "23 ns"
+},
+{
+"id": "C",
+"label": "C",
+"text": "30 ns"
+},
+{
+"id": "D",
+"label": "D",
+"text": "35 ns"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The page-fault rate is p = 10⁻⁶. EAT ≈ (1 − p) × 20 ns + p × 10 ms = 20 ns + 10⁻⁶ × 10⁷ ns ≈ 20 + 10 = 30 ns.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q049",
+"number": 49,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "Consider the following UNIX command :\nsort <in> temp; head – 30 <temp; rm temp\nWhich of the following functions shall be performed by this command ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Sort, taking the input from “temp”, prints 30 lines from temp and delete the file temp"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sort the file “temp”, removes 30 lines from temp and delete the file temp"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sort, taking the input from “in” and writing the output to “temp” then prints 30 lines from temp on terminal. Finally “temp” is removed."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Sort, taking the input from “temp” and then prints 30 lines from “temp” on terminal. Finally “temp” is removed."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'sort <in >temp' reads the file 'in' and writes the sorted output to 'temp'. 'head -30 <temp' prints the first 30 lines of temp on the terminal, and 'rm temp' then deletes temp.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2013-06-p2-087-q050",
+"number": 50,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-087",
+"paperId": "ugc-2013-06-p2-087",
+"year": 2013,
+"cycle": "June 2013 (30 June 2013)",
+"type": "mcq",
+"text": "The mv command changes",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the inode"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the inode-number"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the directory entry"
+},
+{
+"id": "D",
+"label": "D",
+"text": "both the directory entry and the inode"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2013 (30 June 2013), Paper II (Computer Science and Applications), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2013_paper-II/J-87-13-II%20%28Computer%20Science%20%26%20Applications%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Within the same file system, mv only renames or relinks the file: it creates a new directory entry pointing to the same inode and removes the old entry. The inode and its number are unchanged, so only the directory entry changes.",
+"unitId": "ugc-p2-087-u05",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Answer assumes source and destination are on the same file system (a cross-filesystem mv copies the data to a new inode)."
+}
+],
+"answerKey": {
+"id": "ugc-2013-06-p2-087-key",
+"paperId": "ugc-2013-06-p2-087",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2013_3006_updatekeys/SC087_II.pdf",
+"answers": {
+"1": "B",
+"2": "A",
+"3": "B",
+"4": "C",
+"5": "B",
+"6": "A",
+"7": "D",
+"8": "D",
+"9": "D",
+"10": "D",
+"11": "C",
+"12": "B",
+"13": "B",
+"14": "B",
+"15": "A",
+"16": "B",
+"17": "B",
+"18": "D",
+"19": "A",
+"20": "C",
+"21": "B",
+"22": "D",
+"23": "D",
+"24": "C",
+"25": "D",
+"26": "B",
+"27": "D",
+"28": "B",
+"29": "D",
+"30": "D",
+"31": "C",
+"32": "B",
+"33": "A",
+"34": "B",
+"35": "C",
+"36": "D",
+"37": "D",
+"38": "C",
+"39": "C",
+"40": "D",
+"41": "D",
+"42": "B",
+"43": "B",
+"44": "A",
+"45": "A",
+"46": "C",
+"47": "D",
+"48": "C",
+"49": "C",
+"50": "C"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-7",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

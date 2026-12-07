@@ -1,0 +1,1257 @@
+{
+ "paperId": "ugc-2017-11-p1-a",
+ "reviewedPages": "2-24 (English pages, even-numbered)",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following set of statements best represents the nature and objective of teaching and learning ?\n(a) Teaching is like selling and learning is like buying.\n(b) Teaching is a social act while learning is a personal act.\n(c) Teaching implies learning whereas learning does not imply teaching.\n(d) Teaching is a kind of delivery of knowledge while learning is like receiving it.\n(e) Teaching is an interaction and is triadic in nature whereas learning is an active engagement in a subject domain.\nCode :",
+   "options": [
+    "(a), (d) and (e)",
+    "(b), (c) and (e)",
+    "(a), (b) and (c)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "Teaching is a social act while learning is personal (b); teaching implies learning but learning can happen without teaching (c); and teaching is a triadic interaction (teacher, learner, subject) while learning is active engagement (e). Statements (a) and (d) treat teaching as mere selling or delivery of knowledge, which is an outdated, transmission view.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "From the list given below identify the learner characteristics which would facilitate teaching-learning system to become effective. Choose the correct code to indicate your answer.\n(a) Prior experience of learner\n(b) Learner’s family lineage\n(c) Aptitude of the learner\n(d) Learner’s stage of development\n(e) Learner’s food habits and hobbies\n(f) Learner’s religious affiliation\nCode :",
+   "options": [
+    "(a), (c) and (d)",
+    "(d), (e) and (f)",
+    "(a), (d) and (e)",
+    "(b), (c) and (f)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c02-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c02",
+   "difficulty": "easy",
+   "explanation": "Prior experience, aptitude and stage of development directly affect how a learner takes in new material, so the teacher can use them to make teaching effective. Family lineage, food habits or religious affiliation are not learner characteristics relevant to the teaching-learning process.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Assertion (A) : All teaching implies learning.\nReason (R) : Learning to be useful must be derived from teaching.\nChoose the correct answer from the following :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "In the usual view taken in this paper (see Q1, statement (c)), teaching aims at and implies learning, so A is accepted as true. R is false because useful learning can also come from experience, self-study and the environment, not only from teaching.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "On the basis of summative tests, a teacher is interpreting his/her students, performance in terms of their wellness life style evident in behaviour. This will be called :",
+   "options": [
+    "Formative testing",
+    "Continuous and comprehensive evaluation",
+    "Norm - referenced testing",
+    "Criterion - referenced testing"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "hard",
+   "explanation": "When performance is interpreted against a defined standard or set of behaviours (here, a wellness life style seen in behaviour) instead of against other students, it is criterion-referenced. Norm-referenced testing would rank students relative to their peer group, and formative testing happens during, not at the end of, instruction.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "Which one of the following is a key behaviour in effective teaching ?",
+   "options": [
+    "Using student ideas and contribution",
+    "Structuring",
+    "Instructional variety",
+    "Questioning"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "Borich lists five key behaviours of effective teaching: lesson clarity, instructional variety, task orientation, engagement in the learning process and student success rate. Using student ideas, structuring and questioning are classed as 'helping' behaviours, not key behaviours.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "Which of the following research types focuses on ameliorating the prevailing situations ?",
+   "options": [
+    "Fundamental Research",
+    "Applied Research",
+    "Action Research",
+    "Experimental Research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Action research is carried out by practitioners to improve (ameliorate) an immediate, existing situation in their own setting. Fundamental research aims at theory, and applied research addresses wider practical problems rather than a specific local situation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "A researcher attempts to evaluate the effect of method of feeding on anxiety - proneness of children. Which method of research would be appropriate for this ?",
+   "options": [
+    "Case study method",
+    "Experimental method",
+    "Ex-post-facto method",
+    "Survey method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "medium",
+   "explanation": "The method of feeding a child has already happened and cannot ethically be manipulated, so the researcher studies its effect after the fact using the ex-post-facto (causal-comparative) method. An experiment would need the researcher to assign feeding methods, which is not feasible.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "In which of the following arrangements a wider spectrum of ideas and issues may be made possible ?",
+   "options": [
+    "Research Article",
+    "Workshop mode",
+    "Conference",
+    "Symposium"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "medium",
+   "explanation": "A conference brings together many researchers presenting papers across several sub-themes and sessions, so it offers the widest spectrum of ideas and issues. A symposium focuses on one theme with a few experts, and a workshop is a hands-on, skill-oriented format.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "In finalizing a thesis writing format which of the following would form part of supplementary pages ?",
+   "options": [
+    "List of tables and figures",
+    "Table of contents",
+    "Conclusions of the study",
+    "Bibliography and Appendices"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "easy",
+   "explanation": "Supplementary (end) matter in a thesis includes the bibliography/references and appendices. Table of contents and lists of tables and figures are preliminary pages, and conclusions belong to the main text.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "Which of the following is susceptible to the issue of research ethics ?",
+   "options": [
+    "Inaccurate application of statistical techniques",
+    "Faulty research design",
+    "Choice of sampling techniques",
+    "Reporting of research findings"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c06-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c06",
+   "difficulty": "medium",
+   "explanation": "Reporting of findings raises ethical issues such as fabrication, falsification, plagiarism and selective reporting. Faulty design, wrong statistics or the choice of sampling technique are mainly questions of competence and methodology, not ethics as such.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "Given below are the factors of vulnerability of poor people to climate change. Select the code that contains the correct answer.\n(a) Their dependence on natural resources\n(b) Geographical attributes\n(c) Lack of financial resources\n(d) Lack of traditional knowledge\nCode :",
+   "options": [
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (b), (c) and (d)",
+    "(c) only"
+   ],
+   "passage": "Read the passage carefully and answer question numbers from 11 to 15.\nClimate change is considered to be one of the most serious threats to sustainable development, with adverse impacts on the environment, human health, food security, economic activity, natural resources and physical infrastructure. Global climate varies naturally. According to the Inter-governmental Panel on Climate Change (IPCC), the effects of climate change have already been observed, and scientific findings indicate that precautionary and prompt action is necessary. Vulnerability to climate change is not just a function of geography or dependence on natural resources; it also has social, economic and political dimensions which influence how climate change affects different groups. Poor people rarely have insurance to cover loss of property due to natural calamities i.e. drought, floods, super cyclones etc. The poor communities are already struggling to cope with the existing challenges of poverty and climate variability and climate change could push many beyond their ability to cope or even survive. It is vital that these communities are helped to adapt to the changing dynamics of nature. Adaptation is a process through which societies make themselves better able to cope with an uncertain future. Adapting to climate change entails taking the right measures to reduce the negative effects of climate change (or exploit the positive ones) by making the appropriate adjustments and changes. These range from technological options such as increased sea defences or flood - proof houses on stilts to behavioural change at the individual level, such as reducing water use in times of drought. Other strategies include early warning systems for extreme events, better water management, improved risk management, various insurance options and biodiversity conservation. Because of the speed at which climate change is happening due to global temperature rise, it is urgent that the vulnerability of developing countries to climate change is reduced and their capacity to adapt is increased and national adaptation plans are implemented. Adapting to climate change will entail adjustments and changes at every level from community to national and international. Communities must build their resilience, including adopting appropriate technologies while making the most of traditional knowledge, and diversifying their livelihoods to cope with current and future climate stress. Local coping strategies and knowledge need to be used in synergy with government and local interventions. The need of adaptation interventions depends on national circumstances. There is a large body of knowledge and experience within local communities on coping with climatic variability and extreme weather events. Local communities have always aimed to adapt to variations in their climate. To do so, they have made preparations based on their resources and their knowledge accumulated through experience of past weather patterns. This includes times when they have also been forced to react to and recover from extreme events, such as floods, drought and hurricanes. Local coping strategies are an important element of planning for adaptation. Climate change is leading communities to experience climatic extremes more frequently, as well as new climate conditions and extremes. Traditional knowledge can help to provide efficient, appropriate and time - tested ways of advising and enabling adaptation to climate change in communities who are feeling the effects of climate changes due to global warming.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage says vulnerability is a function of geography and dependence on natural resources and also has social and economic dimensions; poor people rarely have insurance (lack of financial resources). It never says poor communities lack traditional knowledge; in fact it says they have a large body of it.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Adaptation as a process enables societies to cope with :\n(a) An uncertain future\n(b) Adjustments and changes\n(c) Negative impact of climate change\n(d) Positive impact of climate change\nSelect the most appropriate answer from the following code :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a) and (c)",
+    "(b), (c) and (d)",
+    "(c) only"
+   ],
+   "passage": "Read the passage carefully and answer question numbers from 11 to 15.\nClimate change is considered to be one of the most serious threats to sustainable development, with adverse impacts on the environment, human health, food security, economic activity, natural resources and physical infrastructure. Global climate varies naturally. According to the Inter-governmental Panel on Climate Change (IPCC), the effects of climate change have already been observed, and scientific findings indicate that precautionary and prompt action is necessary. Vulnerability to climate change is not just a function of geography or dependence on natural resources; it also has social, economic and political dimensions which influence how climate change affects different groups. Poor people rarely have insurance to cover loss of property due to natural calamities i.e. drought, floods, super cyclones etc. The poor communities are already struggling to cope with the existing challenges of poverty and climate variability and climate change could push many beyond their ability to cope or even survive. It is vital that these communities are helped to adapt to the changing dynamics of nature. Adaptation is a process through which societies make themselves better able to cope with an uncertain future. Adapting to climate change entails taking the right measures to reduce the negative effects of climate change (or exploit the positive ones) by making the appropriate adjustments and changes. These range from technological options such as increased sea defences or flood - proof houses on stilts to behavioural change at the individual level, such as reducing water use in times of drought. Other strategies include early warning systems for extreme events, better water management, improved risk management, various insurance options and biodiversity conservation. Because of the speed at which climate change is happening due to global temperature rise, it is urgent that the vulnerability of developing countries to climate change is reduced and their capacity to adapt is increased and national adaptation plans are implemented. Adapting to climate change will entail adjustments and changes at every level from community to national and international. Communities must build their resilience, including adopting appropriate technologies while making the most of traditional knowledge, and diversifying their livelihoods to cope with current and future climate stress. Local coping strategies and knowledge need to be used in synergy with government and local interventions. The need of adaptation interventions depends on national circumstances. There is a large body of knowledge and experience within local communities on coping with climatic variability and extreme weather events. Local communities have always aimed to adapt to variations in their climate. To do so, they have made preparations based on their resources and their knowledge accumulated through experience of past weather patterns. This includes times when they have also been forced to react to and recover from extreme events, such as floods, drought and hurricanes. Local coping strategies are an important element of planning for adaptation. Climate change is leading communities to experience climatic extremes more frequently, as well as new climate conditions and extremes. Traditional knowledge can help to provide efficient, appropriate and time - tested ways of advising and enabling adaptation to climate change in communities who are feeling the effects of climate changes due to global warming.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage says adaptation makes societies 'better able to cope with an uncertain future' and helps reduce the negative effects of climate change. Adjustments and changes are the means of adaptation, not what societies cope with, so codes that include (b) are wrong. Positive effects are to be exploited, not coped with, which supports (a) and (c).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "To address the challenge of climate change, developing countries urgently require :",
+   "options": [
+    "Imposition of climate change tax",
+    "Implementation of national adaptation policy at their level",
+    "Adoption of short-term plans",
+    "Adoption of technological solutions"
+   ],
+   "passage": "Read the passage carefully and answer question numbers from 11 to 15.\nClimate change is considered to be one of the most serious threats to sustainable development, with adverse impacts on the environment, human health, food security, economic activity, natural resources and physical infrastructure. Global climate varies naturally. According to the Inter-governmental Panel on Climate Change (IPCC), the effects of climate change have already been observed, and scientific findings indicate that precautionary and prompt action is necessary. Vulnerability to climate change is not just a function of geography or dependence on natural resources; it also has social, economic and political dimensions which influence how climate change affects different groups. Poor people rarely have insurance to cover loss of property due to natural calamities i.e. drought, floods, super cyclones etc. The poor communities are already struggling to cope with the existing challenges of poverty and climate variability and climate change could push many beyond their ability to cope or even survive. It is vital that these communities are helped to adapt to the changing dynamics of nature. Adaptation is a process through which societies make themselves better able to cope with an uncertain future. Adapting to climate change entails taking the right measures to reduce the negative effects of climate change (or exploit the positive ones) by making the appropriate adjustments and changes. These range from technological options such as increased sea defences or flood - proof houses on stilts to behavioural change at the individual level, such as reducing water use in times of drought. Other strategies include early warning systems for extreme events, better water management, improved risk management, various insurance options and biodiversity conservation. Because of the speed at which climate change is happening due to global temperature rise, it is urgent that the vulnerability of developing countries to climate change is reduced and their capacity to adapt is increased and national adaptation plans are implemented. Adapting to climate change will entail adjustments and changes at every level from community to national and international. Communities must build their resilience, including adopting appropriate technologies while making the most of traditional knowledge, and diversifying their livelihoods to cope with current and future climate stress. Local coping strategies and knowledge need to be used in synergy with government and local interventions. The need of adaptation interventions depends on national circumstances. There is a large body of knowledge and experience within local communities on coping with climatic variability and extreme weather events. Local communities have always aimed to adapt to variations in their climate. To do so, they have made preparations based on their resources and their knowledge accumulated through experience of past weather patterns. This includes times when they have also been forced to react to and recover from extreme events, such as floods, drought and hurricanes. Local coping strategies are an important element of planning for adaptation. Climate change is leading communities to experience climatic extremes more frequently, as well as new climate conditions and extremes. Traditional knowledge can help to provide efficient, appropriate and time - tested ways of advising and enabling adaptation to climate change in communities who are feeling the effects of climate changes due to global warming.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says it is urgent that developing countries reduce vulnerability, increase their capacity to adapt and implement national adaptation plans. A climate change tax and short-term plans are not mentioned.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "The traditional knowledge should be used through :",
+   "options": [
+    "Its dissemination",
+    "Improvement in national circumstances",
+    "Synergy between government and local interventions",
+    "Modern technology"
+   ],
+   "passage": "Read the passage carefully and answer question numbers from 11 to 15.\nClimate change is considered to be one of the most serious threats to sustainable development, with adverse impacts on the environment, human health, food security, economic activity, natural resources and physical infrastructure. Global climate varies naturally. According to the Inter-governmental Panel on Climate Change (IPCC), the effects of climate change have already been observed, and scientific findings indicate that precautionary and prompt action is necessary. Vulnerability to climate change is not just a function of geography or dependence on natural resources; it also has social, economic and political dimensions which influence how climate change affects different groups. Poor people rarely have insurance to cover loss of property due to natural calamities i.e. drought, floods, super cyclones etc. The poor communities are already struggling to cope with the existing challenges of poverty and climate variability and climate change could push many beyond their ability to cope or even survive. It is vital that these communities are helped to adapt to the changing dynamics of nature. Adaptation is a process through which societies make themselves better able to cope with an uncertain future. Adapting to climate change entails taking the right measures to reduce the negative effects of climate change (or exploit the positive ones) by making the appropriate adjustments and changes. These range from technological options such as increased sea defences or flood - proof houses on stilts to behavioural change at the individual level, such as reducing water use in times of drought. Other strategies include early warning systems for extreme events, better water management, improved risk management, various insurance options and biodiversity conservation. Because of the speed at which climate change is happening due to global temperature rise, it is urgent that the vulnerability of developing countries to climate change is reduced and their capacity to adapt is increased and national adaptation plans are implemented. Adapting to climate change will entail adjustments and changes at every level from community to national and international. Communities must build their resilience, including adopting appropriate technologies while making the most of traditional knowledge, and diversifying their livelihoods to cope with current and future climate stress. Local coping strategies and knowledge need to be used in synergy with government and local interventions. The need of adaptation interventions depends on national circumstances. There is a large body of knowledge and experience within local communities on coping with climatic variability and extreme weather events. Local communities have always aimed to adapt to variations in their climate. To do so, they have made preparations based on their resources and their knowledge accumulated through experience of past weather patterns. This includes times when they have also been forced to react to and recover from extreme events, such as floods, drought and hurricanes. Local coping strategies are an important element of planning for adaptation. Climate change is leading communities to experience climatic extremes more frequently, as well as new climate conditions and extremes. Traditional knowledge can help to provide efficient, appropriate and time - tested ways of advising and enabling adaptation to climate change in communities who are feeling the effects of climate changes due to global warming.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states that local coping strategies and knowledge 'need to be used in synergy with government and local interventions'. Modern technology is mentioned separately, as something to adopt alongside traditional knowledge.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "The main focus of the passage is on :",
+   "options": [
+    "Combining traditional knowledge with appropriate technology",
+    "Co-ordination between regional and national efforts",
+    "Adaptation to climate change",
+    "Social dimensions of climate change"
+   ],
+   "passage": "Read the passage carefully and answer question numbers from 11 to 15.\nClimate change is considered to be one of the most serious threats to sustainable development, with adverse impacts on the environment, human health, food security, economic activity, natural resources and physical infrastructure. Global climate varies naturally. According to the Inter-governmental Panel on Climate Change (IPCC), the effects of climate change have already been observed, and scientific findings indicate that precautionary and prompt action is necessary. Vulnerability to climate change is not just a function of geography or dependence on natural resources; it also has social, economic and political dimensions which influence how climate change affects different groups. Poor people rarely have insurance to cover loss of property due to natural calamities i.e. drought, floods, super cyclones etc. The poor communities are already struggling to cope with the existing challenges of poverty and climate variability and climate change could push many beyond their ability to cope or even survive. It is vital that these communities are helped to adapt to the changing dynamics of nature. Adaptation is a process through which societies make themselves better able to cope with an uncertain future. Adapting to climate change entails taking the right measures to reduce the negative effects of climate change (or exploit the positive ones) by making the appropriate adjustments and changes. These range from technological options such as increased sea defences or flood - proof houses on stilts to behavioural change at the individual level, such as reducing water use in times of drought. Other strategies include early warning systems for extreme events, better water management, improved risk management, various insurance options and biodiversity conservation. Because of the speed at which climate change is happening due to global temperature rise, it is urgent that the vulnerability of developing countries to climate change is reduced and their capacity to adapt is increased and national adaptation plans are implemented. Adapting to climate change will entail adjustments and changes at every level from community to national and international. Communities must build their resilience, including adopting appropriate technologies while making the most of traditional knowledge, and diversifying their livelihoods to cope with current and future climate stress. Local coping strategies and knowledge need to be used in synergy with government and local interventions. The need of adaptation interventions depends on national circumstances. There is a large body of knowledge and experience within local communities on coping with climatic variability and extreme weather events. Local communities have always aimed to adapt to variations in their climate. To do so, they have made preparations based on their resources and their knowledge accumulated through experience of past weather patterns. This includes times when they have also been forced to react to and recover from extreme events, such as floods, drought and hurricanes. Local coping strategies are an important element of planning for adaptation. Climate change is leading communities to experience climatic extremes more frequently, as well as new climate conditions and extremes. Traditional knowledge can help to provide efficient, appropriate and time - tested ways of advising and enabling adaptation to climate change in communities who are feeling the effects of climate changes due to global warming.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The whole passage discusses why and how communities and countries must adapt to climate change. Traditional knowledge, regional-national coordination and social dimensions are only parts of that main theme.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "The interaction between a teacher and students creates a zone of proximal :",
+   "options": [
+    "Difference",
+    "Confusion",
+    "Development",
+    "Distortion"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c02-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c02",
+   "difficulty": "easy",
+   "explanation": "Vygotsky's 'zone of proximal development' is the gap between what a learner can do alone and what they can do with guidance; teacher-student interaction works within this zone. The other words do not complete the established term.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "The spatial audio reproduction in a classroom can reduce the students’ :",
+   "options": [
+    "Cognitive load in understanding",
+    "Respect for the teacher",
+    "Motivation for excellence",
+    "Interest in technology - orientation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "medium",
+   "explanation": "Spatial (surround) audio makes sound clearer and easier to locate, so students spend less mental effort on listening and their cognitive load drops. It has no reason to reduce respect, motivation or interest.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "The classroom communication should essentially be :",
+   "options": [
+    "Contrived",
+    "Empathetic",
+    "Abstract",
+    "Non-descriptive"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Classroom communication works best when the teacher is empathetic, i.e. understands students' feelings and viewpoints. Contrived, abstract or non-descriptive communication hinders understanding.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "A good communicator begins his/her presentation with a :",
+   "options": [
+    "Complex question",
+    "Non-sequitur",
+    "Repetitive phrase",
+    "Ice-breaker"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "An ice-breaker (a light remark, anecdote or question) relaxes the audience and builds rapport at the start. Opening with a complex question, a non-sequitur or a repetitive phrase would confuse or bore listeners.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "In a classroom, the probability of message reception can be enhanced by :",
+   "options": [
+    "Establishing a viewpoint",
+    "Exposing the ignorance of students",
+    "Increasing the information load",
+    "Using high decibel audio tools"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Stating a clear viewpoint at the outset gives students a frame for organising what follows, so the message is more likely to be received. Embarrassing students, overloading them or using loud audio all act as barriers.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "In the series 1, 6, 15, 28, 45, ............ the next term will be :",
+   "options": [
+    "66",
+    "76",
+    "56",
+    "84"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The differences are 5, 9, 13, 17 (increasing by 4), so the next difference is 21 and the next term is 45 + 21 = 66.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "The next term in the series ABD, DGK, HMS, MTB, .......... is :",
+   "options": [
+    "NSA",
+    "SBL",
+    "PSK",
+    "RUH"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "First letters A, D, H, M rise by +3, +4, +5, so next is +6 = S. Second letters B, G, M, T rise by +5, +6, +7, so next is +8 = B (wrapping past Z). Third letters D, K, S, B rise by +7, +8, +9, so next is +10 = L. The answer is SBL.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "In certain code, “COVALENT” is coded as BWPDUOFM. The code of “ELEPHANT” will be :",
+   "options": [
+    "MFUIQRTW",
+    "QMUBIADH",
+    "QFMFUOBI",
+    "EPHNTEAS"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "COVALENT is split into COVA and LENT; each half is reversed (AVOC, TNEL) and each letter shifted by +1, giving BWPD UOFM. Applying the same to ELEP (→ PELE → QFMF) and HANT (→ TNAH → UOBI) gives QFMFUOBI.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "Ajay is a friend of Rakesh. Pointing to an old man Ajay asked Rakesh who is he ? Rakesh said “His son is my son’s uncle”. The old man is related to Rakesh as :",
+   "options": [
+    "Grandfather",
+    "Father-in-law",
+    "Father",
+    "Uncle"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "Rakesh's son's uncle is Rakesh's brother, so the old man's son is Rakesh's brother, which makes the old man Rakesh's father. (If the uncle were a maternal uncle the answer would be father-in-law, but the standard reading takes the paternal relation.)",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "A postman walked 20 m straight from his office, turned right and walked 10 m. After turning left he walked 10 m and after turning right walked 20 m. He again turned right and walked 70 m. How far he is from his office ?",
+   "options": [
+    "50 m.",
+    "40 m.",
+    "60 m.",
+    "20 m."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t03",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Take the office as origin and the first walk as north: (0,20) → right 10 to (10,20) → left 10 to (10,30) → right 20 to (30,30) → right 70 south to (30,−40). Distance = √(30² + 40²) = 50 m.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "It is Truism to say that no one was there when life first appeared on earth. Any assertion about life’s origin, thus, should be treated as a theory.\nThe above two statements constitute :",
+   "options": [
+    "A historical explanation",
+    "A narrative",
+    "An argument",
+    "A conjecture"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "The first statement is offered as a reason and the second, introduced by 'thus', is a conclusion drawn from it, so together they form an argument. A narrative or historical explanation describes events rather than inferring a conclusion.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "Given below are four statements. Among them two are related in such a way that they can both be true but they cannot both be false. Select the code that indicates those two statements :\nStatements :\n(a) Honest people never suffer.\n(b) Almost all honest people do suffer.\n(c) Honest people hardly suffer.\n(d) Each and every honest person suffers.\nCode :",
+   "options": [
+    "(a) and (b)",
+    "(a) and (c)",
+    "(a) and (d)",
+    "(b) and (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "hard",
+   "explanation": "'Almost all honest people do suffer' is a particular affirmative (I: some honest people suffer) and 'Honest people hardly suffer' is a particular negative (O: some honest people do not suffer). I and O are subcontraries, which can both be true but cannot both be false. (a) and (d) are E and A, i.e. contraries.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "A deductive argument is invalid if :",
+   "options": [
+    "Its premises and conclusion are all true.",
+    "Its premises and conclusion are all false.",
+    "Its premises are all false but its conclusion is true.",
+    "Its premises are all true but its conclusion is false."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "A deductive argument is valid when it is impossible for all premises to be true and the conclusion false. So the one combination that proves invalidity is true premises with a false conclusion. All the other combinations can occur in valid arguments.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "Given below are two premises (a and b). From those two premises four conclusions (i), (ii), (iii) and (iv) are drawn. Select the code that states the conclusion/conclusions drawn validly (taking the premises singularly or jointly).\nPremises :\n(a) All bats are mammals.\n(b) No birds are bats.\nConclusions :\n(i) No birds are mammals.\n(ii) Some birds are not mammals.\n(iii) No bats are birds.\n(iv) All mammals are bats.\nCode :",
+   "options": [
+    "(i) only",
+    "(i) and (ii) only",
+    "(iii) only",
+    "(iii) and (iv) only"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'No bats are birds' is the simple converse of 'No birds are bats', which is valid for E propositions. (i) and (ii) commit the fallacy of illicit major ('mammals' is undistributed in the premise), and (iv) is an invalid conversion of an A proposition.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "Just as melting ice - cubes do not cause a glass of water to overflow, melting sea - ice does not increase oceanic volume.\nWhat type of argument is it ?",
+   "options": [
+    "Analogical",
+    "Hypothetical",
+    "Psychological",
+    "Statistical"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "The argument draws a conclusion about sea-ice by comparing it with ice cubes in a glass ('just as ... so ...'), so it is an argument from analogy. It is not based on statistics or a hypothesis.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "The maximum decadal growth in population of India is registered in the period :",
+   "options": [
+    "1961 - 1971",
+    "1991 - 2001",
+    "2001 - 2011",
+    "1981 - 1991"
+   ],
+   "passage": "Answer the questions 31 to 35 based on the data given in the table below.\nTable : Number of registered vehicles in India and India’s population.\nYear | Total vehicles (Lakhs) | Two wheelers (Lakhs) | Cars, Jeeps, Taxis (Lakhs) | Buses (Lakhs) | Goods vehicles (Lakhs) | Others (Lakhs) | Population (India) (Millions)\n1961 | 6.65 | 0.88 | 3.1 | 0.57 | 1.68 | 0.42 | 439.23\n1971 | 18.65 | 5.76 | 6.82 | 0.94 | 3.43 | 1.70 | 548.15\n1981 | 53.91 | 26.18 | 11.60 | 1.62 | 5.54 | 8.97 | 683.32\n1991 | 213.74 | 142.00 | 29.54 | 3.31 | 13.56 | 25.33 | 846.42\n2001 | 549.91 | 385.56 | 70.58 | 6.34 | 29.48 | 57.95 | 1028.73\n2011 | 1417.58 | 1018.65 | 191.23 | 16.04 | 70.64 | 121.02 | 1210.19",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Decadal growth is normally measured as a percentage: 1961-71 is (548.15 − 439.23)/439.23 ≈ 24.8%, higher than 1971-81 (≈24.7%), 1981-91 (≈23.9%), 1991-2001 (≈21.5%) and 2001-11 (≈17.6%). Note that the absolute increase is largest in 1991-2001 (≈182.3 million), so the answer depends on reading 'growth' as a rate.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "In which year the decadal growth (%) in number of cars surpassed that of the two wheelers ?",
+   "options": [
+    "1991",
+    "2001",
+    "1981",
+    "2011"
+   ],
+   "passage": "Answer the questions 31 to 35 based on the data given in the table below.\nTable : Number of registered vehicles in India and India’s population.\nYear | Total vehicles (Lakhs) | Two wheelers (Lakhs) | Cars, Jeeps, Taxis (Lakhs) | Buses (Lakhs) | Goods vehicles (Lakhs) | Others (Lakhs) | Population (India) (Millions)\n1961 | 6.65 | 0.88 | 3.1 | 0.57 | 1.68 | 0.42 | 439.23\n1971 | 18.65 | 5.76 | 6.82 | 0.94 | 3.43 | 1.70 | 548.15\n1981 | 53.91 | 26.18 | 11.60 | 1.62 | 5.54 | 8.97 | 683.32\n1991 | 213.74 | 142.00 | 29.54 | 3.31 | 13.56 | 25.33 | 846.42\n2001 | 549.91 | 385.56 | 70.58 | 6.34 | 29.48 | 57.95 | 1028.73\n2011 | 1417.58 | 1018.65 | 191.23 | 16.04 | 70.64 | 121.02 | 1210.19",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Cars grew by about 171% in 2001-2011 (70.58 → 191.23), while two wheelers grew by about 164% (385.56 → 1018.65). In every earlier decade the two-wheeler growth rate was higher (e.g. 172% vs 139% in 1991-2001).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "What was the average decadal growth in the number of cars during 1961 - 2011 ?",
+   "options": [
+    "~ 131%",
+    "~ 68%",
+    "~ 217%",
+    "~ 157%"
+   ],
+   "passage": "Answer the questions 31 to 35 based on the data given in the table below.\nTable : Number of registered vehicles in India and India’s population.\nYear | Total vehicles (Lakhs) | Two wheelers (Lakhs) | Cars, Jeeps, Taxis (Lakhs) | Buses (Lakhs) | Goods vehicles (Lakhs) | Others (Lakhs) | Population (India) (Millions)\n1961 | 6.65 | 0.88 | 3.1 | 0.57 | 1.68 | 0.42 | 439.23\n1971 | 18.65 | 5.76 | 6.82 | 0.94 | 3.43 | 1.70 | 548.15\n1981 | 53.91 | 26.18 | 11.60 | 1.62 | 5.54 | 8.97 | 683.32\n1991 | 213.74 | 142.00 | 29.54 | 3.31 | 13.56 | 25.33 | 846.42\n2001 | 549.91 | 385.56 | 70.58 | 6.34 | 29.48 | 57.95 | 1028.73\n2011 | 1417.58 | 1018.65 | 191.23 | 16.04 | 70.64 | 121.02 | 1210.19",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "Decadal growth of cars: 120% (1971), 70% (1981), 155% (1991), 139% (2001) and 171% (2011). Their average is about 654.6/5 ≈ 131%.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "In the year 2001, out of total number of vehicles, the number of passenger vehicles (4 wheelers) accounted for :",
+   "options": [
+    "~ 14%",
+    "~ 24%",
+    "~ 31%",
+    "~ 43%"
+   ],
+   "passage": "Answer the questions 31 to 35 based on the data given in the table below.\nTable : Number of registered vehicles in India and India’s population.\nYear | Total vehicles (Lakhs) | Two wheelers (Lakhs) | Cars, Jeeps, Taxis (Lakhs) | Buses (Lakhs) | Goods vehicles (Lakhs) | Others (Lakhs) | Population (India) (Millions)\n1961 | 6.65 | 0.88 | 3.1 | 0.57 | 1.68 | 0.42 | 439.23\n1971 | 18.65 | 5.76 | 6.82 | 0.94 | 3.43 | 1.70 | 548.15\n1981 | 53.91 | 26.18 | 11.60 | 1.62 | 5.54 | 8.97 | 683.32\n1991 | 213.74 | 142.00 | 29.54 | 3.31 | 13.56 | 25.33 | 846.42\n2001 | 549.91 | 385.56 | 70.58 | 6.34 | 29.48 | 57.95 | 1028.73\n2011 | 1417.58 | 1018.65 | 191.23 | 16.04 | 70.64 | 121.02 | 1210.19",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Passenger 4-wheelers in 2001 = cars, jeeps, taxis (70.58) + buses (6.34) = 76.92 lakh. 76.92/549.91 ≈ 14% of all vehicles.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "What was the per capita ownership of two wheelers in India in the year 2011 ?",
+   "options": [
+    "~ 0.084%",
+    "~ 0.0084%",
+    "~ 0.84%",
+    "~ 0.068%"
+   ],
+   "passage": "Answer the questions 31 to 35 based on the data given in the table below.\nTable : Number of registered vehicles in India and India’s population.\nYear | Total vehicles (Lakhs) | Two wheelers (Lakhs) | Cars, Jeeps, Taxis (Lakhs) | Buses (Lakhs) | Goods vehicles (Lakhs) | Others (Lakhs) | Population (India) (Millions)\n1961 | 6.65 | 0.88 | 3.1 | 0.57 | 1.68 | 0.42 | 439.23\n1971 | 18.65 | 5.76 | 6.82 | 0.94 | 3.43 | 1.70 | 548.15\n1981 | 53.91 | 26.18 | 11.60 | 1.62 | 5.54 | 8.97 | 683.32\n1991 | 213.74 | 142.00 | 29.54 | 3.31 | 13.56 | 25.33 | 846.42\n2001 | 549.91 | 385.56 | 70.58 | 6.34 | 29.48 | 57.95 | 1028.73\n2011 | 1417.58 | 1018.65 | 191.23 | 16.04 | 70.64 | 121.02 | 1210.19",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Two wheelers in 2011 = 1018.65 lakh ≈ 101.9 million; population = 1210.19 million. 101.9/1210.19 ≈ 0.084 two wheelers per person, so option (1) matches the figure 0.084. Strictly, 0.084 per person is 8.4%, so the '%' sign in the options appears to be a misprint.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Options in the booklet carry a % sign; the computed ratio is ~0.084 per person (≈ 8.4%), so the intended option appears to be (1) with the % sign misprinted."
+  },
+  {
+   "number": 36,
+   "text": "What is the name for a webpage address ?",
+   "options": [
+    "Domain",
+    "Directory",
+    "Protocol",
+    "URL"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "A URL (Uniform Resource Locator) is the full address of a web page, such as https://example.com/page.html. A domain is only part of the address, and protocol (http/https) is the access method.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "The data storage hierarchy consists of :",
+   "options": [
+    "Bytes, bits, fields, records, files and databases",
+    "Bits, bytes, fields, records, files and databases",
+    "Bits, bytes, records, fields, files and databases",
+    "Bits, bytes, fields, files, records and databases"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Data are organised from smallest to largest as bits → bytes → fields → records → files → databases. A field is part of a record, so 'records, fields' is in the wrong order.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "Which of the following domains is used for - profit businesses ?",
+   "options": [
+    ".org",
+    ".net",
+    ".edu",
+    ".com"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": ".com (commercial) is the generic top-level domain meant for for-profit businesses. .org is for organisations (often non-profit), .net for network providers and .edu for educational institutions.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "What is the full form of USB as used in computer related activities ?",
+   "options": [
+    "Ultra Security Block",
+    "Universal Security Block",
+    "Universal Serial Bus",
+    "United Serial Bus"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "USB stands for Universal Serial Bus, a standard interface for connecting peripherals. The other expansions are made up.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "Which of the following represents billion characters ?",
+   "options": [
+    "Terabytes",
+    "Megabytes",
+    "Kilobytes",
+    "Gigabytes"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "One character is stored in one byte, so a billion (10⁹) characters is about one gigabyte. A terabyte is a trillion bytes and a megabyte a million.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "Which of the following pollutants is the major cause of respiratory diseases ?",
+   "options": [
+    "Suspended fine particles",
+    "Nitrogen oxides",
+    "Carbon monoxide",
+    "Volatile organic compounds"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Suspended fine particles (PM2.5/PM10) penetrate deep into the lungs and are the leading air-pollution cause of respiratory disease. NOx, CO and VOCs are also harmful, but CO mainly affects oxygen transport in the blood.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "Assertion (A) : In urban areas, smog episodes occur frequently in winters.\nReason (R) : In winters, a lot of biomass is burnt by people for heating purposes or to keep themselves warm.\nChoose the correct answer from the code given below :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true and (R) is false",
+    "Both (A) and (R) are false"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Winter smog is frequent mainly because of temperature inversion and calm winds, which trap pollutants near the ground. Biomass burning for warmth does increase in winter and adds to pollution, so R is true but is not the main explanation of A. Some keys treat R as the explanation, so confidence is low.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Occurrence of natural hazards is affected by :\n(a) Land use changes\n(b) Drainage and construction\n(c) Ozone depletion\n(d) Climate change\nChoose the correct answer from the code given below :",
+   "options": [
+    "(a), (c) and (d)",
+    "(a), (b) and (c)",
+    "(a), (b) and (d)",
+    "(b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "medium",
+   "explanation": "Land-use change, drainage and construction, and climate change all alter flood, landslide and drought risk, so they affect the occurrence of natural hazards. Ozone depletion increases UV radiation but does not trigger natural hazards like floods or landslides.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Which of the following pollutant gases is not produced both naturally and as a result of industrial activity ?",
+   "options": [
+    "Chlorofluoro carbons",
+    "Nitrous oxide",
+    "Methane",
+    "Carbon dioxide"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Chlorofluorocarbons are entirely man-made and have no natural source. Nitrous oxide, methane and carbon dioxide are released both by natural processes and by human activity.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "Among the following fuels of energy, which is the most environment friendly ?",
+   "options": [
+    "Ethanol",
+    "Biogas",
+    "CNG",
+    "Hydrogen"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "easy",
+   "explanation": "Hydrogen burns to give only water vapour, with no carbon emissions at the point of use. Ethanol, biogas and CNG all release CO₂ when burnt.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Which of the following are the goals of higher education in India ?\n(a) Access\n(b) Equity\n(c) Quality and Excellence\n(d) Relevance\n(e) Value based education\n(f) Compulsory and free education\nSelect the correct answer from the code given below :",
+   "options": [
+    "(a), (b) and (e) only",
+    "(a), (b), (e) and (f)",
+    "(a), (b), (c), (d) and (e)",
+    "(a), (b), (c), (d), (e) and (f)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Indian higher education policy (e.g. the 12th Plan and RUSA) stresses access, equity, quality and excellence, relevance and value-based education. Free and compulsory education is a constitutional goal for elementary education (6–14 years), not for higher education.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Which of the following has been ranked the best college in the country (2017) as per the National Institutional Ranking Framework (NIRF) ?",
+   "options": [
+    "Miranda House, Delhi",
+    "St. Stephen’s College, Delhi",
+    "Fergusson College, Pune",
+    "Maharaja’s College, Mysore"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c02-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c02",
+   "difficulty": "easy",
+   "explanation": "In NIRF 2017 (the first year colleges were ranked), Miranda House, University of Delhi, was ranked the best college in India. St. Stephen's was also highly ranked but not first.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which of the following universities has received the Visitor’s Award for the best Central University in India in Feb. 2017 ?",
+   "options": [
+    "Jawaharlal Nehru University",
+    "Banaras Hindu University",
+    "Tezpur University",
+    "University of Hyderabad"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c02-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c02",
+   "difficulty": "medium",
+   "explanation": "The Visitor's Award for Best University, given by the President of India as Visitor of central universities, went to Jawaharlal Nehru University in 2017. The other universities did not receive the best-university award that year.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "Who among the following can be removed by the President without Parliament’s resolution ?",
+   "options": [
+    "Judge of a High Court",
+    "Governor of a State",
+    "Chief Election Commissioner",
+    "Comptroller and Auditor - General"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "A Governor holds office during the pleasure of the President (Article 156) and can be removed without any parliamentary process. High Court judges, the Chief Election Commissioner and the CAG can be removed only after an address passed by both Houses of Parliament.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Which of the following come(s) within the ambit of the term ‘corruption’ ?\n(a) Misuse of official position\n(b) Deviation from rules, laws and norms\n(c) Non-action when action is required\n(d) Harm to public good\nSelect the correct answer from the code given below :",
+   "options": [
+    "(a) only",
+    "(a) and (b) only",
+    "(a), (b) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Corruption broadly covers misuse of official position, deviation from rules, laws and norms, deliberate inaction when action is required, and harm to the public good. All four are recognised in the governance literature, so the widest code is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

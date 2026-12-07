@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2011-12-p1-w",
+ "reviewedPages": "3-16",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Photo bleeding means",
+   "options": [
+    "Photo cropping",
+    "Photo placement",
+    "Photo cutting",
+    "Photo colour adjustment"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "hard",
+   "explanation": "In print layout, a photo 'bleeds' when it runs beyond the trim edge of the page, so part of it is cut off when the page is trimmed and the picture reaches the very edge. Of the options this is closest to photo cutting. Cropping, by contrast, is the deliberate editorial trimming of a picture before placement. With no official key, this answer is uncertain.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "While designing communication strategy feed-forward studies are conducted by",
+   "options": [
+    "Audience",
+    "Communicator",
+    "Satellite",
+    "Media"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "medium",
+   "explanation": "Feed-forward is information gathered before a message is sent, for example audience research or pre-testing, so that the message can be designed well. The communicator (sender) does these studies. Feedback, by contrast, comes from the audience after the message is received.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "In which language the newspapers have highest circulation ?",
+   "options": [
+    "English",
+    "Hindi",
+    "Bengali",
+    "Tamil"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "easy",
+   "explanation": "Around the time of this exam, Hindi newspapers had the largest circulation in India, according to Registrar of Newspapers for India (RNI) data, well ahead of English.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "Aspect ratio of TV Screen is",
+   "options": [
+    "4 : 3",
+    "3 : 4",
+    "2 : 3",
+    "2 : 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "easy",
+   "explanation": "Aspect ratio is width : height. The standard (non-widescreen) television of that era was 4 : 3. HD widescreen uses 16 : 9, which is not among the options. 3 : 4 reverses the order.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "Communication with oneself is known as",
+   "options": [
+    "Organisational Communication",
+    "Grapewine Communication",
+    "Interpersonal Communication",
+    "Intrapersonal Communication"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "Intrapersonal communication takes place within one person, such as self-talk, thinking and reflection. Interpersonal communication takes place between two or more people.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "The term ‘SITE’ stands for",
+   "options": [
+    "Satellite Indian Television Experiment",
+    "Satellite International Television Experiment",
+    "Satellite Instructional Television Experiment",
+    "Satellite Instructional Teachers Education"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "easy",
+   "explanation": "SITE was the Satellite Instructional Television Experiment (1975–76). It used NASA's ATS-6 satellite to broadcast educational programmes to about 2,400 Indian villages.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "What is the number that comes next in the sequence ?\n2, 5, 9, 19, 37, ___",
+   "options": [
+    "76",
+    "74",
+    "75",
+    "50"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "Each term is double the previous one, alternately plus 1 and minus 1: 2×2+1 = 5, 5×2−1 = 9, 9×2+1 = 19, 19×2−1 = 37. The next term is therefore 37×2+1 = 75.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "Find the next letter for the series MPSV..…",
+   "options": [
+    "X",
+    "Y",
+    "Z",
+    "A"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Each letter is three places after the previous one: M (13), P (16), S (19), V (22). The next is 25, which is Y.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "If ‘367’ means ‘I am happy’; ‘748’ means ‘you are sad’ and ‘469’ means ‘happy and sad’ in a given code, then which of the following represents ‘and’ in that code ?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "'happy' appears in the first and third codes, and the digit common to 367 and 469 is 6. 'sad' appears in the second and third, and the common digit of 748 and 469 is 4. The remaining digit of 469, which is 9, must mean 'and'.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "The basis of the following classification is ‘animal’, ‘man’, ‘house’, ‘book’, and ‘student’ :",
+   "options": [
+    "Definite descriptions",
+    "Proper names",
+    "Descriptive phrases",
+    "Common names"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "Each word is a common noun (general term) that can apply to any member of a class. A proper name refers to one particular individual, and a definite description is a phrase like 'the author of Gitanjali'.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "Assertion (A) : The coin when flipped next time will come up tails.\nReason (R) : Because the coin was flipped five times in a row, and each time it came up heads.\nChoose the correct answer from below :",
+   "options": [
+    "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are false, and (R) is the correct explanation of (A).",
+    "(A) is doubtful, (R) is true, and (R) is not the correct explanation of (A).",
+    "(A) is doubtful, (R) is false, and (R) is the correct explanation of (A)."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "Coin flips are independent, so past results cannot guarantee the next outcome. The assertion is therefore only doubtful (tails has a 50% chance). R is a given fact, but using it to support A is the gambler's fallacy, so R does not explain A.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "The relation ‘is a sister of’ is",
+   "options": [
+    "non-symmetrical",
+    "symmetrical",
+    "asymmetrical",
+    "transitive"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "hard",
+   "explanation": "If A is a sister of B, B may or may not be a sister of A (B could be her brother). A relation that sometimes holds in reverse and sometimes does not is non-symmetrical. It is not symmetrical (that would require it always to hold in reverse) or asymmetrical (never). It is not strictly transitive either, because A sister of B and B sister of A does not make A a sister of herself.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "If the proposition “Vegetarians are not meat eaters” is false, then which of the following inferences is correct ? Choose from the codes given below :\n1. “Some vegetarians are meat eaters” is true.\n2. “All vegetarians are meat eaters” is doubtful.\n3. “Some vegetarians are not meat eaters” is true.\n4. “Some vegetarians are not meat eaters” is doubtful.\nCodes :",
+   "options": [
+    "1, 2 and 3",
+    "2, 3 and 4",
+    "1, 3 and 4",
+    "1, 2 and 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "'Vegetarians are not meat eaters' is an E proposition (No V is M). If E is false, its contradictory I ('Some V are M') is true, while the A and O propositions cannot be determined, so they are doubtful. That makes 1, 2 and 4 correct, and 3 wrong.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "Determine the nature of the following definition :\n‘Poor’ means having an annual income of ₹ 10,000.",
+   "options": [
+    "persuasive",
+    "precising",
+    "lexical",
+    "stipulative"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "hard",
+   "explanation": "A precising definition reduces the vagueness of a word already in use by setting a precise boundary, such as an income cut-off for 'poor'. A stipulative definition gives meaning to a new or newly coined term, and a lexical definition reports ordinary dictionary usage.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "Which one of the following is not an argument ?",
+   "options": [
+    "If today is Tuesday, tomorrow will be Wednesday.",
+    "Since today is Tuesday, tomorrow will be Wednesday.",
+    "Ram insulted me so I punched him in the nose.",
+    "Ram is not at home, so he must have gone to town."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "A conditional ('If p then q') asserts only a link between two statements. It does not claim that the premise is true, so it is not an argument. (B) and (D) state a premise and draw a conclusion from it. Note that (C) is better read as an explanation of an action than as an argument, so the item is debatable. (A) is the textbook example of a non-argument.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "Venn diagram is a kind of diagram to",
+   "options": [
+    "represent and assess the truth of elementary inferences with the help of Boolean Algebra of classes.",
+    "represent and assess the validity of elementary inferences with the help of Boolean Algebra of classes.",
+    "represent but not assess the validity of elementary inferences with the help of Boolean Algebra of classes.",
+    "assess but not represent the validity of elementary inferences with the help of Boolean Algebra of classes."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "medium",
+   "explanation": "Venn diagrams represent categorical propositions as relations between classes and are used to test whether syllogisms are valid. Logic assesses validity (the form of an argument), not the factual truth of its statements.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "Inductive logic studies the way in which a premise may",
+   "options": [
+    "support and entail a conclusion",
+    "not support but entail a conclusion",
+    "neither support nor entail a conclusion",
+    "support a conclusion without entailing it"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "medium",
+   "explanation": "In an inductive argument the premises make the conclusion probable but do not guarantee it: they support it without entailing it. Entailment, where true premises make the conclusion certain, is the mark of valid deduction.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "Which of the following statements are true ? Choose from the codes given below.\n1. Some arguments, while not completely valid, are almost valid.\n2. A sound argument may be invalid.\n3. A cogent argument may have a probably false conclusion.\n4. A statement may be true or false.\nCodes :",
+   "options": [
+    "1 and 2",
+    "1, 3 and 4",
+    "4 alone",
+    "3 and 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "hard",
+   "explanation": "Validity has no degrees, so 1 is false. A sound argument is by definition valid with true premises, so 2 is false. A cogent argument is strong with all premises true, so its conclusion is probably true, which makes 3 false. Only 4 is true: statements, not arguments, are true or false.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "If the side of the square increases by 40%, then the area of the square increases by",
+   "options": [
+    "60 %",
+    "40 %",
+    "196 %",
+    "96 %"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "The new side is 1.4 times the old, so the new area is 1.4² = 1.96 times the old. That is an increase of 96%. 196% is the new area as a percentage of the old, not the increase.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "There are 10 lamps in a hall. Each one of them can be switched on independently. The number of ways in which hall can be illuminated is",
+   "options": [
+    "10^2",
+    "1023",
+    "2^10",
+    "10 !"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Each lamp is either on or off, giving 2^10 = 1024 combinations. The single case with all lamps off does not light the hall, so 1024 − 1 = 1023 ways. 2^10 wrongly includes the all-off case.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "How many numbers between 100 and 300 begin or end with 2 ?",
+   "options": [
+    "100",
+    "110",
+    "120",
+    "180"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Numbers from 200 to 299 begin with 2, which gives 100 numbers (those ending in 2 are already counted among them). From 100 to 199, those ending in 2 are 102, 112, …, 192, which gives 10. Total = 110.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "In a college having 300 students, every student reads 5 newspapers and every newspaper is read by 60 students. The number of newspapers required is",
+   "options": [
+    "at least 30",
+    "at most 20",
+    "exactly 25",
+    "exactly 5"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Total student-newspaper readings = 300 × 5 = 1500. Each newspaper accounts for 60 readings, so 1500 ÷ 60 = exactly 25 newspapers.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "What is the absolute CO2 emission from domestic sector ?",
+   "options": [
+    "1.5 mmt",
+    "2.5 mmt",
+    "1.75 mmt",
+    "0.75 mmt"
+   ],
+   "passage": "The total CO2 emissions from various sectors are 5 mmt. In the Pie Chart given below, the percentage contribution to CO2 emissions from various sectors is indicated.\nSector | Percentage contribution\nThermal power sector | 35%\nTransport sector | 30%\nCommercial sector | 20%\nDomestic sector | 15%",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "The domestic sector contributes 15% of 5 mmt: 0.15 × 5 = 0.75 mmt. 1.5 mmt would be 30%, which is the transport sector's share.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints alternative Q23–24 'For Blind Students Only' (page 8: measures of central tendency; normal distribution); this entry uses the standard pie-chart version."
+  },
+  {
+   "number": 24,
+   "text": "What is the absolute CO2 emission for combined thermal power and transport sectors ?",
+   "options": [
+    "3.25 mmt",
+    "1.5 mmt",
+    "2.5 mmt",
+    "4 mmt"
+   ],
+   "passage": "The total CO2 emissions from various sectors are 5 mmt. In the Pie Chart given below, the percentage contribution to CO2 emissions from various sectors is indicated.\nSector | Percentage contribution\nThermal power sector | 35%\nTransport sector | 30%\nCommercial sector | 20%\nDomestic sector | 15%",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Thermal power (35%) plus transport (30%) = 65% of 5 mmt = 0.65 × 5 = 3.25 mmt.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints alternative Q23–24 'For Blind Students Only' (page 8: measures of central tendency; normal distribution); this entry uses the standard pie-chart version."
+  },
+  {
+   "number": 25,
+   "text": "Which of the following operating system is used on mobile phones ?",
+   "options": [
+    "Windows Vista",
+    "Android",
+    "Windows XP",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Android, developed by Google, is a mobile operating system. Windows Vista and Windows XP are desktop operating systems.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "If (y)x represents a number y in base x, then which of the following numbers is smallest of all ?",
+   "options": [
+    "(1111)2",
+    "(1111)8",
+    "(1111)10",
+    "(1111)16"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "The same digits have a smaller value in a smaller base. (1111)2 = 8+4+2+1 = 15, while (1111)8 = 585, (1111)10 = 1111 and (1111)16 = 4369.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "High level programming language can be converted to machine language using which of the following ?",
+   "options": [
+    "Oracle",
+    "Compiler",
+    "Mat lab",
+    "Assembler"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "A compiler (or interpreter) translates a high-level language into machine code. An assembler translates assembly language, a low-level language. Oracle is a database and MATLAB is a computing environment.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "HTML is used to create",
+   "options": [
+    "machine language program",
+    "high level program",
+    "web page",
+    "web server"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "HTML (HyperText Markup Language) is a markup language that describes the structure and content of web pages. It is not a programming language and does not build servers.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "The term DNS stands for",
+   "options": [
+    "Domain Name System",
+    "Defense Nuclear System",
+    "Downloadable New Software",
+    "Dependent Name Server"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "DNS is the Domain Name System, which translates human-readable domain names into numeric IP addresses.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "IPv4 and IPv6 are addresses used to identify computers on the internet. Find the correct statement out of the following :",
+   "options": [
+    "Number of bits required for IPv4 address is more than number of bits required for IPv6 address.",
+    "Number of bits required for IPv4 address is same as number of bits required for IPv6 address.",
+    "Number of bits required for IPv4 address is less than number of bits required for IPv6 address.",
+    "Number of bits required for IPv4 address is 64."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "An IPv4 address has 32 bits and an IPv6 address has 128 bits, so IPv4 needs fewer bits. Option (D) is wrong because IPv4 is 32 bits, not 64.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "Which of the following pollutants affects the respiratory tract in humans ?",
+   "options": [
+    "Carbon monoxide",
+    "Nitric oxide",
+    "Sulphur di-oxide",
+    "Aerosols"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Sulphur dioxide is a water-soluble irritant gas that acts directly on the upper respiratory tract, causing bronchitis and worsening asthma. Carbon monoxide mainly harms the body by binding to haemoglobin in the blood. Aerosols and nitrogen oxides can also affect the lungs, so (C) is the best rather than the only possible answer.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "Which of the following pollutants is not emitted from the transport sector ?",
+   "options": [
+    "Oxides of nitrogen",
+    "Chlorofluorocarbons",
+    "Carbon monoxide",
+    "Poly aromatic hydrocarbons"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Vehicle exhaust contains NOx, CO and polycyclic aromatic hydrocarbons from burning fuel. CFCs come from refrigerants, aerosol propellants and foams, not from fuel combustion.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "Which of the following sources of energy has the maximum potential in India ?",
+   "options": [
+    "Solar energy",
+    "Wind energy",
+    "Ocean thermal energy",
+    "Tidal energy"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "easy",
+   "explanation": "India gets about 300 sunny days a year and very large solar radiation, so solar energy has by far the largest renewable potential, much more than wind, tidal or ocean thermal energy.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Which of the following is not a source of pollution in soil ?",
+   "options": [
+    "Transport sector",
+    "Agriculture sector",
+    "Thermal power plants",
+    "Hydropower plants"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Soil is polluted by vehicle emissions and fuel spills (transport), fertilisers and pesticides (agriculture), and fly ash and deposited pollutants (thermal plants). Hydropower involves no combustion or chemical inputs, so it is not a significant source of soil pollution.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "Which of the following is not a natural hazard ?",
+   "options": [
+    "Earthquake",
+    "Tsunami",
+    "Flash floods",
+    "Nuclear accident"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "easy",
+   "explanation": "A nuclear accident is a man-made (technological) hazard. Earthquakes, tsunamis and flash floods arise from natural processes.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "Ecological footprint represents",
+   "options": [
+    "area of productive land and water to meet the resources requirement",
+    "energy consumption",
+    "CO2 emissions per person",
+    "forest cover"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c02-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c02",
+   "difficulty": "easy",
+   "explanation": "The ecological footprint measures the biologically productive land and water area needed to supply the resources a person or population uses and to absorb its wastes. CO2 emissions per person is the related but narrower 'carbon footprint'.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "The aim of value education to inculcate in students is",
+   "options": [
+    "the moral values",
+    "the social values",
+    "the political values",
+    "the economic values"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c04-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c04",
+   "difficulty": "easy",
+   "explanation": "Value education aims mainly at developing moral values such as honesty, compassion and responsibility, which guide right conduct. Social and other values are included too, but the core aim is moral development.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "Indicate the number of Regional Offices of University Grants Commission of India.",
+   "options": [
+    "10",
+    "07",
+    "08",
+    "09"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "At the time of this exam the UGC had seven regional offices (at Pune, Bhopal, Kolkata, Hyderabad, Guwahati, Bengaluru, and the Northern Regional Office at Ghaziabad/New Delhi). This number may have changed since then.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "One-rupee currency note in India bears the signature of",
+   "options": [
+    "The President of India",
+    "Finance Minister of India",
+    "Governor, Reserve Bank of India",
+    "Finance Secretary of Government of India"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "The one-rupee note is issued by the Government of India, not the RBI, so it is signed by the Finance Secretary. All other denominations are RBI notes and carry the RBI Governor's signature.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "Match the List – I with the List – II and select the correct answer from the codes given below :\nList – I (Commissions and Committees) | List – II (Year)\n(a) First Administrative Reforms Commission | (i) 2005\n(b) Paul H. Appleby Committee I | (ii) 1962\n(c) K. Santhanam Committee | (iii) 1966\n(d) Second Administrative Reforms Commission | (iv) 1953\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(i) (iii) (ii) (iv)",
+    "(iii) (iv) (ii) (i)",
+    "(iv) (ii) (iii) (i)",
+    "(ii) (i) (iv) (iii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "The First ARC was set up in 1966, Appleby's first report on Indian public administration came in 1953, the K. Santhanam Committee on prevention of corruption was formed in 1962, and the Second ARC in 2005. That gives (iii), (iv), (ii), (i).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "Constitutionally the registration and recognition of political parties is the function performed by",
+   "options": [
+    "The State Election Commission of respective States",
+    "The Law Ministry of Government of India",
+    "The Election Commission of India",
+    "Election Department of the State Governments"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "The Election Commission of India registers political parties under Section 29A of the Representation of the People Act, 1951 and recognises them as national or state parties under the Election Symbols Order, 1968. State Election Commissions only conduct local body elections.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "The members of Gram Sabha are",
+   "options": [
+    "Sarpanch, Upsarpanch and all elected Panchas",
+    "Sarpanch, Upsarpanch and Village level worker",
+    "Sarpanch, Gram Sevak and elected Panchas",
+    "Registered voters of Village Panchayat"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Under Article 243(b), the Gram Sabha consists of all persons registered in the electoral rolls of the village panchayat area. The Sarpanch and Panchas form the Gram Panchayat, the elected executive body.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "By which of the following methods the true evaluation of the students is possible ?",
+   "options": [
+    "Evaluation at the end of the course.",
+    "Evaluation twice in a year.",
+    "Continuous evaluation.",
+    "Formative evaluation."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "easy",
+   "explanation": "Continuous (and comprehensive) evaluation assesses students throughout the course in many ways, so it gives the truest picture of their progress. One-time or twice-yearly tests capture performance only at a few points. Formative evaluation is part of continuous evaluation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Suppose a student wants to share his problems with his teacher and he visits the teacher’s house for the purpose, the teacher should",
+   "options": [
+    "contact the student’s parents and solve his problem.",
+    "suggest him that he should never visit his house.",
+    "suggest him to meet the principal and solve the problem.",
+    "extend reasonable help and boost his morale."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "A good teacher is approachable and supportive, giving reasonable help and building the student's confidence. Turning the student away or passing him on to others breaks his trust.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "When some students are deliberately attempting to disturb the discipline of the class by making mischief, what will be your role as a teacher ?",
+   "options": [
+    "Expelling those students.",
+    "Isolate those students.",
+    "Reform the group with your authority.",
+    "Giving them an opportunity for introspection and improve their behaviour."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Constructive discipline aims at self-correction: helping students reflect on and improve their behaviour builds lasting self-discipline. Expelling, isolating or using authority alone are punitive and often counter-productive.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Which of the following belongs to a projected aid ?",
+   "options": [
+    "Blackboard",
+    "Diorama",
+    "Epidiascope",
+    "Globe"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "easy",
+   "explanation": "An epidiascope projects images of opaque and transparent material onto a screen, so it is a projected aid. Blackboards, dioramas and globes are non-projected aids.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "A teacher is said to be fluent in asking questions, if he can ask",
+   "options": [
+    "meaningful questions",
+    "as many questions as possible",
+    "maximum number of questions in a fixed time",
+    "many meaningful questions in a fixed time"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "easy",
+   "explanation": "In micro-teaching, 'fluency in questioning' means asking a large number of relevant, meaningful questions within a given time. Quantity alone (B or C) is not enough without quality.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which of the following qualities is most essential for a teacher ?",
+   "options": [
+    "He should be a learned person.",
+    "He should be a well dressed person.",
+    "He should have patience.",
+    "He should be an expert in his subject."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "Patience lets a teacher handle individual differences, repeated doubts and slow learners calmly, which effective teaching depends on. Subject expertise also matters, but without patience knowledge is not passed on well. This item is opinion-based, and the intended answer is patience.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "A hypothesis is a",
+   "options": [
+    "law",
+    "canon",
+    "postulate",
+    "supposition"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "A hypothesis is a tentative supposition or proposed explanation that is to be tested. A law is an established generalisation, and a postulate is assumed true without testing.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Suppose you want to investigate the working efficiency of nationalised bank in India, which one of the following would you follow ?",
+   "options": [
+    "Area Sampling",
+    "Multi-stage Sampling",
+    "Sequential Sampling",
+    "Quota Sampling"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "Nationalised banks have a large, geographically spread, hierarchical network (banks → regions → branches → employees). Multi-stage sampling, which selects units in successive stages, suits such a population best. Quota sampling is non-probability sampling and would give less representative results.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "Controlled group condition is applied in",
+   "options": [
+    "Survey Research",
+    "Historical Research",
+    "Experimental Research",
+    "Descriptive Research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "Experimental research compares an experimental group with a control group to isolate the effect of the independent variable. Surveys, historical and descriptive studies do not manipulate variables or use control groups.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "Workshops are meant for",
+   "options": [
+    "giving lectures",
+    "multiple target groups",
+    "showcase new theories",
+    "hands on training/experience"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "easy",
+   "explanation": "A workshop is a practical, participatory session where participants learn by doing, so it gives hands-on training. Lectures and presenting new theories fit seminars and conferences.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "Which one of the following is a research tool ?",
+   "options": [
+    "Graph",
+    "Illustration",
+    "Questionnaire",
+    "Diagram"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "A questionnaire is a tool for collecting data. Graphs, illustrations and diagrams are ways of presenting data, not tools for collecting it.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "Research is not considered ethical if it",
+   "options": [
+    "tries to prove a particular point.",
+    "does not ensure privacy and anonymity of the respondent.",
+    "does not investigate the data scientifically.",
+    "is not of a very high standard."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c06-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c06",
+   "difficulty": "easy",
+   "explanation": "Protecting respondents' privacy, confidentiality and anonymity is a basic ethical duty in research. Low quality or a weak method is a methodological flaw, not in itself an ethical violation.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "The problem raised in the passage reflects overall on",
+   "options": [
+    "Consumerism",
+    "Materialism",
+    "Spiritual devaluation",
+    "Inordinate development"
+   ],
+   "passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "hard",
+   "explanation": "The passage opens with 'uncontrollable development' and calls it 'this inordinate development', which leads to the call to harmonise rationalism with the sacred. Consumerism, materialism and spiritual devaluation are listed as parts or results of this development. Because these options overlap, the suggested answer has low confidence.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "The ‘de facto’ values in the passage means",
+   "options": [
+    "What is",
+    "What ought to be",
+    "What can be",
+    "Where it is"
+   ],
+   "passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says de facto values 'describe what we are, they portray the is of our ethic' (est values). 'What ought to be' describes the ideal (esto) values.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "According to the passage, the ‘first reality’ constitutes",
+   "options": [
+    "Economic prosperity",
+    "Political development",
+    "Sacred perception of life",
+    "Enlightened rationalism"
+   ],
+   "passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage refers to \"the 'first reality' of enlightened rationalism\". Sacred perception is the 'second reality'.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "Encounter of the ‘two cultures’, the scientific and the human implies",
+   "options": [
+    "Restoration of normal vision",
+    "Universe is both material and non-material",
+    "Man is superior to nature",
+    "Co-existence of quantity and quality in nature"
+   ],
+   "passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage says the encounter of the two cultures 'will restore the normal vision'. The coexistence of quantity and quality is a further consequence ('It will give new meaning to...'), not the direct implication of the encounter.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "The contents of the passage are",
+   "options": [
+    "Descriptive",
+    "Prescriptive",
+    "Axiomatic",
+    "Optional"
+   ],
+   "passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage says what ought to be done: the two realities 'have to be harmonised', both values 'have to be' in consciousness, and human endeavours 'cannot afford' to be irresponsible. Such normative content is prescriptive rather than merely descriptive.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "The passage indicates that science has proved that",
+   "options": [
+    "universe is material",
+    "matter is energy",
+    "nature has abundance",
+    "humans are irresponsible"
+   ],
+   "passage": "Read the following passage carefully and answer the questions (Qn. Nos. 55 to 60) :\nThe catalytic fact of the twentieth century is uncontrollable development, consumerist society, political materialism, and spiritual devaluation. This inordinate development has led to the transcendental ‘second reality’ of sacred perception that biologically transcendence is a part of human life. As the century closes, it dawns with imperative vigour that the ‘first reality’ of enlightened rationalism and the ‘second reality’ of the Beyond have to be harmonised in a worthy state of man. The de facto values describe what we are, they portray the ‘is’ of our ethic, they are est values (Latin est means is). The ideal values tell us what we ought to be, they are esto values (Latin esto ‘ought to be’). Both have to be in the ebb and flow of consciousness. The ever new science and technology and the ever-perennial faith are two modes of one certainty, that is the wholeness of man, his courage to be, his share in Being.\nThe materialistic foundations of science have crumbled down. Science itself has proved that matter is energy, processes are as valid as facts, and affirmed the non-materiality of the universe. The encounter of the ‘two cultures’, the scientific and the humane, will restore the normal vision, and will be the bedrock of a ‘science of understanding’ in the new century. It will give new meaning to the ancient perception that quantity (measure) and quality (value) coexist at the root of nature. Human endeavours cannot afford to be humanistically irresponsible.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states: 'Science itself has proved that matter is energy'. It also says science affirmed the non-materiality of the universe, so (A) is the opposite of the passage.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

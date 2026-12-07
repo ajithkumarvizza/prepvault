@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2015-06-p1-a",
+ "reviewedPages": "2-22 (English pages)",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following is the highest level of cognitive ability ?",
+   "options": [
+    "Knowing",
+    "Understanding",
+    "Analysing",
+    "Evaluating"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t02",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "easy",
+   "explanation": "In Bloom's taxonomy of the cognitive domain the order is knowledge, comprehension (understanding), application, analysis, synthesis and evaluation. Among the options, evaluating sits highest because it requires judging the value of ideas using criteria. Analysing is a high-order skill too, but it comes below evaluation.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "Which of the following factors does not impact teaching ?",
+   "options": [
+    "Teacher's knowledge",
+    "Class room activities that encourage learning",
+    "Socio-economic background of teachers and students",
+    "Learning through experience"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "A teacher's knowledge, classroom activities and the socio-economic background of teachers and students are all recognised factors that affect the teaching process. 'Learning through experience' describes a way the learner learns, not a factor acting on teaching, so it is the odd one out. This is the answer commonly accepted for this question.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "Which of the following statements about teaching aids are correct ?\n(a) They help in retaining concepts for longer duration.\n(b) They help students learn better.\n(c) They make teaching learning process interesting.\n(d) They enhance rote learning.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c05-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c05",
+   "difficulty": "easy",
+   "explanation": "Teaching aids help learners retain concepts longer, learn better and find the teaching-learning process interesting, so (a), (b) and (c) are correct. They are meant to promote understanding, not rote learning, so (d) is wrong and any code containing (d) is excluded.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "Techniques used by a teacher to teach include :\n(a) Lecture\n(b) Interactive lecture\n(c) Group work\n(d) Self study\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (b), (c) and (d)",
+    "(b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c04-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c04",
+   "difficulty": "medium",
+   "explanation": "Lecture, interactive lecture and group work are techniques a teacher uses while teaching, so (a), (b) and (c) fit. Self study is carried out by the learner on their own and is not a technique used by the teacher to teach, so codes including (d) are not the best answer.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "Achievement tests are commonly used for the purpose of :",
+   "options": [
+    "Making selections for a specific job",
+    "Selecting candidates for a course",
+    "Identifying strengths and weaknesses of learners",
+    "Assessing the amount of learning after teaching"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c06-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c06",
+   "difficulty": "easy",
+   "explanation": "An achievement test measures how much a learner has actually learnt from a course of instruction, i.e. the amount of learning after teaching. Selection for jobs or courses relies on aptitude or selection tests, and identifying strengths and weaknesses is the purpose of diagnostic tests.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "A good teacher is one who :",
+   "options": [
+    "gives useful information",
+    "explains concepts and principles",
+    "gives printed notes to students",
+    "inspires students to learn"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "A good teacher's main role is to motivate and inspire students so that they want to learn on their own. Giving information, explaining concepts or handing out notes are useful activities, but inspiring learners is the broadest and most lasting quality.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "Which of the following statements regarding the meaning of research are correct ?\n(a) Research refers to a series of systematic activity or activities undertaken to find out the solution of a problem.\n(b) It is a systematic, logical and an unbiased process wherein verification of hypothesis, data analysis, interpretation and formation of principles can be done.\n(c) It is an intellectual enquiry or quest towards truth.\n(d) It leads to enhancement of knowledge.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "All four statements describe research: it is a systematic set of activities to solve a problem, an unbiased logical process involving hypothesis testing and analysis, an intellectual quest for truth, and it adds to knowledge. Since none of the statements is wrong, the code with all four is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "A good thesis writing should involve :\n(a) reduction of punctuation and grammatical errors to a minimum.\n(b) careful checking of references.\n(c) consistency in the way the thesis is written.\n(d) a clear and well written abstract.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(a), (b) and (d)",
+    "(b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c04-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c04",
+   "difficulty": "easy",
+   "explanation": "Good thesis writing requires minimal grammatical and punctuation errors, carefully checked references, consistency of style and a clear, well-written abstract. All four points are standard requirements, so (a), (b), (c) and (d) is correct.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "Jean Piaget gave a theory of cognitive development of humans on the basis of his :",
+   "options": [
+    "Fundamental Research",
+    "Applied Research",
+    "Action Research",
+    "Evaluation Research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Piaget's theory of cognitive development came from basic (fundamental) research aimed at building theory about how children think, not at solving an immediate practical problem. Applied and action research focus on solving specific practical or classroom problems.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "\"Male and female students perform equally well in a numerical aptitude test.\" This statement indicates a :",
+   "options": [
+    "research hypothesis",
+    "null hypothesis",
+    "directional hypothesis",
+    "statistical hypothesis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "A null hypothesis states that there is no difference or no relationship between groups; saying males and females perform equally well is exactly such a 'no difference' statement. A directional hypothesis would predict that one group performs better than the other.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "The conclusions/findings of which type of research cannot be generalized to other situations ?",
+   "options": [
+    "Historical Research",
+    "Descriptive Research",
+    "Experimental Research",
+    "Causal Comparative Research"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "medium",
+   "explanation": "Historical research studies particular past events, persons or periods, and its findings are tied to that unique context, so they generally cannot be generalised to other situations. Descriptive, experimental and causal-comparative research usually work with samples precisely so that findings can be generalised to a population.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Which of the following steps are required to design a questionnaire ?\n(a) Writing primary and secondary aims of the study.\n(b) Review of the current literature.\n(c) Prepare a draft of questionnaire.\n(d) Revision of the draft.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (c) and (d)",
+    "(b), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "Designing a questionnaire starts with stating the primary and secondary aims, reviewing existing literature for relevant items, preparing a draft and then revising it (often after pre-testing). All four steps are needed, so the code with (a), (b), (c) and (d) is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "Our knowledge is a collection of :",
+   "options": [
+    "all stories that we have heard during our life-time",
+    "some stories that we remember",
+    "a few stories that survive",
+    "some important stories"
+   ],
+   "passage": "Story telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings : \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the 'Practical Possibles', who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states that 'our history, knowledge and understanding are all the collections of the few stories that survive'. The other options (all stories, stories we remember, important stories) are not what the passage says.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "Story telling is :",
+   "options": [
+    "an art",
+    "a science",
+    "in our genes",
+    "the essence of what makes us human"
+   ],
+   "passage": "Story telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings : \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the 'Practical Possibles', who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The first paragraph says story telling is not in our genes and 'is the essence of what makes us Human'. Option (3) directly contradicts the passage, and the passage does not call it an art or a science.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "How the future will turn out to be, depends upon the stories ?",
+   "options": [
+    "We collectively choose to believe in",
+    "Which are repeatedly narrated",
+    "Designed to spread fear and tension",
+    "Designed to make prophecy"
+   ],
+   "passage": "Story telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings : \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the 'Practical Possibles', who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says how the future will turn out depends 'on which stories we collectively choose to believe'. Stories designed to spread fear are mentioned, but not as what decides the future.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "Rational optimists :\n(a) Look for opportunities.\n(b) Are sensible and cheerful.\n(c) Are selfishly driven.\nIdentify the correct answer from the codes given below :",
+   "options": [
+    "(a), (b) and (c)",
+    "(a) only",
+    "(a) and (b) only",
+    "(b) and (c) only"
+   ],
+   "passage": "Story telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings : \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the 'Practical Possibles', who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "hard",
+   "explanation": "Rational optimists claim that all will be fine (cheerful), and that it is human nature to compete, succeed and profit at the expense of others, which implies looking for opportunities and being selfishly driven. On this reading all three statements apply. The question is inferential and the passage does not state (a) or (b) in so many words, so treat this suggested answer with caution.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "Humans become less selfish when :",
+   "options": [
+    "they work in large groups",
+    "they listen to frightening stories",
+    "they listen to cheerful stories",
+    "they work in solitude"
+   ],
+   "passage": "Story telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings : \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the 'Practical Possibles', who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage notes that 'large groups work in less selfishness' and accommodate rich and poor alike. Nothing links lower selfishness to listening to stories or to working in solitude.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "'Practical Possibles' are the ones who :",
+   "options": [
+    "follow Midway Path",
+    "are doom-mongers",
+    "are self-centred",
+    "are cheerful and carefree"
+   ],
+   "passage": "Story telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings : \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the 'Practical Possibles', who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage says the Practical Possibles 'sit between' those who say all is fine and those who predict doom, i.e. they take a middle path. 'Doom-mongers' and 'cheerful and carefree' describe the two extremes they sit between.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "Effectiveness of communication can be traced from which of the following ?\n(a) Attitude surveys\n(b) Performance records\n(c) Students attendance\n(d) Selection of communication channel\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Whether communication has been effective is judged from its results: attitude surveys, performance records and students' attendance all show the response of receivers. Selection of a communication channel is a step taken before communicating, not a measure of its effectiveness.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "Assertion (A) : Formal communication tends to be fast and flexible.\nReason (R) : Formal communication is a systematic and orderly flow of information.",
+   "options": [
+    "Both (A) and (R) are correct and (R) is correct explanation of (A)",
+    "Both (A) and (R) are correct, but (R) is not correct explanation of (A)",
+    "(A) is correct but, (R) is false",
+    "(A) is false but, (R) is correct"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "Formal communication passes through official channels and procedures, so it tends to be slow and rigid, not fast and flexible; the Assertion is false. The Reason correctly describes formal communication as a systematic, orderly flow of information.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "Which of the following are the characteristic features of communication ?\n(a) Communication involves exchange of ideas, facts and opinions.\n(b) Communication involves both information and understanding.\n(c) Communication is a continuous process.\n(d) Communication is a circular process.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (b) and (d)",
+    "(b), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "medium",
+   "explanation": "Communication involves the exchange of ideas, facts and opinions; it requires both information and understanding; it is a continuous process; and, with feedback, it is circular rather than one-way. All four are standard characteristics, so the code with all four is suggested.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "The term 'grapevine' is also known as :",
+   "options": [
+    "Downward communication",
+    "Informal communication",
+    "Upward communication",
+    "Horizontal communication"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "The grapevine is the informal channel through which information, often rumour, spreads among people outside official lines. Downward, upward and horizontal communication are directions of formal communication.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "Which of the following is not a principle of effective communication ?",
+   "options": [
+    "Persuasive and convincing dialogue",
+    "Participation of the audience",
+    "One-way transfer of information",
+    "Strategic use of grapevine"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t02",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Effective communication is two-way and depends on feedback and audience participation. A one-way transfer of information gives no chance for feedback, so it is not a principle of effective communication.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "In communication, the language is :",
+   "options": [
+    "The verbal code",
+    "Intrapersonal",
+    "The symbolic code",
+    "The non-verbal code"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "medium",
+   "explanation": "Language, spoken or written, is the verbal code of communication, in contrast to gestures and body language, which form the non-verbal code. Language is also symbolic, so option (3) is a close distractor; 'verbal code' is the answer most often given for this question, but it is not officially confirmed.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "The next term in the series is :\n2, 5, 9, 19, 37, ?",
+   "options": [
+    "73",
+    "75",
+    "78",
+    "80"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The rule alternates x2+1 and x2-1: 2x2+1=5, 5x2-1=9, 9x2+1=19, 19x2-1=37, so the next term is 37x2+1=75.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "In certain code MATHURA is coded as JXQEROX. The code of HOTELS will be :",
+   "options": [
+    "LEQIBP",
+    "ELQBIP",
+    "LEBIQP",
+    "ELIPQB"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "Each letter of MATHURA is moved three places back: M->J, A->X, T->Q, H->E, U->R, R->O, A->X. Applying the same rule to HOTELS gives H->E, O->L, T->Q, E->B, L->I, S->P, i.e. ELQBIP.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "One day Prakash left home and walked 10 km towards south, turned right and walked 5 km, turned right and walked 10 km and turned left and walked 10 km. How many km will he have to walk to reach his home straight ?",
+   "options": [
+    "10",
+    "20",
+    "15",
+    "30"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t03",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "He goes 10 km south, turns right (west) for 5 km, turns right (north) for 10 km, which brings him level with home 5 km to the west, then turns left (west) for 10 km. He is now 15 km due west of home, so he must walk 15 km.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "A girl introduced a boy as the son of the daughter of the father of her uncle. The boy is related to the girl as :",
+   "options": [
+    "Brother",
+    "Uncle",
+    "Nephew",
+    "Son"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "medium",
+   "explanation": "The father of the girl's uncle is her grandfather; his daughter is her mother (or aunt); that daughter's son is the girl's brother (or cousin). Among the options, 'Brother' is the only possible relation.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "In an examination 10,000 students appeared. The result revealed the number of students who have :\npassed in all five subjects = 5583\npassed in three subjects only = 1400\npassed in two subjects only = 1200\npassed in one subject only = 735\nfailed in English only = 75\nfailed in Physics only = 145\nfailed in Chemistry only = 140\nfailed in Mathematics only = 200\nfailed in Bio-science only = 157\nThe number of students passed in at least four subjects is :",
+   "options": [
+    "6300",
+    "6900",
+    "7300",
+    "7900"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "medium",
+   "explanation": "Students who failed in exactly one subject passed in exactly four: 75+145+140+200+157 = 717. Adding those who passed all five gives 5583+717 = 6300 students who passed in at least four subjects.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "At present a person is 4 times older than his son and is 3 years older than his wife. After 3 years the age of the son will be 15 years. The age of the person's wife after 5 years will be :",
+   "options": [
+    "42",
+    "48",
+    "45",
+    "50"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t03",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "The son is now 15-3 = 12, so the person is 4x12 = 48 and his wife is 48-3 = 45. After 5 years the wife will be 50.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "If we want to seek new knowledge of facts about the world, we must rely on reason of the type :",
+   "options": [
+    "Inductive",
+    "Deductive",
+    "Demonstrative",
+    "Physiological"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "Inductive reasoning moves from observed facts to general conclusions that go beyond the premises, so it is the way to gain new factual knowledge about the world. Deductive (demonstrative) reasoning only makes explicit what is already contained in the premises.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "A deductive argument is invalid if :",
+   "options": [
+    "Its premises and conclusions are all false",
+    "Its premises are true but its conclusion is false",
+    "Its premises are false but its conclusion is true",
+    "Its premises and conclusions are all true"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "A deductive argument is valid if it is impossible for the premises to be true and the conclusion false. So an argument with true premises and a false conclusion is certainly invalid. The other combinations of truth values can occur in both valid and invalid arguments.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "Inductive reasoning is grounded on :",
+   "options": [
+    "Integrity of nature",
+    "Unity of nature",
+    "Uniformity of nature",
+    "Harmony of nature"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "easy",
+   "explanation": "Induction rests on the principle of the uniformity of nature: the assumption that the same causes produce the same effects, so the future will resemble the past. This is why observed cases can support general conclusions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Among the following statements two are contradictory to each other.\nSelect the correct code that represents them :\nStatements :\n(a) All poets are philosophers.\n(b) Some poets are philosophers.\n(c) Some poets are not philosophers.\n(d) No philosopher is a poet.\nCodes :",
+   "options": [
+    "(a) and (b)",
+    "(a) and (d)",
+    "(a) and (c)",
+    "(b) and (c)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "easy",
+   "explanation": "Contradictories differ in both quantity and quality and cannot both be true or both be false. 'All poets are philosophers' (A) and 'Some poets are not philosophers' (O) form such a pair. (b) and (c) are subcontraries, and (a) and (d) are contraries (d is equivalent to 'No poet is a philosopher').",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "Which of the codes given below contains only the correct statements ? Select the code :\nStatements :\n(a) Venn diagram represents the arguments graphically.\n(b) Venn diagram can enhance our understanding.\n(c) Venn diagram may be called valid or invalid.\n(d) Venn diagram is clear method of notation.\nCodes :",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (b) and (d)",
+    "(b), (c) and (d)",
+    "(a), (c) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "medium",
+   "explanation": "Venn diagrams represent arguments graphically, aid understanding and are a clear method of notation, so (a), (b) and (d) are correct. Validity and invalidity are properties of arguments, not of diagrams, so (c) is wrong.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "text": "When the purpose of a definition is to explain the use or to eliminate ambiguity the definition is called :",
+   "options": [
+    "Stipulative",
+    "Theoretical",
+    "Lexical",
+    "Persuasive"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "A lexical (dictionary) definition reports how a term is actually used and is commonly said to serve to eliminate ambiguity. A stipulative definition assigns a new meaning, a theoretical one gives a theoretical account of a term, and a persuasive one tries to influence attitudes.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "text": "Classify the data of age of each employee in class interval of 5 years. Which class interval of 5 years has the maximum average salary ?",
+   "options": [
+    "35 - 40 years",
+    "40 - 45 years",
+    "45 - 50 years",
+    "50 - 55 years"
+   ],
+   "passage": "Question numbers 37 to 42 are based on the tabulated data given below :\nA company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them :\nS.No. | Age (in years) | Salary (in thousand rupees per month) | S.No. | Age (in years) | Salary (in thousand rupees per month)\n1. | 44 | 35 | 11. | 33 | 30\n2. | 32 | 20 | 12. | 31 | 35\n3. | 54 | 45 | 13. | 30 | 35\n4. | 42 | 35 | 14. | 37 | 40\n5. | 31 | 20 | 15. | 44 | 45\n6. | 53 | 60 | 16. | 36 | 35\n7. | 42 | 50 | 17. | 34 | 35\n8. | 51 | 55 | 18. | 49 | 50\n9. | 34 | 25 | 19. | 43 | 45\n10. | 41 | 30 | 20. | 45 | 50",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Grouping ages as 30-35, 35-40, 40-45, 45-50 and 50-55, the 50-55 group (ages 54, 53, 51) has salaries 45, 60 and 55, an average of about 53.3 thousand. The 45-50 group (49, 45) averages 50, and the others are lower.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 38,
+   "text": "What is the frequency (%) in the class interval of 30 - 35 years ?",
+   "options": [
+    "20%",
+    "25%",
+    "30%",
+    "35%"
+   ],
+   "passage": "Question numbers 37 to 42 are based on the tabulated data given below :\nA company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them :\nS.No. | Age (in years) | Salary (in thousand rupees per month) | S.No. | Age (in years) | Salary (in thousand rupees per month)\n1. | 44 | 35 | 11. | 33 | 30\n2. | 32 | 20 | 12. | 31 | 35\n3. | 54 | 45 | 13. | 30 | 35\n4. | 42 | 35 | 14. | 37 | 40\n5. | 31 | 20 | 15. | 44 | 45\n6. | 53 | 60 | 16. | 36 | 35\n7. | 42 | 50 | 17. | 34 | 35\n8. | 51 | 55 | 18. | 49 | 50\n9. | 34 | 25 | 19. | 43 | 45\n10. | 41 | 30 | 20. | 45 | 50",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Ages 32, 31, 34, 33, 31, 30 and 34 fall in the 30-35 class, i.e. 7 of the 20 employees. 7/20 = 35%.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "text": "What is the average age of the employees ?",
+   "options": [
+    "40.3 years",
+    "38.6 years",
+    "47.2 years",
+    "45.3 years"
+   ],
+   "passage": "Question numbers 37 to 42 are based on the tabulated data given below :\nA company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them :\nS.No. | Age (in years) | Salary (in thousand rupees per month) | S.No. | Age (in years) | Salary (in thousand rupees per month)\n1. | 44 | 35 | 11. | 33 | 30\n2. | 32 | 20 | 12. | 31 | 35\n3. | 54 | 45 | 13. | 30 | 35\n4. | 42 | 35 | 14. | 37 | 40\n5. | 31 | 20 | 15. | 44 | 45\n6. | 53 | 60 | 16. | 36 | 35\n7. | 42 | 50 | 17. | 34 | 35\n8. | 51 | 55 | 18. | 49 | 50\n9. | 34 | 25 | 19. | 43 | 45\n10. | 41 | 30 | 20. | 45 | 50",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "The 20 ages add up to 806 years, so the average age is 806/20 = 40.3 years.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "text": "What is the fraction (%) of employees getting salary ≥ 40,000 per month ?",
+   "options": [
+    "45%",
+    "50%",
+    "35%",
+    "32%"
+   ],
+   "passage": "Question numbers 37 to 42 are based on the tabulated data given below :\nA company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them :\nS.No. | Age (in years) | Salary (in thousand rupees per month) | S.No. | Age (in years) | Salary (in thousand rupees per month)\n1. | 44 | 35 | 11. | 33 | 30\n2. | 32 | 20 | 12. | 31 | 35\n3. | 54 | 45 | 13. | 30 | 35\n4. | 42 | 35 | 14. | 37 | 40\n5. | 31 | 20 | 15. | 44 | 45\n6. | 53 | 60 | 16. | 36 | 35\n7. | 42 | 50 | 17. | 34 | 35\n8. | 51 | 55 | 18. | 49 | 50\n9. | 34 | 25 | 19. | 43 | 45\n10. | 41 | 30 | 20. | 45 | 50",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "Salaries of 40 thousand or more are 45, 60, 50, 55, 40, 45, 50, 45 and 50 thousand, i.e. 9 employees. 9/20 = 45%.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 41,
+   "text": "What is the average salary (in thousand per month) in the age group 40 - 50 years ?",
+   "options": [
+    "35",
+    "42.5",
+    "40.5",
+    "36.5"
+   ],
+   "passage": "Question numbers 37 to 42 are based on the tabulated data given below :\nA company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them :\nS.No. | Age (in years) | Salary (in thousand rupees per month) | S.No. | Age (in years) | Salary (in thousand rupees per month)\n1. | 44 | 35 | 11. | 33 | 30\n2. | 32 | 20 | 12. | 31 | 35\n3. | 54 | 45 | 13. | 30 | 35\n4. | 42 | 35 | 14. | 37 | 40\n5. | 31 | 20 | 15. | 44 | 45\n6. | 53 | 60 | 16. | 36 | 35\n7. | 42 | 50 | 17. | 34 | 35\n8. | 51 | 55 | 18. | 49 | 50\n9. | 34 | 25 | 19. | 43 | 45\n10. | 41 | 30 | 20. | 45 | 50",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Employees aged 40-50 are 44, 42, 42, 41, 44, 49, 43 and 45 years, with salaries 35, 35, 50, 30, 45, 50, 45 and 50 thousand. Their total is 340, so the average is 340/8 = 42.5 thousand.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "What is the fraction of employees getting salary less than the average salary of all the employees ?",
+   "options": [
+    "45%",
+    "50%",
+    "55%",
+    "47%"
+   ],
+   "passage": "Question numbers 37 to 42 are based on the tabulated data given below :\nA company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them :\nS.No. | Age (in years) | Salary (in thousand rupees per month) | S.No. | Age (in years) | Salary (in thousand rupees per month)\n1. | 44 | 35 | 11. | 33 | 30\n2. | 32 | 20 | 12. | 31 | 35\n3. | 54 | 45 | 13. | 30 | 35\n4. | 42 | 35 | 14. | 37 | 40\n5. | 31 | 20 | 15. | 44 | 45\n6. | 53 | 60 | 16. | 36 | 35\n7. | 42 | 50 | 17. | 34 | 35\n8. | 51 | 55 | 18. | 49 | 50\n9. | 34 | 25 | 19. | 43 | 45\n10. | 41 | 30 | 20. | 45 | 50",
+   "figure": false,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Total salary is 775 thousand, so the mean is 775/20 = 38.75 thousand. Eleven employees earn less than this (20, 20, 25, 30, 30 and six salaries of 35), and 11/20 = 55%.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Encoding or scrambling data for transmission across a network is known as :",
+   "options": [
+    "Protection",
+    "Detection",
+    "Encryption",
+    "Decryption"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Encryption encodes (scrambles) data so that only authorised parties with the key can read it during transmission. Decryption is the reverse process of turning encrypted data back into readable form.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Which of the following is not an output device ?",
+   "options": [
+    "Printer",
+    "Speaker",
+    "Monitor",
+    "Keyboard"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "A keyboard is an input device used to enter data. Printers, speakers and monitors present output from the computer.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "Which of the following represents one billion characters ?",
+   "options": [
+    "Kilobyte",
+    "Megabyte",
+    "Gigabyte",
+    "Terabyte"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "With one character stored in one byte, a gigabyte (about 10^9 bytes) holds roughly one billion characters. A megabyte is about a million and a terabyte about a trillion.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Which of the following is not open source software ?",
+   "options": [
+    "Internet explorer",
+    "Fedora Linux",
+    "Open office",
+    "Apache HTTP server"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Internet Explorer was Microsoft's proprietary browser. Fedora Linux, OpenOffice and Apache HTTP Server are all open source software.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Which one of the following represents the binary equivalent of the decimal number 25 ?",
+   "options": [
+    "10101",
+    "01101",
+    "11001",
+    "11011"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "25 = 16 + 8 + 1 = 1x2^4 + 1x2^3 + 0x2^2 + 0x2^1 + 1x2^0, which is 11001 in binary. 11011 would be 27 and 10101 would be 21.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Which is an instant messenger that is used for chatting ?",
+   "options": [
+    "Altavista",
+    "MAC",
+    "Microsoft Office",
+    "Google Talk"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "Google Talk was Google's instant messaging service for chatting. AltaVista was a search engine, MAC refers to Apple computers (or a hardware address), and Microsoft Office is a productivity suite.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "In which of the countries per capita use of water is maximum ?",
+   "options": [
+    "USA",
+    "European Union",
+    "China",
+    "India"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "The USA has one of the highest per capita water withdrawals in the world because of heavy use in irrigation, thermoelectric power and households. Per capita use in the European Union, China and India is much lower.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "India's contribution to total global carbon dioxide emissions is about :",
+   "options": [
+    "~ 3%",
+    "~ 6%",
+    "~ 10%",
+    "~ 15%"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t02",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "medium",
+   "explanation": "Around the time of this exam (2015) India emitted roughly 6% of global CO2, making it the third largest emitter after China and the USA. About 3% is too low and 10-15% is too high for India's share then.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "Two earthquakes A and B happen to be of magnitude 5 and 6 respectively on Richter Scale. The ratio of the energies released E_B/E_A will be approximately :",
+   "options": [
+    "~ 8",
+    "~ 16",
+    "~ 32",
+    "~ 64"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "medium",
+   "explanation": "On the Richter scale each one-unit increase in magnitude corresponds to about 10^1.5, roughly 31.6 times, more energy released. So EB/EA is about 32. The factor of 10 applies to wave amplitude, not energy.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "Which of the following combinations represent renewable natural resources ?",
+   "options": [
+    "Fertile soil, fresh water and natural gas",
+    "Clean air, phosphates and biological diversity",
+    "Fishes, fertile soil and fresh water",
+    "Oil, forests and tides"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "easy",
+   "explanation": "Fish, fertile soil and fresh water can be replenished by natural processes if used sustainably, so they are renewable. Natural gas, phosphates and oil are non-renewable, which rules out the other combinations.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "In the recently launched Air Quality Index in India, which of the following pollutants is not included ?",
+   "options": [
+    "Carbon monoxide",
+    "Fine particulate matter",
+    "Ozone",
+    "Chlorofluorocarbons"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "India's National Air Quality Index, launched in 2015, covers PM10, PM2.5, NO2, SO2, CO, O3, NH3 and Pb. Chlorofluorocarbons are ozone-depleting substances, not AQI pollutants.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "The factors which are most important in determining the impact of anthropogenic activities on environment are :",
+   "options": [
+    "Population, affluence per person, land available per person",
+    "Population, affluence per person and the technology used for exploiting resources",
+    "Atmospheric conditions, population and forest cover",
+    "Population, forest cover and land available per person"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c02-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c02",
+   "difficulty": "medium",
+   "explanation": "The IPAT model expresses environmental impact as Impact = Population x Affluence x Technology. Option (2) lists exactly these three factors; the other options include factors that are not part of this standard model.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "The session of the parliament is summoned by :",
+   "options": [
+    "The President",
+    "The Prime Minister",
+    "The Speaker of the Lok Sabha",
+    "The Speaker of the Lok Sabha and the Chairman of the Rajya Sabha"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Under Article 85 of the Constitution, the President summons each House of Parliament to meet. The Prime Minister advises on this, and the Speaker presides over the Lok Sabha but does not summon sessions.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "Civil Service Day is celebrated in India on :",
+   "options": [
+    "21st April",
+    "24th April",
+    "21st June",
+    "7th July"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "Civil Services Day is observed on 21 April, the day Sardar Patel addressed the first batch of administrative service probationers in 1947. 24 April is National Panchayati Raj Day.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "The South Asia University is situated in the city of :",
+   "options": [
+    "Colombo",
+    "Dhaka",
+    "New Delhi",
+    "Kathmandu"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c02-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c02",
+   "difficulty": "easy",
+   "explanation": "South Asian University, set up by the SAARC member countries, is located in New Delhi, India.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "The University Grants Commission was established with which of the following aims ?\n(a) Promotion of research and development in higher education\n(b) Identifying and sustaining institutions of potential learning\n(c) Capacity building of teachers\n(d) Providing autonomy to each and every higher educational institution in India\nSelect the correct answer from the codes given below :",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "UGC's role includes promoting research and development in higher education, identifying and sustaining institutions of potential excellence, and capacity building of teachers. Granting autonomy to each and every higher education institution is not one of its aims, so (d) is excluded.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "The Gross Enrolment Ratio (GER) in institutions of higher education in India at present (2015) is about :",
+   "options": [
+    "8 percent",
+    "12 percent",
+    "19 percent",
+    "23 percent"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c02-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c02",
+   "difficulty": "medium",
+   "explanation": "According to AISHE data available around 2015, India's GER in higher education was about 23-24%. Figures of 8-12% relate to much earlier decades.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "The total number of central universities in India in April 2015 was :",
+   "options": [
+    "08",
+    "14",
+    "27",
+    "43"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c02-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c02",
+   "difficulty": "medium",
+   "explanation": "In early 2015 India had a little over 40 central universities on the UGC list, so 43 is the closest option. The smaller numbers relate to much earlier years. Counts change as new universities are set up, so this is specific to April 2015.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

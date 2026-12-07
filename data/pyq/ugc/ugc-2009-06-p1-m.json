@@ -1,0 +1,2965 @@
+{
+"paperId": "ugc-2009-06-p1-m",
+"catalog": {
+"id": "ugc-2009-06-p1-m",
+"examId": "ugc-net",
+"cycleId": "ugc-2009-06",
+"cycle": "June 2009",
+"year": 2009,
+"month": 6,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": null,
+"otherSets": [],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2009.php",
+"answerKeyUrl": null,
+"answerKeyPage": null,
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2009-06-p1-m-q001",
+"number": 1,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Good evaluation of written material should not be based on :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Linguistic expression"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Logical presentation"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ability to reproduce whatever is read"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Comprehension of subject"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Good evaluation of written work looks for understanding, logical organisation and expression. Merely reproducing what has been read reflects rote memory, not real learning, so it should not be the basis of good evaluation. Linguistic expression, logical presentation and comprehension are all legitimate criteria.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q002",
+"number": 2,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Why do teachers use teaching aid ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "To make teaching fun-filled"
+},
+{
+"id": "B",
+"label": "B",
+"text": "To teach within understanding level of students"
+},
+{
+"id": "C",
+"label": "C",
+"text": "For students' attention"
+},
+{
+"id": "D",
+"label": "D",
+"text": "To make students attentive"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Teaching aids are used mainly to make abstract content concrete so that it is brought within the comprehension level of learners. Attracting attention or making lessons enjoyable are side benefits, not the core purpose; hence (B) is the best answer.",
+"topicId": "ugc-p1-u01-c05-t01",
+"chapterId": "ugc-p1-u01-c05",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q003",
+"number": 3,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Attitudes, concepts, skills and knowledge are products of :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Learning"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Heredity"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Explanation"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Attitudes, concepts, skills and knowledge are acquired through experience, i.e. they are outcomes of learning. Heredity supplies potential (e.g. maturation), not acquired attitudes or skills, and research and explanation are only means that may contribute to learning.",
+"topicId": "ugc-p1-u01-c02-t02",
+"chapterId": "ugc-p1-u01-c02",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q004",
+"number": 4,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which among the following gives more freedom to the learner to interact ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Use of film"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Small group discussion"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Lectures by experts"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Viewing country-wide classroom programme on TV"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Small group discussion is a learner-centred method in which every learner can speak, question and respond. Films, expert lectures and TV programmes are largely one-way and leave the learner a passive receiver.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q005",
+"number": 5,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which of the following is not a product of learning ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Attitudes"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Concepts"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Knowledge"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Maturation"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Maturation is the natural unfolding of inherited potential with age and growth; it occurs without practice or training. Attitudes, concepts and knowledge are acquired through learning.",
+"topicId": "ugc-p1-u01-c02-t02",
+"chapterId": "ugc-p1-u01-c02",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q006",
+"number": 6,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "How can the objectivity of the research be enhanced ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Through its impartiality"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Through its reliability"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Through its validity"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of these"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Objectivity means findings are free from the researcher's personal bias. It is strengthened by an impartial approach, by reliable (consistent) measurement and by valid (accurate) instruments, so all three together enhance objectivity.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Action-research is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "An applied research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A research carried out to solve immediate problems"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A longitudinal research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Action research is undertaken by practitioners (e.g. teachers) to solve an immediate, local problem and improve practice on the spot. It is short-term, not longitudinal, so 'All the above' cannot be correct; (B) is its defining feature.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "The basis on which assumptions are formulated :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Cultural background of the country"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Universities"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Specific characteristics of the castes"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All of these"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Assumptions in social research are beliefs taken for granted, and these generally stem from the shared cultural background of the society in which research is done. Universities and caste characteristics are not general bases for assumptions, so (A) is the most defensible choice, though the question is loosely worded.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which of the following is classified in the category of the developmental research ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Philosophical research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Action research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Descriptive research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "All the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "In the classical classification (e.g. Van Dalen), developmental studies such as growth and trend studies are a sub-type of descriptive research, since they describe how variables change over time. Philosophical research is non-empirical and action research aims at solving immediate problems. Some sources classify differently, so treat this with caution.",
+"topicId": "ugc-p1-u02-c02-t01",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q010",
+"number": 10,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "We use Factorial Analysis :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "To know the relationship between two variables"
+},
+{
+"id": "B",
+"label": "B",
+"text": "To test the Hypothesis"
+},
+{
+"id": "C",
+"label": "C",
+"text": "To know the difference between two variables"
+},
+{
+"id": "D",
+"label": "D",
+"text": "To know the difference among the many variables"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Factorial analysis deals with many variables at once (factorial designs/ANOVA study the effects of several variables together; factor analysis reduces many inter-related variables to a few factors). Options (A) and (C) concern only two variables, which is handled by correlation or a t-test, so (D) is the closest choice.",
+"topicId": "ugc-p1-u02-c02-t02",
+"chapterId": "ugc-p1-u02-c02",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q011",
+"number": 11,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "comprehension",
+"text": "In pre-British period, when India was ruled by the independent rulers :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Peace and prosperity prevailed in the society"
+},
+{
+"id": "B",
+"label": "B",
+"text": "People were isolated from political affairs"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Public opinion was inevitable for policy making"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Law was equal for one and all"
+}
+],
+"passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, it's rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society.\nNormally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India - of more or less equal strength - is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\nWhen the two party system got established in Britain, there were two groups among the rules (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\nThere were members of the British aristocracy (which landed interests and consisting of lord, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage describes pre-British rule as the 'arbitrary rule of the rajas and nawabs', i.e. rule without any participation of the people. That implies people had no role in political affairs; nothing in the passage supports peace and prosperity, public opinion in policy making or equality before law.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q012",
+"number": 12,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "comprehension",
+"text": "What is the distinguishing feature of the democracy practiced in Britain ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "End to the rule of might is right."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Rule of the people, by the people and for the people."
+},
+{
+"id": "C",
+"label": "C",
+"text": "It has stood the test of time."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Cooperation between elected members."
+}
+],
+"passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, it's rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society.\nNormally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India - of more or less equal strength - is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\nWhen the two party system got established in Britain, there were two groups among the rules (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\nThere were members of the British aristocracy (which landed interests and consisting of lord, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "The passage says democracy in principle is rule by the people (or by persons elected by them) and that its British form is marked by conflict rather than cooperation, so (D) is explicitly contradicted. Of the remaining options, rule by the people is the feature the passage attributes to democracy. The options do not match the passage closely, so this answer is uncertain.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q013",
+"number": 13,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "comprehension",
+"text": "Democracy is practiced where :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Elected members form a uniform opinion regarding policy matter."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Opposition is more powerful than the ruling combine."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Representatives of masses."
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of these."
+}
+],
+"passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, it's rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society.\nNormally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India - of more or less equal strength - is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\nWhen the two party system got established in Britain, there were two groups among the rules (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\nThere were members of the British aristocracy (which landed interests and consisting of lord, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage states that where direct rule by the people is not possible, democracy is rule by persons elected by the people, i.e. by representatives of the masses. It also says differences of opinion among elected members are natural, which rules out (A).",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q014",
+"number": 14,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "comprehension",
+"text": "Which of the following is true about the British rule in India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "It was behind the modernization of the Indian society."
+},
+{
+"id": "B",
+"label": "B",
+"text": "India gained economically during that period."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Various establishments were formed for the purpose of progress."
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of these."
+}
+],
+"passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, it's rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society.\nNormally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India - of more or less equal strength - is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\nWhen the two party system got established in Britain, there were two groups among the rules (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\nThere were members of the British aristocracy (which landed interests and consisting of lord, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says British rule 'formed several progressive institutions', which matches (C). It says British rule only 'helped in starting' modernization, so (A) overstates it, and it calls British rule detrimental to economic development, which rules out (B). Because (A) is also partly supported, the suggested answer is given with low confidence.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q015",
+"number": 15,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "comprehension",
+"text": "Who became the members of the new commercial class during that time ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "British Aristocrats"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Lord and barons"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Political Persons"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Merchants and artisans"
+}
+],
+"passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, it's rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society.\nNormally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India - of more or less equal strength - is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\nWhen the two party system got established in Britain, there were two groups among the rules (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\nThere were members of the British aristocracy (which landed interests and consisting of lord, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The last paragraph states that the new commercial class consisted of merchants and artisans. Lords and barons belonged to the landed British aristocracy, the other group.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q016",
+"number": 16,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which one of the following Telephonic Conferencing with a radio link is very popular throughout the world ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "TPS"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Telepresence"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Video conference"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Video teletext"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Teleconferencing that combines a telephone/audio channel with a broadcast (radio/satellite) link for pictures is generally known as video conferencing, the most widely used form worldwide. Telepresence is a high-end, specialised form and TPS and video teletext are not conferencing systems. The question is ambiguously worded, so treat this suggestion with caution.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q017",
+"number": 17,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which is not 24 hours news channel ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "NDTV 24x7"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ZEE News"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Aajtak"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Lok Sabha channel"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Lok Sabha TV was the channel of the Lok Sabha that telecast parliamentary proceedings and public-affairs programmes; it was not a 24-hour news channel. NDTV 24x7, ZEE News and Aaj Tak were 24-hour news channels at the time of the exam.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q018",
+"number": 18,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "The main objective of F.M. station in radio is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Information, Entertainment and Tourism"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Entertainment, Information and Interaction"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Tourism, Interaction and Entertainment"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Entertainment only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "FM radio stations focus mainly on entertainment (music), along with information and listener interaction such as phone-ins. Tourism is not a core broadcasting objective, and 'entertainment only' ignores the information and interaction roles.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q019",
+"number": 19,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "In communication chatting in internet is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Verbal communication"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Non verbal communication"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Parallel communication"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Grapevine communication"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Verbal communication means communication through words, whether spoken or written. Internet chatting uses written words, so it is verbal communication. Non-verbal communication uses gestures, expressions and the like, and grapevine refers to informal rumour channels in an organisation.",
+"topicId": "ugc-p1-u04-c02-t01",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q020",
+"number": 20,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "match",
+"text": "Match List-I with List-II and select the correct answer using the codes given below :\nList-I (Artists) | List-II (Art)\n(a) Pandit Jasraj | (i) Hindustani vocalist\n(b) Kishan Maharaj | (ii) Sitar\n(c) Ravi Shankar | (iii) Tabla\n(d) Udai Shankar | (iv) Dance\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i) (iii) (iv) (ii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(i) (iii) (ii) (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(iii) (ii) (i) (iv)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Pandit Jasraj was a Hindustani classical vocalist, Kishan Maharaj a tabla maestro, Ravi Shankar a sitar maestro and Uday Shankar a dancer and choreographer. This gives (a)-(i), (b)-(iii), (c)-(ii), (d)-(iv), i.e. code (C).",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q021",
+"number": 21,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "sequence",
+"text": "Insert the missing number in the following :\n3, 8, 18, 23, 33, ?, 48",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "37"
+},
+{
+"id": "B",
+"label": "B",
+"text": "40"
+},
+{
+"id": "C",
+"label": "C",
+"text": "38"
+},
+{
+"id": "D",
+"label": "D",
+"text": "45"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The differences alternate +5, +10: 3+5=8, 8+10=18, 18+5=23, 23+10=33, 33+5=38, 38+10=48. So the missing number is 38.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q022",
+"number": 22,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "In a certain code, CLOCK is written as KCOLC. How would STEPS be written in that code ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "SPEST"
+},
+{
+"id": "B",
+"label": "B",
+"text": "SPSET"
+},
+{
+"id": "C",
+"label": "C",
+"text": "SPETS"
+},
+{
+"id": "D",
+"label": "D",
+"text": "SEPTS"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "KCOLC is simply CLOCK written in reverse order. Reversing STEPS gives SPETS.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q023",
+"number": 23,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "The letters in the first set have a certain relationship. On the basis of this relationship mark the right choice for the second set :\nBDFH : OMKI : : GHIK : ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "FHJL"
+},
+{
+"id": "B",
+"label": "B",
+"text": "RPNL"
+},
+{
+"id": "C",
+"label": "C",
+"text": "LNPR"
+},
+{
+"id": "D",
+"label": "D",
+"text": "LJHF"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "OMKI is a backward series with a gap of one letter that ends on the letter just after the last letter of BDFH (H then I). Applying this to GHIK (last letter K) gives a backward series ending in L: R, P, N, L. The printed second set 'GHIK' is irregular, so the intended relationship is not fully clear; (B) is the only option that fits this pattern.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q024",
+"number": 24,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "What was the day of the week on 1st January 2001 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Friday"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Tuesday"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Sunday"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Wednesday"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "1 January 2001 was actually a Monday: 1 January 2000 was a Saturday and 2000 was a leap year (366 days = 52 weeks + 2 odd days), so the next 1 January falls two days later, on Monday. None of the four printed options is correct, so no answer is suggested.",
+"topicId": "ugc-p1-u05-c01-t01",
+"chapterId": "ugc-p1-u05-c01",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"reviewNotes": "Calendar check: 1 January 2001 was a Monday, which is not among the printed options."
+},
+{
+"id": "ugc-2009-06-p1-m-q025",
+"number": 25,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "sequence",
+"text": "Find out the wrong number in the sequence.\n52, 51, 48, 43, 34, 27, 16",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "27"
+},
+{
+"id": "B",
+"label": "B",
+"text": "34"
+},
+{
+"id": "C",
+"label": "C",
+"text": "43"
+},
+{
+"id": "D",
+"label": "D",
+"text": "48"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The terms should decrease by consecutive odd numbers: 52-1=51, 51-3=48, 48-5=43, 43-7=36, 36-9=27, 27-11=16. So 34 should be 36 and is the wrong number.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q026",
+"number": 26,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "In a deductive argument conclusion is :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Summing up of the premises"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Not necessarily based on premises"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Entailed by the premises"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Additional to the premises"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In a (valid) deductive argument the conclusion follows necessarily from the premises, i.e. it is entailed by them. A conclusion that adds information beyond the premises is characteristic of induction, not deduction.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q027",
+"number": 27,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "'No man are mortal' is contradictory of :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Some man are mortal"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Some man are not mortal"
+},
+{
+"id": "C",
+"label": "C",
+"text": "All men are mortal"
+},
+{
+"id": "D",
+"label": "D",
+"text": "No mortal is man"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'No men are mortal' is a universal negative (E) proposition. Its contradictory is the particular affirmative (I) 'Some men are mortal' with the same subject and predicate. 'All men are mortal' is its contrary, and 'No mortal is man' is its converse.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q028",
+"number": 28,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "A deductive argument is valid if :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "premises are false and conclusion true"
+},
+{
+"id": "B",
+"label": "B",
+"text": "premises are false and conclusion is also false"
+},
+{
+"id": "C",
+"label": "C",
+"text": "premises are true and conclusion is false"
+},
+{
+"id": "D",
+"label": "D",
+"text": "premises are true and conclusion is true"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A deductive argument is valid when it is impossible for its premises to be true and its conclusion false; so true premises in a valid argument always yield a true conclusion, which is what (D) describes. Option (C) is the one combination a valid argument can never have. Strictly, validity depends on form, not on actual truth values, so (D) is the best rather than a perfect answer.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q029",
+"number": 29,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Structure of logical argument is based on :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Formal validity"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Material truth"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Linguistic expression"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Aptness of examples"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Logic studies the form or structure of arguments, so an argument's structure is judged by formal validity. Material truth concerns whether the content of the statements is factually true, which is a separate question.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q030",
+"number": 30,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Two ladies and two men are playing bridge and seated at North, East, South and West of a table. No lady is facing East. Persons sitting opposite to each other are not of the same sex. One man is facing South. Which direction are the ladies facing to ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "East and West"
+},
+{
+"id": "B",
+"label": "B",
+"text": "North and West"
+},
+{
+"id": "C",
+"label": "C",
+"text": "South and East"
+},
+{
+"id": "D",
+"label": "D",
+"text": "None of these"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Players face the centre, so the person seated at West faces East and must be a man (no lady faces East); the person opposite him at East is then a lady, who faces West. The man facing South sits at North, so the person opposite at South is a lady, who faces North. Hence the ladies face North and West.",
+"topicId": "ugc-p1-u05-c01-t01",
+"chapterId": "ugc-p1-u05-c01",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q031",
+"number": 31,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "di",
+"text": "If you want to select Hindi and English knowing teachers, which of the following is to be selected ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "g"
+},
+{
+"id": "B",
+"label": "B",
+"text": "b"
+},
+{
+"id": "C",
+"label": "C",
+"text": "c"
+},
+{
+"id": "D",
+"label": "D",
+"text": "e"
+}
+],
+"passage": "Questions 31 and 32 are based on the following venn diagram in which there are three intersecting circles representing Hindi knowing persons, English knowing persons and persons who are working as teachers. Different regions so obtained in the figure are marked as a, b, c, d, e, f and g.\n[Venn diagram: circles labelled 'Hindi knowing persons', 'Persons working as teachers' and 'English knowing persons'; regions g, a, f, b, c, d, e — see original page]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Hindi and English knowing teachers must lie in all three circles at once, i.e. the central overlap, region c. Region b is Hindi and English knowing persons who are not teachers.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Questions 31 to 35 are NOT for visually handicapped candidates; the booklet prints a separate comprehension passage (on mergers, amalgamations and take-overs) with alternative questions 31-35 for blind candidates on pages 16-18. Only the main (sighted) version is recorded here."
+},
+{
+"id": "ugc-2009-06-p1-m-q032",
+"number": 32,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "di",
+"text": "If you want to select persons, who do not know English and are not teachers, which of the region is to be selected ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "e"
+},
+{
+"id": "B",
+"label": "B",
+"text": "g"
+},
+{
+"id": "C",
+"label": "C",
+"text": "b"
+},
+{
+"id": "D",
+"label": "D",
+"text": "a"
+}
+],
+"passage": "Questions 31 and 32 are based on the following venn diagram in which there are three intersecting circles representing Hindi knowing persons, English knowing persons and persons who are working as teachers. Different regions so obtained in the figure are marked as a, b, c, d, e, f and g.\n[Venn diagram: circles labelled 'Hindi knowing persons', 'Persons working as teachers' and 'English knowing persons'; regions g, a, f, b, c, d, e — see original page]",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Persons who neither know English nor are teachers, within the diagram, are those only in the Hindi circle, region g. Region a is Hindi knowing teachers, and e is English-only persons.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Questions 31 to 35 are NOT for visually handicapped candidates; the booklet prints a separate comprehension passage (on mergers, amalgamations and take-overs) with alternative questions 31-35 for blind candidates on pages 16-18. Only the main (sighted) version is recorded here."
+},
+{
+"id": "ugc-2009-06-p1-m-q033",
+"number": 33,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "di",
+"text": "In which year the quantity of engineering goods' exports was maximum ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2005"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2006"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2004"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2007"
+}
+],
+"passage": "Study the following graph carefully and answer questions 33 to 35.\nExport of Engineering Goods (bar graph; values as labelled on the bars)\nYear | Quantity in lakh tonnes | Value in crore of rupees\n2003 | 15 | 25\n2004 | 25 | 15\n2005 | 25 | 50\n2006 | 50 | 50\n2007 | 35 | 25",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The quantity bars read 15, 25, 25, 50 and 35 lakh tonnes for 2003-2007. The highest, 50 lakh tonnes, is in 2006.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Questions 31 to 35 are NOT for visually handicapped candidates; the booklet prints a separate comprehension passage (on mergers, amalgamations and take-overs) with alternative questions 31-35 for blind candidates on pages 16-18. Only the main (sighted) version is recorded here."
+},
+{
+"id": "ugc-2009-06-p1-m-q034",
+"number": 34,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "di",
+"text": "In which year the value of engineering goods decreased by 50 percent compared to the previous year ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2004"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2007"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2005"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2006"
+}
+],
+"passage": "Study the following graph carefully and answer questions 33 to 35.\nExport of Engineering Goods (bar graph; values as labelled on the bars)\nYear | Quantity in lakh tonnes | Value in crore of rupees\n2003 | 15 | 25\n2004 | 25 | 15\n2005 | 25 | 50\n2006 | 50 | 50\n2007 | 35 | 25",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Value fell from 50 crore in 2006 to 25 crore in 2007, a 50% fall. The fall in 2004 (25 to 15) is only 40%.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Questions 31 to 35 are NOT for visually handicapped candidates; the booklet prints a separate comprehension passage (on mergers, amalgamations and take-overs) with alternative questions 31-35 for blind candidates on pages 16-18. Only the main (sighted) version is recorded here."
+},
+{
+"id": "ugc-2009-06-p1-m-q035",
+"number": 35,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "di",
+"text": "In which year the quantity of exports was 100 percent higher than the quantity of previous year ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2004"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2005"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2006"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2007"
+}
+],
+"passage": "Study the following graph carefully and answer questions 33 to 35.\nExport of Engineering Goods (bar graph; values as labelled on the bars)\nYear | Quantity in lakh tonnes | Value in crore of rupees\n2003 | 15 | 25\n2004 | 25 | 15\n2005 | 25 | 50\n2006 | 50 | 50\n2007 | 35 | 25",
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Quantity rose from 25 lakh tonnes in 2005 to 50 lakh tonnes in 2006, i.e. it doubled (100% higher). The 2004 rise (15 to 25) is only about 67%.",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Questions 31 to 35 are NOT for visually handicapped candidates; the booklet prints a separate comprehension passage (on mergers, amalgamations and take-overs) with alternative questions 31-35 for blind candidates on pages 16-18. Only the main (sighted) version is recorded here."
+},
+{
+"id": "ugc-2009-06-p1-m-q036",
+"number": 36,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "What do you need to put your web pages on the www ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "a connection to internet"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a web browser"
+},
+{
+"id": "C",
+"label": "C",
+"text": "a web server"
+},
+{
+"id": "D",
+"label": "D",
+"text": "all of the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "To publish pages on the World Wide Web you need them hosted on a web server that is connected to the Internet, and you normally use a browser to access and check them. Most keys treat all three as needed, so (D) is suggested; strictly, a web server (with an Internet connection) is the essential element and a browser is only needed to view pages.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low"
+},
+{
+"id": "ugc-2009-06-p1-m-q037",
+"number": 37,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which was the first company to launch mobile phone services in India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Essar"
+},
+{
+"id": "B",
+"label": "B",
+"text": "BPL"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hutchison"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Airtel"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "India's first mobile phone call was made on 31 July 1995 in Kolkata on the Modi Telstra (later Spice) network, which is not one of the options. Several operators listed here launched services in the metros in 1995, so the question does not have a clearly correct option and no answer is suggested.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"reviewNotes": "Historically the first mobile call in India (31 July 1995, Kolkata) was made on the Modi Telstra network, which is not among the options; no suggestion given."
+},
+{
+"id": "ugc-2009-06-p1-m-q038",
+"number": 38,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Chandrayan I was launched on 22nd October, 2008 in India from :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Bangalore"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Sri Harikota"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Chennai"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Ahmedabad"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Chandrayaan-1 was launched by PSLV-C11 from the Satish Dhawan Space Centre, Sriharikota (Andhra Pradesh), on 22 October 2008. Bangalore hosts ISRO headquarters and Ahmedabad the Space Applications Centre, but neither is a launch site.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q039",
+"number": 39,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "What is blog ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Online music"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Intranet"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A personal or corporate website in the form of an online journal"
+},
+{
+"id": "D",
+"label": "D",
+"text": "A personal or corporate Google search"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A blog (web log) is a website, personal or corporate, where entries are posted like an online journal, usually in reverse chronological order. An intranet is a private organisational network, not a blog.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q040",
+"number": 40,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which is not online Indian Matrimonial website ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "www.jeevansathi.com"
+},
+{
+"id": "B",
+"label": "B",
+"text": "www.bharatmatrimony.com"
+},
+{
+"id": "C",
+"label": "C",
+"text": "www.shaadi.com"
+},
+{
+"id": "D",
+"label": "D",
+"text": "www.u.k.singlemuslim.com"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Jeevansathi.com, BharatMatrimony.com and Shaadi.com are well-known Indian matrimonial portals. The UK single-Muslim site is a UK-based service, so it is the one that is not an Indian matrimonial website.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q041",
+"number": 41,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Environmental impact assessment is an objective analysis of the probable changes in :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "physical characteristics of the environment"
+},
+{
+"id": "B",
+"label": "B",
+"text": "biophysical characteristics of the environment"
+},
+{
+"id": "C",
+"label": "C",
+"text": "socio-economic characteristics of the environment"
+},
+{
+"id": "D",
+"label": "D",
+"text": "all the above"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Environmental Impact Assessment studies the likely effects of a proposed project on the physical, biological and socio-economic environment before it is approved. Since it covers all of these, (D) is correct.",
+"topicId": "ugc-p1-u09-c06-t01",
+"chapterId": "ugc-p1-u09-c06",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q042",
+"number": 42,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Bog is a wetland that receives water from :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "nearby water bodies"
+},
+{
+"id": "B",
+"label": "B",
+"text": "melting"
+},
+{
+"id": "C",
+"label": "C",
+"text": "rain fall only"
+},
+{
+"id": "D",
+"label": "D",
+"text": "sea only"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A bog is an acidic, peat-forming wetland that receives water almost entirely from precipitation (it is 'ombrotrophic'). Fens, by contrast, are fed by groundwater or surface water from nearby sources.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q043",
+"number": 43,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which of the following region is in the very high risk zone of earthquakes ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Central Indian Highland"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Coastal region"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Himalayan region"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indian desert"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Himalayan belt lies along the active collision boundary of the Indian and Eurasian plates and falls mostly in seismic zones IV and V (very high risk). The Central Indian highlands (peninsular shield) are comparatively stable.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q044",
+"number": 44,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "match",
+"text": "Match List-I with List-II and select the correct answer using the codes given below :\nList-I (Institutes) | List-II (Cities)\n(a) Central Arid Zone Institute | (i) Kolkata\n(b) Space Application Centre | (ii) New Delhi\n(c) Indian Institute of Public Administration | (iii) Ahmedabad\n(d) Headquarters of Indian Science Congress | (iv) Jodhpur\nCodes :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(iv) (ii) (i) (iii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iii) (i) (ii) (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(i) (ii) (iv) (iii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The Central Arid Zone Research Institute is at Jodhpur, the Space Applications Centre (ISRO) at Ahmedabad, the Indian Institute of Public Administration at New Delhi and the Indian Science Congress Association is headquartered in Kolkata. This gives (iv), (iii), (ii), (i), i.e. code (A).",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q045",
+"number": 45,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Indian coastal areas experienced Tsunami disaster in the year :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "2005"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2004"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2006"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2007"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Indian Ocean tsunami triggered by the Sumatra-Andaman earthquake struck Indian coasts (Tamil Nadu, Andaman and Nicobar, etc.) on 26 December 2004.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q046",
+"number": 46,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "The Kothari Commission's report was entitled on :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Education and National Development"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Learning to be adventure"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Diversification of Education"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Education and socialization in democracy"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Education Commission (1964-66) chaired by D.S. Kothari submitted its report titled 'Education and National Development' in 1966. 'Learning to Be' is the title of a UNESCO (Faure Commission) report, not the Kothari report.",
+"topicId": "ugc-p1-u10-c02-t01",
+"chapterId": "ugc-p1-u10-c02",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q047",
+"number": 47,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which of the following is not a Dualmode University ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Delhi University"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Bangalore University"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Madras University"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indira Gandhi National Open University"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A dual-mode university offers both regular (face-to-face) and distance education, as Delhi, Bangalore and Madras universities do. IGNOU is a single-mode open university that teaches only through the open and distance mode.",
+"topicId": "ugc-p1-u10-c03-t01",
+"chapterId": "ugc-p1-u10-c03",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q048",
+"number": 48,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which part of the Constitution of India is known as \"Code of Administrators\" ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Part I"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Part II"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Part III"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Part IV"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Part IV contains the Directive Principles of State Policy, which are instructions to the State to be applied in governance and administration; hence it is described as a code of conduct for administrators. Part III (Fundamental Rights) is enforceable rights of citizens, not directions to administrators.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2009-06-p1-m-q049",
+"number": 49,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which article of the constitution provides safeguards to Naga Customary and their social practices against any act of Parliament ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Article 371 A"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Article 371 B"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Article 371 C"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Article 263"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Article 371A contains special provisions for Nagaland: no Act of Parliament on Naga religious or social practices, Naga customary law and procedure, or ownership of land applies to the state unless its Legislative Assembly so decides. Article 371B relates to Assam, 371C to Manipur, and Article 263 to the Inter-State Council.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2009-06-p1-m-q050",
+"number": 50,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2009-06-p1-m",
+"year": 2009,
+"cycle": "June 2009",
+"type": "mcq",
+"text": "Which one of the following is not the tool of good governance ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Right to information"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Citizens' Charter"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Social Auditing"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Judicial Activism"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET June 2009, Paper I, Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/ugc_exampaper_june2009/J%200009%20PAPER%20I%20Master.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Right to Information, Citizens' Charters and social audits are administrative tools that make governance transparent, accountable and citizen-centric. Judicial activism is a role taken up by courts, not a governance tool of the executive.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "3-22",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 48
+}
+}

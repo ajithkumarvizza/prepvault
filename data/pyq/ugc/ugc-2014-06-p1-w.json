@@ -1,0 +1,3488 @@
+{
+"paperId": "ugc-2014-06-p1-w",
+"catalog": {
+"id": "ugc-2014-06-p1-w",
+"examId": "ugc-net",
+"cycleId": "ugc-2014-06",
+"cycle": "June 2014",
+"year": 2014,
+"month": 6,
+"paper": "Paper I",
+"paperCode": "I",
+"subjectCode": "00",
+"subjectName": "General Paper on Teaching & Research Aptitude",
+"subjectId": "ugc-p1",
+"set": "W",
+"otherSets": [
+"X",
+"Y",
+"Z"
+],
+"language": "English & Hindi (bilingual booklet)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2014.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2014.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 60,
+"maxMarks": 100,
+"durationMin": 75,
+"attemptAny": 50
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": 50,
+"questions": [
+{
+"id": "ugc-2014-06-p1-w-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Break-down in verbal communication is described as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Short circuit"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Contradiction"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Unevenness"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Entropy"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In communication theory, entropy refers to disorder or uncertainty in a message; a breakdown in verbal communication is therefore described as entropy. 'Short circuit' or 'unevenness' are not technical terms for communication breakdown.",
+"topicId": "ugc-p1-u04-c03-t01",
+"chapterId": "ugc-p1-u04-c03",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The Telephone Model of Communication was first developed in the area of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Technological theory"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Dispersion theory"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Minimal effects theory"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Information theory"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The 'telephone model' is the Shannon–Weaver transmission model (source, transmitter, channel, noise, receiver), developed at Bell Telephone Laboratories as part of information theory (1948–49). Minimal effects theory concerns media influence on audiences, not signal transmission.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The Dada Saheb Phalke Award for 2013 has been conferred on",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Karan Johar"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Amir Khan"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Asha Bhonsle"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Gulzar"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Dadasaheb Phalke Award for 2013 (announced in 2014) went to lyricist and filmmaker Gulzar. The other names had not received the award for that year.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Photographs are not easy to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "publish"
+},
+{
+"id": "B",
+"label": "B",
+"text": "secure"
+},
+{
+"id": "C",
+"label": "C",
+"text": "decode"
+},
+{
+"id": "D",
+"label": "D",
+"text": "change"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A photograph is easy to publish, copy or alter, but its meaning is not easy to decode because an image can be read in many ways depending on context and viewer. That interpretive openness is why 'decode' is the key's answer.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The grains that appear on a television set when operated are also referred to as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "sparks"
+},
+{
+"id": "B",
+"label": "B",
+"text": "green dots"
+},
+{
+"id": "C",
+"label": "C",
+"text": "snow"
+},
+{
+"id": "D",
+"label": "D",
+"text": "rain drops"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The random dots or grain seen on a television screen when there is no proper signal are commonly called 'snow'. 'Sparks' and 'rain drops' are not the accepted term.",
+"topicId": "ugc-p1-u04-c04-t01",
+"chapterId": "ugc-p1-u04-c04",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "In circular communication, the encoder becomes a decoder when there is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "noise"
+},
+{
+"id": "B",
+"label": "B",
+"text": "audience"
+},
+{
+"id": "C",
+"label": "C",
+"text": "criticality"
+},
+{
+"id": "D",
+"label": "D",
+"text": "feedback"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the circular (Osgood–Schramm) model, communication is two-way: when the receiver responds through feedback, the original encoder becomes a decoder of that response. Noise only disturbs the message, and the mere presence of an audience does not reverse the roles.",
+"topicId": "ugc-p1-u04-c01-t01",
+"chapterId": "ugc-p1-u04-c01",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q007",
+"number": 7,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "In a post-office, stamps of three different denominations of ₹ 7, ₹ 8, ₹ 10 are available. The exact amount for which one cannot buy stamps is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "19"
+},
+{
+"id": "B",
+"label": "B",
+"text": "20"
+},
+{
+"id": "C",
+"label": "C",
+"text": "23"
+},
+{
+"id": "D",
+"label": "D",
+"text": "29"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "20 = 10 + 10, 23 = 7 + 8 + 8 and 29 = 7 + 7 + 7 + 8 can all be made. For 19, subtracting 7, 8 or 10 leaves 12, 11 or 9, none of which can be made from these stamps, so 19 is impossible.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q008",
+"number": 8,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "In certain coding method, the word QUESTION is encoded as DOMESTIC. In this coding, what is the code word for the word RESPONSE ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "OMESUCEM"
+},
+{
+"id": "B",
+"label": "B",
+"text": "OMESICSM"
+},
+{
+"id": "C",
+"label": "C",
+"text": "OMESICEM"
+},
+{
+"id": "D",
+"label": "D",
+"text": "OMESISCM"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "From QUESTION → DOMESTIC the letter-wise substitutions are E→M, S→E, O→I and N→C (and U→O, T→S). RESPONSE then gives _ M E _ I C E M, and only OMESICEM fits that pattern.",
+"topicId": "ugc-p1-u05-c02-t02",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q009",
+"number": 9,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "If the series 4, 5, 8, 13, 14, 17, 22, .... is continued in the same pattern, which one of the following is not a term of this series ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "31"
+},
+{
+"id": "B",
+"label": "B",
+"text": "32"
+},
+{
+"id": "C",
+"label": "C",
+"text": "33"
+},
+{
+"id": "D",
+"label": "D",
+"text": "35"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The differences repeat as +1, +3, +5: 4, 5, 8, 13, 14, 17, 22, 23, 26, 31, 32, 35, ... So 31, 32 and 35 appear but 33 does not.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q010",
+"number": 10,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Complete the series BB, FE, II, ML, PP, ...........by choosing one of the following option given :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "TS"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ST"
+},
+{
+"id": "C",
+"label": "C",
+"text": "RS"
+},
+{
+"id": "D",
+"label": "D",
+"text": "SR"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "First letters B, F, I, M, P move +4, +3, +4, +3, so the next is +4 = T. Second letters B, E, I, L, P move +3, +4, +3, +4, so the next is +3 = S. The next term is TS.",
+"topicId": "ugc-p1-u05-c02-t01",
+"chapterId": "ugc-p1-u05-c02",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A man started walking from his house towards south. After walking 6 km, he turned to his left and walked 5 km. Then he walked further 3 km after turning left. He then turned to his left and continued his walk for 9 km. How far is he away from his house ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "3 km"
+},
+{
+"id": "B",
+"label": "B",
+"text": "4 km"
+},
+{
+"id": "C",
+"label": "C",
+"text": "5 km"
+},
+{
+"id": "D",
+"label": "D",
+"text": "6 km"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "He goes 6 km south, turns left (east) 5 km, left (north) 3 km, then left (west) 9 km. Net he is 3 km south and 4 km west of home, so the distance is √(3² + 4²) = 5 km.",
+"topicId": "ugc-p1-u05-c03-t03",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q012",
+"number": 12,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "One writes all numbers from 50 to 99 without the digits 2 and 7. How many numbers have been written ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "32"
+},
+{
+"id": "B",
+"label": "B",
+"text": "36"
+},
+{
+"id": "C",
+"label": "C",
+"text": "40"
+},
+{
+"id": "D",
+"label": "D",
+"text": "38"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Tens digits allowed are 5, 6, 8 and 9 (7 is excluded), and units digits allowed are 0–9 except 2 and 7, i.e. 8 choices. That gives 4 × 8 = 32 numbers.",
+"topicId": "ugc-p1-u05-c03-t01",
+"chapterId": "ugc-p1-u05-c03",
+"unitId": "ugc-p1-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q013",
+"number": 13,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "“If a large diamond is cut up into little bits, it will lose its value just as an army is divided up into small units of soldiers, it loses its strength.”\nThe argument put above may be called as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Analogical"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Deductive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Statistical"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Causal"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The argument draws a conclusion about the diamond by comparing it with an army that loses strength when divided, which is reasoning by analogy. It is not a deductive proof, nor does it rely on statistics.",
+"topicId": "ugc-p1-u06-c03-t01",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q014",
+"number": 14,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Given below are some characteristics of logical argument. Select the code which expresses a characteristic which is not of inductive in character.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The conclusion is claimed to follow from its premises."
+},
+{
+"id": "B",
+"label": "B",
+"text": "The conclusion is based on causal relation."
+},
+{
+"id": "C",
+"label": "C",
+"text": "The conclusion conclusively follows from its premises."
+},
+{
+"id": "D",
+"label": "D",
+"text": "The conclusion is based on observation and experiment."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Inductive conclusions follow only with probability, based on observation, experiment or causal relations. A conclusion that follows conclusively (necessarily) from its premises is the mark of deduction, so (C) is not inductive.",
+"topicId": "ugc-p1-u06-c02-t01",
+"chapterId": "ugc-p1-u06-c02",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q015",
+"number": 15,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "If two propositions having the same subject and predicate terms can both be true but can not both be false, the relation between those two propositions is called",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "contradictory"
+},
+{
+"id": "B",
+"label": "B",
+"text": "contrary"
+},
+{
+"id": "C",
+"label": "C",
+"text": "subcontrary"
+},
+{
+"id": "D",
+"label": "D",
+"text": "subaltern"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Subcontrary propositions (I and O) can both be true but cannot both be false. Contraries (A and E) are the reverse: they cannot both be true but can both be false.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q016",
+"number": 16,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Given below are two premises and four conclusions drawn from those premises. Select the code that expresses conclusion drawn validly from the premises (separately or jointly).\nPremises :\n(a) All dogs are mammals.\n(b) No cats are dogs.\nConclusions :\n(i) No cats are mammals.\n(ii) Some cats are mammals.\n(iii) No dogs are cats.\n(iv) No dogs are non-mammals.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "(i) only"
+},
+{
+"id": "B",
+"label": "B",
+"text": "(i) and (ii)"
+},
+{
+"id": "C",
+"label": "C",
+"text": "(iii) and (iv)"
+},
+{
+"id": "D",
+"label": "D",
+"text": "(ii) and (iii)"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'No dogs are cats' is the valid converse of premise (b), and 'No dogs are non-mammals' is the valid obversion of premise (a). Nothing follows about whether cats are or are not mammals, because the middle term 'dogs' does not link cats to mammals.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q017",
+"number": 17,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Given below is a diagram of three circles A, B & C inter-related with each other. The circle A represents the class of Indians, the circle B represents the class of scientists and circle C represents the class of politicians. p, q, r, s ... represent different regions. Select the code containing the region that indicates the class of Indian scientists who are not politicians.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "q and s only"
+},
+{
+"id": "B",
+"label": "B",
+"text": "s only"
+},
+{
+"id": "C",
+"label": "C",
+"text": "s and r only"
+},
+{
+"id": "D",
+"label": "D",
+"text": "p, q and s only"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [
+"refers-to-table-or-figure"
+],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Indian scientists lie in the overlap of circles A and B, and those who are not politicians must lie outside circle C. In the diagram that region is s; q is inside all three circles (Indian scientist politicians).",
+"figureNote": "This question refers to a figure or table in the original paper. Open the original page to see it.",
+"topicId": "ugc-p1-u06-c03-t02",
+"chapterId": "ugc-p1-u06-c03",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q018",
+"number": 18,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "di",
+"text": "Which of the following sources of Irrigation has registered the largest percentage of decline in Net area under irrigation during 1997-98 and 2005-06 ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Government canals"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Private canals"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Tanks"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Other sources"
+}
+],
+"passage": "Read the following table carefully. Based upon this table answer questions from 18 to 22 :\nNet Area under Irrigation by sources in a country (Thousand Hectares)\nYear | Government canals | Private canals | Tanks | Tube wells & other wells | Other sources | Total\n1997-98 | 17117 | 211 | 2593 | 32090 | 3102 | 55173\n1998-99 | 17093 | 212 | 2792 | 33988 | 3326 | 57411\n1999-00 | 16842 | 194 | 2535 | 34623 | 2915 | 57109\n2000-01 | 15748 | 203 | 2449 | 33796 | 2880 | 55076\n2001-02 | 15031 | 209 | 2179 | 34906 | 4347 | 56672\n2002-03 | 13863 | 206 | 1802 | 34250 | 3657 | 53778\n2003-04 | 14444 | 206 | 1908 | 35779 | 4281 | 56618\n2004-05 | 14696 | 206 | 1727 | 34785 | 7453 | 58867\n2005-06 | 15268 | 207 | 2034 | 35372 | 7314 | 60196",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "From 1997-98 to 2005-06, tanks fell from 2593 to 2034 (about −21.6%), Government canals from 17117 to 15268 (about −10.8%) and private canals from 211 to 207 (about −1.9%), while other sources more than doubled. Tanks show the largest percentage decline.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q019",
+"number": 19,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "di",
+"text": "Find out the source of Irrigation that has registered the maximum improvement in terms of percentage of Net irrigated area during 2002-03 and 2003-04.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Government canals"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Tanks"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Tube wells and other wells"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Other sources"
+}
+],
+"passage": "Read the following table carefully. Based upon this table answer questions from 18 to 22 :\nNet Area under Irrigation by sources in a country (Thousand Hectares)\nYear | Government canals | Private canals | Tanks | Tube wells & other wells | Other sources | Total\n1997-98 | 17117 | 211 | 2593 | 32090 | 3102 | 55173\n1998-99 | 17093 | 212 | 2792 | 33988 | 3326 | 57411\n1999-00 | 16842 | 194 | 2535 | 34623 | 2915 | 57109\n2000-01 | 15748 | 203 | 2449 | 33796 | 2880 | 55076\n2001-02 | 15031 | 209 | 2179 | 34906 | 4347 | 56672\n2002-03 | 13863 | 206 | 1802 | 34250 | 3657 | 53778\n2003-04 | 14444 | 206 | 1908 | 35779 | 4281 | 56618\n2004-05 | 14696 | 206 | 1727 | 34785 | 7453 | 58867\n2005-06 | 15268 | 207 | 2034 | 35372 | 7314 | 60196",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "From 2002-03 to 2003-04, other sources rose from 3657 to 4281 (about +17.1%), compared with Government canals (+4.2%), tanks (+5.9%) and tube wells (+4.5%). So other sources improved the most.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q020",
+"number": 20,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "di",
+"text": "In which of the following years, Net irrigation by tanks increased at the highest rate ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1998-99"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2000-01"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2003-04"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2005-06"
+}
+],
+"passage": "Read the following table carefully. Based upon this table answer questions from 18 to 22 :\nNet Area under Irrigation by sources in a country (Thousand Hectares)\nYear | Government canals | Private canals | Tanks | Tube wells & other wells | Other sources | Total\n1997-98 | 17117 | 211 | 2593 | 32090 | 3102 | 55173\n1998-99 | 17093 | 212 | 2792 | 33988 | 3326 | 57411\n1999-00 | 16842 | 194 | 2535 | 34623 | 2915 | 57109\n2000-01 | 15748 | 203 | 2449 | 33796 | 2880 | 55076\n2001-02 | 15031 | 209 | 2179 | 34906 | 4347 | 56672\n2002-03 | 13863 | 206 | 1802 | 34250 | 3657 | 53778\n2003-04 | 14444 | 206 | 1908 | 35779 | 4281 | 56618\n2004-05 | 14696 | 206 | 1727 | 34785 | 7453 | 58867\n2005-06 | 15268 | 207 | 2034 | 35372 | 7314 | 60196",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Year-on-year growth of tank irrigation was about +7.7% in 1998-99, −3.4% in 2000-01, +5.9% in 2003-04 and +17.8% in 2005-06 (1727 to 2034). The highest rate is in 2005-06.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q021",
+"number": 21,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "di",
+"text": "Identify the source of Irrigation that has recorded the maximum incidence of negative growth in terms of Net irrigated area during the years given in the table.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Government canals"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Private canals"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Tube wells and other wells"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Other sources"
+}
+],
+"passage": "Read the following table carefully. Based upon this table answer questions from 18 to 22 :\nNet Area under Irrigation by sources in a country (Thousand Hectares)\nYear | Government canals | Private canals | Tanks | Tube wells & other wells | Other sources | Total\n1997-98 | 17117 | 211 | 2593 | 32090 | 3102 | 55173\n1998-99 | 17093 | 212 | 2792 | 33988 | 3326 | 57411\n1999-00 | 16842 | 194 | 2535 | 34623 | 2915 | 57109\n2000-01 | 15748 | 203 | 2449 | 33796 | 2880 | 55076\n2001-02 | 15031 | 209 | 2179 | 34906 | 4347 | 56672\n2002-03 | 13863 | 206 | 1802 | 34250 | 3657 | 53778\n2003-04 | 14444 | 206 | 1908 | 35779 | 4281 | 56618\n2004-05 | 14696 | 206 | 1727 | 34785 | 7453 | 58867\n2005-06 | 15268 | 207 | 2034 | 35372 | 7314 | 60196",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Government canals declined in five of the eight year-to-year changes (1998-99, 1999-00, 2000-01, 2001-02 and 2002-03). Private canals declined twice, tube wells three times and other sources four times, so Government canals show the most frequent negative growth.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q022",
+"number": 22,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "di",
+"text": "In which of the following years, share of the tube wells and other wells in the total net irrigated area was the highest ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1998-99"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2000-01"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2002-03"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2004-05"
+}
+],
+"passage": "Read the following table carefully. Based upon this table answer questions from 18 to 22 :\nNet Area under Irrigation by sources in a country (Thousand Hectares)\nYear | Government canals | Private canals | Tanks | Tube wells & other wells | Other sources | Total\n1997-98 | 17117 | 211 | 2593 | 32090 | 3102 | 55173\n1998-99 | 17093 | 212 | 2792 | 33988 | 3326 | 57411\n1999-00 | 16842 | 194 | 2535 | 34623 | 2915 | 57109\n2000-01 | 15748 | 203 | 2449 | 33796 | 2880 | 55076\n2001-02 | 15031 | 209 | 2179 | 34906 | 4347 | 56672\n2002-03 | 13863 | 206 | 1802 | 34250 | 3657 | 53778\n2003-04 | 14444 | 206 | 1908 | 35779 | 4281 | 56618\n2004-05 | 14696 | 206 | 1727 | 34785 | 7453 | 58867\n2005-06 | 15268 | 207 | 2034 | 35372 | 7314 | 60196",
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Share of tube wells in the total: 1998-99 about 59.2%, 2000-01 about 61.4%, 2002-03 about 63.7% (34250/53778) and 2004-05 about 59.1%. The highest share among the options is 2002-03.",
+"topicId": "ugc-p1-u07-c02-t02",
+"chapterId": "ugc-p1-u07-c02",
+"unitId": "ugc-p1-u07",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q023",
+"number": 23,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The acronym FTP stands for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "File Transfer Protocol"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Fast Transfer Protocol"
+},
+{
+"id": "C",
+"label": "C",
+"text": "File Tracking Protocol"
+},
+{
+"id": "D",
+"label": "D",
+"text": "File Transfer Procedure"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "FTP stands for File Transfer Protocol, the standard protocol for transferring files between computers over a network. The other expansions are invented.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q024",
+"number": 24,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which one of the following is not a/an image/graphic file format ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "PNG"
+},
+{
+"id": "B",
+"label": "B",
+"text": "GIF"
+},
+{
+"id": "C",
+"label": "C",
+"text": "BMP"
+},
+{
+"id": "D",
+"label": "D",
+"text": "GUI"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "PNG, GIF and BMP are image file formats. GUI stands for Graphical User Interface, which is a way of interacting with a computer, not a file format.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q025",
+"number": 25,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The first web browser is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Internet Explorer"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Netscape"
+},
+{
+"id": "C",
+"label": "C",
+"text": "World Wide Web"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Firefox"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The first web browser, written by Tim Berners-Lee in 1990, was called WorldWideWeb (later renamed Nexus). Netscape, Internet Explorer and Firefox came later.",
+"topicId": "ugc-p1-u08-c02-t01",
+"chapterId": "ugc-p1-u08-c02",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q026",
+"number": 26,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "When a computer is booting, BIOS is loaded to the memory by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "RAM"
+},
+{
+"id": "B",
+"label": "B",
+"text": "ROM"
+},
+{
+"id": "C",
+"label": "C",
+"text": "CD-ROM"
+},
+{
+"id": "D",
+"label": "D",
+"text": "TCP"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The BIOS firmware is stored in ROM (today usually flash memory) on the motherboard, from where it is loaded when the computer starts. RAM is volatile and empty at power-on, so it cannot supply the BIOS.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q027",
+"number": 27,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which one of the following is not the same as the other three ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "MAC address"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Hardware address"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Physical address"
+},
+{
+"id": "D",
+"label": "D",
+"text": "IP address"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "MAC address, hardware address and physical address are three names for the same fixed identifier of a network interface card. An IP address is a logical address assigned by the network, so it is the odd one out.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q028",
+"number": 28,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Identify the IP address from the following :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "300 · 215 · 317 · 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "302 · 215@ 417 · 5"
+},
+{
+"id": "C",
+"label": "C",
+"text": "202 · 50 · 20 · 148"
+},
+{
+"id": "D",
+"label": "D",
+"text": "202 – 50 – 20 – 148"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An IPv4 address has four numbers from 0 to 255 separated by dots. 202.50.20.148 fits; 300 and 317 exceed 255, (B) contains '@', and (D) uses dashes instead of dots.",
+"topicId": "ugc-p1-u08-c01-t01",
+"chapterId": "ugc-p1-u08-c01",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q029",
+"number": 29,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The population of India is about 1.2 billion. Take the average consumption of energy per person per year in India as 30 Mega Joules. If this consumption is met by carbon based fuels and the rate of carbon emissions per kilojoule is 15 × 10⁶ kgs, the total carbon emissions per year from India will be",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "54 million metric tons"
+},
+{
+"id": "B",
+"label": "B",
+"text": "540 million metric tons"
+},
+{
+"id": "C",
+"label": "C",
+"text": "5400 million metric tons"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2400 million metric tons"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "This question was dropped in the official key. The stated emission rate (15 × 10⁶ kg per kilojoule) is not physically sensible, and with the data as printed none of the options follows from the calculation, so no valid answer exists.",
+"topicId": "ugc-p1-u09-c03-t02",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q030",
+"number": 30,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following cities has been worst affected by urban smog in recent times ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Paris"
+},
+{
+"id": "B",
+"label": "B",
+"text": "London"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Los Angeles"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Beijing"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the years before 2014, Beijing suffered repeated severe smog episodes driven by coal burning and vehicles, making it the worst affected of the listed cities 'in recent times'. London and Los Angeles are known for historic smog events (1952 and the mid-20th century).",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q031",
+"number": 31,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The primary source of organic pollution in fresh water bodies is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "run-off urban areas"
+},
+{
+"id": "B",
+"label": "B",
+"text": "run-off from agricultural forms"
+},
+{
+"id": "C",
+"label": "C",
+"text": "sewage effluents"
+},
+{
+"id": "D",
+"label": "D",
+"text": "industrial effluents"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Domestic sewage is rich in biodegradable organic matter and is the main source of organic pollution in freshwater bodies, raising biochemical oxygen demand. Agricultural run-off mainly adds nutrients and pesticides, and industrial effluents often add chemicals and heavy metals.",
+"topicId": "ugc-p1-u09-c03-t01",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q032",
+"number": 32,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "‘Lahar’ is a natural disaster involving",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "eruption of large amount of material"
+},
+{
+"id": "B",
+"label": "B",
+"text": "strong winds"
+},
+{
+"id": "C",
+"label": "C",
+"text": "strong water waves"
+},
+{
+"id": "D",
+"label": "D",
+"text": "strong winds and water waves"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A lahar is a volcanic mudflow or debris flow of volcanic material mixed with water, linked to eruptions of large amounts of material. It has nothing to do with strong winds or sea waves.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q033",
+"number": 33,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "In order to avoid catastrophic consequences of climate change, there is general agreement among the countries of the world to limit the rise in average surface temperature of earth compared to that of pre-industrial times by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1.5 °C to 2 °C"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2.0 °C to 3.5 °C"
+},
+{
+"id": "C",
+"label": "C",
+"text": "0.5 °C to 1.0 °C"
+},
+{
+"id": "D",
+"label": "D",
+"text": "0.25 °C to 0.5 °C"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "International climate negotiations (Copenhagen 2009, Cancun 2010) agreed to keep warming below 2 °C over pre-industrial levels, with 1.5 °C discussed as a safer limit. The lower ranges are already close to the warming observed at the time of the exam.",
+"topicId": "ugc-p1-u09-c06-t02",
+"chapterId": "ugc-p1-u09-c06",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q034",
+"number": 34,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The National Disaster Management Authority functions under the Union Ministry of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Environment"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Water Resources"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Home Affairs"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Defence"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The National Disaster Management Authority, set up under the Disaster Management Act, 2005, is chaired by the Prime Minister and functions under the Ministry of Home Affairs. Environment and Water Resources are not its nodal ministries.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q035",
+"number": 35,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "match",
+"text": "Match List – I and List – II and select the correct answer from the codes given below :\nList – I | List – II\na. Flood | 1. Lack of rainfall of sufficient duration\nb. Drought | 2. Tremors produced by the passage of vibratory waves through the rocks of the earth\nc. Earthquake | 3. A vent through which molted substances come out\nd. Volcano | 4. Excess rain and uneven distribution of water\nCodes :\na b c d",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "4 1 2 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "2 3 4 1"
+},
+{
+"id": "C",
+"label": "C",
+"text": "3 4 2 1"
+},
+{
+"id": "D",
+"label": "D",
+"text": "4 3 1 2"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Flood is excess rain and uneven distribution of water (4), drought is lack of rainfall of sufficient duration (1), an earthquake is tremors from vibratory waves through rocks (2), and a volcano is a vent through which molten material comes out (3). That gives 4, 1, 2, 3.",
+"topicId": "ugc-p1-u09-c05-t01",
+"chapterId": "ugc-p1-u09-c05",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q036",
+"number": 36,
+"page": 9,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which one of the following green house gases has the shortest residence time in the atmosphere ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Chlorofluorocarbon"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Carbon dioxide"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Methane"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Nitrous oxide"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 9
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Methane stays in the atmosphere for roughly a decade (about 12 years). Nitrous oxide lasts over a century, many CFCs for decades to centuries, and carbon dioxide persists for centuries in the climate system.",
+"topicId": "ugc-p1-u09-c03-t02",
+"chapterId": "ugc-p1-u09-c03",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q037",
+"number": 37,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Consider the following statements and select the correct answer from the code given below :\ni. Rajasthan receives the highest solar radiation in the country.\nii. India has the fifth largest installed wind power in the world.\niii. The maximum amount of wind power is contributed by Tamil Nadu.\niv. The primary source of uranium in India is Jaduguda.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "i and ii"
+},
+{
+"id": "B",
+"label": "B",
+"text": "i, ii and iii"
+},
+{
+"id": "C",
+"label": "C",
+"text": "ii and iii"
+},
+{
+"id": "D",
+"label": "D",
+"text": "i and iv"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "dropped",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "This question was dropped in the official key. Around 2014 all four statements were broadly accepted as true (Rajasthan's high solar radiation, India's fifth rank in installed wind capacity, Tamil Nadu leading in wind power, and Jaduguda as the main uranium source), yet no code includes all four.",
+"topicId": "ugc-p1-u09-c04-t01",
+"chapterId": "ugc-p1-u09-c04",
+"unitId": "ugc-p1-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q038",
+"number": 38,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Who among the following is the de facto executive head of the Planning Commission ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Chairman"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Deputy Chairman"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Minister of State for Planning"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Member Secretary"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Prime Minister was the ex-officio Chairman of the Planning Commission, but the Deputy Chairman (with cabinet rank) was its de facto executive head. The Planning Commission was replaced by NITI Aayog in 2015.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q039",
+"number": 39,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Education as a subject of legislation figures in the",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Union List"
+},
+{
+"id": "B",
+"label": "B",
+"text": "State List"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Concurrent List"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Residuary Powers"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Education was moved from the State List to the Concurrent List by the 42nd Constitutional Amendment (1976), so both the Union and the States can legislate on it. Some aspects, such as coordination of standards in higher education, remain in the Union List.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q040",
+"number": 40,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following are Central Universities ?\n1. Pondicherry University\n2. Vishwa Bharati\n3. H.N.B. Garhwal University\n4. Kurukshetra University\nSelect the correct answer from the code given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1, 2 and 3"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1, 3 and 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "2, 3 and 4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1, 2 and 4"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Pondicherry University, Visva-Bharati and H.N.B. Garhwal University (made central in 2009) are central universities. Kurukshetra University is a state university of Haryana, so the answer is 1, 2 and 3.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q041",
+"number": 41,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Consider the statement which is followed by two arguments (i) and (ii).\nStatement : India should have a very strong and powerful Lokpal.\nArguments : (i) Yes, it will go a long in eliminating corruption in bureaucracy.\n(ii) No, it will discourage honest officers from making quick decisions.\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Only argument (i) is strong."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Only argument (ii) is strong."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Both the arguments are strong."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Neither of the arguments is strong."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Argument (i) is strong because it links a powerful anti-corruption ombudsman directly to the goal of reducing bureaucratic corruption. Argument (ii) is weak: honest officers have little to fear from an anti-corruption body, so the claim is speculative.",
+"topicId": "ugc-p1-u06-c01-t01",
+"chapterId": "ugc-p1-u06-c01",
+"unitId": "ugc-p1-u06",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q042",
+"number": 42,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following universities has adopted the meta university concept ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Assam University"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Delhi University"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Hyderabad University"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Pondicherry University"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The University of Delhi launched the 'meta university' concept around 2012, together with Jamia Millia Islamia, letting students take courses across institutions. The other universities listed did not pioneer this concept.",
+"topicId": "ugc-p1-u10-c02-t01",
+"chapterId": "ugc-p1-u10-c02",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q043",
+"number": 43,
+"page": 11,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which of the following statements are correct about a Central University ?\n1. Central University is established under an Act of Parliament.\n2. The President of India acts as the visitor of the University.\n3. The President has the power to nominate some members to the Executive Committee or the Board of Management of the University.\n4. The President occasionally presides over the meetings of the Executive Committee or Court.\nSelect the correct answer from the code given below :\nCodes :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "1, 2 and 4"
+},
+{
+"id": "B",
+"label": "B",
+"text": "1, 3 and 4"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1, 2 and 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "1, 2, 3 and 4"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 11
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Central universities are created by Acts of Parliament, the President is their Visitor, and as Visitor the President nominates some members to their executive bodies. The President does not preside over meetings of the Executive Council or Court, so statement 4 is wrong.",
+"topicId": "ugc-p1-u10-c05-t01",
+"chapterId": "ugc-p1-u10-c05",
+"unitId": "ugc-p1-u10",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q044",
+"number": 44,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which one of the following is considered a sign of motivated teaching ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Students asking questions"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Maximum attendance of the students"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Pin drop silence in the classroom"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Students taking notes"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "When teaching is motivating, students become curious and actively ask questions. Attendance, silence or note-taking can occur without real engagement, so they are weaker signs of motivated teaching.",
+"topicId": "ugc-p1-u01-c03-t01",
+"chapterId": "ugc-p1-u01-c03",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q045",
+"number": 45,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which one of the following is the best method of teaching ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Lecture"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Discussion"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Demonstration"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Narration"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The official key treats demonstration as the best method because it combines showing with explaining, engages several senses and makes abstract ideas concrete. Lecture and narration are largely one-way; discussion is valuable but depends heavily on learners' prior knowledge.",
+"topicId": "ugc-p1-u01-c04-t01",
+"chapterId": "ugc-p1-u01-c04",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q046",
+"number": 46,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Dyslexia is associated with",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "mental disorder"
+},
+{
+"id": "B",
+"label": "B",
+"text": "behavioural disorder"
+},
+{
+"id": "C",
+"label": "C",
+"text": "reading disorder"
+},
+{
+"id": "D",
+"label": "D",
+"text": "writing disorder"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Dyslexia is a specific learning disability mainly affecting reading, i.e. decoding words and fluent reading. Writing difficulty is called dysgraphia, and dyslexia is not a general mental or behavioural disorder.",
+"topicId": "ugc-p1-u01-c02-t02",
+"chapterId": "ugc-p1-u01-c02",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q047",
+"number": 47,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The e-content generation for undergraduate courses has been assigned by the Ministry of Human Resource Development to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "INFLIBNET"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Consortium for Educational Communication"
+},
+{
+"id": "C",
+"label": "C",
+"text": "National Knowledge Commission"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Indira Gandhi National Open University"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Under the National Mission on Education through ICT, MHRD assigned e-content generation for undergraduate courses to the Consortium for Educational Communication (CEC), a UGC inter-university centre. INFLIBNET handles library networks and e-journals, not UG e-content.",
+"topicId": "ugc-p1-u08-c03-t01",
+"chapterId": "ugc-p1-u08-c03",
+"unitId": "ugc-p1-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q048",
+"number": 48,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Classroom communication is normally considered as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "effective"
+},
+{
+"id": "B",
+"label": "B",
+"text": "cognitive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "affective"
+},
+{
+"id": "D",
+"label": "D",
+"text": "selective"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Classroom communication mainly aims at the development of knowledge and understanding, so it is considered cognitive in nature. It may also be affective, but its central purpose is cognitive; 'effective' is a quality, not a type.",
+"topicId": "ugc-p1-u04-c02-t02",
+"chapterId": "ugc-p1-u04-c02",
+"unitId": "ugc-p1-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q049",
+"number": 49,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Who among the following, propounded the concept of paradigm ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Peter Haggett"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Von Thunen"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Thomas Kuhn"
+},
+{
+"id": "D",
+"label": "D",
+"text": "John K. Wright"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Thomas Kuhn introduced the concept of a paradigm in 'The Structure of Scientific Revolutions' (1962). Haggett, Von Thünen and J.K. Wright are known for work in geography.",
+"topicId": "ugc-p1-u02-c01-t02",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q050",
+"number": 50,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "In a thesis, figures and tables are included in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the appendix"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a separate chapter"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the concluding chapter"
+},
+{
+"id": "D",
+"label": "D",
+"text": "the text itself"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Figures and tables are placed in the body of the thesis close to where they are discussed, so the reader can follow the argument. Only bulky supplementary material goes to an appendix.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q051",
+"number": 51,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "A thesis statement is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "an observation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "a fact"
+},
+{
+"id": "C",
+"label": "C",
+"text": "an assertion"
+},
+{
+"id": "D",
+"label": "D",
+"text": "a discussion"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.51",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A thesis statement is the central claim or argument that the writer sets out to support, so it is an assertion. It is not just an observation or a fact, both of which are evidence that supports the claim.",
+"topicId": "ugc-p1-u02-c04-t01",
+"chapterId": "ugc-p1-u02-c04",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q052",
+"number": 52,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The research approach of Max Weber to understand how people create meanings in natural settings is identified as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "positive paradigm"
+},
+{
+"id": "B",
+"label": "B",
+"text": "critical paradigm"
+},
+{
+"id": "C",
+"label": "C",
+"text": "natural paradigm"
+},
+{
+"id": "D",
+"label": "D",
+"text": "interpretative paradigm"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.52",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Max Weber's 'Verstehen' approach seeks to understand the meanings people attach to their actions, which is the interpretative (interpretivist) paradigm. The positive paradigm, by contrast, studies observable regularities as in the natural sciences.",
+"topicId": "ugc-p1-u02-c01-t02",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q053",
+"number": 53,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Which one of the following is a nonprobability sampling ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Simple random"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Purposive"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Systematic"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Stratified"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.53",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In purposive (judgemental) sampling the researcher deliberately chooses units, so selection probabilities are unknown, which makes it non-probability sampling. Simple random, systematic and stratified sampling are probability methods.",
+"topicId": "ugc-p1-u02-c03-t01",
+"chapterId": "ugc-p1-u02-c03",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q054",
+"number": 54,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "Identify the category of evaluation that assesses the learning progress to provide continuous feedback to the students during instruction.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Placement"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Diagnostic"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Formative"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Summative"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.54",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Formative evaluation takes place during instruction and provides continuous feedback on learning progress. Summative evaluation comes at the end, placement at the start, and diagnostic evaluation finds the causes of persistent difficulties.",
+"topicId": "ugc-p1-u01-c06-t01",
+"chapterId": "ugc-p1-u01-c06",
+"unitId": "ugc-p1-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q055",
+"number": 55,
+"page": 13,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "mcq",
+"text": "The research stream of immediate application is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Conceptual research"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Action research"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Fundamental research"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Empirical research"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.55",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 13
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Action research is done by practitioners to solve an immediate problem in their own setting, so its results are applied at once. Fundamental and conceptual research aim at theory, without immediate application.",
+"topicId": "ugc-p1-u02-c01-t01",
+"chapterId": "ugc-p1-u02-c01",
+"unitId": "ugc-p1-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q056",
+"number": 56,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "comprehension",
+"text": "Which of the following is a special feature of the Indian State ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Peaceful co-existence of people under a common system of leadership"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Peaceful co-existence of social groups of different historical provenances attached to each other in a geographical, economic and political sense"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Social integration of all groups"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Cultural assimilation of all social groups."
+}
+],
+"passage": "Read the following passage carefully and answer questions 56 to 60 :\nTraditional Indian Values must be viewed both from the angle of the individual and from that of the geographically delimited agglomeration of peoples or groups enjoying a common system of leadership which we call the ‘State’. The Indian ‘State’s’ special feature is the peaceful, or perhaps mostly peaceful, co-existence of social groups of various historical provenances which mutually adhere in a geographical, economic, and political sense, without ever assimilating to each other in social terms, in ways of thinking, or even in language. Modern Indian law will determine certain rules, especially in relation to the regime of the family, upon the basis of how the loin-cloth is tied, or how the turban is worn, for this may identify the litigants as members of a regional group, and therefore as participants in its traditional law, though their ancestors left the region three or four centuries earlier. The use of the word ‘State’ above must not mislead us. There was no such thing as a conflict between the individual and the State, atleast before foreign governments became established, just as there was no concept of state ‘sovereignty’ or of any church-and-state dichotomy.\nModern Indian ‘secularism’ has an admittedly peculiar feature : It requires the state to make a fair distribution of attention and support amongst all religions. These blessed aspects of India’s famed tolerance (Indian kings so rarely persecuted religious groups that the exceptions prove the rule) at once struck Portuguese and other European visitors to the West Coast of India in the sixteenth century, and the impression made upon them in this and other ways gave rise, at one remove, to the basic constitution of Thomas More’s Utopia. There is little about modern India that strikes one at once as Utopian : but the insistence upon the inculcation of norms, and the absence of bigotry and institutionalized exploitation of human or natural resources, are two very different features which link the realities of India and her tradition with the essence of all Utopians.",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.56",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The passage says the Indian State's special feature is the peaceful co-existence of social groups of various historical provenances that adhere to each other geographically, economically and politically. It stresses that they never assimilate socially, which rules out (C) and (D).",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q057",
+"number": 57,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "comprehension",
+"text": "The author uses the word ‘State’ to highlight",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Antagonistic relationship between the state and the individual throughout the period of history."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Absence of conflict between the state and the individuals upto a point in time."
+},
+{
+"id": "C",
+"label": "C",
+"text": "The concept of state sovereignty."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Dependence on religion."
+}
+],
+"passage": "Read the following passage carefully and answer questions 56 to 60 :\nTraditional Indian Values must be viewed both from the angle of the individual and from that of the geographically delimited agglomeration of peoples or groups enjoying a common system of leadership which we call the ‘State’. The Indian ‘State’s’ special feature is the peaceful, or perhaps mostly peaceful, co-existence of social groups of various historical provenances which mutually adhere in a geographical, economic, and political sense, without ever assimilating to each other in social terms, in ways of thinking, or even in language. Modern Indian law will determine certain rules, especially in relation to the regime of the family, upon the basis of how the loin-cloth is tied, or how the turban is worn, for this may identify the litigants as members of a regional group, and therefore as participants in its traditional law, though their ancestors left the region three or four centuries earlier. The use of the word ‘State’ above must not mislead us. There was no such thing as a conflict between the individual and the State, atleast before foreign governments became established, just as there was no concept of state ‘sovereignty’ or of any church-and-state dichotomy.\nModern Indian ‘secularism’ has an admittedly peculiar feature : It requires the state to make a fair distribution of attention and support amongst all religions. These blessed aspects of India’s famed tolerance (Indian kings so rarely persecuted religious groups that the exceptions prove the rule) at once struck Portuguese and other European visitors to the West Coast of India in the sixteenth century, and the impression made upon them in this and other ways gave rise, at one remove, to the basic constitution of Thomas More’s Utopia. There is little about modern India that strikes one at once as Utopian : but the insistence upon the inculcation of norms, and the absence of bigotry and institutionalized exploitation of human or natural resources, are two very different features which link the realities of India and her tradition with the essence of all Utopians.",
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.57",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The author warns that the word 'State' must not mislead: there was no conflict between the individual and the State, at least until foreign governments became established. That is an absence of conflict up to a point in time, and the passage explicitly denies a concept of state sovereignty.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q058",
+"number": 58,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "comprehension",
+"text": "Which one is the peculiar feature of modern Indian ‘Secularism’ ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "No discrimination on religious considerations"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Total indifference to religion"
+},
+{
+"id": "C",
+"label": "C",
+"text": "No space for social identity"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Disregard for social law"
+}
+],
+"passage": "Read the following passage carefully and answer questions 56 to 60 :\nTraditional Indian Values must be viewed both from the angle of the individual and from that of the geographically delimited agglomeration of peoples or groups enjoying a common system of leadership which we call the ‘State’. The Indian ‘State’s’ special feature is the peaceful, or perhaps mostly peaceful, co-existence of social groups of various historical provenances which mutually adhere in a geographical, economic, and political sense, without ever assimilating to each other in social terms, in ways of thinking, or even in language. Modern Indian law will determine certain rules, especially in relation to the regime of the family, upon the basis of how the loin-cloth is tied, or how the turban is worn, for this may identify the litigants as members of a regional group, and therefore as participants in its traditional law, though their ancestors left the region three or four centuries earlier. The use of the word ‘State’ above must not mislead us. There was no such thing as a conflict between the individual and the State, atleast before foreign governments became established, just as there was no concept of state ‘sovereignty’ or of any church-and-state dichotomy.\nModern Indian ‘secularism’ has an admittedly peculiar feature : It requires the state to make a fair distribution of attention and support amongst all religions. These blessed aspects of India’s famed tolerance (Indian kings so rarely persecuted religious groups that the exceptions prove the rule) at once struck Portuguese and other European visitors to the West Coast of India in the sixteenth century, and the impression made upon them in this and other ways gave rise, at one remove, to the basic constitution of Thomas More’s Utopia. There is little about modern India that strikes one at once as Utopian : but the insistence upon the inculcation of norms, and the absence of bigotry and institutionalized exploitation of human or natural resources, are two very different features which link the realities of India and her tradition with the essence of all Utopians.",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.58",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "According to the passage, Indian secularism requires the state to give fair attention and support to all religions, i.e. no discrimination on religious grounds. It is not indifference to religion, which is the stricter Western model.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q059",
+"number": 59,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "comprehension",
+"text": "The basic construction of Thomas More’s Utopia was inspired by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Indian tradition of religious tolerance."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Persecution of religious groups by Indian rulers."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Social inequality in India."
+},
+{
+"id": "D",
+"label": "D",
+"text": "European perception of Indian State."
+}
+],
+"passage": "Read the following passage carefully and answer questions 56 to 60 :\nTraditional Indian Values must be viewed both from the angle of the individual and from that of the geographically delimited agglomeration of peoples or groups enjoying a common system of leadership which we call the ‘State’. The Indian ‘State’s’ special feature is the peaceful, or perhaps mostly peaceful, co-existence of social groups of various historical provenances which mutually adhere in a geographical, economic, and political sense, without ever assimilating to each other in social terms, in ways of thinking, or even in language. Modern Indian law will determine certain rules, especially in relation to the regime of the family, upon the basis of how the loin-cloth is tied, or how the turban is worn, for this may identify the litigants as members of a regional group, and therefore as participants in its traditional law, though their ancestors left the region three or four centuries earlier. The use of the word ‘State’ above must not mislead us. There was no such thing as a conflict between the individual and the State, atleast before foreign governments became established, just as there was no concept of state ‘sovereignty’ or of any church-and-state dichotomy.\nModern Indian ‘secularism’ has an admittedly peculiar feature : It requires the state to make a fair distribution of attention and support amongst all religions. These blessed aspects of India’s famed tolerance (Indian kings so rarely persecuted religious groups that the exceptions prove the rule) at once struck Portuguese and other European visitors to the West Coast of India in the sixteenth century, and the impression made upon them in this and other ways gave rise, at one remove, to the basic constitution of Thomas More’s Utopia. There is little about modern India that strikes one at once as Utopian : but the insistence upon the inculcation of norms, and the absence of bigotry and institutionalized exploitation of human or natural resources, are two very different features which link the realities of India and her tradition with the essence of all Utopians.",
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.59",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says India's famed religious tolerance impressed European visitors in the sixteenth century and, 'at one remove', gave rise to the basic constitution of More's Utopia. Persecution by Indian rulers is described as a rare exception, so (B) contradicts the text.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2014-06-p1-w-q060",
+"number": 60,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p1",
+"paperId": "ugc-2014-06-p1-w",
+"year": 2014,
+"cycle": "June 2014",
+"type": "comprehension",
+"text": "What is the striking feature of modern India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A replica of Utopian State"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Uniform laws"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Adherence to traditional values"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Absence of Bigotry"
+}
+],
+"passage": "Read the following passage carefully and answer questions 56 to 60 :\nTraditional Indian Values must be viewed both from the angle of the individual and from that of the geographically delimited agglomeration of peoples or groups enjoying a common system of leadership which we call the ‘State’. The Indian ‘State’s’ special feature is the peaceful, or perhaps mostly peaceful, co-existence of social groups of various historical provenances which mutually adhere in a geographical, economic, and political sense, without ever assimilating to each other in social terms, in ways of thinking, or even in language. Modern Indian law will determine certain rules, especially in relation to the regime of the family, upon the basis of how the loin-cloth is tied, or how the turban is worn, for this may identify the litigants as members of a regional group, and therefore as participants in its traditional law, though their ancestors left the region three or four centuries earlier. The use of the word ‘State’ above must not mislead us. There was no such thing as a conflict between the individual and the State, atleast before foreign governments became established, just as there was no concept of state ‘sovereignty’ or of any church-and-state dichotomy.\nModern Indian ‘secularism’ has an admittedly peculiar feature : It requires the state to make a fair distribution of attention and support amongst all religions. These blessed aspects of India’s famed tolerance (Indian kings so rarely persecuted religious groups that the exceptions prove the rule) at once struck Portuguese and other European visitors to the West Coast of India in the sixteenth century, and the impression made upon them in this and other ways gave rise, at one remove, to the basic constitution of Thomas More’s Utopia. There is little about modern India that strikes one at once as Utopian : but the insistence upon the inculcation of norms, and the absence of bigotry and institutionalized exploitation of human or natural resources, are two very different features which link the realities of India and her tradition with the essence of all Utopians.",
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2014, Paper I, Set W, Q.60",
+"url": "https://ugcnetonline.in/question_papers/June2014_paper-I/J-00-14-I%20Set-W.pdf",
+"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The passage says little about modern India is Utopian, but the insistence on norms and the absence of bigotry and institutionalised exploitation link India with Utopias. Of the options, only absence of bigotry is named as such a feature; (A) is directly denied.",
+"topicId": "ugc-p1-u03-c01-t01",
+"chapterId": "ugc-p1-u03-c01",
+"unitId": "ugc-p1-u03",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2014-06-p1-w-key",
+"paperId": "ugc-2014-06-p1-w",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2014_2906_updatekeys/Paper-I_Set-W.pdf",
+"answers": {
+"1": "D",
+"2": "D",
+"51": "C",
+"3": "D",
+"52": "D",
+"4": "C",
+"53": "B",
+"5": "C",
+"54": "C",
+"6": "D",
+"55": "B",
+"7": "A",
+"56": "B",
+"8": "C",
+"57": "B",
+"9": "C",
+"58": "A",
+"10": "A",
+"59": "A",
+"11": "C",
+"60": "D",
+"12": "A",
+"13": "A",
+"14": "C",
+"15": "C",
+"16": "C",
+"17": "B",
+"18": "C",
+"19": "D",
+"20": "D",
+"21": "A",
+"22": "C",
+"23": "A",
+"24": "D",
+"25": "C",
+"26": "B",
+"27": "D",
+"28": "C",
+"29": "*",
+"30": "D",
+"31": "C",
+"32": "A",
+"33": "A",
+"34": "C",
+"35": "A",
+"36": "C",
+"37": "*",
+"38": "B",
+"39": "C",
+"40": "A",
+"41": "A",
+"42": "B",
+"43": "C",
+"44": "A",
+"45": "C",
+"46": "C",
+"47": "B",
+"48": "B",
+"49": "C",
+"50": "D"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "1-16",
+"reviewed": 60,
+"verified": 60,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 0
+}
+}

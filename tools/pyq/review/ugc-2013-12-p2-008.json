@@ -1,0 +1,1307 @@
+{
+ "paperId": "ugc-2013-12-p2-008",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "reviewedPages": "2-14",
+ "questions": [
+  {
+   "number": 1,
+   "page": 2,
+   "text": "Who is the fiscal agent and advisor to Government in monetary and financial matters ?",
+   "options": [
+    "NABARD",
+    "SBI",
+    "RBI",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Reserve Bank of India acts as banker, fiscal agent and adviser to the Government in monetary and financial matters, besides managing public debt. NABARD and SBI have no such statutory advisory role.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "page": 2,
+   "text": "Match the items of List – I with the items of List – II :\nList – I\n(a) National Manufacturing Competitiveness Council (NMCC)\n(b) National Investment Fund (NIP)\n(c) The Industries (Development and Regulation) Act (IDRA), 1951\n(d) Increase in Employment\nList – II\n(i) Industrial Licensing Policy\n(ii) Eleventh Five Year Plan\n(iii) The Competition Act, 2002\n(iv) Public Sector Undertakings\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(iv) (i) (ii) (iii)",
+    "(iii) (iv) (i) (ii)",
+    "(i) (ii) (iii) (iv)",
+    "(iv) (iii) (ii) (i)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Per the official key (B): NMCC – Competition Act, 2002 (competitiveness policy); National Investment Fund – Public Sector Undertakings (it holds disinvestment proceeds from PSUs); IDRA, 1951 – Industrial Licensing Policy (the Act is the basis of industrial licensing); increase in employment – Eleventh Five Year Plan (a stated target of the Plan).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text was garbled (two-column list); list rebuilt from page image. The abbreviation is printed '(NIP)' (presumably NIF) and is kept as printed."
+  },
+  {
+   "number": 3,
+   "page": 2,
+   "text": "Kyoto Protocol pertains to",
+   "options": [
+    "Capital formulation",
+    "Globalisation",
+    "Environmental protection",
+    "Unemployment reduction"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Kyoto Protocol (1997) under the UN Framework Convention on Climate Change binds developed countries to cut greenhouse-gas emissions, so it pertains to environmental protection.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "page": 2,
+   "text": "Uruguay Round pertains to",
+   "options": [
+    "WTO",
+    "IMF",
+    "GATT",
+    "World Bank"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Uruguay Round (1986–94) was the eighth round of multilateral trade negotiations under GATT; its outcome created the WTO in 1995. The round itself was conducted under GATT.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "page": 2,
+   "text": "Which of the following are outside the scope of the Consumer Protection Act, 1986 ?",
+   "options": [
+    "Newspaper industry",
+    "Services provided under contract of personal service",
+    "Banking industry",
+    "Both (A) and (B)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u09",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key is (D). The Act's definition of 'service' expressly excludes services rendered under a contract of personal service, and the key treats the newspaper industry as also outside the Act, whereas banking services are covered.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "page": 2,
+   "text": "Which of the following is ‘true’ regarding the Prudence Principle of Accounting ?",
+   "options": [
+    "Taking care of the future losses",
+    "Taking care of the future profits",
+    "Taking care of bad debts",
+    "Taking care of inventory and depreciation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Prudence (conservatism) means anticipating no profits but providing for all foreseeable losses. Hence it is about taking care of future losses.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "text": "Which of the following is a non-operating expense ?",
+   "options": [
+    "Salary of Managing Director",
+    "Depreciation",
+    "Advertisement expenditure",
+    "Interest on loan"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Interest on loans is a financing cost, not a cost of carrying on the operations of the business, so it is treated as a non-operating expense. Managerial salary, depreciation and advertising are operating expenses.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "page": 4,
+   "text": "A and B are partners sharing profits in the ratio of 3 : 2. Their books showed goodwill at ₹ 3,000. C is admitted with 1/4th share of profits and brings ₹ 10,000 as his capital. But he is not able to bring in cash for his share of goodwill ₹ 3,000. How will you treat this ?",
+   "options": [
+    "Goodwill is raised by ₹ 12,000",
+    "C will remain as debtor for ₹ 3,000",
+    "C’s A/c. is debited for ₹ 3,000",
+    "Goodwill is raised by ₹ 9,000"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "This question was dropped in the official key, so no option is scored. C's ₹ 3,000 for a 1/4 share values the firm's goodwill at ₹ 12,000; under the old practice goodwill already in the books (₹ 3,000) would be raised by ₹ 9,000, while under AS-26 C's capital/current account would instead be debited, so more than one option is defensible.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Rupee symbol was extracted as '`' and the fraction 1/4th was lost; fixed from page image."
+  },
+  {
+   "number": 9,
+   "page": 4,
+   "text": "If there is mutual indebtedness between the transferor company and the transferee company in business combination, which of the following is correct ?",
+   "options": [
+    "No adjustment is required in the books of the transferor company.",
+    "Adjustment is required in the books of the transferor company.",
+    "No adjustment is required in the books of the transferee company.",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "In an amalgamation, mutual debts between the transferor and transferee companies are cancelled in the transferee company's books after the take-over. No adjustment is needed in the transferor company's books, which are simply closed.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "page": 4,
+   "text": "Improvement of profit-volume ratio can be done by",
+   "options": [
+    "Increasing selling price",
+    "Altering sales mixture",
+    "Reducing variable cost",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u02",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "P/V ratio = contribution ÷ sales. Raising the selling price, reducing variable cost per unit, or shifting the sales mix towards products with higher P/V ratios all raise it, so all the options apply.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "page": 4,
+   "text": "Business Economics is a subject which",
+   "options": [
+    "studies economic relationships",
+    "studies economic activities at the aggregate level",
+    "deals with the tools of economics used for decision making in business",
+    "studies optimum allocation of limited resources"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Business (managerial) economics applies economic theory and tools to business decision-making and forward planning. Aggregate-level study is macroeconomics, and the other options describe economics in general.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "page": 4,
+   "text": "Match List – I with List – II and select the correct code for the answer :\nList – I\n(a) Cross elasticity is zero\n(b) Shut-down point\n(c) Slutsky theorem\n(d) Production Possibility Curve\nList – II\n(i) Price = AVC\n(ii) Two commodities are independent\n(iii) Transformation line\n(iv) Substitution effect\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(ii) (iv) (i) (iii)",
+    "(iii) (ii) (iv) (i)",
+    "(i) (iii) (ii) (iv)",
+    "(ii) (i) (iv) (iii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Zero cross elasticity means the goods are independent; a firm shuts down where price equals minimum AVC; Slutsky's theorem splits a price effect into substitution and income effects; the production possibility curve is also called the transformation line. So (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+  },
+  {
+   "number": 13,
+   "page": 4,
+   "text": "Assertion (A) : The demand curve has negative slope showing inverse relationship between price and the quantity demanded.\nReason (R) : This applies only to Giffen goods.\nCodes :",
+   "options": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true.",
+    "Both (A) and (R) are false."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The demand curve normally slopes downward, showing the inverse price–quantity relation, so (A) is true. Giffen goods are the exception where the curve slopes upward, so (R) is false.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "page": 4,
+   "text": "The consumer is said to be in equilibrium when he plans his expenditure on x, y and z commodities in such a way that he ultimately attains :",
+   "options": [
+    "MUx = MUy = Mz",
+    "MUx/Px = MUy/Py = MUz/Pz",
+    "MUx/Px = MUy/Py = MUz/Pz = MUm",
+    "MUx/Px < MUy/Py < MUz/Pz < MUm"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Under the law of equi-marginal utility the consumer is in equilibrium when the marginal utility per rupee is equal across all goods and equal to the marginal utility of money: MUx/Px = MUy/Py = MUz/Pz = MUm.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Options are printed as fractions (MU over P); the parser dropped the MU numerators. Rebuilt from page image; option (A) is printed with 'Mz'."
+  },
+  {
+   "number": 15,
+   "page": 6,
+   "text": "Match the items in List – I with those in List – II and select the correct code for the answer :\nList – I\n(a) Monopoly\n(b) Monopolistic competition\n(c) Perfect competition\n(d) Oligopoly\nList – II\n(i) Price Taker\n(ii) Homogeneous product’s price maker\n(iii) Heterogeneous product\n(iv) Price Rigidity\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(ii) (iii) (i) (iv)",
+    "(i) (ii) (iv) (iii)",
+    "(iii) (iv) (ii) (i)",
+    "(iv) (i) (iii) (ii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u03",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "A monopolist sets the price of its (single, homogeneous) product; monopolistic competition is marked by differentiated (heterogeneous) products; a perfectly competitive firm is a price taker; oligopoly is associated with price rigidity (kinked demand). So (a)-(ii), (b)-(iii), (c)-(i), (d)-(iv).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+  },
+  {
+   "number": 16,
+   "page": 6,
+   "text": "Match the following items in List – I with most suitable options in List – II :\nList – I\n(a) Fisher\n(b) Karl Pearson\n(c) Thomas Baye’s\n(d) Karl Gauss\nList – II\n(i) Inverse probability\n(ii) Normal Distribution\n(iii) Correlation Coefficient\n(iv) Index Numbers\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(iv) (iii) (ii) (i)",
+    "(iv) (iii) (i) (ii)",
+    "(iv) (ii) (iii) (i)",
+    "(iv) (ii) (i) (iii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Fisher is known for his ideal index number, Karl Pearson for the correlation coefficient, Bayes for inverse probability (Bayes' theorem), and Gauss for the normal distribution. So (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+  },
+  {
+   "number": 17,
+   "page": 6,
+   "text": "The law of statistics, which says ‘Moderately large number of items chosen at random from a large group possess the characteristics of the large group’, is referred to as :",
+   "options": [
+    "The Central Limit Theorem",
+    "The Law of Statistical Regularity",
+    "The Law of Inertia of Large Numbers",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Law of Statistical Regularity says that a reasonably large sample drawn at random tends to have the characteristics of the population. The law of inertia of large numbers concerns the stability of large aggregates.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "page": 6,
+   "text": "A distribution, where the value of arithmetic mean is maximum as compared to median and mode, is",
+   "options": [
+    "Normal distribution",
+    "Positively-skewed distribution",
+    "Negatively-skewed distribution",
+    "None of these"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In a positively skewed distribution the long right tail pulls the mean up, giving Mean > Median > Mode. In a normal distribution all three are equal.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "page": 6,
+   "text": "The most appropriate average to be used to compute the average rate of growth in population is",
+   "options": [
+    "Arithmetic mean",
+    "Median",
+    "Geometric mean",
+    "Harmonic mean"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Growth rates compound, so the average rate of growth over several periods is found with the geometric mean, which averages ratios correctly.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "page": 6,
+   "text": "“The life expectancy of people in Kerala is more than that of Tamil Nadu.” This statement is an example of",
+   "options": [
+    "Descriptive Hypothesis",
+    "Causal Hypothesis",
+    "Correlational Hypothesis",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u05",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The statement only describes a difference in a characteristic between two populations, without claiming a cause or an association between variables. It is therefore a descriptive hypothesis.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "page": 6,
+   "text": "Match the items of List – I with the items of List – II and choose the correct answer :\nList – I\n(a) Intrapersonal communication\n(b) Element of a communication event\n(c) Objective of organisational communication\n(d) Goals of organisational communication\nList – II\n(i) Information sharing\n(ii) Development of ‘will’ to work\n(iii) Thinking\n(iv) Purpose\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(i) (ii) (iii) (iv)",
+    "(iii) (iv) (ii) (i)",
+    "(ii) (iii) (i) (iv)",
+    "(iv) (iii) (ii) (i)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "Per the official key (B): intrapersonal communication is thinking (communication within oneself); purpose is an element of a communication event; developing the 'will' to work is treated as the objective, and information sharing as the goal, of organisational communication. So (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser badly garbled this question (merged with code tables of Q15–Q17); text and options rebuilt from page image."
+  },
+  {
+   "number": 22,
+   "page": 8,
+   "text": "According to the Boston Consulting Group, a business which has a high growth rate but a weak market share is referred to as a",
+   "options": [
+    "Cash Cow",
+    "Dog",
+    "Question Mark",
+    "Star"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In the BCG growth-share matrix, a business in a high-growth market with low relative market share is a Question Mark (problem child). Stars have high share and high growth, cash cows high share and low growth, dogs low share and low growth.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "page": 8,
+   "text": "‘No ideas are ever criticized’ and ‘the more radical the ideas are the better’ – are the rules of which decision making process ?",
+   "options": [
+    "Programmed decision-making",
+    "Non-programmed decision making",
+    "Brainstorming",
+    "Group discussion"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Osborn's brainstorming rules are: no criticism of ideas, free-wheeling (the wilder the better), quantity of ideas, and combination/improvement of ideas. These are the rules quoted.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser misplaced the word 'decision' between options (B) and (C); fixed from page image."
+  },
+  {
+   "number": 24,
+   "page": 8,
+   "text": "According to McClelland’s Needs Theory, which of the following is not a motivating need ?",
+   "options": [
+    "Need for Power",
+    "Need for Security",
+    "Need for Achievement",
+    "Need for Affiliation"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "McClelland's acquired-needs theory identifies three needs: achievement, power and affiliation. The need for security belongs to Maslow's hierarchy, not McClelland's theory.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "page": 8,
+   "text": "In the managerial grid, developed by Blake and Mouton, a manager who has high consideration for production but little concern for people is known as",
+   "options": [
+    "1.1 Management",
+    "1.9 Management",
+    "9.1 Management",
+    "5.5 Management"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "On the Blake–Mouton grid the first number is concern for production and the second concern for people. High production with low people concern is the 9,1 (authority–compliance, task) style.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "page": 8,
+   "text": "Which of the following is not the major component of holistic marketing ?",
+   "options": [
+    "Relationship marketing",
+    "Integrated marketing",
+    "Customer satisfaction",
+    "Socially-responsible marketing"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Kotler's holistic marketing has four components: relationship marketing, integrated marketing, internal marketing and performance (socially responsible) marketing. Customer satisfaction is a goal of marketing, not one of these components.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "page": 8,
+   "text": "Which of the legislations listed below do not form part of the marketing environment of India ?",
+   "options": [
+    "The Drugs and Cosmetics Act, 1940",
+    "The Prevention of Food and Adulteration Act, 1954",
+    "The Monopolies and Restrictive Trade Practices Act, 1969",
+    "Both (B) and (C)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The MRTP Act, 1969 was repealed and replaced by the Competition Act, 2002, and the Prevention of Food Adulteration Act, 1954 was replaced by the Food Safety and Standards Act, 2006. The Drugs and Cosmetics Act, 1940 is still in force, so (B) and (C) are no longer part of the legal marketing environment.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Option (D) was truncated by the parser; fixed. Option (B) is transcribed as printed ('Food and Adulteration'); the Act's actual title is the Prevention of Food Adulteration Act, 1954."
+  },
+  {
+   "number": 28,
+   "page": 8,
+   "text": "The set of all actual and potential buyers of a product is known as",
+   "options": [
+    "Customer group",
+    "Industry",
+    "Market",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Kotler defines a market as the set of all actual and potential buyers of a product. An industry is the set of sellers.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "page": 8,
+   "text": "In the model of consumer behaviour given by Philip Kotler, what constitutes the marketing stimuli ?",
+   "options": [
+    "Marketing environment",
+    "Four P’s of marketing",
+    "Consumer needs and wants",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Kotler's stimulus–response model of buyer behaviour, marketing stimuli are the four Ps (product, price, place, promotion); other stimuli come from the economic, technological, political and cultural environment.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "page": 8,
+   "text": "The factor that exerts the broadest and deepest influence on consumer behaviour is",
+   "options": [
+    "Culture",
+    "Sub-culture",
+    "Social class",
+    "Income"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u08",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Kotler states that cultural factors exert the broadest and deepest influence on consumer behaviour, culture being the most basic determinant of a person's wants and behaviour.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "page": 10,
+   "text": "Which one of the following is not among the assumptions of the Modigliani-Miller model ?",
+   "options": [
+    "Perfect capital market",
+    "Equivalent risk classes",
+    "Unity for dividend payout ratio",
+    "Absence of taxes"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "hard",
+   "explanation": "The official key is (C). Perfect capital markets, firms grouped into equivalent (homogeneous) risk classes and absence of corporate taxes are the core MM assumptions; the key treats a payout ratio of unity as not being one of them.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": "Standard texts (e.g. Prasanna Chandra, I.M. Pandey) list a 100% dividend payout as one of the MM (1958) capital-structure assumptions, alongside perfect markets, homogeneous risk classes and no taxes, so all four options can be read as MM assumptions; the item is arguable.",
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "page": 10,
+   "text": "The most suitable coverage ratio for deciding the debt capacity of a firm is",
+   "options": [
+    "Interest Coverage Ratio",
+    "Cash Flow Coverage Ratio",
+    "Debt Service Coverage Ratio",
+    "Fixed Assets Coverage Ratio"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Debt capacity depends on the cash a firm can generate to meet all fixed charges, so the cash flow coverage ratio (cash flows relative to interest plus principal repayments) is considered most suitable. Interest coverage ignores principal repayments.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "page": 10,
+   "text": "Which one of the following is the most popular method for estimating the cost of equity ?",
+   "options": [
+    "Capital asset pricing model",
+    "Dividend yield method",
+    "Gordon’s dividend discount model",
+    "Earnings yield method"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The capital asset pricing model (Ke = Rf + β(Rm − Rf)) is the most widely used method of estimating the cost of equity in practice, because it does not depend on dividend forecasts.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "page": 10,
+   "text": "Which one of the following is not the internal factor affecting the weighted average cost of capital of a firm ?",
+   "options": [
+    "Investment policy of the firm",
+    "Capital structure of the firm",
+    "Dividend policy followed",
+    "Market risk premium for the firm"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Investment policy, capital structure and dividend policy are decisions the firm controls, so they are internal factors. The market risk premium is set by the capital market, so it is an external factor.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "page": 10,
+   "text": "Most common approach for analysing the capital structure of a firm is",
+   "options": [
+    "Ratio Analysis",
+    "Cash Flow Analysis",
+    "Comparative Analysis",
+    "Leverage Analysis"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u04",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "The official key is (C). Capital structure is usually analysed by comparing a firm's leverage and financing mix with those of similar firms and industry norms, so comparative analysis is treated as the most common approach.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 36,
+   "page": 10,
+   "text": "Who propounded “Theory Z” ?",
+   "options": [
+    "William Ouchi",
+    "Peter F. Drucker",
+    "Joseph H. Jurau",
+    "Douglas McGregor"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Theory Z (1981), which describes the Japanese style of management (lifetime employment, collective decision-making), was propounded by William Ouchi. McGregor proposed Theories X and Y.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 37,
+   "page": 10,
+   "text": "Another name for MATRIX organisation is",
+   "options": [
+    "Flexible organisation",
+    "Geographic organisation",
+    "Project organisation",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "A matrix organisation superimposes project teams on a functional structure, so it is also called a project (or grid) organisation.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser scrambled the word order of the stem; fixed from page image."
+  },
+  {
+   "number": 38,
+   "page": 10,
+   "text": "Which of the following are methods of on-the-job training ?\n(i) Coaching\n(ii) Vestibule training\n(iii) Demonstration\n(iv) Role-playing\n(v) Apprenticeship training\nSelect the right answer from the following codes :",
+   "options": [
+    "(i), (ii), (iii), (iv)",
+    "(i), (iii), (v)",
+    "(ii), (iii), (iv)",
+    "(i), (ii), (iii), (iv), (v)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Coaching, demonstration and apprenticeship training happen at the workplace, so they are on-the-job methods. Vestibule training (a simulated workshop) and role-playing are off-the-job methods.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 39,
+   "page": 10,
+   "text": "The idea that a manager tends to be promoted to the level of his incompetence is referred to as",
+   "options": [
+    "The advancement principle",
+    "The Parkinson’s law",
+    "The Peter principle",
+    "The job design principle"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "The Peter Principle (Laurence J. Peter) says that in a hierarchy every employee tends to rise to his level of incompetence. Parkinson's law says that work expands to fill the time available.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 40,
+   "page": 12,
+   "text": "Assertion (A) : The emphasis in industrial psychology has shifted from the studies of the isolated individual and the physical environment to the consideration of motivation and morale.\nReason (R) : A motivated employee with a high morale will always give high productivity.\nCodes :",
+   "options": [
+    "Both (A) and (R) are correct, and (R) is the right explanation of (A).",
+    "(A) is correct, but (R) is not correct.",
+    "Both (A) and (R) are incorrect.",
+    "Both (A) and (R) are correct, but (R) is not the right explanation of (A)."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-008-u06",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Since the Hawthorne studies, industrial psychology has moved from the isolated worker and physical conditions to motivation and morale, so (A) is correct. (R) is incorrect because high morale does not always lead to high productivity; other factors such as ability, methods and supervision also matter.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser merged option (A) into the stem; fixed from page image."
+  },
+  {
+   "number": 41,
+   "page": 12,
+   "text": "Match the following items of List – I and List – II in terms of functions of commercial banks :\nList – I\n(a) Letter of reference\n(b) Sale of gold coins\n(c) Recurring Account\n(d) Overdrafts\nList – II\n(i) Advancing loans\n(ii) Receiving deposits\n(iii) Non-banking function\n(iv) Agency function\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(i) (ii) (iii) (iv)",
+    "(iv) (iii) (ii) (i)",
+    "(iv) (ii) (iii) (i)",
+    "(i) (iii) (ii) (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Per the official key (B): issuing letters of reference is treated as an agency/utility service, sale of gold coins as a non-banking function, a recurring account as receiving deposits, and overdrafts as a form of advancing loans. So (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+  },
+  {
+   "number": 42,
+   "page": 12,
+   "text": "Which of the following are included under representation functions of a bank ?\n(i) Payment of cheques and bills\n(ii) Providing remittance facilities\n(iii) Underwriting of securities\n(iv) Advancing clean credit\n(v) Allowing overdrafts on current account\n(vi) Purchase and sale of securities\nCodes :",
+   "options": [
+    "(i), (ii), (iii) and (iv)",
+    "(iii), (iv), (v) and (vi)",
+    "(i), (ii), (iii) and (vi)",
+    "(ii), (iii), (v) and (vi)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Representation (agency) functions are those a bank performs on behalf of customers: paying cheques and bills, providing remittance facilities, underwriting securities and buying and selling securities for them. Clean credit and overdrafts are lending functions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "page": 12,
+   "text": "Call money rate is applicable for a very short period to",
+   "options": [
+    "Inter bank advances",
+    "Bank to Reserve Bank advances",
+    "Reserve Bank to Bank advances",
+    "Commercial Banks to Industrial Banks advances"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Call money is very short-term (overnight to 14-day) lending and borrowing among banks in the inter-bank money market. The call money rate therefore applies to inter-bank advances.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "page": 12,
+   "text": "Match the following List – I with List – II :\nList – I (Name of Securities)\n(a) Bonds of Land Development Banks\n(b) Treasury Bills\n(c) Shares of a Public Ltd. Co.\nList – II (Type of Securities)\n(i) Semi-Government Securities\n(ii) First Order Securities\n(iii) Personal Securities\nCodes :\n(a) (b) (c)",
+   "options": [
+    "(i) (ii) (iii)",
+    "(ii) (i) (iii)",
+    "(iii) (ii) (i)",
+    "(i) (iii) (ii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Land development bank bonds are semi-government securities; Treasury Bills, being government-issued, are first-order (gilt-edged) securities; shares of a company are personal securities. So (a)-(i), (b)-(ii), (c)-(iii).",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+  },
+  {
+   "number": 45,
+   "page": 14,
+   "text": "Reserve Bank of India controls the activities of some of the following banks in India :\n(i) Commercial Banks\n(ii) Cooperative Banks\n(iii) Foreign Banks\n(iv) Rural Banks\nCodes :",
+   "options": [
+    "(i), (ii) and (iii)",
+    "(i), (iii) and (iv)",
+    "(ii), (iii) and (iv)",
+    "(i), (ii), (iii) and (iv)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u07",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Under the Banking Regulation Act and the RBI Act, the Reserve Bank regulates commercial banks, cooperative banks, foreign banks operating in India and regional rural banks, so all four are covered.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "page": 14,
+   "text": "Match the following List – I with List – II and select the correct answer :\nList – I\n(a) Comparative Cost Theory of International Trade\n(b) International Trade Theory of Opportunity Cost\n(c) Factor Endowment Theory of International Trade\n(d) Doctrine of Reciprocal Demand\nList – II\n(i) Gottfried Haberler\n(ii) J.S. Mill\n(iii) David Ricardo\n(iv) Hecksher-Ohlin\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(iii) (ii) (iv) (i)",
+    "(i) (iii) (ii) (iv)",
+    "(iii) (i) (iv) (ii)",
+    "(ii) (i) (iv) (iii)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Ricardo gave the comparative cost theory, Haberler restated trade theory in terms of opportunity cost, Heckscher and Ohlin gave the factor endowment theory, and J.S. Mill formulated the doctrine of reciprocal demand. So (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "Parser scrambled the list and the code options; rebuilt from page image."
+  },
+  {
+   "number": 47,
+   "page": 14,
+   "text": "Identify the one, from the following, which is not a type of disequilibrium in the balance of payments of a country :",
+   "options": [
+    "Cyclical disequilibrium",
+    "Secular disequilibrium",
+    "Structural disequilibrium",
+    "Sectoral disequilibrium"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "Balance of payments disequilibrium is classified as cyclical, secular (long-run), structural and temporary/fundamental. 'Sectoral disequilibrium' is not one of the standard types.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "page": 14,
+   "text": "The participants who take advantage of different exchange rates in different markets are",
+   "options": [
+    "Speculators",
+    "Arbitrageurs",
+    "Hedgers",
+    "Investors"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "Arbitrageurs profit from price differences of the same currency in different markets by buying where it is cheap and selling where it is dear at the same time. Speculators take open positions on expected future rates, and hedgers reduce risk.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "page": 14,
+   "text": "Assertion (A) : The liability of the option buyer is limited in the currency options market.\nReason (R) : Option buyer need not exercise the option if the exchange rate is not favourable for him.\nCodes :",
+   "options": [
+    "(R) is correct and (A) is wrong.",
+    "(A) is correct and (R) is wrong.",
+    "Both (A) and (R) are correct.",
+    "Both (A) and (R) are wrong."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "medium",
+   "explanation": "An option buyer's maximum loss is limited to the premium paid, so (A) is correct. (R) is also correct: the buyer has a right, not an obligation, and can let the option lapse if the exchange rate is unfavourable. The codes for this item do not distinguish whether (R) explains (A).",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "page": 14,
+   "text": "An MNC that maintains a balance between the home market and host market oriented policies is",
+   "options": [
+    "Ethnocentric firm",
+    "Polycentric firm",
+    "Geocentric firm",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "unitId": "ugc-p2-008-u01",
+   "topicId": null,
+   "chapterId": null,
+   "difficulty": "easy",
+   "explanation": "In Perlmutter's EPRG framework, a geocentric firm takes a world-oriented view that balances home-country and host-country orientations. Ethnocentric firms are home-oriented and polycentric firms host-oriented.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

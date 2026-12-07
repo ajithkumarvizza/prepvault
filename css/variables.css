@@ -1,0 +1,115 @@
+/* Design tokens. Colour roles: navy = surfaces/brand, teal = primary action,
+   purple = insights, green = progress, amber = attention, red = critical. */
+@font-face { font-family: "Inter"; src: url("../assets/fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Jakarta"; src: url("../assets/fonts/jakarta.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Mono"; src: url("../assets/fonts/mono.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
+
+:root {
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Jakarta", "Inter", system-ui, sans-serif;
+  --font-mono: "Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --navy-950: #070d1f;
+  --navy-900: #0b1530;
+  --navy-800: #12204a;
+  --navy-700: #1b2e63;
+  --navy-600: #27407f;
+  --navy-100: #e3e9f7;
+
+  --teal-700: #0b7a72;
+  --teal-600: #0e958b;
+  --teal-500: #14b0a3;
+  --teal-100: #d5f5f1;
+  --purple-600: #6d4ae0;
+  --purple-500: #8b6cf0;
+  --purple-100: #ece6ff;
+  --green-600: #14935a;
+  --green-100: #dcf5e8;
+  --amber-600: #b87503;
+  --amber-500: #e09a0f;
+  --amber-100: #fdf0d3;
+  --red-600: #cf3341;
+  --red-100: #fde2e4;
+  --blue-600: #2f6fdb;
+  --blue-100: #e0ebff;
+
+  --primary: var(--teal-600);
+  --primary-strong: var(--teal-700);
+  --primary-soft: var(--teal-100);
+  --on-primary: #ffffff;
+  --insight: var(--purple-600);
+  --insight-soft: var(--purple-100);
+  --success: var(--green-600);
+  --success-soft: var(--green-100);
+  --warning: var(--amber-600);
+  --warning-soft: var(--amber-100);
+  --danger: var(--red-600);
+  --danger-soft: var(--red-100);
+  --info: var(--blue-600);
+  --info-soft: var(--blue-100);
+
+  /* light theme surfaces */
+  --bg: #f3f5fb;
+  --bg-elev: #ffffff;
+  --bg-sunken: #eaeef7;
+  --bg-hover: #eef1f8;
+  --border: #dfe4ef;
+  --border-strong: #c7cfe0;
+  --text: #0f1a33;
+  --text-2: #45506a;
+  --text-3: #6b7590;
+  --sidebar-bg: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-950) 100%);
+  --sidebar-text: #c9d3ec;
+  --sidebar-text-strong: #ffffff;
+  --sidebar-active: rgba(20, 176, 163, 0.16);
+  --shadow-sm: 0 1px 2px rgba(15, 26, 51, 0.06);
+  --shadow: 0 1px 2px rgba(15, 26, 51, 0.05), 0 6px 18px -6px rgba(15, 26, 51, 0.12);
+  --shadow-lg: 0 20px 50px -12px rgba(15, 26, 51, 0.28);
+  --focus: 0 0 0 3px rgba(20, 176, 163, 0.35);
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+
+  --fs-xs: 0.75rem; --fs-sm: 0.8125rem; --fs-base: 0.9375rem; --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem; --fs-xl: 1.5rem; --fs-2xl: 1.875rem; --fs-3xl: 2.375rem;
+
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 76px;
+  --topbar-h: 64px;
+  --bottomnav-h: 64px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 180ms;
+  --reading-scale: 1;
+}
+
+[data-theme="dark"] {
+  --bg: #0a1022;
+  --bg-elev: #111a33;
+  --bg-sunken: #0d1530;
+  --bg-hover: #17213f;
+  --border: #233057;
+  --border-strong: #31407099;
+  --text: #e8edfa;
+  --text-2: #b0bad3;
+  --text-3: #8591b0;
+  --primary-soft: rgba(20, 176, 163, 0.16);
+  --insight-soft: rgba(139, 108, 240, 0.18);
+  --success-soft: rgba(20, 147, 90, 0.2);
+  --warning-soft: rgba(224, 154, 15, 0.18);
+  --danger-soft: rgba(207, 51, 65, 0.2);
+  --info-soft: rgba(47, 111, 219, 0.2);
+  --primary: var(--teal-500);
+  --insight: var(--purple-500);
+  --success: #2fbf7c;
+  --warning: var(--amber-500);
+  --danger: #ef5a67;
+  --info: #5b8ff0;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 24px 60px -12px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}

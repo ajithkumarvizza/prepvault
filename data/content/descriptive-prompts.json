@@ -1,0 +1,1197 @@
+{
+ "prompts": [
+  {
+   "id": "desc-esi-01",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "long-answer",
+   "title": "Inclusive growth",
+   "prompt": "Distinguish between economic growth and inclusive growth. Discuss three policy levers India can use to make growth more inclusive.",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Defines growth (rise in real GDP) and inclusive growth (broad-based, with equitable opportunity and outcomes)",
+    "Explains why growth alone may not reduce inequality",
+    "Gives three concrete levers such as financial inclusion, skilling, social protection, rural infrastructure",
+    "Mentions measurable indicators such as Gini, poverty ratio or employment"
+   ],
+   "modelOutline": [
+    "Introduction: growth versus inclusive growth",
+    "Why the distinction matters: jobless growth, regional and gender gaps",
+    "Lever 1: human capital (health, education, skilling)",
+    "Lever 2: financial inclusion and direct benefit transfers",
+    "Lever 3: employment-intensive sectors and MSMEs",
+    "Conclusion: monitoring through outcome indicators"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-02",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "short-answer",
+   "title": "Demographic dividend",
+   "prompt": "Explain the concept of demographic dividend. What conditions are necessary for a country to realise it?",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Defines demographic dividend as growth potential from a rising share of working-age population",
+    "Lists conditions: employment generation, skills, health, female labour force participation",
+    "Notes that the window is time-bound"
+   ],
+   "modelOutline": [
+    "Definition and link to falling dependency ratio",
+    "Conditions: jobs, skills, health, women's participation, savings and investment",
+    "Risk: dividend can turn into a burden if jobs are lacking"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-03",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "long-answer",
+   "title": "Globalisation and Indian labour markets",
+   "prompt": "Examine the impact of globalisation on employment and wages in India. Suggest measures to protect vulnerable workers while remaining open to trade.",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Discusses both gains (services exports, new jobs, technology) and costs (informality, displacement, wage pressure)",
+    "Recognises sectoral differences",
+    "Suggests measures such as social security portability, skilling, adjustment assistance"
+   ],
+   "modelOutline": [
+    "Introduction: meaning of globalisation and post-1991 integration",
+    "Positive effects: IT and services, manufacturing linkages, FDI",
+    "Negative effects: informalisation, import competition, skill premium",
+    "Measures: social security, skilling and reskilling, labour code implementation, MSME support",
+    "Conclusion: managed openness"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-04",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "short-answer",
+   "title": "Multidimensional poverty",
+   "prompt": "How does multidimensional poverty measurement differ from income-based poverty lines? Mention its key dimensions.",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Explains that income poverty uses a consumption or income threshold",
+    "Explains that the multidimensional approach counts overlapping deprivations in health, education and living standards",
+    "Notes the advantage of identifying specific deprivations"
+   ],
+   "modelOutline": [
+    "Income or consumption poverty line approach",
+    "Multidimensional approach: health, education, standard of living",
+    "Advantages for targeted policy",
+    "Limitation: choice of indicators and weights"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-05",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "long-answer",
+   "title": "Fiscal federalism",
+   "prompt": "Discuss the role of Finance Commissions and GST in Indian fiscal federalism. What challenges do states face in raising resources?",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Explains the constitutional role of the Finance Commission in vertical and horizontal devolution",
+    "Explains GST as a shared tax base and the role of the GST Council",
+    "Identifies state challenges: limited own-tax base, dependence on transfers, borrowing limits"
+   ],
+   "modelOutline": [
+    "Introduction: meaning of fiscal federalism",
+    "Finance Commission: Article 280, devolution criteria",
+    "GST: pooled sovereignty, GST Council",
+    "Challenges for states: narrow tax base, committed expenditure, borrowing constraints",
+    "Conclusion: cooperative federalism and capacity building"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-06",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "short-answer",
+   "title": "Gender budgeting",
+   "prompt": "What is gender budgeting? Explain its relevance for social development in India.",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Defines gender budgeting as analysing budgets for their differential impact on women and men",
+    "Explains relevance for outcomes such as female labour force participation, health and safety"
+   ],
+   "modelOutline": [
+    "Definition and purpose",
+    "How it works: allocation tagging and outcome tracking",
+    "Relevance and one example area",
+    "Limitation: allocation does not guarantee outcome"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-07",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "long-answer",
+   "title": "Urbanisation",
+   "prompt": "Rapid urbanisation is both an opportunity and a challenge for India. Discuss with reference to infrastructure, employment and municipal finance.",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Discusses agglomeration benefits and productivity",
+    "Covers infrastructure gaps, housing and informal settlements",
+    "Discusses weak municipal revenue base and possible reforms"
+   ],
+   "modelOutline": [
+    "Introduction: trends in urbanisation",
+    "Opportunities: productivity, services, innovation",
+    "Challenges: housing, transport, water, pollution",
+    "Municipal finance: property tax, user charges, municipal bonds",
+    "Conclusion: planned urbanisation"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-esi-08",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-esi",
+   "type": "short-answer",
+   "title": "Social sector and growth",
+   "prompt": "Explain with examples how investment in health and education contributes to economic growth.",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Links human capital to labour productivity",
+    "Gives at least one example for health and one for education",
+    "Mentions long gestation of returns"
+   ],
+   "modelOutline": [
+    "Human capital concept",
+    "Health channel: productivity, fewer workdays lost",
+    "Education channel: skills, innovation, adaptability",
+    "Conclusion: complementarity with physical capital"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-01",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "long-answer",
+   "title": "Monetary policy transmission",
+   "prompt": "Explain the monetary policy transmission mechanism in India. What factors can weaken the transmission of policy rate changes to lending rates?",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Describes channels: interest rate, credit, exchange rate, asset prices, expectations",
+    "Mentions external benchmark linked lending rates",
+    "Identifies impediments: small savings rates, liquidity conditions, bank balance-sheet stress, fixed-rate deposits"
+   ],
+   "modelOutline": [
+    "Introduction: policy repo rate as operating instrument",
+    "Channels of transmission",
+    "Role of liquidity management and benchmark-linked loans",
+    "Factors weakening transmission",
+    "Conclusion: measures to strengthen transmission"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-02",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "short-answer",
+   "title": "Basel III capital buffers",
+   "prompt": "Briefly explain the capital conservation buffer and the countercyclical capital buffer under Basel III.",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Defines the capital conservation buffer as an extra common equity layer above the minimum, with distribution restrictions if breached",
+    "Defines the countercyclical buffer as one built in credit booms and released in downturns"
+   ],
+   "modelOutline": [
+    "Purpose of buffers beyond minimum capital",
+    "Capital conservation buffer: meaning and consequence of breach",
+    "Countercyclical capital buffer: build-up and release",
+    "Conclusion: reducing procyclicality"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-03",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "long-answer",
+   "title": "Non-performing assets",
+   "prompt": "Analyse the causes of the rise of non-performing assets in Indian banks in the last decade and evaluate the measures taken to resolve them.",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Identifies causes: over-leveraged corporate sector, project delays, weak appraisal, economic slowdown",
+    "Evaluates measures: Asset Quality Review, Insolvency and Bankruptcy Code, recapitalisation, resolution framework",
+    "Gives a balanced assessment"
+   ],
+   "modelOutline": [
+    "Introduction: definition of NPA",
+    "Causes: macro, sectoral and bank-specific",
+    "Measures: recognition, resolution, recapitalisation, reforms",
+    "Evaluation: outcomes and remaining concerns",
+    "Conclusion: credit discipline and early warning systems"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-04",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "short-answer",
+   "title": "Money market instruments",
+   "prompt": "Distinguish between treasury bills, commercial paper and certificates of deposit.",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Identifies the issuer of each: government, corporates, banks",
+    "Notes all are short-term discount or money market instruments",
+    "Mentions differing risk"
+   ],
+   "modelOutline": [
+    "Treasury bills: issuer, tenor, sovereign risk",
+    "Commercial paper: issuer, unsecured",
+    "Certificates of deposit: issued by banks and some financial institutions",
+    "Comparison of risk and return"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-05",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "long-answer",
+   "title": "Leadership and motivation",
+   "prompt": "Compare Maslow's need hierarchy theory with Herzberg's two-factor theory. How can a manager in a public sector organisation apply them to improve motivation?",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Explains both theories accurately",
+    "Highlights similarities and differences",
+    "Gives practical, context-specific applications"
+   ],
+   "modelOutline": [
+    "Introduction: importance of motivation",
+    "Maslow: five levels of needs",
+    "Herzberg: hygiene factors and motivators",
+    "Comparison",
+    "Application in a public sector setting: recognition, job enrichment, growth",
+    "Conclusion"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-06",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "short-answer",
+   "title": "Digital payments and risk",
+   "prompt": "What risks do the growth of digital payments create for the financial system, and how can regulators mitigate them?",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Identifies cyber security, fraud, operational and concentration risks",
+    "Suggests mitigation: authentication standards, resilience requirements, customer awareness, grievance redress"
+   ],
+   "modelOutline": [
+    "Benefits briefly stated",
+    "Key risks",
+    "Mitigation measures",
+    "Conclusion: balancing innovation and safety"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-07",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "long-answer",
+   "title": "Inflation targeting",
+   "prompt": "Explain the flexible inflation targeting framework. Discuss its advantages and the criticisms levelled against it.",
+   "wordLimit": 400,
+   "timeMin": 18,
+   "marks": 15,
+   "guidance": [
+    "Explains the meaning of a numerical inflation target with a tolerance band",
+    "Mentions the role of a monetary policy committee and accountability",
+    "Advantages: anchoring expectations, transparency",
+    "Criticisms: supply-shock inflation, growth trade-off, measurement issues"
+   ],
+   "modelOutline": [
+    "Introduction: meaning of flexible inflation targeting",
+    "Institutional design: target, band, committee, accountability",
+    "Advantages",
+    "Criticisms",
+    "Conclusion: assessment"
+   ],
+   "rubric": [
+    {
+     "criterion": "Conceptual accuracy and use of correct terminology",
+     "weight": 30
+    },
+    {
+     "criterion": "Coverage of all parts of the question",
+     "weight": 25
+    },
+    {
+     "criterion": "Use of relevant data, examples or policy references",
+     "weight": 20
+    },
+    {
+     "criterion": "Structure: introduction, body, conclusion",
+     "weight": 15
+    },
+    {
+     "criterion": "Clarity, conciseness and adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-fm-08",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-fm",
+   "type": "short-answer",
+   "title": "Corporate governance",
+   "prompt": "Why is corporate governance important for banks? Mention two mechanisms that strengthen it.",
+   "wordLimit": 200,
+   "timeMin": 9,
+   "marks": 8,
+   "guidance": [
+    "Explains that banks are highly leveraged and hold public deposits",
+    "Mentions mechanisms such as independent boards, risk committees, fit-and-proper criteria, disclosure"
+   ],
+   "modelOutline": [
+    "Special nature of banks",
+    "Consequences of governance failure",
+    "Two mechanisms explained",
+    "Conclusion"
+   ],
+   "rubric": [
+    {
+     "criterion": "Accuracy of definitions and concepts",
+     "weight": 40
+    },
+    {
+     "criterion": "Directness and relevance to the question",
+     "weight": 30
+    },
+    {
+     "criterion": "Supporting example or illustration",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-01",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "essay",
+   "title": "Technology and financial inclusion",
+   "prompt": "Write an essay on the topic: Technology as a bridge to financial inclusion.",
+   "wordLimit": 400,
+   "timeMin": 30,
+   "marks": 30,
+   "guidance": [
+    "Defines financial inclusion",
+    "Gives examples of technology enabling access",
+    "Addresses limitations such as the digital divide and fraud",
+    "Ends with a balanced conclusion"
+   ],
+   "modelOutline": [
+    "Introduction with a clear thesis",
+    "Body 1: how technology lowers costs and widens reach",
+    "Body 2: examples such as mobile banking and digital identity",
+    "Body 3: barriers: literacy, connectivity, trust",
+    "Conclusion: technology plus human support"
+   ],
+   "rubric": [
+    {
+     "criterion": "Relevance to the topic and depth of ideas",
+     "weight": 30
+    },
+    {
+     "criterion": "Organisation and logical flow",
+     "weight": 25
+    },
+    {
+     "criterion": "Grammar, vocabulary and sentence variety",
+     "weight": 25
+    },
+    {
+     "criterion": "Balanced argument and a clear conclusion",
+     "weight": 10
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-02",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "essay",
+   "title": "Climate change and the economy",
+   "prompt": "Write an essay on the topic: Climate change is an economic issue, not just an environmental one.",
+   "wordLimit": 400,
+   "timeMin": 30,
+   "marks": 30,
+   "guidance": [
+    "Takes a clear position",
+    "Links climate change to agriculture, health, productivity and finance",
+    "Discusses costs and opportunities of transition"
+   ],
+   "modelOutline": [
+    "Introduction: reframing climate change",
+    "Economic costs of climate events",
+    "Effects on financial stability and insurance",
+    "Opportunities in green growth",
+    "Conclusion"
+   ],
+   "rubric": [
+    {
+     "criterion": "Relevance to the topic and depth of ideas",
+     "weight": 30
+    },
+    {
+     "criterion": "Organisation and logical flow",
+     "weight": 25
+    },
+    {
+     "criterion": "Grammar, vocabulary and sentence variety",
+     "weight": 25
+    },
+    {
+     "criterion": "Balanced argument and a clear conclusion",
+     "weight": 10
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-03",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "essay",
+   "title": "Ethics in public life",
+   "prompt": "Write an essay on the topic: Integrity is the foundation of public institutions.",
+   "wordLimit": 400,
+   "timeMin": 30,
+   "marks": 30,
+   "guidance": [
+    "Defines integrity in the public context",
+    "Explains why trust matters for institutions",
+    "Uses examples or illustrations without naming real individuals unfairly"
+   ],
+   "modelOutline": [
+    "Introduction: meaning of integrity",
+    "Why public institutions depend on trust",
+    "Mechanisms that promote integrity",
+    "Consequences of its absence",
+    "Conclusion"
+   ],
+   "rubric": [
+    {
+     "criterion": "Relevance to the topic and depth of ideas",
+     "weight": 30
+    },
+    {
+     "criterion": "Organisation and logical flow",
+     "weight": 25
+    },
+    {
+     "criterion": "Grammar, vocabulary and sentence variety",
+     "weight": 25
+    },
+    {
+     "criterion": "Balanced argument and a clear conclusion",
+     "weight": 10
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-04",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "precis",
+   "title": "Precis on savings behaviour",
+   "prompt": "Write a precis of the following passage in about one-third of its length and give it a suitable title.\n\nHouseholds in developing economies have traditionally held a large part of their savings in physical assets such as land, housing and gold. These assets are familiar, can be seen and touched, and are often believed to be safe from inflation. However, physical savings do little to finance productive investment in the wider economy. When a family buys gold, the money does not flow to a firm that wants to build a factory or to a farmer who needs a loan for irrigation. Financial savings, by contrast, are pooled by banks, mutual funds and insurance companies and lent or invested in enterprises that create output and jobs. The shift from physical to financial savings therefore matters not only for households but for national growth. Several factors encourage this shift: wider access to bank accounts, simpler and cheaper financial products, trust in regulators, and stable inflation that protects the real value of financial assets. Equally, households need financial literacy so that they understand risk and return and are not drawn into fraudulent schemes. A gradual, well-regulated move towards financial savings can strengthen both family security and the nation's capacity to invest.",
+   "wordLimit": 100,
+   "timeMin": 20,
+   "marks": 20,
+   "guidance": [
+    "Keeps the central contrast between physical and financial savings",
+    "Retains the reason why financial savings matter for growth",
+    "Retains the enabling factors and the need for financial literacy",
+    "Uses own words and stays near one-third length"
+   ],
+   "modelOutline": [
+    "Title: for example, From Gold to Growth",
+    "Households prefer physical assets for familiarity and inflation protection",
+    "Such savings do not fund productive investment",
+    "Financial savings are intermediated into enterprises",
+    "Access, simple products, trust and stable prices aid the shift; literacy guards against fraud"
+   ],
+   "rubric": [
+    {
+     "criterion": "Retention of all essential ideas",
+     "weight": 40
+    },
+    {
+     "criterion": "Conciseness: about one-third of the original length",
+     "weight": 20
+    },
+    {
+     "criterion": "Own words rather than copied sentences",
+     "weight": 20
+    },
+    {
+     "criterion": "Suitable title and coherent flow",
+     "weight": 10
+    },
+    {
+     "criterion": "Grammar and mechanics",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-05",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "precis",
+   "title": "Precis on remote work",
+   "prompt": "Write a precis of the following passage in about one-third of its length and give it a suitable title.\n\nThe spread of remote work has changed how organisations think about offices, talent and productivity. Employees no longer need to live near the workplace, which allows firms to hire from a much larger pool of candidates, including people in smaller towns and those who cannot commute because of family responsibilities or disability. Many workers report saving time and money that used to go into travel. Yet remote work also has costs. Junior staff may miss the informal learning that happens when they sit beside experienced colleagues, and teams can find it harder to build trust and share ideas spontaneously. Managers who are used to judging performance by visible presence must learn to judge it by outcomes instead. Cities, too, are affected, as reduced footfall hurts businesses that served office workers. Most organisations are therefore settling on hybrid models that try to combine flexibility with periods of in-person collaboration. The success of such arrangements will depend less on technology than on clear goals, fair evaluation and deliberate efforts to keep people connected.",
+   "wordLimit": 100,
+   "timeMin": 20,
+   "marks": 20,
+   "guidance": [
+    "Retains benefits: wider talent pool, inclusion, saved commuting",
+    "Retains costs: weaker mentoring, trust, management adjustment, urban impact",
+    "Retains the conclusion on hybrid models and what success depends on"
+   ],
+   "modelOutline": [
+    "Title: for example, The Hybrid Workplace",
+    "Remote work widens hiring and saves commuting time",
+    "It weakens informal learning and team trust and challenges managers",
+    "It affects city businesses",
+    "Hybrid models succeed through clear goals, fair evaluation and connection"
+   ],
+   "rubric": [
+    {
+     "criterion": "Retention of all essential ideas",
+     "weight": 40
+    },
+    {
+     "criterion": "Conciseness: about one-third of the original length",
+     "weight": 20
+    },
+    {
+     "criterion": "Own words rather than copied sentences",
+     "weight": 20
+    },
+    {
+     "criterion": "Suitable title and coherent flow",
+     "weight": 10
+    },
+    {
+     "criterion": "Grammar and mechanics",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-06",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "letter",
+   "title": "Letter on delayed grievance redressal",
+   "prompt": "You are a customer whose complaint about an unauthorised debit from your savings account has not been resolved within the time promised by your bank. Write a formal letter to the Branch Manager describing the issue, the steps you have already taken and the action you expect.",
+   "wordLimit": 250,
+   "timeMin": 20,
+   "marks": 20,
+   "guidance": [
+    "Uses formal letter format with subject line",
+    "States facts clearly: date, amount, complaint reference",
+    "Lists steps already taken",
+    "Makes a specific, polite request with a timeline",
+    "Mentions willingness to escalate through the appropriate grievance channel if unresolved"
+   ],
+   "modelOutline": [
+    "Sender address and date",
+    "Recipient: Branch Manager",
+    "Subject line",
+    "Paragraph 1: account and transaction details",
+    "Paragraph 2: complaint history",
+    "Paragraph 3: action requested and timeline",
+    "Closing and signature"
+   ],
+   "rubric": [
+    {
+     "criterion": "Correct format (sender, date, recipient, subject, salutation, closing)",
+     "weight": 20
+    },
+    {
+     "criterion": "Content covers every point asked",
+     "weight": 35
+    },
+    {
+     "criterion": "Appropriate formal tone",
+     "weight": 15
+    },
+    {
+     "criterion": "Language accuracy",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-07",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "letter",
+   "title": "Letter proposing a financial literacy camp",
+   "prompt": "As an officer of a regional office of a public institution, write a letter to the principal of a local college proposing a financial literacy camp for students. Explain the purpose, the topics to be covered and the support needed from the college.",
+   "wordLimit": 250,
+   "timeMin": 20,
+   "marks": 20,
+   "guidance": [
+    "Formal tone and correct format",
+    "Clear purpose and benefits for students",
+    "Specific topics: budgeting, safe digital payments, avoiding fraud, savings and credit",
+    "Clear logistics request"
+   ],
+   "modelOutline": [
+    "Sender details and date",
+    "Recipient and subject",
+    "Purpose of the camp",
+    "Topics to be covered",
+    "Support requested: venue, date, student coordination",
+    "Closing"
+   ],
+   "rubric": [
+    {
+     "criterion": "Correct format (sender, date, recipient, subject, salutation, closing)",
+     "weight": 20
+    },
+    {
+     "criterion": "Content covers every point asked",
+     "weight": 35
+    },
+    {
+     "criterion": "Appropriate formal tone",
+     "weight": 15
+    },
+    {
+     "criterion": "Language accuracy",
+     "weight": 20
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  },
+  {
+   "id": "desc-ewr-08",
+   "examId": "rbi-grade-b",
+   "subjectId": "rbi-ewr",
+   "type": "report",
+   "title": "Report on a cyber-fraud awareness drive",
+   "prompt": "You organised a week-long cyber-fraud awareness drive for customers in your district. Write a report for your controlling office covering objectives, activities, participation, key observations and recommendations.",
+   "wordLimit": 250,
+   "timeMin": 20,
+   "marks": 20,
+   "guidance": [
+    "Uses report format with title, date and prepared-by line",
+    "Presents facts objectively",
+    "Includes observations, for example common fraud types reported",
+    "Gives practical recommendations"
+   ],
+   "modelOutline": [
+    "Title, date, prepared by",
+    "Objectives",
+    "Activities conducted",
+    "Participation and feedback",
+    "Key observations",
+    "Recommendations"
+   ],
+   "rubric": [
+    {
+     "criterion": "Correct report format (title, reference, background, findings, recommendations)",
+     "weight": 20
+    },
+    {
+     "criterion": "Accurate, logically organised findings",
+     "weight": 35
+    },
+    {
+     "criterion": "Practical recommendations",
+     "weight": 20
+    },
+    {
+     "criterion": "Objective tone and language accuracy",
+     "weight": 15
+    },
+    {
+     "criterion": "Adherence to word limit",
+     "weight": 10
+    }
+   ],
+   "source": {
+    "type": "ai-authored",
+    "author": "Claude (AI)",
+    "reviewStatus": "pending-expert-review",
+    "createdOn": "2026-12-07"
+   }
+  }
+ ]
+}

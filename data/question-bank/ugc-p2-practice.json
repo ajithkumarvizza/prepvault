@@ -1,0 +1,2590 @@
+{
+ "bank": "ugc-p2-practice",
+ "description": "AI-generated practice MCQs for UGC NET Paper 2: Economics, Commerce, English and Computer Science (15 each), tagged by unit.",
+ "questions": [
+  {
+   "id": "ugc-p2-practice-0001",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "If the price elasticity of demand for a good is unitary, a fall in its price will cause total expenditure on the good to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Remain unchanged"
+    },
+    {
+     "id": "B",
+     "text": "Increase"
+    },
+    {
+     "id": "C",
+     "text": "Decrease"
+    },
+    {
+     "id": "D",
+     "text": "Double"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "With unitary elasticity the percentage rise in quantity exactly equals the percentage fall in price, so total expenditure (P × Q) remains unchanged.",
+   "difficulty": "easy",
+   "tags": [
+    "elasticity"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0002",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In the short run, a perfectly competitive firm will shut down if price falls below the minimum of:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Average total cost"
+    },
+    {
+     "id": "B",
+     "text": "Average variable cost"
+    },
+    {
+     "id": "C",
+     "text": "Marginal cost"
+    },
+    {
+     "id": "D",
+     "text": "Average fixed cost"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "In the short run fixed costs are sunk; the firm continues producing as long as price covers average variable cost. Below minimum AVC it minimises losses by shutting down.",
+   "difficulty": "medium",
+   "tags": [
+    "perfect competition"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0003",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "If the marginal propensity to consume is 0.75, the value of the simple investment multiplier is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "0.25"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "7.5"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "k = 1 ÷ (1 - MPC) = 1 ÷ 0.25 = 4.",
+   "difficulty": "easy",
+   "tags": [
+    "multiplier"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0004",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In a liquidity trap, the demand for money is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Perfectly inelastic with respect to the interest rate"
+    },
+    {
+     "id": "B",
+     "text": "Unit elastic with respect to income"
+    },
+    {
+     "id": "C",
+     "text": "Zero at all interest rates"
+    },
+    {
+     "id": "D",
+     "text": "Perfectly elastic with respect to the interest rate"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "In a Keynesian liquidity trap, at a very low interest rate people are willing to hold any additional money, so the money demand curve becomes horizontal (perfectly interest elastic) and monetary policy cannot lower the rate further.",
+   "difficulty": "medium",
+   "tags": [
+    "Keynes",
+    "liquidity trap"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0005",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u03",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A series has a mean of 50 and a standard deviation of 10. Its coefficient of variation is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "20%"
+    },
+    {
+     "id": "B",
+     "text": "5%"
+    },
+    {
+     "id": "C",
+     "text": "10%"
+    },
+    {
+     "id": "D",
+     "text": "50%"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "CV = SD ÷ Mean × 100 = 10 ÷ 50 × 100 = 20%.",
+   "difficulty": "easy",
+   "tags": [
+    "dispersion"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0006",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u03",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "According to the Gauss-Markov theorem, under the classical linear regression assumptions the OLS estimators are:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Biased but consistent estimators"
+    },
+    {
+     "id": "B",
+     "text": "Best linear unbiased estimators"
+    },
+    {
+     "id": "C",
+     "text": "Maximum likelihood estimators only under heteroscedasticity"
+    },
+    {
+     "id": "D",
+     "text": "Non-linear minimum variance estimators"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "The Gauss-Markov theorem states that OLS estimators have the minimum variance among all linear unbiased estimators, that is, they are BLUE.",
+   "difficulty": "medium",
+   "tags": [
+    "econometrics",
+    "OLS"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0007",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The production function Q = A L^0.4 K^0.6 exhibits:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Increasing returns to scale"
+    },
+    {
+     "id": "B",
+     "text": "Decreasing returns to scale"
+    },
+    {
+     "id": "C",
+     "text": "Constant returns to scale"
+    },
+    {
+     "id": "D",
+     "text": "Diminishing returns to scale with negative marginal product"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "For a Cobb-Douglas function the degree of homogeneity is the sum of exponents: 0.4 + 0.6 = 1, which means constant returns to scale.",
+   "difficulty": "easy",
+   "tags": [
+    "Cobb-Douglas"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0008",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "If total cost is TC = 100 + 5Q + Q², the marginal cost at Q = 10 is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "205"
+    },
+    {
+     "id": "C",
+     "text": "20.5"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "MC = dTC/dQ = 5 + 2Q. At Q = 10, MC = 5 + 20 = 25.",
+   "difficulty": "easy",
+   "tags": [
+    "calculus",
+    "cost"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0009",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "According to the Heckscher-Ohlin theorem, a country will export the commodity that:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Uses its relatively abundant factor intensively"
+    },
+    {
+     "id": "B",
+     "text": "Uses its relatively scarce factor intensively"
+    },
+    {
+     "id": "C",
+     "text": "Has the highest absolute cost advantage"
+    },
+    {
+     "id": "D",
+     "text": "Is produced under increasing returns to scale"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "The Heckscher-Ohlin theorem bases comparative advantage on factor endowments: a country exports goods intensive in its relatively abundant factor and imports goods intensive in its scarce factor.",
+   "difficulty": "easy",
+   "tags": [
+    "trade theory"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0010",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Marshall-Lerner condition states that a devaluation improves the trade balance if:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The sum of the absolute price elasticities of demand for exports and imports is less than one"
+    },
+    {
+     "id": "B",
+     "text": "The sum of the absolute price elasticities of demand for exports and imports exceeds one"
+    },
+    {
+     "id": "C",
+     "text": "Domestic inflation exceeds foreign inflation"
+    },
+    {
+     "id": "D",
+     "text": "The current account is already in surplus"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Starting from balanced trade, devaluation improves the trade balance only when the sum of the absolute values of the export and import demand elasticities is greater than one.",
+   "difficulty": "medium",
+   "tags": [
+    "exchange rate"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0011",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u06",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Primary deficit is equal to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Revenue deficit minus interest payments"
+    },
+    {
+     "id": "B",
+     "text": "Fiscal deficit minus revenue deficit"
+    },
+    {
+     "id": "C",
+     "text": "Fiscal deficit minus interest payments"
+    },
+    {
+     "id": "D",
+     "text": "Revenue expenditure minus revenue receipts"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Primary deficit removes interest payments on past borrowing from the fiscal deficit, showing current borrowing needs excluding the burden of past debt.",
+   "difficulty": "easy",
+   "tags": [
+    "public finance"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0012",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u07",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Reserve Bank of India commenced operations in the year:",
+   "options": [
+    {
+     "id": "A",
+     "text": "1947"
+    },
+    {
+     "id": "B",
+     "text": "1949"
+    },
+    {
+     "id": "C",
+     "text": "1969"
+    },
+    {
+     "id": "D",
+     "text": "1935"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "The RBI was established on 1 April 1935 under the Reserve Bank of India Act, 1934. It was nationalised in 1949.",
+   "difficulty": "easy",
+   "tags": [
+    "RBI"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0013",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u08",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In the Harrod-Domar model, if the saving ratio is 20% and the capital-output ratio is 4, the growth rate of output is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "5%"
+    },
+    {
+     "id": "B",
+     "text": "80%"
+    },
+    {
+     "id": "C",
+     "text": "4%"
+    },
+    {
+     "id": "D",
+     "text": "24%"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "g = s ÷ v = 20 ÷ 4 = 5% per year.",
+   "difficulty": "easy",
+   "tags": [
+    "growth models"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0014",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u09",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A Pigouvian tax is primarily designed to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Finance public goods through lump-sum levies"
+    },
+    {
+     "id": "B",
+     "text": "Correct a negative externality"
+    },
+    {
+     "id": "C",
+     "text": "Redistribute income progressively"
+    },
+    {
+     "id": "D",
+     "text": "Correct a positive externality by raising output"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "A Pigouvian tax, set equal to the marginal external cost, internalises a negative externality such as pollution so that private cost reflects social cost.",
+   "difficulty": "easy",
+   "tags": [
+    "externality"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0015",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-001",
+   "unitId": "ugc-p2-001-u10",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "NITI Aayog replaced the Planning Commission with effect from:",
+   "options": [
+    {
+     "id": "A",
+     "text": "15 August 2014"
+    },
+    {
+     "id": "B",
+     "text": "1 April 2015"
+    },
+    {
+     "id": "C",
+     "text": "1 January 2015"
+    },
+    {
+     "id": "D",
+     "text": "26 January 2016"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The Government of India set up NITI Aayog by a resolution with effect from 1 January 2015, replacing the Planning Commission.",
+   "difficulty": "easy",
+   "tags": [
+    "planning",
+    "institutions"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0016",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The World Trade Organization came into existence on:",
+   "options": [
+    {
+     "id": "A",
+     "text": "1 January 1948"
+    },
+    {
+     "id": "B",
+     "text": "1 January 1991"
+    },
+    {
+     "id": "C",
+     "text": "15 April 1994"
+    },
+    {
+     "id": "D",
+     "text": "1 January 1995"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "The WTO was established on 1 January 1995 under the Marrakesh Agreement (signed 15 April 1994), succeeding GATT, which had operated since 1948.",
+   "difficulty": "easy",
+   "tags": [
+    "WTO"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0017",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Foreign Exchange Management Act, 1999 replaced:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The Foreign Exchange Regulation Act, 1973"
+    },
+    {
+     "id": "B",
+     "text": "The Companies Act, 1956"
+    },
+    {
+     "id": "C",
+     "text": "The Monopolies and Restrictive Trade Practices Act, 1969"
+    },
+    {
+     "id": "D",
+     "text": "The Banking Regulation Act, 1949"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "FEMA, 1999 replaced FERA, 1973, shifting the approach from regulation and control of foreign exchange to its management.",
+   "difficulty": "easy",
+   "tags": [
+    "FEMA"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0018",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A firm has total assets of 5,00,000 and outside liabilities of 2,00,000. Its capital is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "7,00,000"
+    },
+    {
+     "id": "B",
+     "text": "3,00,000"
+    },
+    {
+     "id": "C",
+     "text": "2,50,000"
+    },
+    {
+     "id": "D",
+     "text": "2,00,000"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Accounting equation: Assets = Liabilities + Capital, so Capital = 5,00,000 - 2,00,000 = 3,00,000.",
+   "difficulty": "easy",
+   "tags": [
+    "accounting equation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0019",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A machine costs 1,00,000, has a residual value of 10,000 and a useful life of 9 years. Annual depreciation under the straight-line method is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "11,111"
+    },
+    {
+     "id": "B",
+     "text": "9,000"
+    },
+    {
+     "id": "C",
+     "text": "10,000"
+    },
+    {
+     "id": "D",
+     "text": "12,000"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Straight-line depreciation = (Cost - Residual value) ÷ Useful life = 90,000 ÷ 9 = 10,000 per year.",
+   "difficulty": "easy",
+   "tags": [
+    "depreciation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0020",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The kinked demand curve model of oligopoly is associated with:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Augustin Cournot"
+    },
+    {
+     "id": "B",
+     "text": "Joseph Bertrand"
+    },
+    {
+     "id": "C",
+     "text": "Edward Chamberlin"
+    },
+    {
+     "id": "D",
+     "text": "Paul Sweezy"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Paul Sweezy (1939) used the kinked demand curve to explain price rigidity in oligopoly. Cournot and Bertrand developed quantity and price competition models respectively.",
+   "difficulty": "medium",
+   "tags": [
+    "oligopoly"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0021",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A project requires an initial investment of 50,000 and generates an even annual cash inflow of 12,500. Its payback period is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "4 years"
+    },
+    {
+     "id": "B",
+     "text": "5 years"
+    },
+    {
+     "id": "C",
+     "text": "2.5 years"
+    },
+    {
+     "id": "D",
+     "text": "6.25 years"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Payback period = Initial investment ÷ Annual cash inflow = 50,000 ÷ 12,500 = 4 years.",
+   "difficulty": "easy",
+   "tags": [
+    "capital budgeting"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0022",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "According to Modigliani-Miller Proposition I (without taxes), the value of a firm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Rises continuously with debt"
+    },
+    {
+     "id": "B",
+     "text": "Is independent of its capital structure"
+    },
+    {
+     "id": "C",
+     "text": "Is maximised at 50% debt"
+    },
+    {
+     "id": "D",
+     "text": "Falls continuously with debt"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "In perfect capital markets without taxes, MM Proposition I states that firm value depends on its operating cash flows and risk, not on how it is financed.",
+   "difficulty": "medium",
+   "tags": [
+    "capital structure"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0023",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The median of the observations 3, 7, 9, 12, 15, 18 is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "10.5"
+    },
+    {
+     "id": "D",
+     "text": "10.67"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "With an even number (6) of ordered observations, the median is the average of the 3rd and 4th values: (9 + 12) ÷ 2 = 10.5.",
+   "difficulty": "easy",
+   "tags": [
+    "central tendency"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0024",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A Type I error occurs when a researcher:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Accepts a false null hypothesis"
+    },
+    {
+     "id": "B",
+     "text": "Rejects a false null hypothesis"
+    },
+    {
+     "id": "C",
+     "text": "Accepts a true null hypothesis"
+    },
+    {
+     "id": "D",
+     "text": "Rejects a true null hypothesis"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "A Type I error is rejecting H0 when it is true; its probability is the significance level α. Failing to reject a false H0 is a Type II error.",
+   "difficulty": "easy",
+   "tags": [
+    "hypothesis testing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0025",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u06",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In Maslow's hierarchy of needs, the highest-level need is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Self-actualisation"
+    },
+    {
+     "id": "B",
+     "text": "Esteem"
+    },
+    {
+     "id": "C",
+     "text": "Safety"
+    },
+    {
+     "id": "D",
+     "text": "Social belonging"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Maslow's hierarchy, from lowest to highest, is physiological, safety, social (belonging), esteem and self-actualisation.",
+   "difficulty": "easy",
+   "tags": [
+    "motivation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0026",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u06",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In Herzberg's two-factor theory, salary is classified as a:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Motivator"
+    },
+    {
+     "id": "B",
+     "text": "Hygiene factor"
+    },
+    {
+     "id": "C",
+     "text": "Self-actualisation need"
+    },
+    {
+     "id": "D",
+     "text": "Growth factor"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Herzberg classified salary, company policy, supervision and working conditions as hygiene factors, which prevent dissatisfaction but do not by themselves motivate. Achievement, recognition and responsibility are motivators.",
+   "difficulty": "medium",
+   "tags": [
+    "motivation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0027",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u07",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The repo rate is the rate at which:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Banks lend to their most creditworthy customers"
+    },
+    {
+     "id": "B",
+     "text": "The RBI borrows from the government"
+    },
+    {
+     "id": "C",
+     "text": "The RBI lends to banks against eligible securities under repurchase agreements"
+    },
+    {
+     "id": "D",
+     "text": "Banks lend to each other without collateral overnight"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Under a repo, the RBI provides funds to banks against eligible government securities with an agreement to reverse the transaction. Uncollateralised inter-bank overnight lending is the call money market.",
+   "difficulty": "easy",
+   "tags": [
+    "monetary policy"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0028",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The 4Ps classification of the marketing mix (product, price, place, promotion) was proposed by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Philip Kotler"
+    },
+    {
+     "id": "B",
+     "text": "Neil Borden"
+    },
+    {
+     "id": "C",
+     "text": "Peter Drucker"
+    },
+    {
+     "id": "D",
+     "text": "E. Jerome McCarthy"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "E. Jerome McCarthy proposed the 4Ps in 1960. Neil Borden popularised the broader term marketing mix.",
+   "difficulty": "medium",
+   "tags": [
+    "marketing mix"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0029",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u09",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Under Indian law, an agreement with a minor is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Void ab initio"
+    },
+    {
+     "id": "B",
+     "text": "Voidable at the option of the minor"
+    },
+    {
+     "id": "C",
+     "text": "Valid if the minor benefits"
+    },
+    {
+     "id": "D",
+     "text": "Valid but unenforceable"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "In Mohori Bibee v. Dharmodas Ghose (1903), the Privy Council held that a minor's agreement is void ab initio, since a minor is not competent to contract under Section 11 of the Indian Contract Act, 1872.",
+   "difficulty": "medium",
+   "tags": [
+    "contract act"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0030",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u10",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Reducing tax liability by deliberately concealing income or inflating expenses is called:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tax planning"
+    },
+    {
+     "id": "B",
+     "text": "Tax evasion"
+    },
+    {
+     "id": "C",
+     "text": "Tax avoidance"
+    },
+    {
+     "id": "D",
+     "text": "Tax management"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Tax evasion uses illegal means such as concealment or falsification. Tax planning uses legitimate provisions of the law, and tax avoidance exploits loopholes within the letter of the law.",
+   "difficulty": "easy",
+   "tags": [
+    "tax planning"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0031",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Duchess of Malfi was written by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Christopher Marlowe"
+    },
+    {
+     "id": "B",
+     "text": "Thomas Kyd"
+    },
+    {
+     "id": "C",
+     "text": "John Webster"
+    },
+    {
+     "id": "D",
+     "text": "Ben Jonson"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The Duchess of Malfi (first performed around 1613-1614) is a Jacobean revenge tragedy by John Webster.",
+   "difficulty": "easy",
+   "tags": [
+    "Jacobean drama"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0032",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Look Back in Anger (1956), associated with the 'Angry Young Men', was written by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Harold Pinter"
+    },
+    {
+     "id": "B",
+     "text": "Samuel Beckett"
+    },
+    {
+     "id": "C",
+     "text": "Tom Stoppard"
+    },
+    {
+     "id": "D",
+     "text": "John Osborne"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "John Osborne's Look Back in Anger premiered at the Royal Court Theatre in 1956; its protagonist Jimmy Porter became the emblem of the Angry Young Men.",
+   "difficulty": "easy",
+   "tags": [
+    "modern drama"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0033",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Lyrical Ballads (1798) was a joint publication of:",
+   "options": [
+    {
+     "id": "A",
+     "text": "William Wordsworth and Samuel Taylor Coleridge"
+    },
+    {
+     "id": "B",
+     "text": "Percy Bysshe Shelley and John Keats"
+    },
+    {
+     "id": "C",
+     "text": "William Blake and Robert Burns"
+    },
+    {
+     "id": "D",
+     "text": "Lord Byron and Percy Bysshe Shelley"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Lyrical Ballads, published in 1798 by Wordsworth and Coleridge, is regarded as a landmark of English Romanticism; the Preface was added in the 1800 edition.",
+   "difficulty": "easy",
+   "tags": [
+    "Romantic poetry"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0034",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Waste Land (1922) was written by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "W. B. Yeats"
+    },
+    {
+     "id": "B",
+     "text": "T. S. Eliot"
+    },
+    {
+     "id": "C",
+     "text": "Ezra Pound"
+    },
+    {
+     "id": "D",
+     "text": "W. H. Auden"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "T. S. Eliot published The Waste Land in 1922 and dedicated it to Ezra Pound, who had edited the manuscript.",
+   "difficulty": "easy",
+   "tags": [
+    "modernist poetry"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0035",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u03",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Which novel won the Booker Prize in 1981?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The God of Small Things"
+    },
+    {
+     "id": "B",
+     "text": "The White Tiger"
+    },
+    {
+     "id": "C",
+     "text": "Midnight's Children"
+    },
+    {
+     "id": "D",
+     "text": "A Suitable Boy"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Salman Rushdie's Midnight's Children won the 1981 Booker Prize. The God of Small Things won in 1997 and The White Tiger in 2008; A Suitable Boy did not win the Booker.",
+   "difficulty": "medium",
+   "tags": [
+    "Indian English fiction"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0036",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u03",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Okonkwo is the protagonist of:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A Grain of Wheat"
+    },
+    {
+     "id": "B",
+     "text": "Half of a Yellow Sun"
+    },
+    {
+     "id": "C",
+     "text": "Season of Migration to the North"
+    },
+    {
+     "id": "D",
+     "text": "Things Fall Apart"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Okonkwo is the central character of Chinua Achebe's Things Fall Apart (1958).",
+   "difficulty": "easy",
+   "tags": [
+    "African fiction"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0037",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A Room of One's Own (1929), which argues that a woman needs money and a room of her own to write fiction, is by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Virginia Woolf"
+    },
+    {
+     "id": "B",
+     "text": "Simone de Beauvoir"
+    },
+    {
+     "id": "C",
+     "text": "Mary Wollstonecraft"
+    },
+    {
+     "id": "D",
+     "text": "Elaine Showalter"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Virginia Woolf's extended essay A Room of One's Own grew out of lectures delivered at Cambridge in 1928.",
+   "difficulty": "easy",
+   "tags": [
+    "feminist prose"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0038",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The essay Of Studies, which begins 'Studies serve for delight, for ornament, and for ability', was written by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Charles Lamb"
+    },
+    {
+     "id": "B",
+     "text": "Francis Bacon"
+    },
+    {
+     "id": "C",
+     "text": "Joseph Addison"
+    },
+    {
+     "id": "D",
+     "text": "William Hazlitt"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Of Studies is among the essays of Francis Bacon, first published in the 1597 edition of his Essays.",
+   "difficulty": "easy",
+   "tags": [
+    "essay"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0039",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The distinction between langue and parole was made by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Noam Chomsky"
+    },
+    {
+     "id": "B",
+     "text": "Leonard Bloomfield"
+    },
+    {
+     "id": "C",
+     "text": "Ferdinand de Saussure"
+    },
+    {
+     "id": "D",
+     "text": "Edward Sapir"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "In the Course in General Linguistics (1916), Saussure distinguished langue (the abstract language system) from parole (individual acts of speech).",
+   "difficulty": "easy",
+   "tags": [
+    "linguistics"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0040",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The term 'communicative competence' was introduced by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Noam Chomsky"
+    },
+    {
+     "id": "B",
+     "text": "Stephen Krashen"
+    },
+    {
+     "id": "C",
+     "text": "Michael Halliday"
+    },
+    {
+     "id": "D",
+     "text": "Dell Hymes"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Dell Hymes coined communicative competence in the 1960s and 1970s in response to Chomsky's narrower notion of linguistic competence.",
+   "difficulty": "medium",
+   "tags": [
+    "language teaching"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0041",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u06",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Macaulay's Minute on Indian Education was presented in the year:",
+   "options": [
+    {
+     "id": "A",
+     "text": "1835"
+    },
+    {
+     "id": "B",
+     "text": "1813"
+    },
+    {
+     "id": "C",
+     "text": "1854"
+    },
+    {
+     "id": "D",
+     "text": "1857"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Thomas Babington Macaulay's Minute of 2 February 1835 argued for English-medium education in India. 1813 was the Charter Act and 1854 Wood's Despatch.",
+   "difficulty": "easy",
+   "tags": [
+    "English in India"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0042",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u07",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Centre for Contemporary Cultural Studies at the University of Birmingham was founded in 1964 by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Raymond Williams"
+    },
+    {
+     "id": "B",
+     "text": "Richard Hoggart"
+    },
+    {
+     "id": "C",
+     "text": "Stuart Hall"
+    },
+    {
+     "id": "D",
+     "text": "E. P. Thompson"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Richard Hoggart founded the CCCS in 1964; Stuart Hall later became its director.",
+   "difficulty": "medium",
+   "tags": [
+    "cultural studies"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0043",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u08",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The concept of the 'objective correlative' was put forward by T. S. Eliot in his essay:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tradition and the Individual Talent"
+    },
+    {
+     "id": "B",
+     "text": "The Metaphysical Poets"
+    },
+    {
+     "id": "C",
+     "text": "Hamlet and His Problems"
+    },
+    {
+     "id": "D",
+     "text": "The Function of Criticism"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Eliot introduced the objective correlative in Hamlet and His Problems (1919).",
+   "difficulty": "medium",
+   "tags": [
+    "criticism"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0044",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u09",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Orientalism (1978), a foundational text of postcolonial theory, was written by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Homi K. Bhabha"
+    },
+    {
+     "id": "B",
+     "text": "Gayatri Chakravorty Spivak"
+    },
+    {
+     "id": "C",
+     "text": "Frantz Fanon"
+    },
+    {
+     "id": "D",
+     "text": "Edward Said"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Edward Said's Orientalism (1978) analyses how Western discourse constructed the Orient.",
+   "difficulty": "easy",
+   "tags": [
+    "postcolonial theory"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0045",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-030",
+   "unitId": "ugc-p2-030-u10",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "For a research paper analysing Charles Dickens's Bleak House, which of the following is a primary source?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The text of Bleak House itself"
+    },
+    {
+     "id": "B",
+     "text": "A journal article interpreting the novel"
+    },
+    {
+     "id": "C",
+     "text": "A biography of Dickens published in 2010"
+    },
+    {
+     "id": "D",
+     "text": "An encyclopaedia entry on Victorian fiction"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "A primary source is the original work being studied. Critical articles, later biographies and encyclopaedia entries are secondary or tertiary sources.",
+   "difficulty": "easy",
+   "tags": [
+    "research methods"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0046",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The number of edges in a complete graph with 6 vertices (K6) is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "A complete graph Kn has n(n - 1) ÷ 2 edges. For n = 6: 6 × 5 ÷ 2 = 15.",
+   "difficulty": "easy",
+   "tags": [
+    "graph theory"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0047",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u01",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "If a linear programming problem has an optimal solution, at least one optimal solution occurs at:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The centroid of the feasible region"
+    },
+    {
+     "id": "B",
+     "text": "Any interior point of the feasible region"
+    },
+    {
+     "id": "C",
+     "text": "A corner point (vertex) of the feasible region"
+    },
+    {
+     "id": "D",
+     "text": "The origin in every case"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The fundamental theorem of linear programming states that if an optimum exists, it is attained at an extreme point (vertex) of the convex feasible region.",
+   "difficulty": "easy",
+   "tags": [
+    "linear programming"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0048",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In 8-bit two's complement representation, -5 is written as:",
+   "options": [
+    {
+     "id": "A",
+     "text": "10000101"
+    },
+    {
+     "id": "B",
+     "text": "11111010"
+    },
+    {
+     "id": "C",
+     "text": "00000101"
+    },
+    {
+     "id": "D",
+     "text": "11111011"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "+5 is 00000101. Inverting gives 11111010 (one's complement) and adding 1 gives 11111011.",
+   "difficulty": "medium",
+   "tags": [
+    "number representation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0049",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u02",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Boolean expression A + AB simplifies to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A"
+    },
+    {
+     "id": "B",
+     "text": "B"
+    },
+    {
+     "id": "C",
+     "text": "AB"
+    },
+    {
+     "id": "D",
+     "text": "A + B"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "By the absorption law, A + AB = A(1 + B) = A.",
+   "difficulty": "easy",
+   "tags": [
+    "Boolean algebra"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0050",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u03",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In the C language, the value of sizeof(char) is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "Implementation-defined, between 1 and 8"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "The C standard defines sizeof(char) to be exactly 1 on every implementation.",
+   "difficulty": "easy",
+   "tags": [
+    "C programming"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0051",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "A relation in 1NF is converted into 2NF by removing:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Transitive dependencies of non-prime attributes"
+    },
+    {
+     "id": "B",
+     "text": "Multivalued dependencies"
+    },
+    {
+     "id": "C",
+     "text": "Partial dependencies of non-prime attributes on a candidate key"
+    },
+    {
+     "id": "D",
+     "text": "Join dependencies"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "2NF requires that no non-prime attribute is partially dependent on any candidate key. Removing transitive dependencies leads to 3NF; multivalued and join dependencies concern 4NF and 5NF.",
+   "difficulty": "medium",
+   "tags": [
+    "normalisation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0052",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u04",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The ACID property that ensures either all operations of a transaction are reflected in the database or none are is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Consistency"
+    },
+    {
+     "id": "B",
+     "text": "Isolation"
+    },
+    {
+     "id": "C",
+     "text": "Durability"
+    },
+    {
+     "id": "D",
+     "text": "Atomicity"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Atomicity is the all-or-nothing property. Durability ensures committed changes persist; isolation ensures concurrent transactions do not interfere.",
+   "difficulty": "easy",
+   "tags": [
+    "transactions"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0053",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Preemption"
+    },
+    {
+     "id": "B",
+     "text": "Mutual exclusion"
+    },
+    {
+     "id": "C",
+     "text": "Hold and wait"
+    },
+    {
+     "id": "D",
+     "text": "Circular wait"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "The Coffman conditions are mutual exclusion, hold and wait, no preemption and circular wait. Allowing preemption breaks one of the conditions.",
+   "difficulty": "medium",
+   "tags": [
+    "deadlock"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0054",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u05",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The Banker's algorithm is used for:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Deadlock detection only"
+    },
+    {
+     "id": "B",
+     "text": "Deadlock avoidance"
+    },
+    {
+     "id": "C",
+     "text": "Page replacement"
+    },
+    {
+     "id": "D",
+     "text": "Disk scheduling"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Dijkstra's Banker's algorithm grants a request only if the system remains in a safe state, thereby avoiding deadlock.",
+   "difficulty": "easy",
+   "tags": [
+    "deadlock"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0055",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u06",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The COCOMO model for software cost estimation was developed by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tom DeMarco"
+    },
+    {
+     "id": "B",
+     "text": "Allan Albrecht"
+    },
+    {
+     "id": "C",
+     "text": "Barry Boehm"
+    },
+    {
+     "id": "D",
+     "text": "Watts Humphrey"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Barry Boehm introduced COCOMO in Software Engineering Economics (1981). Albrecht proposed function point analysis.",
+   "difficulty": "easy",
+   "tags": [
+    "cost estimation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0056",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u07",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The worst-case time complexity of binary search on a sorted array of n elements is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "O(n)"
+    },
+    {
+     "id": "B",
+     "text": "O(n log n)"
+    },
+    {
+     "id": "C",
+     "text": "O(1)"
+    },
+    {
+     "id": "D",
+     "text": "O(log n)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Binary search halves the search space at every step, so at most about log2 n + 1 comparisons are needed.",
+   "difficulty": "easy",
+   "tags": [
+    "searching"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0057",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u07",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "An in-order traversal of a binary search tree visits the keys in:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ascending sorted order"
+    },
+    {
+     "id": "B",
+     "text": "Descending sorted order"
+    },
+    {
+     "id": "C",
+     "text": "Level-by-level order"
+    },
+    {
+     "id": "D",
+     "text": "Random order"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "In a BST all keys in the left subtree are smaller and all in the right subtree are larger, so left-root-right traversal yields ascending order.",
+   "difficulty": "easy",
+   "tags": [
+    "trees"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0058",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u08",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The language L = { a^n b^n : n ≥ 0 } is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Regular"
+    },
+    {
+     "id": "B",
+     "text": "Context-free but not regular"
+    },
+    {
+     "id": "C",
+     "text": "Not context-free"
+    },
+    {
+     "id": "D",
+     "text": "Finite"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "A pushdown automaton (or the grammar S → aSb | ε) generates L, but the pumping lemma for regular languages shows no finite automaton can accept it.",
+   "difficulty": "medium",
+   "tags": [
+    "formal languages"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0059",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u09",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "The length of an IPv6 address is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "32 bits"
+    },
+    {
+     "id": "B",
+     "text": "64 bits"
+    },
+    {
+     "id": "C",
+     "text": "128 bits"
+    },
+    {
+     "id": "D",
+     "text": "48 bits"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "IPv6 addresses are 128 bits long, compared to 32 bits for IPv4. 48 bits is the length of a MAC address.",
+   "difficulty": "easy",
+   "tags": [
+    "networking"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "ugc-p2-practice-0060",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-087",
+   "unitId": "ugc-p2-087-u10",
+   "chapterId": null,
+   "topicId": null,
+   "type": "mcq",
+   "text": "In the A-star (A star) search algorithm, the evaluation function f(n) is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "g(n) only"
+    },
+    {
+     "id": "B",
+     "text": "h(n) only"
+    },
+    {
+     "id": "C",
+     "text": "g(n) × h(n)"
+    },
+    {
+     "id": "D",
+     "text": "g(n) + h(n)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "A-star combines the path cost so far, g(n), with the heuristic estimate to the goal, h(n). Using h(n) alone gives greedy best-first search; using g(n) alone gives uniform-cost search.",
+   "difficulty": "easy",
+   "tags": [
+    "search"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  }
+ ]
+}

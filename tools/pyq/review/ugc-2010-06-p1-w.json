@@ -1,0 +1,1507 @@
+{
+ "paperId": "ugc-2010-06-p1-w",
+ "reviewedPages": "3-19",
+ "reviewer": "Claude (AI) — checked against official PDF",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which one of the following is the most important quality of a good teacher ?",
+   "options": [
+    "Punctuality and sincerity",
+    "Content mastery",
+    "Content mastery and reactive",
+    "Content mastery and sociable"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "medium",
+   "explanation": "A good teacher needs thorough command of the subject and also the ability to relate well with students, colleagues and the community. 'Content mastery and sociable' combines both, whereas content mastery alone ignores the interpersonal side of teaching. The question is subjective, so this suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 2,
+   "text": "The primary responsibility for the teacher's adjustment lies with",
+   "options": [
+    "The children",
+    "The principal",
+    "The teacher himself",
+    "The community"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "Adjustment is a personal process: although the principal, students and community can help, it is primarily the teacher who must adapt to the institution, students and work conditions.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 3,
+   "text": "As per the NCTE norms, what should be the staff strength for a unit of 100 students at B.Ed. level ?",
+   "options": [
+    "1 + 7",
+    "1 + 9",
+    "1 + 10",
+    "1 + 5"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "hard",
+   "explanation": "Under the NCTE norms in force at the time (2009 regulations), a basic B.Ed. unit of 100 students required one Principal/Head and seven lecturers, i.e. 1 + 7 teaching staff. NCTE norms have since been revised, so this answer applies to the period of the exam.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 4,
+   "text": "Research has shown that the most frequent symptom of nervous instability among teachers is",
+   "options": [
+    "Digestive upsets",
+    "Explosive behaviour",
+    "Fatigue",
+    "Worry"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "hard",
+   "explanation": "Studies of teacher mental health commonly identify worry and anxiety as the most common sign of nervous instability among teachers. Fatigue and digestive upsets are physical after-effects and explosive behaviour is less frequent. This is based on older research findings and the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 5,
+   "text": "Which one of the following statements is correct ?",
+   "options": [
+    "Syllabus is an annexure to the curriculum.",
+    "Curriculum is the same in all educational institutions.",
+    "Curriculum includes both formal, and informal education.",
+    "Curriculum does not include methods of evaluation."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c01-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c01",
+   "difficulty": "medium",
+   "explanation": "Curriculum is the total of experiences a learner has under the guidance of the institution, both inside and outside the classroom, so it covers formal as well as informal education. It includes objectives, content, methods and evaluation, and it differs between institutions; the syllabus is a part of the curriculum, not an annexure.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 6,
+   "text": "A successful teacher is one who is",
+   "options": [
+    "Compassionate and disciplinarian",
+    "Quite and reactive",
+    "Tolerant and dominating",
+    "Passive and active"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u01-c03-t01",
+   "unitId": "ugc-p1-u01",
+   "chapterId": "ugc-p1-u01-c03",
+   "difficulty": "easy",
+   "explanation": "A successful teacher balances care and empathy for students with firmness in maintaining order, i.e. is compassionate as well as a disciplinarian. 'Dominating' and 'passive' are undesirable traits, and 'passive and active' is self-contradictory.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 7,
+   "text": "The problem raised in the passage reflects on",
+   "options": [
+    "thought process",
+    "human behaviour",
+    "cultural perceptions",
+    "professional opinion"
+   ],
+   "passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage opens by saying that the phrase 'What is it like?' stands for a fundamental thought process, and goes on to discuss how we observe, form mental images and concepts. Cultural perceptions and professional opinion are only aspects mentioned within that discussion.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 8,
+   "text": "According to the passage, human beings have mostly in mind",
+   "options": [
+    "Observation of things",
+    "Preparation of mental images",
+    "Expression through language",
+    "To gain knowledge"
+   ],
+   "passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage stresses that what people observe is shaped by the abstract images and models developed in the human mind, and that words symbolise mental images of classes of things. The mind is thus mainly occupied with forming mental images. Other options are related but less central; the stem is vaguely worded.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 9,
+   "text": "Concept means",
+   "options": [
+    "A mental image",
+    "A reality",
+    "An idea expressed in language form",
+    "All the above"
+   ],
+   "passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage defines it directly: 'the mental image is described as a concept'. Reality is linked to percepts, not concepts.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 10,
+   "text": "The relation of Percept to Concept is",
+   "options": [
+    "Positive",
+    "Negative",
+    "Reflective",
+    "Absolute"
+   ],
+   "passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "medium",
+   "explanation": "The passage says that what people perceive 'is a reflection of these preconceptions' (mental images), and that concepts themselves come from earlier percepts. The relation is therefore reflective; the passage explicitly says it is not simple or absolute.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 11,
+   "text": "In the passage, the earth is taken as",
+   "options": [
+    "The Globe",
+    "The Human Habitat",
+    "A Celestial Body",
+    "A Planet"
+   ],
+   "passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage refers to 'knowledge about the face of the earth as the human habitat'. The earth is never discussed as a globe, planet or celestial body.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 12,
+   "text": "Percept means",
+   "options": [
+    "Direct observation through the senses",
+    "A conceived idea",
+    "Ends of a spectrum",
+    "An abstract image"
+   ],
+   "passage": "The phrase \"What is it like ?\" stands for a fundamental thought process. How does one go about observing and reporting on things and events that occupy segments of earth space ? Of all the infinite variety of phenomena on the face of the earth, how does one decide what phenomena to observe ? There is no such thing as a complete description of the earth or any part of it, for every microscopic point on the earth's surface differs from every other such point. Experience shows that the things observed are already familiar, because they are like phenomena that occur at home or because they resemble the abstract images and models developed in the human mind.\nHow are abstract images formed ? Humans alone among the animals possess language; their words symbolize not only specific things but also mental images of classes of things. People can remember what they have seen or experienced because they attach a word symbol to them.\nDuring the long record of our efforts to gain more and more knowledge about the face of the earth as the human habitat, there has been a continuing interplay between things and events. The direct observation through the senses is described as a percept; the mental image is described as a concept. Percepts are what some people describe as reality, in contrast to mental images, which are theoretical, implying that they are not real.\nThe relation of Percept to Concept is not as simple as the definition implies. It is now quite clear that people of different cultures or even individuals in the same culture develop different mental images of reality and what they perceive is a reflection of these preconceptions. The direct observation of things and events on the face of the earth is so clearly a function of the mental images of the mind of the observer that the whole idea of reality must be reconsidered.\nConcepts determine what the observer perceives, yet concepts are derived from the generalizations of previous percepts. What happens is that the educated observer is taught to accept a set of concepts and then sharpens or changes these concepts during a professional career. In any one field of scholarship, professional opinion at one time determines what concepts and procedures are acceptable, and these form a kind of model of scholarly behaviour.",
+   "figure": false,
+   "type": "comprehension",
+   "topicId": "ugc-p1-u03-c01-t01",
+   "unitId": "ugc-p1-u03",
+   "chapterId": "ugc-p1-u03-c01",
+   "difficulty": "easy",
+   "explanation": "The passage states: 'The direct observation through the senses is described as a percept.' An abstract or mental image is a concept, not a percept.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 13,
+   "text": "Action research means",
+   "options": [
+    "A longitudinal research",
+    "An applied research",
+    "A research initiated to solve an immediate problem",
+    "A research with socio-economic objective"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "Action research is undertaken by practitioners to solve an immediate, practical problem in their own situation and improve practice. It is short-term rather than longitudinal; it is applied in nature, but its defining feature is solving an immediate problem.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 14,
+   "text": "Research is",
+   "options": [
+    "Searching again and again",
+    "Finding solution to any problem",
+    "Working in a scientific way to search for truth of any problem",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "easy",
+   "explanation": "Research is a systematic, scientific inquiry aimed at discovering truth or new knowledge about a problem. 'Searching again and again' is only the literal meaning of the word 're-search', and finding a solution by any means is not necessarily research.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 15,
+   "text": "A common test in research demands much priority on",
+   "options": [
+    "Reliability",
+    "Useability",
+    "Objectivity",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "medium",
+   "explanation": "A good research tool or test must be reliable (consistent), objective (free from scorer bias) and usable (practical to administer, score and interpret), along with being valid. Since all three are required, (D) is correct.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 16,
+   "text": "Which of the following is the first step in starting the research process ?",
+   "options": [
+    "Searching sources of information to locate problem.",
+    "Survey of related literature",
+    "Identification of problem",
+    "Searching for solutions to the problem"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c03-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c03",
+   "difficulty": "easy",
+   "explanation": "The research process begins with identifying (and then defining) the problem; the literature review, hypotheses, data collection and analysis follow. Searching sources may help to find a problem, but identification of the problem is the recognised first step.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 17,
+   "text": "If a researcher conducts a research on finding out which administrative style contributes more to institutional effectiveness ? This will be an example of",
+   "options": [
+    "Basic Research",
+    "Action Research",
+    "Applied Research",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c01-t01",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c01",
+   "difficulty": "medium",
+   "explanation": "Studying which administrative style improves institutional effectiveness applies existing theory to a practical field problem with general implications, which is applied research. Basic research aims at theory building, and action research would be a practitioner solving an immediate problem in their own institution.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 18,
+   "text": "Normal Probability Curve should be",
+   "options": [
+    "Positively skewed",
+    "Negatively skewed",
+    "Leptokurtic skewed",
+    "Zero skewed"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u02-c02-t02",
+   "unitId": "ugc-p1-u02",
+   "chapterId": "ugc-p1-u02-c02",
+   "difficulty": "easy",
+   "explanation": "The normal curve is perfectly symmetrical, with mean, median and mode coinciding, so its skewness is zero. It is mesokurtic, not leptokurtic.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 19,
+   "text": "In communication, a major barrier to reception of messages is",
+   "options": [
+    "audience attitude",
+    "audience knowledge",
+    "audience education",
+    "audience income"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c03-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c03",
+   "difficulty": "easy",
+   "explanation": "The receiver's attitude (prejudices, selective attention and perception) strongly decides whether a message is accepted, and is a major psychological barrier. Income or education are not themselves barriers to receiving messages.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 20,
+   "text": "Post-modernism is associated with",
+   "options": [
+    "newspapers",
+    "magazines",
+    "radio",
+    "television"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "medium",
+   "explanation": "Post-modern media theory (e.g. Baudrillard's ideas of simulation and hyper-reality) is closely tied to television and its image-based, fragmented flow of content. Print media and radio are associated with earlier, modern forms of communication.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 21,
+   "text": "Didactic communication is",
+   "options": [
+    "intra-personal",
+    "inter-personal",
+    "organisational",
+    "relational"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "hard",
+   "explanation": "Didactic communication is instructive communication, such as a teacher teaching students; it takes place between persons, so it is a form of inter-personal communication. It is not communication within oneself (intra-personal). Sources differ on this classification, so the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 22,
+   "text": "In communication, the language is",
+   "options": [
+    "the non-verbal code",
+    "the verbal code",
+    "the symbolic code",
+    "the iconic code"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u04-c02-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c02",
+   "difficulty": "easy",
+   "explanation": "Language uses words, spoken or written, so it is the verbal code of communication. Gestures, facial expressions and images form non-verbal and iconic codes.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 23,
+   "text": "Identify the correct sequence of the following :",
+   "options": [
+    "Source, channel, message, receiver",
+    "Source, receiver, channel, message",
+    "Source, message, receiver, channel",
+    "Source, message, channel, receiver"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u04-c01-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c01",
+   "difficulty": "easy",
+   "explanation": "In the basic (Berlo SMCR) model, the source creates a message, sends it through a channel, and it reaches the receiver: Source, Message, Channel, Receiver.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 24,
+   "text": "Assertion (A) : Mass media promote a culture of violence in the society.\nReason (R) : Because violence sells in the market as people themselves are violent in character.",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "Both (A) and (R) are false."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u04-c04-t01",
+   "unitId": "ugc-p1-u04",
+   "chapterId": "ugc-p1-u04-c04",
+   "difficulty": "medium",
+   "explanation": "It is widely argued that mass media, through repeated portrayal of violence, promote a culture of violence, so (A) is accepted as true. The claim that people are by nature violent in character is a sweeping generalisation, so (R) is treated as false. Some sources keep (A) as the answer, so the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 25,
+   "text": "When an error of 1% is made in the length of a square, the percentage error in the area of a square will be",
+   "options": [
+    "0",
+    "1/2",
+    "1",
+    "2"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c03-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c03",
+   "difficulty": "easy",
+   "explanation": "Area of a square = side², so a 1% error in the side gives (1.01)² = 1.0201, an error of about 2% (2.01%) in the area.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 26,
+   "text": "On January 12, 1980, it was a Saturday. The day of the week on January 12, 1979 was",
+   "options": [
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c01-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c01",
+   "difficulty": "easy",
+   "explanation": "From 12 January 1979 to 12 January 1980 there are 365 days (the period does not include 29 February 1980), which is 52 weeks + 1 day. So 12 January 1979 was one day before Saturday, i.e. Friday.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 27,
+   "text": "If water is called food, food is called tree, tree is called earth, earth is called world, which of the following grows a fruit ?",
+   "options": [
+    "Water",
+    "Tree",
+    "World",
+    "Earth"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "A fruit grows on a tree, and in this code a tree is called 'earth'. So the answer is Earth; 'Tree' in the options is the code name for food.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 28,
+   "text": "E is the son of A, D is the son of B, E is married to C, C is the daughter of B. How is D related to E ?",
+   "options": [
+    "Brother",
+    "Uncle",
+    "Father-in-law",
+    "Brother-in-law"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "D and C are both children of B, so D is C's brother. Since E is married to C, D is the brother of E's wife, i.e. E's brother-in-law.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 29,
+   "text": "If INSURANCE is coded as ECNARUSNI, how HINDRANCE will be coded ?",
+   "options": [
+    "CADNIHWCE",
+    "HANODEINR",
+    "AENIRHDCN",
+    "ECNARDNIH"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u05-c02-t02",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "ECNARUSNI is INSURANCE written backwards. Writing HINDRANCE backwards gives ECNARDNIH.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 30,
+   "text": "Find the next number in the following series :\n2, 5, 10, 17, 26, 37, 50, ?",
+   "options": [
+    "63",
+    "65",
+    "67",
+    "69"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "sequence",
+   "topicId": "ugc-p1-u05-c02-t01",
+   "unitId": "ugc-p1-u05",
+   "chapterId": "ugc-p1-u05-c02",
+   "difficulty": "easy",
+   "explanation": "The differences are 3, 5, 7, 9, 11, 13, so the next difference is 15: 50 + 15 = 65. Equivalently, the terms are n² + 1 (1+1, 4+1, 9+1, ..., 64+1).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 31,
+   "text": "Which of the following is an example of circular argument ?",
+   "options": [
+    "God created man in his image and man created God in his own image.",
+    "God is the source of a scripture and the scripture is the source of our knowledge of God.",
+    "Some of the Indians are great because India is great.",
+    "Rama is great because he is Rama."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "hard",
+   "explanation": "A circular argument uses its conclusion as a premise: in (B) the scripture is trusted because it comes from God, while our knowledge of God comes only from the scripture, so the reasoning goes round in a circle. (C) is a fallacy of division, and (D) is closer to a bare tautology. Some keys treat (D) as the circular case, so the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 32,
+   "text": "Lakshmana is a morally good person because",
+   "options": [
+    "he is religious",
+    "he is educated",
+    "he is rich",
+    "he is rational"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c01-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c01",
+   "difficulty": "medium",
+   "explanation": "In ethical theory (e.g. Kant), moral goodness is grounded in rationality, i.e. the ability to act on reasoned principles. Being religious, educated or rich does not by itself make a person morally good.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 33,
+   "text": "Two statements I and II given below are followed by two conclusions (a) and (b). Supposing the statements are true, which of the following conclusions can logically follow ?\nI. Some religious people are morally good.\nII. Some religious people are rational.\nConclusions :\n(a) Rationally religious people are good morally.\n(b) Non-rational religious persons are not morally good.",
+   "options": [
+    "Only (a) follows.",
+    "Only (b) follows.",
+    "Both (a) and (b) follow.",
+    "Neither (a) nor (b) follows."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "medium",
+   "explanation": "Both premises are particular ('some'), and from two particular premises no conclusion follows. The religious people who are rational may or may not be the ones who are morally good, so neither (a) nor (b) can be drawn.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 34,
+   "text": "Certainty is",
+   "options": [
+    "an objective fact",
+    "emotionally satisfying",
+    "logical",
+    "ontological"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u06-c02-t01",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c02",
+   "difficulty": "hard",
+   "explanation": "In logic, certainty belongs to conclusions that follow necessarily from premises, as in valid deduction; it is a logical property rather than a fact about the world. Being emotionally satisfying is psychological certitude, not certainty. The question is philosophical and keys vary, so confidence is low.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 35,
+   "text": "The region which represents non-Indian scientists who are politicians.",
+   "options": [
+    "f",
+    "d",
+    "a",
+    "c"
+   ],
+   "passage": "Questions from 35 to 36 are based on the following diagram in which there are three intersecting circles I, S and P where circle I stands for Indians, circle S stands for scientists and circle P for politicians. Different regions of the figure are lettered from a to g.\n[Venn diagram — see original page. Regions as drawn: c in I only; e in S only; g in P only; d in I and S only; b in I and P only; f in S and P only; a in all three]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Non-Indian scientists who are politicians lie in both S and P but outside I, which is region f. Region a lies in all three circles, so those people are Indians.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 36,
+   "text": "The region which represents politicians who are Indians as well as scientists.",
+   "options": [
+    "b",
+    "c",
+    "a",
+    "d"
+   ],
+   "passage": "Questions from 35 to 36 are based on the following diagram in which there are three intersecting circles I, S and P where circle I stands for Indians, circle S stands for scientists and circle P for politicians. Different regions of the figure are lettered from a to g.\n[Venn diagram — see original page. Regions as drawn: c in I only; e in S only; g in P only; d in I and S only; b in I and P only; f in S and P only; a in all three]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u06-c03-t02",
+   "unitId": "ugc-p1-u06",
+   "chapterId": "ugc-p1-u06-c03",
+   "difficulty": "easy",
+   "explanation": "Politicians who are Indians and scientists must be in all three circles, the central region a. Region d is Indian scientists who are not politicians, and b is Indian politicians who are not scientists.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 37,
+   "text": "The population of a city is plotted as a function of time (years) in graphic form below :\n[Graph: Population against time t, rising slowly, then steeply, then levelling off below a dashed horizontal line — see original page]\nWhich of the following inference can be drawn from above plot ?",
+   "options": [
+    "The population increases exponentially.",
+    "The population increases in parabolic fashion.",
+    "The population initially increases in a linear fashion and then stabilizes.",
+    "The population initially increases exponentially and then stabilizes."
+   ],
+   "passage": null,
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "easy",
+   "explanation": "The curve is S-shaped (logistic): growth is slow and then accelerates exponentially, and finally the curve flattens towards the dashed limit, i.e. the population stabilises. The early part is curved, not linear, so (C) is wrong, and pure exponential growth (A) would never level off.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 38,
+   "text": "Which product shows the maximum percentage increase in price over the period ?",
+   "options": [
+    "Saw timber",
+    "Plywood",
+    "Log",
+    "None of the above"
+   ],
+   "passage": "In the following chart, the price of logs is shown in per cubic metre and that of Plywood and Saw Timber in per tonnes. Study the chart and answer the following questions 38, 39 and 40.\n[Line chart: Price in Rupees (Y axis, 0 to 21) for years 2000 to 2006 (X axis); lines for Plywood, Saw Timber and Log — see original page]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "medium",
+   "explanation": "Reading the chart, plywood rises from about Rs. 3 (2000) to about Rs. 7 (2006), more than doubling (over 100%). Saw timber rises from just under 10 to about 18 (under 100%), and log only from 18 to 21 (about 17%). So plywood shows the largest percentage increase.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here."
+  },
+  {
+   "number": 39,
+   "text": "What is the maximum percentage increase in price per cubic metre of log ?",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "20"
+   ],
+   "passage": "In the following chart, the price of logs is shown in per cubic metre and that of Plywood and Saw Timber in per tonnes. Study the chart and answer the following questions 38, 39 and 40.\n[Line chart: Price in Rupees (Y axis, 0 to 21) for years 2000 to 2006 (X axis); lines for Plywood, Saw Timber and Log — see original page]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "The log line moves between about Rs. 18 and Rs. 21. The largest rise is from 18 to 21 (2003 to 2004, and also over the whole period), i.e. 3/18 ≈ 16.7%, which is closest to 18. Because the values must be read from an unlabelled chart and 16.7% does not exactly match any option, this suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here. Chart points are not labelled with values; the answer depends on readings from the plotted lines."
+  },
+  {
+   "number": 40,
+   "text": "In which year the prices of two products increased and that of the third increased ?",
+   "options": [
+    "2000",
+    "2002",
+    "2003",
+    "2006"
+   ],
+   "passage": "In the following chart, the price of logs is shown in per cubic metre and that of Plywood and Saw Timber in per tonnes. Study the chart and answer the following questions 38, 39 and 40.\n[Line chart: Price in Rupees (Y axis, 0 to 21) for years 2000 to 2006 (X axis); lines for Plywood, Saw Timber and Log — see original page]",
+   "figure": true,
+   "type": "di",
+   "topicId": "ugc-p1-u07-c02-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c02",
+   "difficulty": "hard",
+   "explanation": "As printed, the question asks for a year in which all three prices rose over the previous year. From the chart, in 2002 plywood, saw timber and log all rose compared with 2001, whereas in 2003 saw timber and log fell and in 2006 the log price stayed level. The wording looks like a misprint (perhaps 'decreased' was intended for the third product, which would point to 2004, not an option), so the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": "The booklet also prints, on page 12, a separate passage with alternative questions 35-40 'For Blind Students Only'; only the main version is recorded here. Stem appears to contain a misprint ('...and that of the third increased'); transcribed as printed."
+  },
+  {
+   "number": 41,
+   "text": "Which one of the following is the oldest Archival source of data in India ?",
+   "options": [
+    "National Sample Surveys",
+    "Agricultural Statistics",
+    "Census",
+    "Vital Statistics"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t01",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "hard",
+   "explanation": "India's census began with the non-synchronous census of 1872 and has been held every ten years since 1881, making it one of the oldest continuous archival data sources. The National Sample Survey started only in 1950. Agricultural and vital statistics were also collected from the late 19th century, so the suggestion is low-confidence.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 42,
+   "text": "In a large random data set following normal distribution, the ratio (%) of number of data points which are in the range of (mean ± standard deviation) to the total number of data points, is",
+   "options": [
+    "~ 50%",
+    "~ 67%",
+    "~ 97%",
+    "~ 47%"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u07-c01-t02",
+   "unitId": "ugc-p1-u07",
+   "chapterId": "ugc-p1-u07-c01",
+   "difficulty": "easy",
+   "explanation": "In a normal distribution about 68.3% of values lie within one standard deviation of the mean (about 95% within two and 99.7% within three). The nearest option is ~67%.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 43,
+   "text": "Which number system is usually followed in a typical 32-bit computer ?",
+   "options": [
+    "2",
+    "8",
+    "10",
+    "16"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "All digital computers, including 32-bit ones, internally work in the binary (base-2) number system; '32-bit' refers to the width of the binary words they process. Octal and hexadecimal are only convenient notations for humans.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 44,
+   "text": "Which one of the following is an example of Operating System ?",
+   "options": [
+    "Microsoft Word",
+    "Microsoft Excel",
+    "Microsoft Access",
+    "Microsoft Windows"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Microsoft Windows is an operating system that manages hardware and runs other programs. Word, Excel and Access are application software (word processor, spreadsheet and database) that run on it.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 45,
+   "text": "Which one of the following represent the binary equivalent of the decimal number 23 ?",
+   "options": [
+    "01011",
+    "10111",
+    "10011",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "23 = 16 + 4 + 2 + 1, i.e. 1×16 + 0×8 + 1×4 + 1×2 + 1×1 = 10111 in binary. 01011 is 11 and 10011 is 19.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 46,
+   "text": "Which one of the following is different from other members ?",
+   "options": [
+    "Google",
+    "Windows",
+    "Linux",
+    "Mac"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Windows, Linux and Mac (OS X) are operating systems, whereas Google is a search engine/company. So Google is the odd one out.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 47,
+   "text": "Where does a computer add and compare its data ?",
+   "options": [
+    "CPU",
+    "Memory",
+    "Hard disk",
+    "Floppy disk"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c01-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c01",
+   "difficulty": "easy",
+   "explanation": "Arithmetic (adding) and logical (comparing) operations are done by the Arithmetic Logic Unit, which is part of the CPU. Memory and disks only store data.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 48,
+   "text": "Computers on an internet are identified by",
+   "options": [
+    "e-mail address",
+    "street address",
+    "IP address",
+    "None of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c02-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c02",
+   "difficulty": "easy",
+   "explanation": "Every device on the Internet is identified by a unique numerical Internet Protocol (IP) address. E-mail addresses identify mailboxes of users, not computers.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 49,
+   "text": "The Right to Information Act, 2005 makes the provision of",
+   "options": [
+    "Dissemination of all types of information by all Public authorities to any person.",
+    "Establishment of Central, State and District Level Information Commissions as an appellate body.",
+    "Transparency and accountability in Public authorities.",
+    "All of the above"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u08-c04-t01",
+   "unitId": "ugc-p1-u08",
+   "chapterId": "ugc-p1-u08-c04",
+   "difficulty": "medium",
+   "explanation": "The RTI Act's stated purpose is to promote transparency and accountability in the working of every public authority. It does not require disclosure of all types of information (Sections 8 and 9 contain exemptions), and it creates only Central and State Information Commissions, not district-level ones, so (A), (B) and therefore (D) are wrong.",
+   "suggestedAnswer": [
+    "C"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 50,
+   "text": "Which type of natural hazards cause maximum damage to property and lives ?",
+   "options": [
+    "Hydrological",
+    "Hydro-meteorological",
+    "Geological",
+    "Geo-chemical"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c05-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c05",
+   "difficulty": "medium",
+   "explanation": "Hydro-meteorological hazards (floods, cyclones, storms, droughts and the like) account for the majority of disasters and of total losses of life and property worldwide. Geological hazards such as earthquakes can be very destructive individually but are less frequent overall.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 51,
+   "text": "Dioxins are produced from",
+   "options": [
+    "Wastelands",
+    "Power plants",
+    "Sugar factories",
+    "Combustion of plastics"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t03",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Dioxins are highly toxic chlorinated compounds formed mainly when chlorine-containing materials such as PVC plastics are burnt, e.g. in open burning or waste incineration.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 52,
+   "text": "The slogan \"A tree for each child\" was coined for",
+   "options": [
+    "Social forestry programme",
+    "Clean Air programme",
+    "Soil conservation programme",
+    "Environmental protection programme"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "medium",
+   "explanation": "Social forestry promotes tree planting by communities and individuals, including schoolchildren, on common and private land, and the slogan 'A tree for each child' was associated with this programme. The slogan is not linked specifically to clean-air or soil conservation schemes. The attribution is not certain, so confidence is low.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 53,
+   "text": "The main constituents of biogas are",
+   "options": [
+    "Methane and Carbon di-oxide",
+    "Methane and Nitric oxide",
+    "Methane, Hydrogen and Nitric oxide",
+    "Methane and Sulphur di-oxide"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c04-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c04",
+   "difficulty": "easy",
+   "explanation": "Biogas, produced by anaerobic digestion of organic matter, consists mainly of methane (about 50-70%) and carbon dioxide (about 30-40%), with traces of hydrogen sulphide and other gases.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 54,
+   "text": "Assertion (A) : In the world as a whole, the environment has degraded during past several decades.\nReason (R) : The population of the world has been growing significantly.",
+   "options": [
+    "(A) is correct, (R) is correct and (R) is the correct explanation of (A).",
+    "(A) is correct, (R) is correct and (R) is not the correct explanation of (A).",
+    "(A) is correct, but (R) is false.",
+    "(A) is false, but (R) is correct."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "assertion-reason",
+   "topicId": "ugc-p1-u09-c02-t01",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c02",
+   "difficulty": "medium",
+   "explanation": "Global environmental degradation over recent decades is well documented, and world population has grown rapidly. Population growth raises demand for resources, land, energy and waste disposal, so it is commonly accepted as a correct explanation. Some argue that consumption patterns and technology matter more than numbers alone, which would favour (B), so confidence is low.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "low",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 55,
+   "text": "Climate change has implications for\n1. soil moisture\n2. forest fires\n3. biodiversity\n4. ground water\nIdentify the correct combination according to the code :\nCodes :",
+   "options": [
+    "1 and 3",
+    "1, 2 and 3",
+    "1, 3 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u09-c03-t02",
+   "unitId": "ugc-p1-u09",
+   "chapterId": "ugc-p1-u09-c03",
+   "difficulty": "easy",
+   "explanation": "Rising temperatures and changing rainfall alter soil moisture and groundwater recharge, increase the frequency of forest fires, and threaten biodiversity by shifting habitats. All four are affected.",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 56,
+   "text": "The accreditation process by National Assessment and Accreditation Council (NAAC) differs from that of National Board of Accreditation (NBA) in terms of",
+   "options": [
+    "Disciplines covered by both being the same, there is duplication of efforts.",
+    "One has institutional grading approach and the other has programme grading approach.",
+    "Once get accredited by NBA or NAAC, the institution is free from renewal of grading, which is not a progressive decision.",
+    "This accreditation amounts to approval of minimum standards in the quality of education in the institution concerned."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "easy",
+   "explanation": "NAAC accredits whole institutions (universities and colleges), whereas NBA accredits individual programmes, mainly in technical and professional education. Accreditation by both is time-bound and must be renewed, so (C) is wrong.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 57,
+   "text": "Which option is not correct ?",
+   "options": [
+    "Most of the educational institutions of National repute in scientific and technical sphere fall under 64th entry of Union list.",
+    "Education, in general, is the subject of concurrent list since 42nd Constitutional Amendment Act 1976.",
+    "Central Advisory Board on Education (CABE) was first established in 1920.",
+    "India had implemented the right to Free and Compulsory Primary Education in 2002 through 86th Constitutional Amendment."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "hard",
+   "explanation": "The 86th Amendment (2002) inserted Article 21A, but the right to free and compulsory education was actually brought into force only from 1 April 2010 with the RTE Act, 2009, so (D) is not correct. Entry 64 of the Union List covers scientific/technical institutions declared of national importance, the 42nd Amendment moved education to the Concurrent List, and CABE was first set up in 1920 (revived in 1935).",
+   "suggestedAnswer": [
+    "D"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 58,
+   "text": "Which statement is not correct about the \"National Education Day\" of India ?",
+   "options": [
+    "It is celebrated on 5th September every year.",
+    "It is celebrated on 11th November every year.",
+    "It is celebrated in the memory of India's first Union Minister of Education, Dr. Abul Kalam Azad.",
+    "It is being celebrated since 2008."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c02-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c02",
+   "difficulty": "easy",
+   "explanation": "National Education Day is observed on 11 November, the birth anniversary of Maulana Abul Kalam Azad, India's first Education Minister, and has been celebrated since 2008. 5 September (Dr S. Radhakrishnan's birthday) is Teachers' Day, so (A) is the incorrect statement.",
+   "suggestedAnswer": [
+    "A"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 59,
+   "text": "Match List-I with List-II and select the correct answer from the codes given below :\nList-I (Articles of the Constitution) | List-II (Institutions)\n(a) Article 280 | (i) Administrative Tribunals\n(b) Article 324 | (ii) Election Commission of India\n(c) Article 323 | (iii) Finance Commission at Union level\n(d) Article 315 | (iv) Union Public Service Commission\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(i) (ii) (iii) (iv)",
+    "(iii) (ii) (i) (iv)",
+    "(ii) (iii) (iv) (i)",
+    "(ii) (iv) (iii) (i)"
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "match",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Article 280 provides for the Finance Commission, Article 324 for the Election Commission, Article 315 for Public Service Commissions including UPSC, and Part XIV-A (Article 323A/323B) for administrative tribunals. This gives (iii), (ii), (i), (iv), i.e. code (B).",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "high",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  },
+  {
+   "number": 60,
+   "text": "Deemed Universities declared by UGC under Section 3 of the UGC Act 1956, are not permitted to",
+   "options": [
+    "offer programmes in higher education and issue degrees.",
+    "give affiliation to any institute of higher education.",
+    "open off-campus and off-shore campus anywhere in the country and overseas respectively without the permission of the UGC.",
+    "offer distance education programmes without the approval of the Distance Education Council."
+   ],
+   "passage": null,
+   "figure": false,
+   "type": "mcq",
+   "topicId": "ugc-p1-u10-c05-t01",
+   "unitId": "ugc-p1-u10",
+   "chapterId": "ugc-p1-u10-c05",
+   "difficulty": "medium",
+   "explanation": "Deemed-to-be universities can run their own programmes and award degrees, but they are unitary institutions and cannot affiliate colleges or institutions. Options (C) and (D) also describe things that need prior approval, but affiliation is something they cannot do at all, so (B) is the intended answer.",
+   "suggestedAnswer": [
+    "B"
+   ],
+   "suggestedConfidence": "medium",
+   "keyConcern": null,
+   "verified": true,
+   "reviewNotes": null
+  }
+ ]
+}

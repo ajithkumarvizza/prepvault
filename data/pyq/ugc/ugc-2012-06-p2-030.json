@@ -1,0 +1,2829 @@
+{
+"paperId": "ugc-2012-06-p2-030",
+"catalog": {
+"id": "ugc-2012-06-p2-030",
+"examId": "ugc-net",
+"cycleId": "ugc-2012-06",
+"cycle": "June 2012",
+"year": 2012,
+"month": 6,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "30",
+"subjectName": "English",
+"subjectId": "ugc-p2-030",
+"set": null,
+"otherSets": [],
+"language": "As published (most subjects English & Hindi; language papers in that language)",
+"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+"sourceUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_june2012.php",
+"answerKeyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2012.php",
+"answerKeyStatus": "official-final-revised",
+"availability": "official-paper-available",
+"importStatus": "not-imported",
+"verificationStatus": "not-verified",
+"materialType": "official-original",
+"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+},
+"info": {
+"questions": 50,
+"maxMarks": 100,
+"durationMin": 75
+},
+"parseMode": "columns",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2012-06-p2-030-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "To refer to the unresolvable difficulties a text may open up, Derrida makes use of the term :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "aporia"
+},
+{
+"id": "B",
+"label": "B",
+"text": "difference"
+},
+{
+"id": "C",
+"label": "C",
+"text": "erasure"
+},
+{
+"id": "D",
+"label": "D",
+"text": "supplement"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.1",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In deconstruction, 'aporia' (Greek for an impassable path) names the undecidable impasse or self-contradiction a text opens up, which cannot be resolved. Différance, sous rature (erasure) and the supplement are other Derridean terms, but they describe deferral of meaning, writing under erasure and the logic of addition/substitution respectively.",
+"unitId": "ugc-p2-030-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Who, among the following English playwrights, scripted the film Shakespeare in Love ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Harold Pinter"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Alan Bennett"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Caryl Churchill"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Tom Stoppard"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.2",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The screenplay of Shakespeare in Love (1998) was written by Marc Norman and Tom Stoppard, and won the Academy Award for Best Original Screenplay. Pinter, Bennett and Churchill did not write it.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "sequence",
+"text": "Arrange the following in the chronological order :\n1. Mary Wollstonecraft’s Vindication of the Rights of Women\n2. Lyrical Ballads\n3. French Revolution\n4. Percy’s Reliques of Ancient English Poetry",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "4, 3, 1, 2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "3, 2, 1, 2"
+},
+{
+"id": "C",
+"label": "C",
+"text": "1, 2, 4, 3"
+},
+{
+"id": "D",
+"label": "D",
+"text": "2, 1, 3, 4"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.3",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Percy’s Reliques appeared in 1765, the French Revolution began in 1789, Wollstonecraft’s A Vindication of the Rights of Woman was published in 1792 and Lyrical Ballads in 1798. Hence the order is 4, 3, 1, 2.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser missed the options and merged item 4 into Q4; restored from PDF."
+},
+{
+"id": "ugc-2012-06-p2-030-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following employs a narrative structure in which the main action is relayed at second hand through an enclosing frame story ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Sons and Lovers"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ulysses"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Power and the Glory"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Heart of Darkness"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.4",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Conrad’s Heart of Darkness, an unnamed narrator aboard the Nellie reports Marlow’s tale of his Congo journey, so the main action reaches the reader at second hand through a frame narrative. The other novels do not use an enclosing frame story.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser had merged Q3's last item and options into this stem; corrected."
+},
+{
+"id": "ugc-2012-06-p2-030-q005",
+"number": 5,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "The Irish Dramatic Movement was heralded by such figures as",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "W. B. Yeats, Lady Gregory and Edward Martyn"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Jonathan Swift and his contemporaries"
+},
+{
+"id": "C",
+"label": "C",
+"text": "H. Drummond, Edward Irving and John Ervine"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Oscar Wilde and his contemporaries"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.5",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Irish Literary Theatre (1899), which grew into the Abbey Theatre, was founded by W. B. Yeats, Lady Gregory and Edward Martyn (with George Moore), launching the Irish Dramatic Movement.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser dropped 'and his' from options B and D; corrected."
+},
+{
+"id": "ugc-2012-06-p2-030-q006",
+"number": 6,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which poem by Chaucer was written on the death of Blanche, Wife of John of Gaunt ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Troilus and Criseyde"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The House of Fame"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Book of Duchess"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Legend of Good Women"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.6",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Book of the Duchess, an early dream-vision elegy, commemorates Blanche of Lancaster, wife of John of Gaunt, who died in 1368. The other works are not elegies for Blanche.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q007",
+"number": 7,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "The Tragedy of Ferrex and Porrex is the other title of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Gorboduc"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Ralph Roister Doister"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Damon and Pythias"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Lamentable Tragedy"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.7",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Gorboduc (1561) by Thomas Sackville and Thomas Norton, the first English tragedy in blank verse, was also printed as The Tragedy of Ferrex and Porrex, after the two sons of King Gorboduc.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q008",
+"number": 8,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Who of the following poets is Australian ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Austin Clarke"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Judith Wright"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Edwin Muir"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Derek Walcott"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.8",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Judith Wright (1915–2000) was a major Australian poet and environmental activist. Austin Clarke was Irish, Edwin Muir Scottish and Derek Walcott St Lucian.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser garbled the stem; corrected."
+},
+{
+"id": "ugc-2012-06-p2-030-q009",
+"number": 9,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "“He found it [English] brick and left it marble”, remarked one great writer on another. Who were they ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Milton on Shakespeare"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Dryden on Milton"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Johnson on Dryden"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Jonson on Shakespeare"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.9",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In his Life of Dryden (Lives of the Poets), Samuel Johnson applied to Dryden the saying about Augustus and Rome: he found English poetry brick and left it marble, praising Dryden’s refinement of the language and versification.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q010",
+"number": 10,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Who, among the following, is a Nobel Laureate ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Tony Morrison"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Seamus Heaney"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Ted Hughes"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Geoffrey Hill"
+}
+],
+"passage": null,
+"answer": [
+"A",
+"B"
+],
+"acceptAny": true,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.10",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Seamus Heaney won the Nobel Prize in Literature in 1995. Ted Hughes and Geoffrey Hill never won it. Option A, if read as Toni Morrison (Nobel 1993), would also be a laureate, but it is printed as 'Tony Morrison'.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "No official key in the parsed data. Option A as printed ('Tony Morrison') looks like a misspelling of Toni Morrison, who is also a Nobel laureate (1993), so the question is ambiguous; B is the safest answer."
+},
+{
+"id": "ugc-2012-06-p2-030-q011",
+"number": 11,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "match",
+"text": "Match List-I with List-II :\nList – I\nI. “Because I could not stop for death…”\nII. “O Captain ! My Captain!”\nIII. “Two roads diverged in a wood….”\nIV. “So much depends /upon”\nList – II\na. Robert Frost\nb. William Carlos Williams\nc. Emily Dickinson\nd. Walt Whitman\nThe correctly matched series would be :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-d; II-c; III-b; IV-a"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-a; II-b; III-c; IV-d"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-b; II-a; III-d; IV-c"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-c; II-d; III-a; IV-b"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.11",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "“Because I could not stop for Death” is by Emily Dickinson, “O Captain! My Captain!” by Walt Whitman, “The Road Not Taken” (“Two roads diverged in a wood”) by Robert Frost, and “The Red Wheelbarrow” (“so much depends / upon”) by William Carlos Williams. So I-c, II-d, III-a, IV-b.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Stem printed as a two-column List-I/List-II table without the words 'Match List-I with List-II'; lists kept as printed."
+},
+{
+"id": "ugc-2012-06-p2-030-q012",
+"number": 12,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "The predominant tone and thrust of Jonathan Swift’s “A Modest Proposal” are",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "comic"
+},
+{
+"id": "B",
+"label": "B",
+"text": "solemn"
+},
+{
+"id": "C",
+"label": "C",
+"text": "hortatory"
+},
+{
+"id": "D",
+"label": "D",
+"text": "irony"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.12",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A Modest Proposal (1729) is sustained irony: its mock-serious proposal that the poor Irish sell their children as food satirises English exploitation and Irish misgovernment. Its solemn surface is itself part of the ironic strategy.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q013",
+"number": 13,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "I sit in one of the dives\nOn Fifty Second Street,\nUncertain and afraid\nAs the clever hopes expire\nOf a low dishonest decade.\nSo begins Auden’s “September 1, 1939”. What is the meaning of the word in italics ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "bench"
+},
+{
+"id": "B",
+"label": "B",
+"text": "night club"
+},
+{
+"id": "C",
+"label": "C",
+"text": "house"
+},
+{
+"id": "D",
+"label": "D",
+"text": "park"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.13",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A 'dive' is slang for a cheap, disreputable bar or night club. Auden wrote the poem in a bar on 52nd Street in New York, famous for its jazz clubs, as war broke out in Europe.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "The italicised word in the PDF is 'dives'."
+},
+{
+"id": "ugc-2012-06-p2-030-q014",
+"number": 14,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "C. K. Ogden and I. A. Richards were reputed in the 1930s for introducing",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Practical Criticism"
+},
+{
+"id": "B",
+"label": "B",
+"text": "New Criticism"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Standard English Project"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Basic English Project"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.14",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Basic English, a simplified English of about 850 words for international communication, was devised by C. K. Ogden in the 1930s and actively promoted by I. A. Richards. Practical Criticism (1929) was Richards’s own work, not a joint 1930s project with Ogden.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q015",
+"number": 15,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "In which of the following works does Mrs. Malaprop appear ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Rivals"
+},
+{
+"id": "B",
+"label": "B",
+"text": "She Stoops to Conquer"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Mysteries of Udolpho"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Way of the World"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.15",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Mrs. Malaprop, whose comic misuse of words gave us 'malapropism', is a character in Sheridan’s comedy The Rivals (1775).",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q016",
+"number": 16,
+"page": 3,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following statements about Christopher Marlowe are true ?\nI. Edward II was written in the last year of Marlowe’s life.\nII. Many critics consider Doctor Faustus to be Marlowe’s best play.\nIII. His Spanish Tragedy comes a close second.\nIV. Marlowe was less educated than Shakespeare.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I and II are true."
+},
+{
+"id": "B",
+"label": "B",
+"text": "II and III are true."
+},
+{
+"id": "C",
+"label": "C",
+"text": "II and IV are true."
+},
+{
+"id": "D",
+"label": "D",
+"text": "III and IV are true."
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.16",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 3
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Doctor Faustus is widely regarded as Marlowe’s finest play, and Edward II is generally dated to the final period of his life (c. 1592–93). The Spanish Tragedy is by Thomas Kyd, not Marlowe, and Marlowe, a Cambridge MA, was better educated than Shakespeare, so III and IV are false. Only option A remains.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q017",
+"number": 17,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "“Art for Art’s Sake” became a rallying cry for",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "the Aesthetes"
+},
+{
+"id": "B",
+"label": "B",
+"text": "the Symbolists"
+},
+{
+"id": "C",
+"label": "C",
+"text": "the Imagists"
+},
+{
+"id": "D",
+"label": "D",
+"text": "the Art Noveau School"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.17",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'Art for Art’s Sake' (l’art pour l’art) became the slogan of the late-nineteenth-century Aesthetic Movement in England, associated with Pater, Wilde and Whistler, which held that art needs no moral or social justification.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q018",
+"number": 18,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Confessions of an English Opium Eater is a literary work by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "S. T. Coleridge"
+},
+{
+"id": "B",
+"label": "B",
+"text": "P. B. Shelley"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Thomas De Quincey"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Lord Byron"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.18",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Confessions of an English Opium-Eater (1821) is Thomas De Quincey’s autobiographical account of his laudanum addiction. Coleridge was also an opium addict, but he did not write this work.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q019",
+"number": 19,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following statements about The Canterbury Tales is true ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "“The General Prologue’ is appended to The Canterbury Tales."
+},
+{
+"id": "B",
+"label": "B",
+"text": "In all, Chaucer tells thirty tales in this work."
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Canterbury Tales remained unfinished at the time of its author’s death."
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Wife of Bath, The Clerk, Sir Gawain and The Franklin are characters and tale-tellers in this work."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.19",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Canterbury Tales was left unfinished at Chaucer’s death in 1400: the Prologue plans about 120 tales, but only 24 survive. The General Prologue opens the work rather than being appended, and Sir Gawain is not one of the pilgrims.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q020",
+"number": 20,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Who, among the following, was a Catholic novelist, an Intelligence Officer, a film critic and set his fictions in far-away places wrecked by political conflicts ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Anthony Powell"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Evelyn Waugh"
+},
+{
+"id": "C",
+"label": "C",
+"text": "William Golding"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Graham Greene"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.20",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Graham Greene, a Catholic convert, worked for MI6 during the Second World War and was film critic for The Spectator. He set his novels in troubled places such as Mexico, Vietnam, Haiti and West Africa ('Greeneland').",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q021",
+"number": 21,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "match",
+"text": "Match List-I with List-II :\nList – I\n1. Good sense is the body of poetic genius\n2. Poetry is the breath and a finer spirit of all knowledge.\n3. Literary criticism is a description and evaluation of its object\n4. Nature never set forth the earth in as rich a tapestry as diverse poets have done\nList – II\nI. Brooks, “The Formalist Critic”\nII. Sidney, Defence/ An Apology for Poetry\nIII. Wordsworth, Preface to Lyrical Ballads\nIV. Coleridge, Biographia Literaria\nCodes : 1 2 3 4",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "IV III I II"
+},
+{
+"id": "B",
+"label": "B",
+"text": "II IV III I"
+},
+{
+"id": "C",
+"label": "C",
+"text": "III II I IV"
+},
+{
+"id": "D",
+"label": "D",
+"text": "IV II I III"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.21",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "'Good sense is the body of poetic genius' is from Coleridge’s Biographia Literaria (ch. XIV); 'the breath and finer spirit of all knowledge' is Wordsworth’s Preface to Lyrical Ballads; 'Literary criticism is a description and evaluation of its object' opens Cleanth Brooks’s 'The Formalist Critic'; and Nature’s world is 'brazen' while poets deliver a golden one in Sidney’s Apology. Hence IV, III, I, II.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Printed as a table without a 'Match' instruction or 'Codes' label; options are the List-II numerals for items 1, 2, 3, 4. Parser had scrambled List-II into option D; corrected."
+},
+{
+"id": "ugc-2012-06-p2-030-q022",
+"number": 22,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "In which of the following travel books does Mark Twain give an account of his visit to India ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A Tramp Abroad"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Roughing It"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Innocents Abroad"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Following the Equator"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.22",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Following the Equator (1897) records Twain’s 1895–96 lecture tour through Australia, India and South Africa. A Tramp Abroad covers Europe, Roughing It the American West, and The Innocents Abroad Europe and the Holy Land.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q023",
+"number": 23,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "William Blake’s famous poems such as “London”, “The Sick Rose”, and “The Tyger” appear in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Songs of Innocence"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Songs of Experience"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Marriage of Heaven and Hell"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Vision of the Daughters of Albion"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.23",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "“London”, “The Sick Rose” and “The Tyger” belong to Songs of Experience (1794), the darker counterpart to Songs of Innocence (1789).",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q024",
+"number": 24,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Who among the following English artists illustrated the novels of Dickens and Scott ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Richard Hogarth"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Joshua Reynolds"
+},
+{
+"id": "C",
+"label": "C",
+"text": "George Cruishank"
+},
+{
+"id": "D",
+"label": "D",
+"text": "John Tennial"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.24",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "George Cruikshank (spelt 'Cruishank' in the paper) illustrated Dickens’s Sketches by Boz and Oliver Twist and also produced illustrations for Scott’s novels. Hogarth and Reynolds belonged to the eighteenth century, and John Tenniel is best known for illustrating Alice in Wonderland.",
+"unitId": "ugc-p2-030-u07",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Names printed as misspelt in the PDF ('Cruishank', 'Tennial', 'Richard Hogarth'); kept as printed."
+},
+{
+"id": "ugc-2012-06-p2-030-q025",
+"number": 25,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "The last of Gulliver’s Travels is to",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Land of the Houyhnhnms"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Land of Homosapiens"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Land of the Hurricanes"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Newfound Land"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.25",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Gulliver’s fourth and final voyage, in Part IV, is to the Country of the Houyhnhnms, the rational horses who rule over the brutish Yahoos.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q026",
+"number": 26,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Madam Merle is a character in",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Great Gatsby"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Portrait of a Lady"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Jungle"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Heart is a Lonely Hunter"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.26",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Madame Merle is the worldly schemer in Henry James’s The Portrait of a Lady (1881). She arranges Isabel Archer’s marriage to Gilbert Osmond and is later revealed to be the mother of Osmond’s daughter Pansy.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q027",
+"number": 27,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "In which of the following scenes of The Waste Land do we have a departure from Standard English ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The typist scene"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The pub scene"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The hyacinth garden scene"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Chapel Perilous scene"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.27",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The pub scene at the end of 'A Game of Chess' is told in a working-class London voice with colloquial, non-standard speech ('When Lil’s husband got demobbed, I said...'), punctuated by the barman’s 'HURRY UP PLEASE ITS TIME'.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q028",
+"number": 28,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "The words “If it were done when tis done, then twere well / It were done quickly…” are uttered by",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hamlet"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Lear"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Othello"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Macbeth"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.28",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "These lines open Macbeth’s soliloquy in Act I, Scene vii, where he hesitates over murdering Duncan.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q029",
+"number": 29,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "John Dryden’s Absalom and Achotophel a",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "religious tract"
+},
+{
+"id": "B",
+"label": "B",
+"text": "political allegory"
+},
+{
+"id": "C",
+"label": "C",
+"text": "comic verse epic"
+},
+{
+"id": "D",
+"label": "D",
+"text": "comedy"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.29",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Absalom and Achitophel (1681) is a political satire in heroic couplets. It allegorises the Exclusion Crisis through the biblical revolt of Absalom, with Monmouth as Absalom, Shaftesbury as Achitophel and Charles II as David.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Stem printed as is ('Achotophel a'; the verb 'is' is missing in the PDF). Parser had dropped 'and' from the stem and appended it to option D; corrected."
+},
+{
+"id": "ugc-2012-06-p2-030-q030",
+"number": 30,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "The term ‘the comedy of menace’ is associated with the early plays of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Arnold Wesker"
+},
+{
+"id": "B",
+"label": "B",
+"text": "John Arden"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Harold Pinter"
+},
+{
+"id": "D",
+"label": "D",
+"text": "David Hare"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.30",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The critic Irving Wardle coined 'comedy of menace' in 1958 for Harold Pinter’s early plays, such as The Birthday Party and The Room, where comic dialogue coexists with a vague, threatening menace.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q031",
+"number": 31,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Examine the following statements and identify one of them which is not true.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Rudyard Kipling died in the year 1936."
+},
+{
+"id": "B",
+"label": "B",
+"text": "He was born in India but schooled in England."
+},
+{
+"id": "C",
+"label": "C",
+"text": "He returned to India as a police constable in Burma."
+},
+{
+"id": "D",
+"label": "D",
+"text": "He is the author of Jungle Book and Barrack Room Ballads."
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.31",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Kipling (1865–1936) was born in Bombay and schooled in England at the United Services College. He returned to India in 1882 as a journalist on the Civil and Military Gazette in Lahore, not as a policeman; it was George Orwell who served in the police in Burma.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q032",
+"number": 32,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "match",
+"text": "What is the correct combination of the following ?\nI. Balachandra Rajan — a. The Tamarind Tree\nII. R. K. Narayan — b. The Coffer Dams\nIII. Kamala Markandaya — c. The Dark Dancer\nIV. Romen Basu — d. The Dark Room",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I – c; II – d; III – b; IV – b"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I – d; II – a; III – b; IV – c"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I – c; II – a; III – d; IV – b"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I – d; II – c; III – a; IV – b"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.32",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Balachandra Rajan wrote The Dark Dancer (1958), R. K. Narayan The Dark Room (1938) and Kamala Markandaya The Coffer Dams (1969), which leaves The Tamarind Tree for Romen Basu. Option A gives the correct first three pairs (I-c, II-d, III-b), matching the official key.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key",
+"keyConcern": "Option A as printed ends 'IV – b' (repeating b), apparently a misprint for 'IV – a'. No option is fully correct as printed, though A is plainly the intended answer.",
+"reviewNotes": "Option A's 'IV – b' confirmed as printed in the PDF image."
+},
+{
+"id": "ugc-2012-06-p2-030-q033",
+"number": 33,
+"page": 5,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Name the poet who chooses his successor and the successor-poet whom Dryden satirises in his famous poem.",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "James Shirley and Chris Shirley"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Henry Treece and Charles Triesten"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Richard Flecknoe and Thomas Shadwell"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Thomas Percy and Samuel Pepys"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.33",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 5
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Mac Flecknoe (1682), the dull poet Richard Flecknoe, monarch of Nonsense, names Thomas Shadwell as his successor. Through this mock-heroic device Dryden satirises Shadwell.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q034",
+"number": 34,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "“If______ comes, can_______ be far behind ?” (Shelley, “Ode to the West Wind”)",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "winter, spring"
+},
+{
+"id": "B",
+"label": "B",
+"text": "autumn, summer"
+},
+{
+"id": "C",
+"label": "C",
+"text": "wind, rains"
+},
+{
+"id": "D",
+"label": "D",
+"text": "spring, winter"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.34",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The ode ends with the hopeful question “O Wind, / If Winter comes, can Spring be far behind?”",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q035",
+"number": 35,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "match",
+"text": "The following passages are the very first lines of well-known works. Match the lines and the works :\nI. Let us go then, you and I…..\nII. Call me Ishmael…..\nIII. When shall we three meet again ?\nIV. He disappeared in the dead of winter\nV. I wish either….begot me …..\na. Moby Dick\nb. Macbeth\nc. “The Love Song of J. Alfred Prufrock”\nd. Tristram Shandy\ne. “In Memory of W. B. Yeats”",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-c; II-a; III-b; IV-e; V-d"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-e; II-b; III-a; IV-c; V-d"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-b; II-a; III-d; IV-e; V-c"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-b; II-e; III-d; IV-c; V-a"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.35",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "“Let us go then, you and I” opens Prufrock; “Call me Ishmael” opens Moby-Dick; “When shall we three meet again” is the Witches’ opening line in Macbeth; “He disappeared in the dead of winter” opens Auden’s “In Memory of W. B. Yeats”; and “I wish either my father or my mother...had minded what they were about when they begot me” opens Tristram Shandy.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q036",
+"number": 36,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following is not a revenge tragedy ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Hamlet"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Duchess of Malfi"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Volpone"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Gorboduc"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.36",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Volpone (1606) is Ben Jonson’s satiric comedy about greed. Hamlet and The Duchess of Malfi are revenge tragedies, and Gorboduc, with its Senecan bloodshed and vengeance, is treated as an early forerunner of the type.",
+"unitId": "ugc-p2-030-u01",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q037",
+"number": 37,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "What is a neologism ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "A word with roots in a native language"
+},
+{
+"id": "B",
+"label": "B",
+"text": "A word whose meaning changes with every renewed use"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A word newly coined or used in a new sense"
+},
+{
+"id": "D",
+"label": "D",
+"text": "An obsession with new words and phrases"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.37",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A neologism is a newly coined word or expression, or an existing word given a new sense.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q038",
+"number": 38,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following is not true of Edward Said’s Orientalism ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Makes use of Foucault’s concept of discursive formulation"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Is one of the founding texts of Postcolonial theory"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Makes use of Barthes’s concept of writerly text"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Utilises the Gramscian notion of hegemony"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.38",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Orientalism (1978), a founding text of postcolonial theory, draws on Foucault’s notion of discourse and Gramsci’s concept of hegemony. Barthes’s 'writerly text' (from S/Z) is not part of its framework.",
+"unitId": "ugc-p2-030-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q039",
+"number": 39,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Thomas Love Peacock classified poetry into 4 periods. They are :",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "carbon, gold, silver and brass"
+},
+{
+"id": "B",
+"label": "B",
+"text": "brass, silver, gold and diamond"
+},
+{
+"id": "C",
+"label": "C",
+"text": "iron, gold, silver and brass"
+},
+{
+"id": "D",
+"label": "D",
+"text": "gold, platinum, silver and diamond"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.39",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In The Four Ages of Poetry (1820), Peacock describes a cycle of an age of iron, then gold, silver and brass. Shelley’s Defence of Poetry was written in reply.",
+"unitId": "ugc-p2-030-u08",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser displaced 'silver and' from option D into Q40's stem; corrected."
+},
+{
+"id": "ugc-2012-06-p2-030-q040",
+"number": 40,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which among the following novels has more than one ending ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Lucky Jim"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Prime of Jean Brodie"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The French Lieutenant’s Woman"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The Clockwork Orange"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.40",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "John Fowles’s The French Lieutenant’s Woman (1969) famously offers alternative endings: a conventional Victorian one and two later endings in which Charles and Sarah’s fate differs.",
+"unitId": "ugc-p2-030-u03",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q041",
+"number": 41,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "“You have seen how a man was made a slave; you shall see how a slave was made a man” is an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Bathos"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Epistrophe"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Chiasmus"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Anti-climax"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.41",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Chiasmus reverses the order of key terms in two parallel clauses (A-B / B-A): 'man... slave' / 'slave... man'. The sentence is from Frederick Douglass’s Narrative.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q042",
+"number": 42,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following statements is NOT correct ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Chaucer used the rhyme royal, a stanzaic form in some of his major poems."
+},
+{
+"id": "B",
+"label": "B",
+"text": "Chaucer was the author of The Legend of Good Women."
+},
+{
+"id": "C",
+"label": "C",
+"text": "Chaucer wrote in English when the court poetry of his day was written in Anglo-Norman and Latin."
+},
+{
+"id": "D",
+"label": "D",
+"text": "Chaucer wrote The Book Named the Governor"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.42",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Boke Named the Governour (1531) is a treatise on education by Sir Thomas Elyot, not Chaucer. Chaucer did use rhyme royal (Troilus and Criseyde, Parliament of Fowls) and wrote The Legend of Good Women.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q043",
+"number": 43,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Material feminism studies inequality in terms of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "only gender"
+},
+{
+"id": "B",
+"label": "B",
+"text": "only class"
+},
+{
+"id": "C",
+"label": "C",
+"text": "both class and gender"
+},
+{
+"id": "D",
+"label": "D",
+"text": "only patriarchy"
+}
+],
+"passage": null,
+"answer": [
+"C"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.43",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Materialist feminism analyses women’s oppression through the intersection of capitalism and patriarchy, studying inequality in terms of both class and gender rather than gender alone.",
+"unitId": "ugc-p2-030-u09",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q044",
+"number": 44,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Who among the following is not an Irish writer ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Oscar Wilde"
+},
+{
+"id": "B",
+"label": "B",
+"text": "Oliver Goldsmith"
+},
+{
+"id": "C",
+"label": "C",
+"text": "Edmund Burke"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Thomas Gray"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.44",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Thomas Gray, author of the 'Elegy Written in a Country Churchyard', was born in London. Wilde, Goldsmith and Burke were all born in Ireland.",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q045",
+"number": 45,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Entries in The Diary of Samuel Pepys begins after",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "The Restoration"
+},
+{
+"id": "B",
+"label": "B",
+"text": "The Glorious Revolution"
+},
+{
+"id": "C",
+"label": "C",
+"text": "The Reformation"
+},
+{
+"id": "D",
+"label": "D",
+"text": "The French Revolution"
+}
+],
+"passage": null,
+"answer": [
+"A"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.45",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Pepys kept his diary from January 1660 to May 1669, beginning just before and running through the Restoration of Charles II. It is therefore associated with the Restoration period, long before the Glorious Revolution of 1688.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q046",
+"number": 46,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "In a poem, a line may either be end-stopped or",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "rhymed"
+},
+{
+"id": "B",
+"label": "B",
+"text": "broken"
+},
+{
+"id": "C",
+"label": "C",
+"text": "accented"
+},
+{
+"id": "D",
+"label": "D",
+"text": "run-on"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.46",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A line whose sense and syntax pause at its end is end-stopped. One whose sense runs on into the next line without pause is a run-on line (enjambment).",
+"unitId": "ugc-p2-030-u02",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q047",
+"number": 47,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "Which of the following poets wrote the essay “Naipaul’s India and Mine” ?",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "Kamala Das"
+},
+{
+"id": "B",
+"label": "B",
+"text": "R. Parthasarthy"
+},
+{
+"id": "C",
+"label": "C",
+"text": "A. K. Ramanujam"
+},
+{
+"id": "D",
+"label": "D",
+"text": "Nissim Ezekiel"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.47",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Nissim Ezekiel wrote 'Naipaul’s India and Mine' (1965) as a rejoinder to V. S. Naipaul’s An Area of Darkness.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q048",
+"number": 48,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "match",
+"text": "Match the following :\nI. James Joyce — 1. Peter Ackroyd\nII. T. S. Eliot — 2. James Boswell\nIII. Life of Johnson — 3. Samuel Johnson\nIV. Lives of Poets — 4. Richard Ellman",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "I-3, II-4, III-1, IV-2"
+},
+{
+"id": "B",
+"label": "B",
+"text": "I-4, II-1, III-2, IV-3"
+},
+{
+"id": "C",
+"label": "C",
+"text": "I-1, II-2, III-3, IV-4"
+},
+{
+"id": "D",
+"label": "D",
+"text": "I-2, II-3, III-1, IV-4"
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.48",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Richard Ellmann wrote the standard biography James Joyce (1959) and Peter Ackroyd wrote T. S. Eliot (1984). The Life of Samuel Johnson is by James Boswell, and Lives of the Poets is by Samuel Johnson. Hence I-4, II-1, III-2, IV-3.",
+"unitId": "ugc-p2-030-u04",
+"explanationSource": "ai-drafted-official-key",
+"reviewNotes": "Parser lost all four options; restored from PDF."
+},
+{
+"id": "ugc-2012-06-p2-030-q049",
+"number": 49,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "“The pen is mightier than the sword” is an example of",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "simile"
+},
+{
+"id": "B",
+"label": "B",
+"text": "image"
+},
+{
+"id": "C",
+"label": "C",
+"text": "conceit"
+},
+{
+"id": "D",
+"label": "D",
+"text": "metonymy"
+}
+],
+"passage": null,
+"answer": [
+"D"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.49",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Here 'pen' stands for writing or ideas and 'sword' for military force. Each object substitutes for something closely associated with it, which is metonymy.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+},
+{
+"id": "ugc-2012-06-p2-030-q050",
+"number": 50,
+"page": 7,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-030",
+"paperId": "ugc-2012-06-p2-030",
+"year": 2012,
+"cycle": "June 2012",
+"type": "mcq",
+"text": "An epilogue is",
+"options": [
+{
+"id": "A",
+"label": "A",
+"text": "prefixed to a text which it introduces."
+},
+{
+"id": "B",
+"label": "B",
+"text": "suffixed to a text which it sums up or extends."
+},
+{
+"id": "C",
+"label": "C",
+"text": "a piece of writing or speech that formally begins a book."
+},
+{
+"id": "D",
+"label": "D",
+"text": "a piece of writing or speech that bears no relation to the text at hand."
+}
+],
+"passage": null,
+"answer": [
+"B"
+],
+"acceptAny": false,
+"keyStatus": "official",
+"answerKeyType": "official-final",
+"flags": [],
+"source": {
+"type": "official-key-verified",
+"label": "UGC NET June 2012, Paper II (English), Set —, Q.50",
+"url": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-30-12%20%28English%29.pdf",
+"keyUrl": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"page": 7
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "An epilogue comes at the end of a literary work or play. It rounds the work off by summing up, commenting on or extending it, as opposed to a prologue or preface, which comes before.",
+"unitId": "ugc-p2-030-u05",
+"explanationSource": "ai-drafted-official-key"
+}
+],
+"answerKey": {
+"id": "ugc-2012-06-p2-030-key",
+"paperId": "ugc-2012-06-p2-030",
+"type": "official-final-revised",
+"url": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"versions": [
+{
+"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+"url": "https://ugcnetonline.in/J2012_updatekeys/SC030_II.pdf",
+"answers": {
+"1": "A",
+"26": "B",
+"2": "D",
+"27": "B",
+"3": "A",
+"28": "D",
+"4": "D",
+"29": "B",
+"5": "A",
+"30": "C",
+"6": "C",
+"31": "C",
+"7": "A",
+"32": "A",
+"8": "B",
+"33": "C",
+"9": "C",
+"34": "A",
+"10": "A,B",
+"35": "A",
+"11": "D",
+"36": "C",
+"12": "D",
+"37": "C",
+"13": "B",
+"38": "C",
+"14": "D",
+"39": "C",
+"15": "A",
+"40": "C",
+"16": "A",
+"41": "C",
+"17": "A",
+"42": "D",
+"18": "C",
+"43": "C",
+"19": "C",
+"44": "D",
+"20": "D",
+"45": "A",
+"21": "A",
+"46": "D",
+"22": "D",
+"47": "D",
+"23": "B",
+"48": "B",
+"24": "C",
+"49": "D",
+"25": "A",
+"50": "B"
+}
+}
+]
+},
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-7",
+"reviewed": 50,
+"verified": 50,
+"added": 0,
+"concerns": 1,
+"badTopic": 0,
+"suggested": 0
+}
+}

@@ -1,0 +1,33 @@
+# Build output (created by tools/build-site.mjs; the workflow builds it fresh)
+_site/
+
+# Local secrets and environment files. The login is NOT configured through these:
+# js/auth-config.js is committed as "not configured" and the site login comes from the
+# PREPVAULT_AUTH_CONFIG repository secret (see README → Login).
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+
+# Caches, logs and temporary files
+__pycache__/
+*.py[cod]
+node_modules/
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+.cache/
+tools/pyq/cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

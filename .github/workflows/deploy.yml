@@ -1,0 +1,73 @@
+# Validates the app and publishes it to GitHub Pages.
+# Runs on every push to main and can be started by hand (Actions → Deploy to GitHub Pages → Run workflow).
+# Pull requests are only validated. If any check fails, nothing is published and the live site stays as it was.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time; a newer push waits rather than cancelling a deployment in progress.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Unit tests
+        run: node --test tests/
+      - name: Links, imports, paths, manifest, data and credential checks
+        run: node tools/validate.mjs
+
+  build:
+    name: Build site
+    needs: validate
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build _site (copy app files, apply login secret, regenerate offline cache list)
+        env:
+          # A salted PBKDF2 verifier, set with: node tools/set-credentials.mjs --github
+          # GitHub masks secrets in logs; the build script never prints it.
+          PREPVAULT_AUTH_CONFIG: ${{ secrets.PREPVAULT_AUTH_CONFIG }}
+        run: node tools/build-site.mjs _site
+      - name: Validate the built site
+        env:
+          CHECK_COMMITTED_AUTH: '0' # the built copy may contain the injected login
+        run: node tools/validate.mjs _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
