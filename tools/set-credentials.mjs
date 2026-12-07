@@ -4,6 +4,7 @@
 //   node tools/set-credentials.mjs                    # asks for username and password (hidden)
 //   node tools/set-credentials.mjs --session-hours 24 # also sets how long a login lasts (default 12)
 //   node tools/set-credentials.mjs --disable          # removes the login (app stays locked)
+//   --allow-weak                                      # accept a password shorter than 10 characters (owner's choice)
 //   node tools/set-credentials.mjs --github           # sets the login of the GitHub Pages site instead:
 //                                                     # stores the verifier as the repository secret
 //                                                     # PREPVAULT_AUTH_CONFIG (needs the GitHub CLI, `gh`)
@@ -102,7 +103,7 @@ if (flag('--from-env')) {
 
 const problems = [];
 if (!/^[A-Za-z0-9._@-]{3,64}$/.test(username)) problems.push('Username: 3–64 characters, letters, digits and . _ @ - only.');
-if (password.length < 10) problems.push('Password: at least 10 characters.');
+if (password.length < (flag('--allow-weak') ? 4 : 10)) problems.push(flag('--allow-weak') ? 'Password: at least 4 characters.' : 'Password: at least 10 characters (or pass --allow-weak to accept a shorter one at your own risk).');
 if (password.length > 256) problems.push('Password: at most 256 characters.');
 if (password && password.toLowerCase().includes(username.toLowerCase())) problems.push('Password must not contain the username.');
 if (problems.length) { console.error(problems.join('\n') + '\nNothing was changed.'); process.exit(1); }
