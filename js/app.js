@@ -247,6 +247,8 @@ function highlightNav(match) {
 
 async function boot() {
   applyUi();
+  // Registered first, before the login gate, so the login page itself works offline and updates arrive.
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') registerServiceWorker();
   // Login gate: nothing else (database, content, routes, page modules) starts until the single
   // configured user has a valid session. The router guard below re-checks on every navigation.
   if (!isAuthenticated()) {
@@ -293,9 +295,6 @@ async function boot() {
   window.addEventListener('hashchange', render);
   window.addEventListener('pv:refresh-shell', async () => { await renderSidebar(); highlightNav(parseHash()); refreshNotifDot(); });
   await render();
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    registerServiceWorker();
-  }
   if ((await getSetting('persistRequested')) !== true) requestPersistence(true);
   startReminderLoop();
 }
