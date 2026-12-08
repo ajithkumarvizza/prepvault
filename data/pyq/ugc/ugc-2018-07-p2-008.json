@@ -1,0 +1,5888 @@
+{
+"paperId": "ugc-2018-07-p2-008",
+"catalog": {
+"id": "ugc-2018-07-p2-008",
+"cycleId": "ugc-2018-07",
+"cycle": "July 2018",
+"year": 2018,
+"month": 7,
+"paper": "Paper II",
+"paperCode": "II",
+"subjectCode": "08",
+"subjectName": "Commerce",
+"subjectId": "ugc-p2-008",
+"sourceUrl": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"sourcePage": "https://ugcnetonline.in/question_papers_july2018.php",
+"answerKeyStatus": "not-available-on-official-archive",
+"availability": "official-paper-available",
+"importStatus": "source-available",
+"verificationStatus": "not-verified",
+"name": "UGC NET July 2018 — Paper II — Commerce",
+"origin": "catalog"
+},
+"info": {
+"questions": 100,
+"maxMarks": 200,
+"durationMin": 120
+},
+"parseMode": "layout",
+"issues": [],
+"attemptAny": null,
+"questions": [
+{
+"id": "ugc-2018-07-p2-008-q001",
+"number": 1,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The central bank can significantly influence the savings, investments and consumer spending in the economy through which of the following policy ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Fiscal Policy"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Monetary Policy"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Industrial Policy"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Foreign Exchange Policy"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.1",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Monetary policy, conducted by the central bank (RBI), works through interest rates, money supply and credit availability, which directly influence saving, investment and consumer spending. Fiscal policy is run by the government, not the central bank.",
+"topicId": "ugc-p2-008-u07-c01-t03",
+"chapterId": "ugc-p2-008-u07-c01",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q002",
+"number": 2,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not the characteristic of capitalism ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Individuals and associations behave with economic motive of maximising their profit with least sacrifice or cost."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The country’s major means of production are either owned by the Government or their use is controlled by the Government."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Producers, consumers and employees compete among themselves, as the resources and opportunities are limited."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Price, the invisible hand, plays a predominant role in the flow of the factors of production and consumption."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.2",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under capitalism the means of production are privately owned and allocation is guided by the price mechanism, profit motive and competition. Government ownership or control of the major means of production is a feature of socialism, not capitalism.",
+"topicId": "ugc-p2-008-u01-c01-t02",
+"chapterId": "ugc-p2-008-u01-c01",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q003",
+"number": 3,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following is not the salient feature of the industrial policy developments since 1991 ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "The scope of the private sector has been enormously expanded."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Public sector has been withdrawing partially or fully from several of the enterprises by divestment."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The Indian industry is increasingly exposed to foreign competition."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Monopoly or dominant position for the public sector in most of the industries and control of the commanding heights of the economy by the public sector."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.3",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Since 1991 the policy has de-reserved most industries, expanded the private sector, pursued disinvestment and opened industry to foreign competition. A dominant public sector controlling the 'commanding heights' was the hallmark of the 1956 policy, which the 1991 policy reversed.",
+"topicId": "ugc-p2-008-u01-c01-t02",
+"chapterId": "ugc-p2-008-u01-c01",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q004",
+"number": 4,
+"page": 2,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following does not form the part of the important information to be incorporated in the Memorandum of Association as specified in the Companies Act, 2013 ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "The name of the company and the state in which it is situated."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The objects for which the company is proposed to be incorporated."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The rules, regulations and bye-laws for the internal management of the company."
+},
+{
+"id": "D",
+"label": "4",
+"text": "The liability of the members of the company, whether limited or unlimited."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.4",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 2
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under section 4 of the Companies Act, 2013 the MoA states the name, registered-office state, objects, liability of members, capital and subscription clauses. Rules and bye-laws for internal management belong to the Articles of Association, not the Memorandum.",
+"topicId": "ugc-p2-008-u09-c03-t01",
+"chapterId": "ugc-p2-008-u09-c03",
+"unitId": "ugc-p2-008-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q005",
+"number": 5,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : The volume of imports tends to be very high when there is a conjecture of high rate of economic growth and a sharp fall in the relative price of imports and vice versa.\nReason (R) : High rate of growth, ceteris paribus, is associated with rise in imports and increase in the imports, ceteris paribus, is associated with a fall in the relative price of imports.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are correct and (R) is the right explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are correct but (R) is not the right explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is correct but (R) is not correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(R) is correct but (A) is not correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.5",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Import demand rises with income (high growth) and with a fall in the relative price of imports, so (A) is correct. (R) states these two associations — growth with rising imports, and rising imports with cheaper imports — which together explain why imports are very high when both conditions coincide.",
+"topicId": "ugc-p2-008-u01-c02-t05",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Primary topic is import demand/trade balance; mapped to Balance of payments as the closest syllabus topic. (R) phrases the price link loosely (imports 'associated with' a fall in price); a strict reading of causality could argue (R) is not the explanation, hence medium confidence."
+},
+{
+"id": "ugc-2018-07-p2-008-q006",
+"number": 6,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following statements is not correct relating to consumerism ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Consumerism is a manifestation of the failure of the business to guarantee and ensure consumer legitimate rights."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The government does not have any role in consumer protection as it is the part of business organisations alone."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The consumers should accept consumerism as a means of asserting and enjoying their rights."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Consumerism evolution is not a set-back for marketing but rather points to the next stage in the evolution of enlightened marketing."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.6",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Consumerism is a movement to protect consumer rights, and the government plays a major role through legislation such as the Consumer Protection Act and consumer courts. So the statement that the government has no role in consumer protection is incorrect; the other statements reflect the standard view of consumerism.",
+"topicId": "ugc-p2-008-u01-c01-t04",
+"chapterId": "ugc-p2-008-u01-c01",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q007",
+"number": 7,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not covered in the approach adopted by “Niti Aayog” ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Five year planning approach"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Three year action agenda"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Seven year strategy"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Fifteen year vision"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.7",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "NITI Aayog replaced the Planning Commission in 2015 and abandoned the Five Year Plan approach. It adopted a 15-year vision, a 7-year strategy and a 3-year action agenda.",
+"topicId": "ugc-p2-008-u01-c01-t02",
+"chapterId": "ugc-p2-008-u01-c01",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q008",
+"number": 8,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : Personal transactions of the owners of the business are not recorded in the books.\nReasoning (R) : According to the business entity concept, each business enterprise is considered as an accounting unit separate from owners.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are correct but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is correct but (R) is not correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is wrong but (R) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.8",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under the business entity concept the business is an accounting unit distinct from its owner, so the owner's personal transactions are not recorded in the business books. (R) is the reason for (A).",
+"topicId": "ugc-p2-008-u02-c01-t01",
+"chapterId": "ugc-p2-008-u02-c01",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q009",
+"number": 9,
+"page": 4,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not an example of ‘financing activities’ with reference to cash flow statement ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Repayment of bank loan"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Interest on debentures/Dividend paid"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Cash proceeds from public deposits"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Sale of fixed assets"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.9",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 4
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Sale of fixed assets is an investing activity under AS 3/Ind AS 7. Repayment of bank loans, interest/dividends paid (for non-financial enterprises) and proceeds from public deposits are financing activities.",
+"topicId": "ugc-p2-008-u02-c04-t02",
+"chapterId": "ugc-p2-008-u02-c04",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q010",
+"number": 10,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following statements is true about estimated costs and standard costs ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Standard costs are based on scientific analysis and engineering studies while estimated costs are based on historical basis."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Standard cost emphasis is on “what cost will be” while estimated cost emphasis is on “what cost should be”."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Standard costs are more frequently revised compared to estimated cost."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Estimated costs are more stable than standard costs."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.10",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Standard costs are predetermined through scientific analysis, time-and-motion and engineering studies and show what cost should be. Estimated costs are based largely on past (historical) data and show what cost will be. Standard costs are also more stable and less frequently revised, so options 2–4 are reversed.",
+"topicId": "ugc-p2-008-u02-c03-t02",
+"chapterId": "ugc-p2-008-u02-c03",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q011",
+"number": 11,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following statements is not true ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "An expenditure intended to benefit current year is revenue expenditure."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Amount paid for acquiring goodwill is capital expenditure."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Wages paid for installation of a new machine is usually debited to wages account."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Revenue expenditure is not intended to benefit future period."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.11",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Wages paid for installing a new machine are part of the cost of bringing the asset to working condition, so they are capitalised (debited to Machinery Account), not to Wages Account. The other statements are correct.",
+"topicId": "ugc-p2-008-u02-c01-t01",
+"chapterId": "ugc-p2-008-u02-c01",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q012",
+"number": 12,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "X Ltd. forfeited 20 shares of ₹ 10 each, ₹ 8 called up, on which John had paid application and allotment money of ₹ 5 per share, of these, 15 shares were reissued to Parker as fully paid up for ₹ 6 per share. What is the balance in the share Forfeiture Account after the relevant amount has been transferred to Capital Reserve Account ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "NIL"
+},
+{
+"id": "B",
+"label": "2",
+"text": "₹ 5"
+},
+{
+"id": "C",
+"label": "3",
+"text": "₹ 25"
+},
+{
+"id": "D",
+"label": "4",
+"text": "₹ 100"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.12",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Amount forfeited = 20 × ₹5 = ₹100 (₹5 per share). On reissue of 15 shares at ₹6 as fully paid, discount = 15 × ₹4 = ₹60, met from forfeiture of those shares (15 × ₹5 = ₹75); surplus ₹15 goes to Capital Reserve. Balance left relates to the 5 unissued shares: 5 × ₹5 = ₹25.",
+"topicId": "ugc-p2-008-u02-c02-t01",
+"chapterId": "ugc-p2-008-u02-c02",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Rupee symbol was extracted as a backtick; restored as ₹."
+},
+{
+"id": "ugc-2018-07-p2-008-q013",
+"number": 13,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "X and Y sharing profits in the ratio of 7 : 3, admit Z for 3/7 share in the new firm in which he takes 2/7 from X and 1/7 from Y. The new ratio of X, Y and Z will be :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "7:3:3"
+},
+{
+"id": "B",
+"label": "2",
+"text": "4:2:3"
+},
+{
+"id": "C",
+"label": "3",
+"text": "14 : 6 : 15"
+},
+{
+"id": "D",
+"label": "4",
+"text": "29 : 11 : 30"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.13",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "X = 7/10 − 2/7 = 29/70; Y = 3/10 − 1/7 = 11/70; Z = 3/7 = 30/70. New ratio X : Y : Z = 29 : 11 : 30.",
+"topicId": "ugc-p2-008-u02-c01-t02",
+"chapterId": "ugc-p2-008-u02-c01",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q014",
+"number": 14,
+"page": 6,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : A high operating ratio indicates a favourable position.\nReasoning (R) : A high operating ratio leaves a high margin to meet non operating expenses.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) and (R) both are correct and (R) correctly explains (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both (A) and (R) are correct but (R) does not explain (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both (A) and (R) are incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is correct but (R) is incorrect."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.14",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 6
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Operating ratio = (Cost of goods sold + operating expenses) / Net sales × 100. A high operating ratio leaves a low operating profit margin and is unfavourable; a low ratio is favourable. Hence both (A) and (R) are incorrect.",
+"topicId": "ugc-p2-008-u02-c04-t01",
+"chapterId": "ugc-p2-008-u02-c04",
+"unitId": "ugc-p2-008-u02",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q015",
+"number": 15,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The following are the two statements regarding concept of profit. Indicate the correct code of the statements being correct or incorrect.\nStatement (I) : Accounting profit is a surplus of total revenue over and above all paid-out costs, including both manufacturing and overhead expenses.\nStatement (II) : Economic or pure profit is a residual left after all contractual costs have been met, including the transfer costs of management, insurable risks, depreciation and payments to shareholders sufficient to maintain investment at its current level.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both the statements are correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both the statements are incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statement (I) is correct while Statement (II) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Statement (I) is incorrect while Statement (II) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.15",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Accounting profit is revenue minus explicit (paid-out) costs, including manufacturing and overhead expenses. Economic (pure) profit is the residual after all contractual and implicit costs, including the transfer earnings of management, insurable risks, depreciation and a normal return to shareholders. Both statements reproduce the standard textbook (Dwivedi) definitions.",
+"topicId": "ugc-p2-008-u03-c01-t01",
+"chapterId": "ugc-p2-008-u03-c01",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q016",
+"number": 16,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following sets is incorrect to show the inter-relationships among price elasticity coefficient, change in price and change in total revenue ?\nPrice elasticity coefficient | Change in price | Change in Total Revenue",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Zero | Increase → Increase ; Decrease → Decrease"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Less than 1 | Increase → Decrease ; Decrease → Increase"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Equal to 1 | Increase → No change ; Decrease → No change"
+},
+{
+"id": "D",
+"label": "4",
+"text": "More than 1 | Increase → Decrease ; Decrease → Increase"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.16",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "With inelastic demand (e < 1) a price rise increases total revenue and a price fall decreases it, so set (2), which shows the opposite, is incorrect. Sets (1) zero elasticity, (3) unitary elasticity and (4) elastic demand are correctly stated.",
+"topicId": "ugc-p2-008-u03-c02-t02",
+"chapterId": "ugc-p2-008-u03-c02",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Options are rows of a three-column table (elasticity | change in price | change in TR, two rows each); rebuilt from the PDF with '→' separating price change and TR change. Parser had shifted the columns."
+},
+{
+"id": "ugc-2018-07-p2-008-q017",
+"number": 17,
+"page": 8,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not the basic property of indifference curves ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Indifference curves have a negative slope."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Indifference curves of imperfect substitutes are concave to the origin."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Indifference curves do not intersect nor are they tangent to one another."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Upper indifference curves indicate higher level of satisfaction."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.17",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 8
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Indifference curves slope downward, never intersect, and higher curves represent higher satisfaction. Because of the diminishing marginal rate of substitution they are convex, not concave, to the origin, so (2) is not a property.",
+"topicId": "ugc-p2-008-u03-c02-t04",
+"chapterId": "ugc-p2-008-u03-c02",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q018",
+"number": 18,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "When labour is plotted on X-axis and capital is plotted on Y-axis and an iso-quant is prepared, then which of the following statements is/are false ?\n(a) Marginal rate of technical substitution of labour for capital is equal to the slope of the iso-quant.\n(b) Marginal rate of technical substitution of labour for capital is equal to change in the units of capital divided by the change in the units of labour.\n(c) Marginal rate of technical substitution of labour for capital is the ratio of marginal productivity of capital to marginal productivity of labour.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a) and (b) statements"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Only (c) statement"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Only (a) statement"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Only (b) statement"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.18",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "MRTS(L for K) = −ΔK/ΔL, the (absolute) slope of the isoquant, which equals MP(L)/MP(K). Statements (a) and (b) are true; (c) inverts the ratio (MP of capital over MP of labour) and is false.",
+"topicId": "ugc-p2-008-u03-c03-t01",
+"chapterId": "ugc-p2-008-u03-c03",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q019",
+"number": 19,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I and indicate the code of correct matching. The items relate to economies of scale/scope.\nList - I\n(a) Economies of scale\n(b) Internal economies\n(c) External economies\n(d) Economies of scope\nList - II\n(i) arise with lower average costs of manufacturing a product when two complementary products are produced by a single firm\n(ii) Mean lowering of costs of production by producing in bulk\n(iii) Arise when cost per unit depends on size of the firm\n(iv) Arise when cost per unit depends on the size of the industry, not the firm\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (iv) (i) (iii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iv) (iii) (ii) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.19",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Economies of scale = lower costs from producing in bulk (ii); internal economies depend on the size of the firm (iii); external economies depend on the size of the industry (iv); economies of scope arise from producing complementary products together (i).",
+"topicId": "ugc-p2-008-u03-c03-t02",
+"chapterId": "ugc-p2-008-u03-c03",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q020",
+"number": 20,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "A firm that produces highly substitute goods can adopt which one of the following pricing strategies ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Transfer pricing"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Going Rate pricing"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Product bundling"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Full cost pricing"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.20",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "When products are close substitutes (homogeneous), a firm has little pricing discretion and typically sets price at the prevailing market or competitors' level — going-rate pricing.",
+"topicId": "ugc-p2-008-u03-c04-t05",
+"chapterId": "ugc-p2-008-u03-c04",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q021",
+"number": 21,
+"page": 10,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "In a perfectly competitive market, a firm in the long run operates at the level of output where :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "AC = MC when MC is lowest"
+},
+{
+"id": "B",
+"label": "2",
+"text": "MC = AR = MR when MC is lowest"
+},
+{
+"id": "C",
+"label": "3",
+"text": "MR = MC"
+},
+{
+"id": "D",
+"label": "4",
+"text": "AR = MR =AC = MC"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.21",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 10
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In long-run equilibrium under perfect competition a firm earns only normal profit at the minimum point of LAC, so price = AR = MR = AC = MC.",
+"topicId": "ugc-p2-008-u03-c04-t01",
+"chapterId": "ugc-p2-008-u03-c04",
+"unitId": "ugc-p2-008-u03",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q022",
+"number": 22,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Assignment of numerals to the objects to represent their attributes is known as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Nominal data"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Ordinal data"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Interval data"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Ratio data"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.22",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Assigning numerals to objects to represent their attributes is the basic definition of measurement; at the nominal level numerals are assigned purely as labels for attributes/categories. Among the options, nominal data best fits this description.",
+"topicId": "ugc-p2-008-u05-c03-t02",
+"chapterId": "ugc-p2-008-u05-c03",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "Wording is the general definition of measurement and does not uniquely identify one scale; nominal is the most likely intended answer. Low confidence."
+},
+{
+"id": "ugc-2018-07-p2-008-q023",
+"number": 23,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "A graph of a cumulative frequency distribution is called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Frequency polygon"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Frequency curve"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Ogive"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Pie diagram"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.23",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A graph of a cumulative frequency distribution (less-than or more-than type) is called an ogive.",
+"topicId": "ugc-p2-008-u05-c03-t02",
+"chapterId": "ugc-p2-008-u05-c03",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Parser flagged this question as referring to a figure/table; checked against the page image — it is a plain text question with no figure."
+},
+{
+"id": "ugc-2018-07-p2-008-q024",
+"number": 24,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "In the case of classification of data, the class having its upper limit is treated as the lower limit of its next class is called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Open ended class"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Close ended class"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Exclusive class"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Inclusive class"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.24",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In the exclusive method the upper limit of one class is the lower limit of the next (e.g. 10–20, 20–30) and the upper limit is excluded from the class. In the inclusive method both limits are included and classes do not overlap.",
+"topicId": "ugc-p2-008-u05-c03-t02",
+"chapterId": "ugc-p2-008-u05-c03",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q025",
+"number": 25,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "For a standard normal probability distribution, the mean (µ) and the standard deviation (σ) are :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "µ=0, σ= 1"
+},
+{
+"id": "B",
+"label": "2",
+"text": "µ=16, σ=4"
+},
+{
+"id": "C",
+"label": "3",
+"text": "µ=25, σ=5"
+},
+{
+"id": "D",
+"label": "4",
+"text": "µ=100, σ=10"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.25",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The standard normal distribution (Z) has mean 0 and standard deviation 1.",
+"topicId": "ugc-p2-008-u05-c02-t02",
+"chapterId": "ugc-p2-008-u05-c02",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "All four options were missing in the parsed data (symbols); restored from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q026",
+"number": 26,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I and select the code of correct matching.\nList - I\n(a) Standard error of mean\n(b) Base of point estimate of the mean of the population\n(c) Non-specific hypothesis\n(d) Parameter value of descriptive statistics\nList - II\n(i) Ha : µ1 ≠ µ2\n(ii) Values based on all the observations of the population\n(iii) Mean of the sampling distribution of mean\n(iv) Standard deviation of the sampling distribution of mean\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(iv) (iii) (i) (ii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iii) (iv) (i) (ii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.26",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Standard error of mean = SD of the sampling distribution of the mean (iv); the mean of the sampling distribution of the mean is the basis of the point estimate of the population mean (iii); Ha: µ1 ≠ µ2 is a non-specific (two-tailed) hypothesis (i); a parameter is a value based on all observations of the population (ii).",
+"topicId": "ugc-p2-008-u05-c04-t01",
+"chapterId": "ugc-p2-008-u05-c04",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "List II item (i) 'Ha : µ1 ≠ µ2' was missing in parsed text and items were interleaved; rebuilt from page image."
+},
+{
+"id": "ugc-2018-07-p2-008-q027",
+"number": 27,
+"page": 12,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "There is a very high inverse relationship between measures of ‘Overweight’ and ‘life expectancy’. Which one of the following value of the coefficient of correlation is consistent with the statement ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "0.80"
+},
+{
+"id": "B",
+"label": "2",
+"text": "0.20"
+},
+{
+"id": "C",
+"label": "3",
+"text": "−0.20"
+},
+{
+"id": "D",
+"label": "4",
+"text": "−0.80"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.27",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 12
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A very high inverse relationship requires a correlation coefficient that is negative and close to −1; −0.80 fits.",
+"topicId": "ugc-p2-008-u05-c01-t04",
+"chapterId": "ugc-p2-008-u05-c01",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Options (3) −0.20 and (4) −0.80 were missing in the parsed data; restored from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q028",
+"number": 28,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I and select the code of correct matching.\nList - I\n(a) Chi-square Test\n(b) ANOVA (F-test)\n(c) Z - test\n(d) t - test\nList - II\n(i) Testing the significance of the differences of the mean values among more than two sample groups.\n(ii) Testing the goodness of fit of a distribution\n(iii) Testing the significance of the difference of the mean values between two large sized samples\n(iv) Testing the significance of the difference of the mean values between two small sized samples when population standard deviation is not available\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(i) (ii) (iv) (iii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(ii) (i) (iii) (iv)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.28",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Chi-square tests goodness of fit (ii); ANOVA (F) compares means of more than two groups (i); the Z-test compares means of two large samples (iii); the t-test compares means of two small samples when the population SD is unknown (iv).",
+"topicId": "ugc-p2-008-u05-c04-t02",
+"chapterId": "ugc-p2-008-u05-c04",
+"unitId": "ugc-p2-008-u05",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q029",
+"number": 29,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with List - I and choose the correct code :\nList - I\n(a) Sales Executive\n(b) Branch Manager\n(c) Foreman\n(d) Production Manager\nList - II\n(i) Top- middle Management\n(ii) Middle Management\n(iii) Lower Management\n(iv) Operating Force\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(iv) (ii) (iii) (i)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii) (iv) (ii) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(i) (ii) (iii) (iv)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.29",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A foreman is lower (supervisory) management; a branch manager is middle management; a production manager is placed at top-middle level; a sales executive is treated as part of the operating force. Option (1) is the only code consistent with foreman = lower management and branch manager = middle management.",
+"topicId": "ugc-p2-008-u06-c01-t01",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF. Placement of 'sales executive' and 'production manager' is somewhat arbitrary; answer chosen by elimination."
+},
+{
+"id": "ugc-2018-07-p2-008-q030",
+"number": 30,
+"page": 14,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Select the correct code of the statements being correct or incorrect.\nStatement (I) : It is a significant feature of human that he plans.\nStatement (II) : A plan is a trap to capture the future.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Statement (I) is correct but (II) is incorrect."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Statement (II) is correct but (I) is incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both the statements (I) and (II) are correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both the statements (I) and (II) are incorrect."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.30",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 14
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Planning is a distinctively human activity — man plans before acting. 'A plan is a trap laid to capture the future' is a well-known description of planning (attributed to Allen). Both statements are therefore correct.",
+"topicId": "ugc-p2-008-u06-c01-t01",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q031",
+"number": 31,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : Management is a set of principles relating to its functions.\nReasoning (R) : Management is essential to run all types of organizations.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) and (R) both are correct ; and (R) is the right explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "(A) and (R) both are correct ; but (R) is not the right explanation (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both (A) and (R) are incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is correct ; but (R) is incorrect."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.31",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Management as a discipline comprises principles relating to its functions (planning, organising, staffing, directing, controlling), and management is needed in all types of organisations (universality). Both statements are true, but universality does not explain why management is a set of principles.",
+"topicId": "ugc-p2-008-u06-c01-t01",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q032",
+"number": 32,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with List - I ; and choose the correct code :\nList - I (Critical Control Standards)\n(a) Physical standards\n(b) Cost standards\n(c) Revenue standards\n(d) Program standards\nList - II (Critical Points)\n(i) Material cost per unit\n(ii) Labour hours per unit of output\n(iii) Timing of production\n(iv) Average sales per customer\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (i) (iv) (iii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(ii) (i) (iii) (iv)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(i) (ii) (iv) (iii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iv) (i) (iii) (ii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.32",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "In Koontz's classification of control standards: physical standards are non-monetary measures such as labour hours per unit (ii); cost standards such as material cost per unit (i); revenue standards such as average sales per customer (iv); programme standards relate to schedules such as timing of production (iii).",
+"topicId": "ugc-p2-008-u06-c01-t01",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q033",
+"number": 33,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which among the following is not a correct statement with regard to Corporate Governance in India ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Every company must appoint an individual or firm as auditor."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The independent directors must attend at least three meetings a year."
+},
+{
+"id": "C",
+"label": "3",
+"text": "One or more women directors are recommended for certain classes of companies."
+},
+{
+"id": "D",
+"label": "4",
+"text": "The maximum number of permissible directors cannot exceed 15 in a public limited company."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.33",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Under the Companies Act, 2013 every company must appoint an auditor; women directors are required for prescribed classes of companies; and a company may have up to 15 directors (more only by special resolution). There is no requirement that independent directors attend at least three meetings a year — Schedule IV requires them to hold at least one separate meeting a year — so (2) is the intended incorrect statement.",
+"topicId": "ugc-p2-008-u06-c01-t06",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "Ambiguous: option (3) says women directors are 'recommended' (they are mandatory for prescribed companies) and option (4) ignores that more than 15 directors are allowed by special resolution, so (3) or (4) could also be argued as incorrect. Low confidence."
+},
+{
+"id": "ugc-2018-07-p2-008-q034",
+"number": 34,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The popular statement, - “if all you have is a hammer, everything looks like a nail”, is given by :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "A.H. Maslow (Hierarchy of Needs)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Henry Fayol (Industrial and General Administration)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "F.W. Taylor (Scientific Management)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Fredrick Herzberg (Hygiene Theory)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.34",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "'If all you have is a hammer, everything looks like a nail' is known as Maslow's hammer (law of the instrument), from Abraham Maslow's The Psychology of Science (1966).",
+"topicId": "ugc-p2-008-u06-c01-t04",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q035",
+"number": 35,
+"page": 16,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Functional Leadership Theory is associated with :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Hackman and Walton and McGrath"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Bernard and Ordway Tead"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Koontz and O’Donnell"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Alford and Beatty"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.35",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 16
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Functional leadership theory (Hackman & Walton, 1986; McGrath, 1962; also Adair) holds that the leader's job is to see that whatever functions are needed for group effectiveness are taken care of.",
+"topicId": "ugc-p2-008-u06-c01-t05",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q036",
+"number": 36,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "When two separate companies or two divisions within the same company agree to place both of their respective brands on a particular product or enterprise, this arrangement is termed as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Differential Branding"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Cobranding"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Dual Branding"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both Cobranding and Dual Branding"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.36",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Placing two brands on one product is co-branding; Kotler and Keller note that co-branding is also called dual branding (or brand bundling). So the arrangement is known by both names.",
+"topicId": "ugc-p2-008-u08-c02-t01",
+"chapterId": "ugc-p2-008-u08-c02",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Some texts treat 'cobranding' alone as the answer; (4) chosen because Kotler explicitly equates the two terms."
+},
+{
+"id": "ugc-2018-07-p2-008-q037",
+"number": 37,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The tangible goods for which a consumer wants to compare quality, price and perhaps style in several stores before making a purchase are called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Convenience Goods"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Shopping Goods"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Speciality Goods"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Unsought Goods"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.37",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Shopping goods are those for which consumers compare suitability, quality, price and style across stores before buying (e.g. furniture, clothing).",
+"topicId": "ugc-p2-008-u08-c02-t01",
+"chapterId": "ugc-p2-008-u08-c02",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q038",
+"number": 38,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "When a company treats each single customer as a separate segment, this is called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Niche Marketing"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Nano Marketing"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Single Marketing"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Micro Marketing"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.38",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Treating each customer as a separate segment is individual (one-to-one/customised) marketing, which Kotler places under micromarketing (local and individual marketing). Among the options micro marketing is the closest standard term.",
+"topicId": "ugc-p2-008-u08-c01-t03",
+"chapterId": "ugc-p2-008-u08-c01",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "The precise term is 'individual marketing' / 'segment of one'; some Indian texts also call it 'nano marketing', so (2) may have been intended. Low confidence."
+},
+{
+"id": "ugc-2018-07-p2-008-q039",
+"number": 39,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Under which of the following conditions, the level of consumer’s involvement will not be high ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "The consumer considers the amount of money involved to be large."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The product is seen as having low potential for providing significant benefits."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The consumer lacks information about alternatives for satisfying the need."
+},
+{
+"id": "D",
+"label": "4",
+"text": "The product has considerable social importance."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.39",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Involvement is high when the purchase is expensive, socially visible, or when information about alternatives is lacking. If the product is seen as offering little significant benefit, involvement is low.",
+"topicId": "ugc-p2-008-u08-c04-t01",
+"chapterId": "ugc-p2-008-u08-c04",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q040",
+"number": 40,
+"page": 18,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Statement (I) : The mindset which is commonly associated with a long - ago era when the demand for goods generally exceeded the supply, and the primary focus in business was to effectively produce medium quantities of products ; finding the customers was viewed as a relatively major function.\nStatement (II) : The firms with product orientation typically focus on the quality and quantity of offerings while assuming that customers will seek out and buy reasonably priced, well made products.\nFrom the above statements indicate the correct code of being statements correct or incorrect The statements relate to concepts of marketing.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both the statements (I) and (II) are not correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both the statements (I) and (II) are correct."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statement (I) is correct but statement (II) is not correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Statement (I) is not correct but statement (II) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.40",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 18
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Statement (I) misdescribes the production orientation: in that era the focus was on producing large quantities, and finding customers was viewed as a relatively minor function. Statement (II) correctly describes product orientation (focus on quality and quantity, assuming customers will seek well-made, reasonably priced products).",
+"topicId": "ugc-p2-008-u08-c01-t01",
+"chapterId": "ugc-p2-008-u08-c01",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Closing instruction line had been merged into the last statement; separated as in the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q041",
+"number": 41,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with List - I to identify the correct code which are related to legal forces affecting international marketers.\nList - I\n(a) Tariff\n(b) Import Quota\n(c) Local-content Law\n(d) Local-operating Law\n(e) Standards and Certification\n(f) Boycott\nList - II\n(i) A regulation specifying the proportion of a finished product’s components and labour that must be provided by importing country.\n(ii) Tax imposed on product entering a country and used to protect domestic producers and/or raise revenue.\n(iii) A requirement that a product contain or exclude certain ingredients or that it be tested and certified as meeting certain restrictive standards.\n(iv) Limiting amount of a particular product that can be brought into a country, to protect domestic industry or broadening access to its markets.\n(v) A refusal to buy products from a particular company or country.\n(vi) A constraint on how, when or where retailing can be conducted.\nCode :\n(a) (b) (c) (d) (e) (f)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(iii) (iv) (ii) (i) (vi) (v)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(vi) (ii) (i) (iv) (iii) (v)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(ii) (iv) (i) (vi) (iii) (v)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iv) (vi) (i) (ii) (iii) (v)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.41",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Tariff = tax on imports (ii); import quota = limit on quantity imported (iv); local-content law = proportion of components/labour to be provided locally (i); local-operating law = constraints on how/when/where retailing is conducted (vi); standards and certification (iii); boycott = refusal to buy (v).",
+"topicId": "ugc-p2-008-u01-c02-t03",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q042",
+"number": 42,
+"page": 20,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with List - I which are related to personal selling process and identify the correct code :\nList - I\n(a) Prospecting\n(b) Preapproach\n(c) Presentation\n(d) Post sales services\nList - II\n(i) Attention, Interest, Desire, Action\n(ii) Identifying Profiles, leads, Records and Qualifying capability and willingness\n(iii) Reduce Dissonance, Build goodwill\n(iv) Information, habits, preferences\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) (iii) (iv) (ii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(iii) (iv) (ii) (i)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(ii) (iv) (i) (iii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iv) (iii) (ii) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.42",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 20
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Prospecting = identifying and qualifying leads (ii); pre-approach = gathering information on habits and preferences (iv); presentation follows AIDA (i); post-sale service reduces dissonance and builds goodwill (iii).",
+"topicId": "ugc-p2-008-u08-c03-t01",
+"chapterId": "ugc-p2-008-u08-c03",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q043",
+"number": 43,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following is not an approach to the Capital Structure ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Gross Profit Approach"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Net Operating Income Approach"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Net Income Approach"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Modigliani and Miller Approach"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.43",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The capital structure theories are the Net Income approach, Net Operating Income approach, traditional approach and Modigliani–Miller approach. There is no 'Gross Profit approach'.",
+"topicId": "ugc-p2-008-u04-c02-t01",
+"chapterId": "ugc-p2-008-u04-c02",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q044",
+"number": 44,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following methods of Capital Budgeting assumes that cash-inflows are reinvested at the project’s rate of return ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Net Present Value"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Accounting Rate of Return"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Internal Rate of Return"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Discounted Pay Back Period"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.44",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The IRR method implicitly assumes that intermediate cash inflows are reinvested at the project's own IRR, whereas NPV assumes reinvestment at the cost of capital.",
+"topicId": "ugc-p2-008-u04-c02-t02",
+"chapterId": "ugc-p2-008-u04-c02",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q045",
+"number": 45,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Cost of Equity Share Capital is more than cost of Debt because :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Equity shares are not easily saleable."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Equity shares do not provide the fixed dividend rate."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Generally the face value of equity shares is less than the face value of debentures."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Equity shares have high risk than debts."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.45",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Equity shareholders are residual claimants with no fixed or assured return, so they bear more risk than debt holders and require a higher return; interest on debt is also tax-deductible. Hence the cost of equity exceeds the cost of debt.",
+"topicId": "ugc-p2-008-u04-c01-t03",
+"chapterId": "ugc-p2-008-u04-c01",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q046",
+"number": 46,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Negative Net Working Capital implies that :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Long-term funds have been used for fixed assets."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Short-term funds have been used for fixed assets."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Long-term funds have been used for current assets."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Short-term funds have been used for current assets."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.46",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Negative net working capital means current liabilities exceed current assets, so part of the short-term funds has been used to finance fixed (non-current) assets.",
+"topicId": "ugc-p2-008-u04-c03-t01",
+"chapterId": "ugc-p2-008-u04-c03",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q047",
+"number": 47,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following is an implicit cost of increasing proportion of debt of a company ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "P.E. Ratio of the company would increase."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Rate of return of the company would decrease."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Tax-shield would not be available on new debts."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Equity shareholders would demand higher return."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.47",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "As debt increases, financial risk rises and equity shareholders demand a higher return; this rise in the cost of equity is the implicit cost of debt (it offsets the cheaper explicit cost of debt).",
+"topicId": "ugc-p2-008-u04-c01-t03",
+"chapterId": "ugc-p2-008-u04-c01",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q048",
+"number": 48,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Profitability Index of a Project is the ratio of present value of cash inflows to :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Total cash inflows"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Total cash outflows"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Present value of cash outflows"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Initial cost minus Depreciation"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.48",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Profitability Index = PV of cash inflows ÷ PV of cash outflows (initial investment). A PI above 1 means the project is acceptable.",
+"topicId": "ugc-p2-008-u04-c02-t02",
+"chapterId": "ugc-p2-008-u04-c02",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q049",
+"number": 49,
+"page": 22,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following statements is false ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Effective dividend policy is an important tool to achieve the goal of wealth maximisation."
+},
+{
+"id": "B",
+"label": "2",
+"text": "According to Walter, the optimal payout ratio for a growth firm is 100%."
+},
+{
+"id": "C",
+"label": "3",
+"text": "MM model asserts that the value of the firm is not affected whether the firm pays dividend or not."
+},
+{
+"id": "D",
+"label": "4",
+"text": "‘Bird-in-the-hand theory’ in reference to dividend decision has been developed by Myron Gordon."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.49",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 22
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Under Walter's model a growth firm (r > k) maximises value by retaining all earnings, i.e. a 0% payout; 100% payout is optimal for a declining firm (r < k). The other statements are true: MM show dividend irrelevance and Gordon developed the bird-in-hand argument.",
+"topicId": "ugc-p2-008-u04-c02-t03",
+"chapterId": "ugc-p2-008-u04-c02",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q050",
+"number": 50,
+"page": 24,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following statements defines the correct meaning of the term “boundary spanning” ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "It refers to an obligation of an individual, firm or institution to account for its activities and accept responsibility for them."
+},
+{
+"id": "B",
+"label": "2",
+"text": "It refers to the process that helps the organization and its employees to link with their external environment through specific activities/functions."
+},
+{
+"id": "C",
+"label": "3",
+"text": "It refers to the science of morals, principles and rules of conduct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "It refers to multiculturism management."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.50",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 24
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Boundary spanning is the set of roles/activities that link an organisation and its members with the external environment (e.g. purchasing, marketing, PR), gathering information and representing the organisation outside.",
+"topicId": "ugc-p2-008-u06-c01-t02",
+"chapterId": "ugc-p2-008-u06-c01",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Topic mapped to organisation structure as the closest syllabus topic."
+},
+{
+"id": "ugc-2018-07-p2-008-q051",
+"number": 51,
+"page": 24,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The VRIO framework, used in HR function in today’s era, refers to four criteria. Identify the correct code which stands as correct explanation to VRIO as proposed by Barney.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Valence - Recruiting - Industrial relations - Opportunities"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Vision - Rewards - Improvements - Options"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Value - Rarity - Imitability - Organization"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Versatile - Resource - Information - Outsourcing"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.51",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 24
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Barney's VRIO framework asks whether a resource is Valuable, Rare, costly to Imitate and supported by the Organisation; it is used to assess whether HR resources give sustained competitive advantage.",
+"topicId": "ugc-p2-008-u06-c02-t01",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q052",
+"number": 52,
+"page": 24,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : Induction is an informal information sharing session on miscellaneous issues in an organization.\nReasoning (R) : The rationale of induction is to ensure effective integration of staff into or across the organization for their mutual benefit.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Assertion (A) and Reasoning (R) both are correct and (R) is correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Assertion (A) and Reasoning (R) both are correct but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Assertion (A) is correct statement but Reasoning (R) is an incorrect statement."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Assertion (A) is an incorrect statement but Reasoning (R) is a correct statement."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.52",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 24
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Induction is a planned, formal process of introducing new employees to the job and organisation, not an informal session on miscellaneous issues, so (A) is incorrect. (R) correctly states its rationale — effective integration of staff.",
+"topicId": "ugc-p2-008-u06-c02-t02",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Induction/orientation mapped to recruitment and selection (the placement stage); could also sit under training."
+},
+{
+"id": "ugc-2018-07-p2-008-q053",
+"number": 53,
+"page": 26,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I pertaining to the ranking methods used in performance management systems ; and select the code of correct matching.\nList - I (Ranking methods)\n(a) Simple ranking\n(b) Alternation ranking\n(c) Paired comparison\n(d) Forced distribution\nList - II (Methodology)\n(i) Based on overall performance.\n(ii) Ends up with predetermined number of people in each group.\n(iii) Based on particular trait only for quantity/quality of work.\n(iv) Based on a trait or a set of trait and avoids central tendency.\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(i) (iv) (iii) (ii)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iv) (ii) (i) (iii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iii) (i) (ii) (iv)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.53",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 26
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Simple ranking ranks employees on overall performance (i); forced distribution places predetermined numbers in each group (ii). Option (2) is the only code with (a)–(i) and (d)–(ii); it pairs alternation ranking with avoiding central tendency (iv) and paired comparison with a particular trait (iii).",
+"topicId": "ugc-p2-008-u06-c02-t05",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF. Descriptions for alternation ranking and paired comparison are loosely worded; answer reached by elimination."
+},
+{
+"id": "ugc-2018-07-p2-008-q054",
+"number": 54,
+"page": 26,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : Compensation has two vital domains economic concept and psychological concept.\nReasoning (R) : Compensation basically represents an employment contract.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) is correct and (R) is right explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "(A) is correct but (R) is not the right explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is correct but (R) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is incorrect but (R) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.54",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 26
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Compensation has economic (pay as exchange for work) and psychological (meaning of pay, motivation, perceived fairness) dimensions. Because compensation is the core of the employment contract — which has both an economic and a psychological contract — (R) can be read as explaining (A).",
+"topicId": "ugc-p2-008-u06-c02-t04",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "Whether (R) 'explains' (A) is a matter of interpretation; (2) is also defensible. Low confidence."
+},
+{
+"id": "ugc-2018-07-p2-008-q055",
+"number": 55,
+"page": 26,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following is not the primary objective of industrial relations and labour laws ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Maintaining social equity"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Providing credit facilities to industries"
+},
+{
+"id": "C",
+"label": "3",
+"text": "International uniformity"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Promoting economic growth"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.55",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 26
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Industrial relations and labour laws aim at social justice/equity, uniformity (including international labour standards), industrial peace and economic growth. Providing credit to industries is a function of financial institutions, not labour law.",
+"topicId": "ugc-p2-008-u06-c02-t06",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q056",
+"number": 56,
+"page": 26,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : In real terms, workers’ participation in management has failed in India.\nReasoning (R) : There is lack of attitudinal change, multiplicity of unions and absence of a procedure to determine a sole bargaining agent in an organization.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) is correct and (R) is correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "(A) is correct but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is correct but (R) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is incorrect but (R) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.56",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 26
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Schemes of workers' participation in management in India have largely failed in practice. The commonly cited causes are lack of attitudinal change among management and unions, multiplicity of unions and absence of a procedure to identify a sole bargaining agent, so (R) explains (A).",
+"topicId": "ugc-p2-008-u06-c02-t06",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q057",
+"number": 57,
+"page": 28,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not the function of NABARD ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "To provide refinance assistance by way of short term credit to state cooperative banks and sectoral rural banks, etc., approved by the RBI for some specific purposes."
+},
+{
+"id": "B",
+"label": "2",
+"text": "To undertake inspection of cooperative societies other than primary cooperative societies and RRBs."
+},
+{
+"id": "C",
+"label": "3",
+"text": "To promote research in various aspects of the problems of urban development."
+},
+{
+"id": "D",
+"label": "4",
+"text": "To subscribe to share capital or invest in securities of any institution concerned with agricultural and rural development."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.57",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 28
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "NABARD is the apex institution for agriculture and rural development: it refinances co-operative banks and RRBs, inspects co-operative banks and RRBs, and invests in institutions for rural development. Promoting research on urban development is not its function.",
+"topicId": "ugc-p2-008-u07-c03-t03",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Option (1) prints 'sectoral rural banks' (presumably regional rural banks); kept as printed."
+},
+{
+"id": "ugc-2018-07-p2-008-q058",
+"number": 58,
+"page": 28,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following financial institutions co-ordinates the functions and operations of all the financial institutions into a single integrated financial structure so that each may contribute to the growth of the economy ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "IFCI"
+},
+{
+"id": "B",
+"label": "2",
+"text": "UTI"
+},
+{
+"id": "C",
+"label": "3",
+"text": "IDBI"
+},
+{
+"id": "D",
+"label": "4",
+"text": "SIDBI"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.58",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 28
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "IDBI was set up (1964) as the apex development finance institution to coordinate the functions of all institutions engaged in industrial finance into an integrated structure.",
+"topicId": "ugc-p2-008-u07-c03-t03",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q059",
+"number": 59,
+"page": 28,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : The Reserve Bank of India is entrusted with the management of the public debt and issue of new loans and treasury bills on behalf of the central and state Governments.\nReasoning (R) : The Governor and the Deputy Governors of Reserve Bank of India are appointed by the Central Government.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) is correct but (R) is not correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "(A) and (R) both are correct but (R) is not the right explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) and (R) both are correct and (R) is the right explanation of (A)."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) and (R) both are not correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.59",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 28
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "RBI manages the public debt and issues new loans and treasury bills for the Central and State Governments (as their banker). The Governor and Deputy Governors are appointed by the Central Government under the RBI Act, but this does not explain the debt-management function.",
+"topicId": "ugc-p2-008-u07-c01-t03",
+"chapterId": "ugc-p2-008-u07-c01",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q060",
+"number": 60,
+"page": 28,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "__________ refers to the process of removing or stripping the legal status of a currency.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Digitisation"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Financial Inclusion"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Demonetisation"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Micro finance"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.60",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 28
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Demonetisation is the act of stripping a currency unit of its status as legal tender, as done with ₹500 and ₹1,000 notes in November 2016.",
+"topicId": "ugc-p2-008-u07-c01-t03",
+"chapterId": "ugc-p2-008-u07-c01",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q061",
+"number": 61,
+"page": 28,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not the objective of UTI ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "To mobilise savings of the community by offering savers the triple benefits of safety, liquidity and profitability of Investments."
+},
+{
+"id": "B",
+"label": "2",
+"text": "To channelise the pooled savings into productive outlets."
+},
+{
+"id": "C",
+"label": "3",
+"text": "To provide finance under hire purchase finance and housing finance to its members."
+},
+{
+"id": "D",
+"label": "4",
+"text": "To give every one a chance to indirectly own shares and securities in a large number of select companies."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.61",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 28
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "UTI was established to mobilise small savings, channel them into productive investment and give savers an indirect share in corporate securities with safety, liquidity and profitability. Providing hire-purchase and housing finance to members was not its objective.",
+"topicId": "ugc-p2-008-u07-c03-t03",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q062",
+"number": 62,
+"page": 30,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is the main objective of IFCI ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "To offer both small and large investors the means of acquiring shares in the widening prosperity resulting from the steady industrial growth of the country."
+},
+{
+"id": "B",
+"label": "2",
+"text": "To upgrade technology, modernization and to promote marketing of products of small scale sector."
+},
+{
+"id": "C",
+"label": "3",
+"text": "To serve as the apex institution for term finance for industry with coordination, regulation and supervision of the working of other financial institution."
+},
+{
+"id": "D",
+"label": "4",
+"text": "To provide medium and long term financial assistance to industrial undertakings, particularly in those circumstances in which banking accommodation is in appropriate or resource to capital market is impracticable."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.62",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 30
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "IFCI (1948) was set up to provide medium- and long-term finance to industrial concerns where normal bank accommodation is inappropriate or recourse to the capital market is impracticable. (1) describes UTI, (2) SIDBI and (3) IDBI.",
+"topicId": "ugc-p2-008-u07-c03-t03",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Option (4) prints 'in appropriate' and 'resource to' (for inappropriate/recourse); kept as printed."
+},
+{
+"id": "ugc-2018-07-p2-008-q063",
+"number": 63,
+"page": 30,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I and indicate the correct code :\nList - I\n(a) Term finance\n(b) Refinance\n(c) Financial inclusion\n(d) Venture capital\nList - II\n(i) Providing finance to new or existing industrial units for encouraging commercial application of technology/ expansion.\n(ii) Delivering of banking services at affordable cost to the vast sections of disadvantaged and low income groups.\n(iii) Providing replenishment finance to eligible institutions for their loans to industrial concerns.\n(iv) Providing finance to the borrowers for expansion and modernization of plant and equipment.\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(i) (ii) (iv) (iii)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iv) (iii) (i) (ii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.63",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 30
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Term finance funds expansion and modernisation of plant (iv); refinance replenishes eligible institutions' loans to industry (iii); financial inclusion delivers banking services at affordable cost to disadvantaged groups (ii); venture capital supports commercial application of new technology (i).",
+"topicId": "ugc-p2-008-u07-c03-t03",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q064",
+"number": 64,
+"page": 32,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : An export processing zone is different from free trade zone as it promotes units primarily devoted to exports.\nReasoning (R) : Goods imported to a free trade zone may be re-exported without any processing, in the same form. But, goods exported by units in an EPZ are expected to have undergone some value addition by manufacturing/ processing.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) is correct and (R) is correct explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "(A) is correct but (R) is not the correct explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) is correct but (R) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is incorrect but (R) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.64",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 32
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "An EPZ is an enclave for units primarily devoted to export production, whereas a free trade zone mainly allows duty-free import, storage and re-export. Goods may leave an FTZ in the same form, but EPZ exports must involve value addition by manufacturing/processing — which explains the difference stated in (A).",
+"topicId": "ugc-p2-008-u01-c02-t03",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q065",
+"number": 65,
+"page": 32,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I relating to liberalisation of agricultural trade.\nList - I\n(a) Tariffication\n(b) Prohibited subsidies\n(c) Actionable subsidies\n(d) Non-actionable subsidies\nList - II\n(i) They have demonstrably adverse effects on other member countries.\n(ii) They act on goods which are contingent upon export performance.\n(iii) Replacement of existing non-tariff restrictions.\n(iv) For industrial research in disadvantaged regions.\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (iii) (i) (iv)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(iv) (i) (ii) (iii)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii) (ii) (i) (iv)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(ii) (iv) (iii) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.65",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 32
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Under WTO rules tariffication replaced non-tariff restrictions with tariffs (iii); prohibited subsidies are those contingent on export performance (ii); actionable subsidies have demonstrable adverse effects on other members (i); non-actionable subsidies include assistance for industrial research and disadvantaged regions (iv).",
+"topicId": "ugc-p2-008-u01-c03-t03",
+"chapterId": "ugc-p2-008-u01-c03",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q066",
+"number": 66,
+"page": 34,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II and with the items of List - I relating to WTO impact :\nList - I\n(a) NAMA\n(b) GATTS\n(c) TRIMs\n(d) TRIPs\nList - II\n(i) Liberalisation of international investments.\n(ii) Includes industrial goods, textile, jewellery, fish and fisheries product manufacturing industries.\n(iii) Liberalisation of trade in goods and services.\n(iv) Provides monopoly power to owners of intellectual property.\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (i) (iv) (iii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(iv) (ii) (iii) (i)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(ii) (iii) (i) (iv)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iii) (ii) (iv) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.66",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 34
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "NAMA covers non-agricultural goods such as industrial goods, textiles, jewellery and fish products (ii); GATS liberalises trade in services (iii); TRIMs relates to investment measures (i); TRIPs grants exclusive rights to owners of intellectual property (iv).",
+"topicId": "ugc-p2-008-u01-c03-t03",
+"chapterId": "ugc-p2-008-u01-c03",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF. 'GATTS' is printed as such (for GATS); kept as printed."
+},
+{
+"id": "ugc-2018-07-p2-008-q067",
+"number": 67,
+"page": 34,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Indicate the correct code of the following statements being correct or incorrect. The statements relate to the type of transactions recorded in the current/capital accounts of the Balance of Payments.\nStatement (I) : The capital account consists of long-term capital transactions only.\nStatement (II) : The current account includes all transactions which give rise to or use up national income.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both the statements are correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both the statements are incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statement (I) is correct while Statement (II) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Statement (I) is incorrect while Statement (II) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.67",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 34
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The capital account records both long-term and short-term capital transactions, so (I) is incorrect. The current account records transactions in goods, services and transfers that give rise to or use up national income, so (II) is correct.",
+"topicId": "ugc-p2-008-u01-c02-t05",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q068",
+"number": 68,
+"page": 36,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Select the correct code of the following statements being correct or incorrect.\nStatement (I) : International liquidity encompasses the international reserves only.\nStatement (II) : International liquidity covers only official holdings of gold, foreign exchange, SDRs and reserve position in the IMF available for the settlement of the international transactions.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Both the statements are correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Both the statements are incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statement (I) is correct while Statement (II) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Statement (I) is incorrect while Statement (II) is correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.68",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 36
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "International liquidity is wider than international reserves: besides official holdings of gold, foreign exchange, SDRs and IMF reserve positions it includes borrowing facilities and conditional credit available for settling international payments. Since both statements restrict it to reserves only, both are incorrect.",
+"topicId": "ugc-p2-008-u04-c04-t01",
+"chapterId": "ugc-p2-008-u04-c04",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q069",
+"number": 69,
+"page": 36,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I and select the code of correct matching. The items relate to International Trade Theories.\nList - I\n(a) Comparative Cost Theory\n(b) Opportunity Cost Theory\n(c) Factor Endowment Theory\n(d) Absolute Cost Theory\nList - II\n(i) Adam Smith\n(ii) Gottfried Haberler\n(iii) David Ricardo\n(iv) Eli Heckscher and Bertil Ohlin\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) (ii) (iii) (iv)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(iii) (ii) (iv) (i)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iv) (iii) (ii) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(i) (iv) (iii) (ii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.69",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 36
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Comparative cost theory — David Ricardo (iii); opportunity cost theory — Gottfried Haberler (ii); factor endowment theory — Heckscher and Ohlin (iv); absolute cost theory — Adam Smith (i).",
+"topicId": "ugc-p2-008-u01-c02-t02",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q070",
+"number": 70,
+"page": 38,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is not the guiding principle of the World Bank regarding it’s lending operations ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Proper assessment of the repayment prospects of loans."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Lending should be only for specific projects which are economically and technically sound and of a high priority nature."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The lending should be to enable a country to meet foreign exchange content of the project cost."
+},
+{
+"id": "D",
+"label": "4",
+"text": "The bank does expect the borrowing country to spend the loan in a particular country."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.70",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 38
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The World Bank lends for sound, high-priority projects, assesses repayment prospects and finances the foreign-exchange component of project costs. It does not require the borrower to spend the loan in any particular country (procurement is by international competitive bidding).",
+"topicId": "ugc-p2-008-u01-c03-t02",
+"chapterId": "ugc-p2-008-u01-c03",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q071",
+"number": 71,
+"page": 38,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Total return on a security is equal to the following :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(Periodic cash receipts + Capital gains) / Purchase Price of the security"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(Periodic cash receipts + Capital gains) / Current Market Price of the security"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Periodic cash receipts / Current Market price of the security"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(Periodic cash receipts − Capital gains) / Purchase Price of the security"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.71",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 38
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Total (holding-period) return = (periodic cash receipts such as dividends/interest + capital gain) ÷ purchase price (beginning value) of the security.",
+"topicId": "ugc-p2-008-u04-c03-t02",
+"chapterId": "ugc-p2-008-u04-c03",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Options are printed as fractions (numerator over denominator); parser had shifted numerators into the previous option. Rebuilt as 'numerator / denominator'."
+},
+{
+"id": "ugc-2018-07-p2-008-q072",
+"number": 72,
+"page": 38,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Risk of a portfolio can be minimised by which one of the following ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Combining two securities having perfect positive correlation in their expected returns."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Combining two securities having perfect negative correlation in their expected returns."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Combining two securities having partially positive correlation in their expected returns."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Combining two securities having partially negative correlation in their expected returns."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.72",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 38
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Combining two securities with perfect negative correlation (ρ = −1) gives the greatest diversification benefit; with suitable weights portfolio risk can be eliminated entirely.",
+"topicId": "ugc-p2-008-u04-c03-t02",
+"chapterId": "ugc-p2-008-u04-c03",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q073",
+"number": 73,
+"page": 38,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The certificate which evidences an unsecured corporate debt of short-term maturity, is known as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Certificate of Deposit"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Short-term loan certificate"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Treasury Bill"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Commercial paper"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.73",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 38
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Commercial paper is an unsecured, short-term promissory note issued by corporates. Certificates of deposit are issued by banks and treasury bills by the government.",
+"topicId": "ugc-p2-008-u07-c03-t01",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q074",
+"number": 74,
+"page": 40,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following statements are false ? Indicate the correct code.\n(a) Grey market is a market for dealing in listed securities.\n(b) OTCEI is mainly intended for big investors.\n(c) Insider Trading is legally permitted in the capital market.\n(d) The device adopted to make profit out of the differences in prices of a security in two different markets is called ‘arbitrage’.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b), (c)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a), (b), (d)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(a), (b), (c), (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(b), (c), (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.74",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 40
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "(a) The grey market deals in securities before they are listed, so it is false; (b) OTCEI was meant for small companies and investors, so false; (c) insider trading is prohibited under SEBI regulations, so false; (d) correctly defines arbitrage. False statements: (a), (b), (c).",
+"topicId": "ugc-p2-008-u07-c03-t02",
+"chapterId": "ugc-p2-008-u07-c03",
+"unitId": "ugc-p2-008-u07",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q075",
+"number": 75,
+"page": 40,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following statements are false ? Indicate the correct code.\n(a) Share capital issued by a company for the first time is known as venture capital.\n(b) All Venture Capital Funds in India are promoted by the Government.\n(c) In addition to capital, venture capitalists provide managerial and technical support also to the assisted firms.\n(d) Benefits from venture capital financing can be realised in long run only.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(a), (b) and (d)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(a) and (b)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(b), (c) and (d)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(c) and (d)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.75",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 40
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "(a) is false — first-time share capital is an IPO, not venture capital; (b) is false — many VC funds in India are private or foreign. (c) is true — VCs provide managerial and technical support; (d) is true — VC returns are realised over the long run.",
+"topicId": "ugc-p2-008-u04-c01-t01",
+"chapterId": "ugc-p2-008-u04-c01",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q076",
+"number": 76,
+"page": 40,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I and select the correct code :\nList - I\n(a) Liquidity Risk\n(b) Business Risk\n(c) Financial Risk\n(d) Inflation Risk\nList - II\n(i) Risk related to purchasing power of Income.\n(ii) Risk related to Firm’s capital structure.\n(iii) Risk related to inability to pay its dues on time.\n(iv) Risk related to fluctuation in profits.\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(i) (iv) (iii) (ii)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii) (ii) (iv) (i)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iii) (iv) (ii) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.76",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 40
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Liquidity risk — inability to pay dues on time (iii); business risk — fluctuation in profits (iv); financial risk — arising from capital structure/leverage (ii); inflation risk — loss of purchasing power of income (i).",
+"topicId": "ugc-p2-008-u04-c03-t02",
+"chapterId": "ugc-p2-008-u04-c03",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q077",
+"number": 77,
+"page": 42,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Statement (I) : Designing a distribution system for a service (for-profit or non-business context) involves to select the parties only through which ownership will pass.\nStatement (II) : The ownership channel for most of the services is long and quite complex because of inseparability characteristic.\nStatement (III) : Short channels usually mean more control on the part of the seller.\nIdentify the correct code of being the statements correct or incorrect. These statements relate to channel strategies of products/services.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Statements (I) and (II) are correct but (III) is not correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Statements (I) and (III) are correct but (II) is not correct."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statements (I) and (II) are not correct but (III) is correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Statements (I), (II) and (III) all are not correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.77",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 42
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Service distribution design covers both the parties through which ownership passes and how the service is made accessible, so (I) with 'only' is incorrect. Because of inseparability, service channels are usually short and simple, so (II) is incorrect. (III) is correct: shorter channels give the seller more control.",
+"topicId": "ugc-p2-008-u08-c03-t02",
+"chapterId": "ugc-p2-008-u08-c03",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Closing instruction line had been merged into the last statement; separated as in the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q078",
+"number": 78,
+"page": 42,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "An enormous collection of data on various topics from a variety of internal and external sources, compiled by a firm for its own use or for use by its clients, is called :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Data-base"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Data warehouse"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Data mining"
+},
+{
+"id": "D",
+"label": "4",
+"text": "M.I.S."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.78",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 42
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A data warehouse is an enormous collection of data from a variety of internal and external sources compiled by a firm for its own use or for its clients (Etzel, Walker & Stanton).",
+"topicId": "ugc-p2-008-u08-c04-t03",
+"chapterId": "ugc-p2-008-u08-c04",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Marketing information systems are not a separate syllabus topic; mapped to Trends in marketing."
+},
+{
+"id": "ugc-2018-07-p2-008-q079",
+"number": 79,
+"page": 42,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Statement (I) : A form of non-store retailing that uses advertising to contact consumers who, in turn, purchase products without visiting a retail store is called Direct selling.\nStatement (II) : A form of non-store retailing in which personal contact between a sales person and a consumer occurs away from a retail store is called Direct Marketing.\nIn the light of above statements, identify the correct code of statements being correct or incorrect.",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Statement (I) is correct but Statement (II) is not correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Statement (I) is not correct but Statement (II) is correct."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both the statements are correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both the statements are not correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.79",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 42
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The definitions are swapped: non-store retailing that uses advertising to contact consumers who buy without visiting a store is direct marketing; personal contact between a salesperson and consumer away from a store is direct selling. Both statements are therefore not correct.",
+"topicId": "ugc-p2-008-u08-c03-t02",
+"chapterId": "ugc-p2-008-u08-c03",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Closing instruction line had been merged into the last statement; separated as in the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q080",
+"number": 80,
+"page": 44,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "34% of the customers who fall in one of the categories of diffusion process who are deliberate customers to accept an innovation just before the average adopter in a social system. Such customers who are above average in social and economic measures, rely quite a bit on advertisements and salesmen are known as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Early Adopters"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Early Majority"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Late Majority"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Late Adopters"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.80",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 44
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "In Rogers' diffusion of innovation, the early majority (34%) are deliberate, adopt just before the average member, and rely considerably on advertising and salespeople. Early adopters are 13.5% and late majority 34% after the average.",
+"topicId": "ugc-p2-008-u08-c02-t02",
+"chapterId": "ugc-p2-008-u08-c02",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q081",
+"number": 81,
+"page": 44,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The G. E. Business Model is explained on which one of the following parameters ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Market Attractiveness and Business Position."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Business Attractiveness and Market Position."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Industry Growth rate and Company’s Market share."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Company’s Growth rate and Industry’s Position."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.81",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 44
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The GE–McKinsey nine-cell matrix classifies SBUs on industry/market attractiveness and business strength (competitive position). Growth rate and market share are the BCG matrix dimensions.",
+"topicId": "ugc-p2-008-u08-c01-t02",
+"chapterId": "ugc-p2-008-u08-c01",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q082",
+"number": 82,
+"page": 44,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "A reduction from the list price that is offered by a seller to buyers in payment for marketing functions the buyers will perform is known as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Trade Discount"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Functional Discount"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Cash Discount"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both Trade and Functional Discount"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.82",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 44
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A reduction from list price offered to channel members for performing marketing functions (selling, storing, record-keeping) is a functional discount, which Kotler notes is also called a trade discount. Hence both terms describe it.",
+"topicId": "ugc-p2-008-u08-c02-t03",
+"chapterId": "ugc-p2-008-u08-c02",
+"unitId": "ugc-p2-008-u08",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "If only the precise term is intended, (2) Functional Discount would be the answer; Kotler treats the terms as synonyms."
+},
+{
+"id": "ugc-2018-07-p2-008-q083",
+"number": 83,
+"page": 44,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I relating to Personnel Management (PM) and Human Resource Management (HRM) ; and select the code of correct matching.\nList - I\n(a) Focus of PM\n(b) Focus of HRM\n(c) Philosophy of PM\n(d) Philosophy of HRM\nList - II\n(i) Development attitude by making people contribute their best.\n(ii) Exercising it as a functional area of management.\n(iii) Exercising it as humane management.\n(iv) Profit maximization by controlling people.\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(iii) (ii) (i) (iv)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iv) (i) (ii) (iii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(i) (iii) (iv) (ii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.83",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 44
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Personnel management focuses on controlling people for profit maximisation (iv) and is viewed as a functional area of management (ii); HRM focuses on developing attitudes so people contribute their best (i) and reflects a philosophy of humane management (iii).",
+"topicId": "ugc-p2-008-u06-c02-t01",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF. The 'focus' vs 'philosophy' pairings are not standard textbook categories; option (1) (focus of PM as functional area, philosophy of PM as profit by control) is also arguable. Low confidence."
+},
+{
+"id": "ugc-2018-07-p2-008-q084",
+"number": 84,
+"page": 46,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Select the correct code of the following statements being correct or incorrect.\nI Strategic HRM focuses on specific organizational intentions about what needs to be done while HR strategies focus on long-term issues only.\nII Strategic HRM focuses on macro concerns such as structure and culture while HR strategy focuses on specific issues assigned.\nIII Human Resource strategy decisions are derived from strategic HRM.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Statements I and II are correct while III is incorrect."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Statements II and III are correct while I is incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statements I and III are correct while II is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "All the statements are correct."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.84",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 46
+},
+"verification": "verified-against-pdf",
+"difficulty": "hard",
+"explanation": "Armstrong describes strategic HRM as a general approach dealing with macro, long-term concerns such as structure and culture, while HR strategies set out specific intentions about what needs to be done; HR strategies flow from SHRM. Statement I reverses this, so it is incorrect; II and III are correct.",
+"topicId": "ugc-p2-008-u06-c02-t01",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Statements I–III were run together on one line; split into lines as printed."
+},
+{
+"id": "ugc-2018-07-p2-008-q085",
+"number": 85,
+"page": 46,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following code represents the full form of the term “BARS” in performance management systems ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Business Appraisal and Rating Systems."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Balanced Assessment Reviewing Scorecard."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Behaviourally Anchored Rating Scale."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Benchmarking Appraisal Reviewing Strategy."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.85",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 46
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "BARS stands for Behaviourally Anchored Rating Scale, which anchors points on a rating scale with specific examples of good or poor job behaviour.",
+"topicId": "ugc-p2-008-u06-c02-t05",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q086",
+"number": 86,
+"page": 46,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I relating to training, and select the code of correct matching.\nList - I\n(a) Andragogy\n(b) Pedagogy\n(c) Terminal behaviour\n(d) Training impediments\nList - II\n(i) Strategies or styles of instructions\n(ii) Ultimate knowledge level with which trainee leaves the training sessions\n(iii) Lack of commitment of management and scarcity of resources in training\n(iv) Art and Science of training the adults\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(i) (iv) (iii) (ii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(ii) (iii) (i) (iv)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iv) (i) (ii) (iii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(iii) (ii) (iv) (i)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.86",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 46
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Andragogy is the art and science of teaching adults (iv); pedagogy refers to instructional strategies/styles (i); terminal behaviour is the final level of learning with which the trainee leaves (ii); training impediments include lack of management commitment and scarce resources (iii).",
+"topicId": "ugc-p2-008-u06-c02-t03",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q087",
+"number": 87,
+"page": 48,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which of the following statements does not stand as a principle of compensation administration ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "An enterprise should have a clear -cut plan to determine differential pay level in terms of divergent job requirements."
+},
+{
+"id": "B",
+"label": "2",
+"text": "People and jobs should never be mingled."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The compensation system should be designed with subjectivity with respect to individual skill sets exercised from time to time."
+},
+{
+"id": "D",
+"label": "4",
+"text": "There should be established wage grievance handling procedures."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.87",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 48
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Sound compensation administration requires a clear plan for differential pay based on job requirements, evaluation of jobs rather than persons, and a wage-grievance procedure. Designing pay with subjectivity contradicts the principle of objective, systematic wage determination.",
+"topicId": "ugc-p2-008-u06-c02-t04",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q088",
+"number": 88,
+"page": 48,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "match",
+"text": "Match the items of List - II with the items of List - I relating to industrial relations and select the code of correct matching.\nList - I\n(a) Healthy labour–management relations\n(b) Industrial Peace Law\n(c) Industrial Democracy\n(d) National Commission on Labour, 1969\nList - II\n(i) Industrial Disputes Act\n(ii) Guiding principles for a grievance procedure\n(iii) Workers’ participation in management\n(iv) Voluntary arbitration and responsible trade union\nCode :\n(a) (b) (c) (d)",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(iv) (i) (iii) (ii)"
+},
+{
+"id": "B",
+"label": "2",
+"text": "(ii) (iii) (iv) (i)"
+},
+{
+"id": "C",
+"label": "3",
+"text": "(iii) (i) (iv) (ii)"
+},
+{
+"id": "D",
+"label": "4",
+"text": "(ii) (iv) (i) (iii)"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.88",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 48
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Healthy labour–management relations rest on voluntary arbitration and responsible trade unions (iv); the Industrial Disputes Act is the main industrial peace law (i); industrial democracy is realised through workers' participation in management (iii); the National Commission on Labour (1969) laid down guiding principles for grievance procedure (ii).",
+"topicId": "ugc-p2-008-u06-c02-t06",
+"chapterId": "ugc-p2-008-u06-c02",
+"unitId": "ugc-p2-008-u06",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Two-column match list was interleaved in parsed text; List I and List II rebuilt from the PDF."
+},
+{
+"id": "ugc-2018-07-p2-008-q089",
+"number": 89,
+"page": 48,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "In recent years which among the following countries has been the largest source of foreign investment in India ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Australia"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Japan"
+},
+{
+"id": "C",
+"label": "3",
+"text": "China"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Mauritius"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.89",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 48
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Up to the time of this exam Mauritius was the largest source of FDI equity inflows into India (cumulatively and in most recent years), largely due to the India–Mauritius DTAA. Singapore overtook it from 2018-19.",
+"topicId": "ugc-p2-008-u01-c02-t04",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Time-sensitive question; answer reflects the position in 2018."
+},
+{
+"id": "ugc-2018-07-p2-008-q090",
+"number": 90,
+"page": 50,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "assertion-reason",
+"text": "Assertion (A) : The Government of India has been opening up domestic market to foreign players in baby steps.\nReasoning (R) : Allowing foreign firms free play in India’s retail sector has always been a political hot potato.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "(A) and (R) both are correct ; and (R) is the right explanation of (A)."
+},
+{
+"id": "B",
+"label": "2",
+"text": "(A) and (R) both are correct ; but (R) is not the right explanation of (A)."
+},
+{
+"id": "C",
+"label": "3",
+"text": "(A) and (R) both are incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "(A) is correct ; but (R) is incorrect."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.90",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 50
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "India has liberalised FDI in stages — e.g. single-brand retail allowed gradually and multi-brand retail only up to 51% with conditions. Opening retail to foreign firms has been politically sensitive, which explains the cautious 'baby steps' approach.",
+"topicId": "ugc-p2-008-u01-c02-t04",
+"chapterId": "ugc-p2-008-u01-c02",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q091",
+"number": 91,
+"page": 50,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Select the correct code of the following statements being correct or incorrect.\nStatement (I) : A Global Depositary Receipt (GDR) is a bank certificate issued in more than one country for shares in a foreign company.\nStatement (II) : A GDR is very similar to American Depositary Receipt (ADR)\nStatement (III) : GDRs are called EDRs when private markets are attempting to obtain Euros.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Statements (I), (II) and (III) are correct."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Statements (I) and (II) are correct but (III) is incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Statements (I) and (III) are correct but (II) is incorrect."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Statements (II) and (III) are correct but (I) is incorrect."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.91",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 50
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A GDR is a bank certificate issued in more than one country for shares of a foreign company and is very similar to an ADR. GDRs are often called European Depositary Receipts (EDRs) when private markets are attempting to obtain euros. All three statements are correct.",
+"topicId": "ugc-p2-008-u04-c04-t03",
+"chapterId": "ugc-p2-008-u04-c04",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"A"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q092",
+"number": 92,
+"page": 50,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "In December 1999, European commission members signed a treaty that committed them to adopting a common currency known as Euro. This is better known as :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Treaty of Rome"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Treaty of Maastricht"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Treaty of Lisbon"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Treaty of London"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.92",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 50
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "The Treaty on European Union (Maastricht Treaty) committed members to economic and monetary union and a single currency, the euro.",
+"topicId": "ugc-p2-008-u01-c03-t01",
+"chapterId": "ugc-p2-008-u01-c03",
+"unitId": "ugc-p2-008-u01",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "The question's date 'December 1999' is factually wrong — the treaty was agreed in December 1991 and signed in February 1992; the intended answer is still clearly Maastricht."
+},
+{
+"id": "ugc-2018-07-p2-008-q093",
+"number": 93,
+"page": 52,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Select the correct code of the following statements being correct or incorrect.\nStatement (I) : The ‘law of one price’ states that in competitive markets free of transportation costs and barriers to trade, identical products sold in different countries must sell for the same price when their price is expressed in terms of the same currency.\nStatement (II) : An ‘Efficient market’ has no impediments to the free flow of goods and services, such as trade barriers.\nCode :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Statement (I) is correct but (II) is incorrect."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Statement (II) is correct but (I) is incorrect."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Both statements (I) and (II) are correct."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Both statements (I) and (II) are incorrect."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.93",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 52
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "The law of one price states that identical goods must sell for the same price across countries when expressed in a common currency, in competitive markets free of transport costs and trade barriers. An efficient market in this context is one with no impediments, such as trade barriers, to the free flow of goods and services. Both statements are correct.",
+"topicId": "ugc-p2-008-u04-c04-t04",
+"chapterId": "ugc-p2-008-u04-c04",
+"unitId": "ugc-p2-008-u04",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "medium"
+},
+{
+"id": "ugc-2018-07-p2-008-q094",
+"number": 94,
+"page": 52,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which among the following is not a correct statement regarding patent ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "A patent is a legal protection granted for an invention that is new, non-obvious and useful."
+},
+{
+"id": "B",
+"label": "2",
+"text": "The patent grants the patent holder the exclusive right to make use or sell the patented products or process."
+},
+{
+"id": "C",
+"label": "3",
+"text": "The exclusive purpose of the patent system is to benefit the patent holder."
+},
+{
+"id": "D",
+"label": "4",
+"text": "The Indian Patent Act, 1970, was amended and made effective from January 1, 2005."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.94",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 52
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "A patent protects a new, non-obvious and useful invention and gives the holder exclusive rights to make, use and sell it; the Patents Act, 1970 was amended (Patents (Amendment) Act, 2005) with effect from 1 January 2005. The patent system serves the public interest as well (disclosure, promotion of innovation), so its purpose is not exclusively to benefit the holder.",
+"topicId": "ugc-p2-008-u09-c04-t03",
+"chapterId": "ugc-p2-008-u09-c04",
+"unitId": "ugc-p2-008-u09",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q095",
+"number": 95,
+"page": 52,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following is agricultural income under the Income Tax Act, 1961 ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Interest on arrears of rent in respect of agricultural land."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Interest received by a money-lender in the form of agricultural produce."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Income from sale of trees of forest which are of spontaneous growth and in relation to which forestry operations alone are performed."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Interest on capital received by a partner from the firm engaged in agricultural operations."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.95",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 52
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Interest on capital received by a partner from a firm engaged in agricultural operations is agricultural income. Interest on arrears of agricultural rent, interest received in kind by a money-lender, and income from spontaneously grown forest trees are not agricultural income.",
+"topicId": "ugc-p2-008-u10-c01-t03",
+"chapterId": "ugc-p2-008-u10-c01",
+"unitId": "ugc-p2-008-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q096",
+"number": 96,
+"page": 54,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Under the Income Tax Act, 1961 “block of assets” for the purpose of charging depreciation means :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Value of all the assets after depreciation"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Value of all tangible assets after charging depreciation"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Value of all those assets to which one rate of depreciation is applicable"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Gross value of machinery and plant less accumulated depreciation"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.96",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 54
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Under section 2(11), a block of assets is a group of assets in the same class (tangible or intangible) in respect of which the same rate of depreciation is prescribed.",
+"topicId": "ugc-p2-008-u10-c02-t03",
+"chapterId": "ugc-p2-008-u10-c02",
+"unitId": "ugc-p2-008-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high"
+},
+{
+"id": "ugc-2018-07-p2-008-q097",
+"number": 97,
+"page": 54,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The maximum amount of exemption of compensation received at the time of voluntary retirement U/S 10(10C) of the Income Tax Act, 1961, is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "₹ 1,00,000"
+},
+{
+"id": "B",
+"label": "2",
+"text": "₹ 2,50,000"
+},
+{
+"id": "C",
+"label": "3",
+"text": "₹ 5,00,000"
+},
+{
+"id": "D",
+"label": "4",
+"text": "₹ 10,00,000"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.97",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 54
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Section 10(10C) exempts compensation on voluntary retirement up to a maximum of ₹5,00,000.",
+"topicId": "ugc-p2-008-u10-c02-t01",
+"chapterId": "ugc-p2-008-u10-c02",
+"unitId": "ugc-p2-008-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"C"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Rupee symbol was extracted as a backtick; restored as ₹."
+},
+{
+"id": "ugc-2018-07-p2-008-q098",
+"number": 98,
+"page": 54,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following statements is not correct with reference to the assessment of firms ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "All partnership firms formed under the Indian Partnership Act, 1932, are assessed as firms under the Income Tax Act, 1961."
+},
+{
+"id": "B",
+"label": "2",
+"text": "Income of a firm is taxable at a flat rate of 30% without any exemption."
+},
+{
+"id": "C",
+"label": "3",
+"text": "Partners’ share in the income of a firm is not chargeable to tax in the hands of partners."
+},
+{
+"id": "D",
+"label": "4",
+"text": "Remuneration paid to partners of a firm (assessed as such) is allowed as deduction subject to statutory limit."
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.98",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 54
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "A firm is taxed at a flat 30% (plus surcharge and cess), but it can claim deductions and exemptions available to it (e.g. under Chapter VI-A), so 'without any exemption' makes (2) incorrect. Since 1993 every partnership firm is assessed as a firm; partners' share of profit is exempt u/s 10(2A); and partners' remuneration is deductible within the limits of section 40(b).",
+"topicId": "ugc-p2-008-u10-c05-t02",
+"chapterId": "ugc-p2-008-u10-c05",
+"unitId": "ugc-p2-008-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "medium",
+"reviewNotes": "Assessment of firms has no separate syllabus topic; mapped to tax considerations in specific business situations."
+},
+{
+"id": "ugc-2018-07-p2-008-q099",
+"number": 99,
+"page": 54,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "The due date of first instalment of advance tax by assessees other than companies is :",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "15th April"
+},
+{
+"id": "B",
+"label": "2",
+"text": "15th June"
+},
+{
+"id": "C",
+"label": "3",
+"text": "15th September"
+},
+{
+"id": "D",
+"label": "4",
+"text": "15th December"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.99",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 54
+},
+"verification": "verified-against-pdf",
+"difficulty": "easy",
+"explanation": "Since FY 2016-17 (Finance Act, 2016) all assessees, including non-corporate assessees, pay the first instalment of advance tax (15%) by 15th June; earlier, non-corporate assessees paid their first instalment by 15th September.",
+"topicId": "ugc-p2-008-u10-c06-t01",
+"chapterId": "ugc-p2-008-u10-c06",
+"unitId": "ugc-p2-008-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"B"
+],
+"suggestedConfidence": "high",
+"reviewNotes": "Answer reflects the law in force in 2018."
+},
+{
+"id": "ugc-2018-07-p2-008-q100",
+"number": 100,
+"page": 54,
+"examId": "ugc-net",
+"subjectId": "ugc-p2-008",
+"paperId": "ugc-2018-07-p2-008",
+"year": 2018,
+"cycle": "July 2018",
+"type": "mcq",
+"text": "Which one of the following items is not allowed as deduction while computing income from business and profession ?",
+"options": [
+{
+"id": "A",
+"label": "1",
+"text": "Fees paid to the lawyer for drafting partnership deed"
+},
+{
+"id": "B",
+"label": "2",
+"text": "Loss due to embezzlement by an employee"
+},
+{
+"id": "C",
+"label": "3",
+"text": "Legal expenses paid to protect the building of the business"
+},
+{
+"id": "D",
+"label": "4",
+"text": "Cost of installing a new telephone"
+}
+],
+"passage": null,
+"answer": [],
+"acceptAny": false,
+"keyStatus": "unverified",
+"answerKeyType": "not-officially-verified",
+"flags": [],
+"source": {
+"type": "official-original",
+"label": "UGC NET July 2018, Paper II (Commerce), Q.100",
+"url": "https://ugcnetonline.in/question_papers/July%202018/Paper%20II/08072018/J%2000818%20Paper%20II%20Commerce.pdf",
+"keyUrl": null,
+"page": 54
+},
+"verification": "verified-against-pdf",
+"difficulty": "medium",
+"explanation": "Loss by embezzlement by an employee is an allowable business loss and legal expenses to protect business assets are revenue expenditure. Legal fees for drafting a partnership deed have been held allowable as expenditure on the conduct of business. The cost of installing a new telephone (connection) is treated as capital expenditure and is not deductible as revenue expenditure.",
+"topicId": "ugc-p2-008-u10-c02-t03",
+"chapterId": "ugc-p2-008-u10-c02",
+"unitId": "ugc-p2-008-u10",
+"explanationSource": "ai-drafted-unofficial",
+"suggestedAnswer": [
+"D"
+],
+"suggestedConfidence": "low",
+"reviewNotes": "Treatment of partnership-deed drafting fees and telephone installation varies across textbooks; low confidence."
+}
+],
+"answerKey": null,
+"review": {
+"by": "Claude (AI) — checked against official PDF",
+"pages": "2-54",
+"reviewed": 100,
+"verified": 100,
+"added": 0,
+"concerns": 0,
+"badTopic": 0,
+"suggested": 100
+}
+}

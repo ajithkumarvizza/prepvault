@@ -59,6 +59,7 @@ function homeScreen(d, last) {
   const used = d.questions.filter(usable);
   const all = summarize(used, d.stats);
   const wrong = [...d.stats.entries()].filter(([, s]) => s.last === 'incorrect').length;
+  const officialAll = d.questions.filter(q => SOURCE_GROUPS.official.test(q) && q.type !== 'descriptive').length;
   const lastTopic = last?.test.qbank?.selection?.topicIds?.length === 1 ? d.topics.find(t => t.id === last.test.qbank.selection.topicIds[0]) : null;
   const lastLevel = last?.test.qbank?.selection?.levels?.length === 1 ? LEVEL_NAME[last.test.qbank.selection.levels[0]] : null;
   return html`
@@ -80,7 +81,7 @@ function homeScreen(d, last) {
 
     <p class="qs-summary">${all.attempted
       ? html`${icon('trending-up')} You have answered <b>${all.attempted.toLocaleString('en-IN')}</b> of ${all.total.toLocaleString('en-IN')} questions · accuracy <b>${pct(all.accuracy)}</b> · <a href="#/qbank/${d.subject.id}?tab=progress">See my progress</a>`
-      : html`${icon('info')} <b>${(all.total - all.official).toLocaleString('en-IN')}</b> practice questions in ${d.units.length} units, plus <b>${all.official}</b> official past questions.`}</p>
+      : html`${icon('info')} <b>${(all.total - all.official).toLocaleString('en-IN')}</b> practice questions in ${d.units.length} units, plus <b>${officialAll}</b> official past questions${officialAll > all.official ? ` (${all.official} with an official answer key)` : ''}.`}</p>
 
     <h2 class="qs-h2">Units</h2>
     <div class="qs-units">${d.units.map(u => {

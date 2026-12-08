@@ -9,14 +9,14 @@ Generated from the bundled catalogue (researched 2026-12-07). Every number is co
 | UGC NET Bureau paper records (June 2009 – July 2018, cycle × subject × paper) | 2,933 |
 | Official PDF available on the archive | 2,931 |
 | Official link broken | 2 |
-| Imported and bundled as tests | 33 |
+| Imported and bundled as tests | 34 |
 | Attempted but text extraction incomplete (not shipped) | 32 |
-| Source available, not yet imported | 2,866 |
-| Bundled questions | 1,875 |
+| Source available, not yet imported | 2,865 |
+| Bundled questions | 1,975 |
 | … with an official answer (or dropped in the official key) | 1,185 |
-| … without an official key ("Answer not officially verified") | 690 |
-| … text and options checked against the official PDF | 1,875 |
-| NTA-era UGC NET records (Dec 2018 onwards): not publicly available | 14 |
+| … without an official key ("Answer not officially verified") | 790 |
+| … text and options checked against the official PDF | 1,975 |
+| NTA-era UGC NET records (Dec 2018 onwards): not publicly available | 33 |
 | RBI Grade B records: not published by RBI | 24 |
 
 ## Year-wise (cycle)
@@ -41,7 +41,7 @@ Generated from the bundled catalogue (researched 2026-12-07). Every number is co
 | July 2016 | 166 | no | yes (set A) | 0 | 60 | 0 | 0 | 0 |
 | January 2017 | 169 | no | yes (set W) | 0 | 60 | 0 | 0 | 0 |
 | November 2017 | 169 | no | yes (set A) | 0 | 50 | 0 | 0 | 0 |
-| July 2018 | 85 | no | yes (set P) | 0 | 50 | 0 | 0 | 0 |
+| July 2018 | 85 | no | yes (set P) | 1 | 150 | 0 | 0 | 0 |
 
 ## Subject-wise
 
@@ -57,7 +57,7 @@ Papers bundled per subject, and how many official papers exist for it on the arc
 | 05 | Sociology | 37 | 0 | 0 | 0 |
 | 06 | History | 37 | 0 | 0 | 0 |
 | 07 | Anthropology | 37 | 0 | 0 | 0 |
-| 08 | Commerce | 37 | 3 | 150 | 9 |
+| 08 | Commerce | 37 | 4 | 250 | 9 |
 | 09 | Education | 37 | 0 | 0 | 0 |
 | 10 | Social Work | 37 | 0 | 0 | 0 |
 | 11 | Defence and Strategic Studies | 37 | 0 | 0 | 0 |
@@ -172,6 +172,7 @@ Papers bundled per subject, and how many official papers exist for it on the arc
 | January 2017 · Paper I | 60 | 0 | 60 | 0 |
 | November 2017 · Paper I | 50 | 0 | 50 | 0 |
 | July 2018 · Paper I | 50 | 0 | 50 | 0 |
+| July 2018 · Paper II · Commerce | 100 | 0 | 100 | 0 |
 
 ## Not available
 

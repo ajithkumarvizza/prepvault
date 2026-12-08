@@ -44,6 +44,8 @@ export const KEY_STATUS = {
   'official-final-revised': 'Official final (revised) key',
   'not-available-on-official-archive': 'No official key on the archive',
   'official-key-notices-only': 'Key notices only (no public paper)',
+  'official-final-ids-only': 'Official final key (question IDs only; no public paper)',
+  'official-key-not-found': 'Final key not found on the official site',
   'not-published-by-authority': 'Not published by the authority',
   'not-checked': 'Not checked',
 };

@@ -1,5 +1,5 @@
 {
- "version": "f317247b6c5f",
+ "version": "142f94c32e18",
  "papers": [
   {
    "id": "ugc-2009-06-p1-m",
@@ -263,6 +263,14 @@
    "hash": "d492315e0be9",
    "questions": 50,
    "verified": 50,
+   "keyed": 0
+  },
+  {
+   "id": "ugc-2018-07-p2-008",
+   "path": "data/pyq/ugc/ugc-2018-07-p2-008.json",
+   "hash": "47f2a0a4d3f9",
+   "questions": 100,
+   "verified": 100,
    "keyed": 0
   }
  ]

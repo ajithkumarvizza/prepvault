@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.08-6602",
+  "version": "2026.12.08-59cc",
   "files": [
     {
       "path": "data/exam-config/exams.json",
@@ -60,17 +60,17 @@
     {
       "path": "data/catalog/pyq-catalog.json",
       "kind": "catalog",
-      "version": "89c4dc8e1956"
+      "version": "43627d4c8b51"
     },
     {
       "path": "data/catalog/ugc-official-catalog.json",
       "kind": "catalog",
-      "version": "e34bc922dc28"
+      "version": "a7b17fd53cca"
     },
     {
       "path": "data/pyq/index.json",
       "kind": "pyq-index",
-      "version": "c18d50afbd4a"
+      "version": "142f94c32e18"
     },
     {
       "path": "data/content/formulas.json",
@@ -135,7 +135,7 @@
     {
       "path": "data/question-bank/commerce-u10.json",
       "kind": "questions",
-      "version": "eb0ce77aa8b0",
+      "version": "82dcd2ec32e2",
       "optional": true
     }
   ],

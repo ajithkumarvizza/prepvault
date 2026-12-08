@@ -121,6 +121,8 @@ def main():
     for p in nta['papers']:
         if p['examId'] != 'ugc-net':
             continue
+        if p.get('researchLevel') == 'shift':  # subject/shift records researched individually (official final-key links); keep as written
+            continue
         p.update(availability='not-permanently-public', importStatus='not-publicly-available', answerKeyStatus='official-key-notices-only',
                  sourceUrl='https://ugcnet.nta.nic.in/archive/', copyrightStatus='National Testing Agency',
                  researchNote=('Researched ' + RESEARCHED + ': the NTA UGC NET archive (ugcnet.nta.nic.in/archive) lists public notices for provisional and final '

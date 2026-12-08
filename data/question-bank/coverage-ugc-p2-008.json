@@ -1,6 +1,6 @@
 {
  "subjectId": "ugc-p2-008",
- "builtAt": "2026-12-08T05:21:17.160Z",
+ "builtAt": "2026-12-08T10:05:59.885Z",
  "files": 140,
  "total": 5039,
  "topics": 140,
@@ -16,8 +16,8 @@
   "nearChecked": 88254,
   "note": "The quality gate rejects exact and near duplicates (Jaccard ≥ 0.8 within a topic, ≥ 0.75 against official Commerce PYQs); none remain."
  },
- "pyqTotal": 150,
- "pyqMapped": 150,
+ "pyqTotal": 250,
+ "pyqMapped": 250,
  "pyqConflicts": [],
  "shortTopics": [],
  "perTopic": [
