@@ -1,10 +1,13 @@
-// Topic Question Bank hub: unit cards → topics → LOW / MEDIUM / HIGH practice, a practice
-// launcher with eight modes, analytics from real attempts, a coverage dashboard and the
-// owner's management tools (reports, verification review, audit trail, export).
+// Topic Question Bank. Designed to be simple first:
+//   Home  → "Continue", three one-tap shortcuts, a one-line progress summary and unit cards
+//   Unit  → a plain list of topics, each with one progress bar and one Practise button
+//   Practise sheet → choose level, "Learn as I go" or "Test me", and how many questions
+// The advanced tools (custom practice with every filter, detailed progress, coverage and
+// question management) are one tap away under "More tools", never in the way.
 import { db } from '../../js/database.js';
 import { html, raw, esc, fmtDate, fmtDateTime, debounce, downloadBlob } from '../../js/utils.js';
 import { icon, icons, pageHead, on, toast, modal, progressBar, emptyState, makeChart, chartColors } from '../../js/ui.js';
-import { questionReview, tabs } from '../../js/components.js';
+import { questionReview } from '../../js/components.js';
 import { navigate } from '../../js/router.js';
 import { getProfile } from '../../js/state.js';
 import { editQuestion } from '../../js/question-editor.js';
@@ -29,51 +32,137 @@ async function loadSubject(subjectId) {
   return { subject, units, chapters, topics, questions: live, all: questions, stats, coverage };
 }
 
-function levelPills(qs) {
-  return html`${LEVELS.map(l => { const n = qs.filter(q => q.difficulty === l.id).length; return html`<span class="badge badge-${n >= MIN_PER_LEVEL ? l.tone : ''}" title="${l.label}: ${n} questions">${l.short} ${n}</span>`; })}`;
+
+// ---- simple screens ---------------------------------------------------------------------------
+const LEVEL_TEXT = { easy: 'Basics, definitions and simple problems', medium: 'NET-style: statements, matching, assertion–reason', hard: 'JRF-level: tricky concepts and multi-step problems' };
+const LEVEL_NAME = { easy: 'Beginner', medium: 'Intermediate', hard: 'Advanced' };
+
+/** The level to suggest: the first one not yet mastered (70%+ over at least 5 answers). */
+function recommendedLevel(qs, stats) {
+  for (const l of LEVELS) {
+    const s = summarize(qs.filter(q => q.difficulty === l.id), stats);
+    if (!s.total) continue;
+    if (s.correct + s.incorrect < 5 || s.accuracy < 70) return l.id;
+  }
+  return 'hard';
 }
 
-// ---- tabs ------------------------------------------------------------------------------------
-function topicsTab(d, unitSel) {
-  const byUnit = u => d.questions.filter(q => q.unitId === u.id);
-  const unit = d.units.find(u => u.id === unitSel) || null;
+async function lastSession(subjectId) {
+  const tests = (await db.mockTests.where('kind').equals('qbank').toArray()).filter(t => t.qbank?.subjectId === subjectId).sort((a, b) => b.createdAt - a.createdAt);
+  const t = tests[0]; if (!t) return null;
+  const att = await db.examAttempts.where('testId').equals(t.id).toArray();
+  const open = att.find(a => a.status === 'in-progress');
+  return { test: t, open, count: t.sections.reduce((n, s) => n + s.questionIds.length, 0) };
+}
+
+function homeScreen(d, last) {
+  const used = d.questions.filter(usable);
+  const all = summarize(used, d.stats);
+  const wrong = [...d.stats.entries()].filter(([, s]) => s.last === 'incorrect').length;
+  const lastTopic = last?.test.qbank?.selection?.topicIds?.length === 1 ? d.topics.find(t => t.id === last.test.qbank.selection.topicIds[0]) : null;
+  const lastLevel = last?.test.qbank?.selection?.levels?.length === 1 ? LEVEL_NAME[last.test.qbank.selection.levels[0]] : null;
   return html`
-    <div class="qb-units">${d.units.map(u => { const qs = byUnit(u); const s = summarize(qs.filter(usable), d.stats);
-      return html`<a class="qb-unit card ${unit?.id === u.id ? 'is-active' : ''}" href="#/qbank/${d.subject.id}?unit=${u.id}&keepScroll=1">
-        <span class="qb-unit__no">Unit ${u.number}</span><strong>${u.name}</strong>
-        <span class="qb-unit__meta">${s.total} questions · ${d.topics.filter(t => t.unitId === u.id).length} topics</span>
-        <span class="qb-unit__lv">${levelPills(qs.filter(usable))}</span>
-        <span class="qb-unit__prog">${progressBar(s.completion)}<span class="xs muted">${s.attempted} attempted · accuracy ${pct(s.accuracy)}</span></span>
+    ${last ? html`<section class="qs-continue card">
+        <span class="qs-continue__icon">${icon(last.open ? 'play' : 'rotate-ccw')}</span>
+        <div class="qs-continue__text"><span class="qs-kicker">${last.open ? 'Continue where you stopped' : 'Last practised'}</span>
+          <strong>${lastTopic ? lastTopic.name : last.test.title}</strong>
+          <span class="small muted">${[lastLevel, `${last.count} questions`, fmtDate(last.test.createdAt)].filter(Boolean).join(' · ')}</span></div>
+        ${last.open ? html`<a class="btn btn-primary" href="${last.test.qbank?.mode === 'learning' || last.test.qbank?.mode === 'revision' || last.test.qbank?.mode === 'random' || last.test.qbank?.mode === 'topic' ? `#/learn/${last.open.id}` : `#/test/${last.test.id}`}">${icon('play')} Continue</a>`
+          : lastTopic ? html`<button class="btn btn-primary" data-practise="${lastTopic.id}">${icon('play')} Practise again</button>` : ''}
+      </section>`
+      : html`<section class="qs-welcome card"><span class="qs-continue__icon">${icon('sparkles')}</span><div><strong>New here? Start small.</strong><p class="small muted" style="margin:2px 0 0">Pick any unit below, choose a topic and begin at <b>Beginner</b> level. You will see the answer and explanation after every question.</p></div></section>`}
+
+    <div class="qs-quick">
+      <button class="qs-action" data-quick="quick">${icon('zap')}<strong>Quick 10</strong><span>10 random questions from all units, answers as you go</span></button>
+      <button class="qs-action" data-quick="mistakes" ${wrong ? '' : 'disabled'}>${icon('repeat')}<strong>Revise my mistakes</strong><span>${wrong ? `${wrong} question${wrong === 1 ? '' : 's'} you got wrong` : 'Nothing to revise yet'}</span></button>
+      <button class="qs-action" data-quick="mock">${icon('timer')}<strong>Timed mock</strong><span>50 questions across all units, 60 minutes</span></button>
+    </div>
+
+    <p class="qs-summary">${all.attempted
+      ? html`${icon('trending-up')} You have answered <b>${all.attempted.toLocaleString('en-IN')}</b> of ${all.total.toLocaleString('en-IN')} questions · accuracy <b>${pct(all.accuracy)}</b> · <a href="#/qbank/${d.subject.id}?tab=progress">See my progress</a>`
+      : html`${icon('info')} <b>${(all.total - all.official).toLocaleString('en-IN')}</b> practice questions in ${d.units.length} units, plus <b>${all.official}</b> official past questions.`}</p>
+
+    <h2 class="qs-h2">Units</h2>
+    <div class="qs-units">${d.units.map(u => {
+      const qs = used.filter(q => q.unitId === u.id); const s = summarize(qs, d.stats);
+      return html`<a class="qs-unit card" href="#/qbank/${d.subject.id}?unit=${u.id}">
+        <span class="qs-unit__no">${u.number}</span>
+        <span class="qs-unit__body"><strong>${u.name}</strong>
+          <span class="qs-unit__meta">${d.topics.filter(t => t.unitId === u.id).length} topics · ${s.attempted ? `${s.completion}% done${s.accuracy != null ? ` · ${s.accuracy}% correct` : ''}` : `${s.total} questions`}</span>
+          ${progressBar(s.completion)}</span>
+        ${icon('chevron-right', 'qs-unit__go')}
       </a>`; })}</div>
-    ${unit ? unitTopics(d, unit) : html`<div class="notice mt-4">${icon('mouse-pointer-click')}<div><p>Choose a unit to see its topics and start <strong>LOW – Beginner</strong>, <strong>MEDIUM – Intermediate</strong> or <strong>HIGH – Advanced / JRF</strong> practice.</p></div></div>`}`;
+
+    <h2 class="qs-h2">More tools</h2>
+    <div class="qs-more">
+      <a href="#/qbank/${d.subject.id}?tab=custom">${icon('sliders-horizontal')}<span><strong>Custom practice</strong><small>Mix units, question types, sources and modes</small></span></a>
+      <a href="#/qbank/${d.subject.id}?tab=progress">${icon('bar-chart-3')}<span><strong>My progress</strong><small>Accuracy by unit, topic and level, with suggestions</small></span></a>
+      <a href="#/qbank/${d.subject.id}?tab=coverage">${icon('layout-list')}<span><strong>Question coverage</strong><small>How many questions each topic has</small></span></a>
+      <a href="#/qbank/${d.subject.id}?tab=manage">${icon('shield-check')}<span><strong>Manage questions</strong><small>Reports, review and export</small></span></a>
+    </div>
+    <p class="xs muted qs-note">${icon('info', 'xs')} Practice questions are original questions written with AI from the official syllabus and checked automatically; they are pending expert review. Official past questions show their official answer key. Tap <b>Report a problem</b> under any question you doubt.</p>`;
 }
 
-function unitTopics(d, unit) {
+function unitScreen(d, unit) {
+  const used = d.questions.filter(usable);
+  const us = summarize(used.filter(q => q.unitId === unit.id), d.stats);
   const chapters = d.chapters.filter(c => c.unitId === unit.id).sort((a, b) => a.id.localeCompare(b.id));
-  return html`<section class="mt-6" id="qb-topics">
-    <div class="row-between"><h2 style="font-size:19px">Unit ${unit.number}: ${unit.name}</h2>
-      <button class="btn btn-sm" data-launch="unit" data-unit="${unit.id}">${icon('play')} Practise the whole unit</button></div>
-    ${chapters.map(c => html`<h3 class="qb-chapter">${c.name}</h3>
-      <div class="stack">${d.topics.filter(t => t.chapterId === c.id).map(t => {
-        const qs = d.questions.filter(q => q.topicId === t.id && usable(q)); const s = summarize(qs, d.stats);
-        return html`<article class="card qb-topic">
-          <div class="qb-topic__head"><div style="min-width:0"><h4>${t.name}${t.supplementary ? html` <span class="badge" title="${t.note || ''}">Supplementary</span>` : ''}</h4>
-            ${t.subtopics?.length ? html`<p class="xs muted">${t.subtopics.join(' · ')}</p>` : ''}</div>
-            <div class="qb-topic__stats">
-              <span><b>${s.total}</b> available</span><span><b>${s.attempted}</b> attempted</span>
-              <span class="text-success"><b>${s.correct}</b> correct</span><span class="text-danger"><b>${s.incorrect}</b> incorrect</span>
-              <span>accuracy <b>${pct(s.accuracy)}</b></span>${s.official ? html`<span><b>${s.official}</b> official PYQ</span>` : ''}
-            </div></div>
-          <div class="qb-topic__prog">${progressBar(s.completion)}<span class="xs muted">${s.completion}% of this topic's questions attempted</span></div>
-          <div class="qb-levels">${LEVELS.map(l => { const n = qs.filter(q => q.difficulty === l.id).length; const ls = summarize(qs.filter(q => q.difficulty === l.id), d.stats);
-            return html`<button class="qb-level qb-level--${l.id}" data-launch="level" data-topic="${t.id}" data-level="${l.id}" ${n ? '' : 'disabled'}>
-              <span class="qb-level__name">${icon(l.icon)} ${l.short} – ${l.label}</span>
-              <span class="qb-level__n">${n} questions${n && n < MIN_PER_LEVEL ? ' (more coming)' : ''}</span>
-              <span class="qb-level__s">${ls.attempted} done · ${pct(ls.accuracy)}</span></button>`; })}
-            <button class="btn btn-sm btn-ghost" data-launch="topic" data-topic="${t.id}">${icon('sliders-horizontal')} More options</button>
-          </div>
-        </article>`; })}</div>`)}
-  </section>`;
+  return html`
+    <a class="qs-back" href="#/qbank/${d.subject.id}">${icon('arrow-left')} All units</a>
+    <header class="qs-unithead"><span class="qs-unit__no">${unit.number}</span><div style="min-width:0"><h1>${unit.name}</h1>
+      <p class="small muted">${us.total} questions · ${us.attempted ? `${us.completion}% done · accuracy ${pct(us.accuracy)}` : 'not started yet'}</p></div></header>
+    ${chapters.map(c => html`<h2 class="qs-chapter">${c.name}</h2>
+      <div class="qs-topics">${d.topics.filter(t => t.chapterId === c.id).map(t => {
+        const qs = used.filter(q => q.topicId === t.id); const s = summarize(qs, d.stats);
+        return html`<button class="qs-topic" data-practise="${t.id}" ${qs.length ? '' : 'disabled'}>
+          <span class="qs-topic__body"><strong>${t.name}</strong>${t.supplementary ? html` <span class="badge">Extra</span>` : ''}
+            <span class="qs-topic__meta">${s.attempted ? `${s.attempted} of ${s.total} done${s.accuracy != null ? ` · ${s.accuracy}% correct` : ''}` : `${s.total} questions`}</span>
+            ${progressBar(s.completion, s.accuracy == null ? '' : s.accuracy >= 70 ? 'success' : s.accuracy >= 50 ? 'warning' : 'danger')}</span>
+          <span class="qs-topic__go">${icon('play')} <span>Practise</span></span>
+        </button>`; })}</div>`)}`;
+}
+
+/** The practise sheet: level, style and number of questions. */
+async function openPractiseSheet(d, topicId) {
+  const t = d.topics.find(x => x.id === topicId);
+  const qs = d.questions.filter(q => q.topicId === topicId && usable(q));
+  const rec = recommendedLevel(qs, d.stats);
+  const body = String(html`<form id="qs-sheet" class="qs-sheet">
+    <fieldset><legend>1. Choose a level</legend><div class="qs-levels">${LEVELS.map(l => {
+      const lq = qs.filter(q => q.difficulty === l.id); const s = summarize(lq, d.stats);
+      return html`<label class="qs-level qs-level--${l.id}"><input type="radio" name="level" value="${l.id}" ${l.id === rec ? 'checked' : ''} ${lq.length ? '' : 'disabled'}>
+        <span><span class="qs-level__top"><strong>${LEVEL_NAME[l.id]}</strong>${l.id === rec ? html`<span class="badge badge-primary">Recommended</span>` : ''}</span>
+          <small>${LEVEL_TEXT[l.id]}</small>
+          <small class="qs-level__stat">${lq.length} questions${s.attempted ? ` · ${s.attempted} done · ${pct(s.accuracy)} correct` : ''}</small></span></label>`; })}</div></fieldset>
+    <fieldset><legend>2. How do you want to practise?</legend><div class="qs-styles">
+      <label class="qs-style"><input type="radio" name="style" value="learning" checked><span>${icon('graduation-cap')}<strong>Learn as I go</strong><small>See the answer and explanation after each question</small></span></label>
+      <label class="qs-style"><input type="radio" name="style" value="practice"><span>${icon('clipboard-check')}<strong>Test me</strong><small>Answer all first, then see your score and explanations</small></span></label>
+    </div></fieldset>
+    <fieldset><legend>3. How many questions?</legend><div class="qs-seg" role="radiogroup">
+      ${[['10', '10'], ['20', '20'], ['all', 'All']].map(([v, l], i) => html`<label><input type="radio" name="count" value="${v}" ${i ? '' : 'checked'}><span>${l}</span></label>`)}
+    </div></fieldset>
+    <label class="check small"><input type="checkbox" name="fresh"> Only questions I have not answered yet</label>
+    <div class="qs-sheet__start"><button class="btn btn-primary btn-lg btn-block" type="submit">${icon('play')} Start</button></div>
+    <a class="small qs-sheet__more" href="#/qbank/${d.subject.id}?tab=custom&topic=${t.id}">More options (question types, timed exam, sources)</a>
+  </form>`);
+  await modal({
+    title: t.name, iconName: 'play', body, actions: [],
+    onMount: el => {
+      el.classList.add('qs-modal');
+      el.querySelector('.qs-sheet__more').addEventListener('click', () => el.querySelector('[data-close]')?.click());
+      el.querySelector('#qs-sheet').addEventListener('submit', async e => {
+        e.preventDefault();
+        const f = new FormData(e.target);
+        const level = f.get('level'); const mode = f.get('style');
+        const btn = e.target.querySelector('[type=submit]'); btn.disabled = true;
+        try {
+          const route = await startSession({ subjectId: d.subject.id, examId: d.subject.examId, mode, count: f.get('count'),
+            selection: { topicIds: [topicId], levels: [level], pool: f.get('fresh') ? 'unanswered' : 'all' }, title: `${t.name} · ${LEVEL_NAME[level]}` });
+          el.querySelector('[data-close]')?.click(); navigate(route);
+        } catch (err) { btn.disabled = false; toast(err.message === 'No questions match this selection.' ? 'You have answered every question at this level. Untick “Only questions I have not answered yet” to practise them again.' : err.message, 'warning', 5000); }
+      });
+    },
+  });
 }
 
 function launcherForm(d, preset = {}) {
@@ -121,9 +210,10 @@ function sessionTitle(d, mode, s) {
   return `${MODES[mode].label}: ${where}${lv}`;
 }
 
-function practiceTab(d) {
+function practiceTab(d, topicId) {
+  const preset = topicId ? { topics: [topicId], units: [d.topics.find(t => t.id === topicId)?.unitId].filter(Boolean) } : {};
   return html`<div class="grid-2 qb-practice">
-    <section class="card">${launcherForm(d)}</section>
+    <section class="card">${launcherForm(d, preset)}</section>
     <section class="card"><h3 style="font-size:16px">${icon('search')} Search questions</h3>
       <input class="input mt-2" type="search" id="qb-search" placeholder="Words in the question, tag or subtopic…" aria-label="Search questions">
       <p class="xs muted mt-2">Answers and explanations are shown in search results. Use a practice mode for a fair attempt.</p>
@@ -134,7 +224,7 @@ function practiceTab(d) {
 function analyticsTab(d) {
   const used = d.questions.filter(usable);
   const all = summarize(used, d.stats);
-  if (!all.attempted) return html`<div class="card">${emptyState({ iconName: 'bar-chart-3', title: 'No attempts in this subject yet', text: 'Analytics here are computed only from questions you have actually answered. Start any practice mode to see unit, topic and difficulty accuracy.', action: '<a class="btn btn-primary" href="?tab=practice">Start practising</a>' })}</div>`;
+  if (!all.attempted) return html`<div class="card">${emptyState({ iconName: 'bar-chart-3', title: 'No attempts in this subject yet', text: 'Analytics here are computed only from questions you have actually answered. Start any practice mode to see unit, topic and difficulty accuracy.', action: '<a class="btn btn-primary" href="#/qbank">Start practising</a>' })}</div>`;
   const topicRows = d.topics.map(t => ({ t, s: summarize(used.filter(q => q.topicId === t.id), d.stats) })).filter(r => r.s.correct + r.s.incorrect >= 5);
   const strong = [...topicRows].sort((a, b) => b.s.accuracy - a.s.accuracy).slice(0, 5);
   const weak = [...topicRows].sort((a, b) => a.s.accuracy - b.s.accuracy).filter(r => r.s.accuracy < 60).slice(0, 5);
@@ -235,57 +325,50 @@ async function manageTab(d, page = 0) {
 export async function render(view, { params, query }) {
   const profile = await getProfile();
   const subjects = (await db.subjects.where('examId').equals('ugc-net').toArray()).filter(s => s.syllabusStatus === 'topics' || s.id === 'ugc-p1' || s.id === 'ugc-p2-008');
-  const subjectId = params.subjectId || (profile?.ugcSubject === 'ugc-p2-008' || !profile?.ugcSubject ? 'ugc-p2-008' : subjects.some(s => s.id === profile.ugcSubject) ? profile.ugcSubject : 'ugc-p2-008');
+  const subjectId = params.subjectId || (subjects.some(s => s.id === profile?.ugcSubject) && profile.ugcSubject !== 'ugc-p1' ? profile.ugcSubject : 'ugc-p2-008');
   const d = await loadSubject(subjectId);
-  if (!d.subject) { view.innerHTML = String(html`${pageHead({ title: 'Topic Question Bank' })}<div class="card">${emptyState({ iconName: 'database', title: 'Subject not found' })}</div>`); return; }
-  const tab = query.tab || 'topics';
-  const used = d.questions.filter(usable);
-  const all = summarize(used, d.stats);
-  const head = pageHead({
-    title: 'Topic Question Bank',
-    subtitle: `${d.subject.name}${d.subject.code ? ` (code ${d.subject.code})` : ''}: ${all.total} questions across ${d.topics.length} topics · ${all.official} official PYQs · ${all.attempted} attempted`,
-    crumbs: [{ label: 'Practice', href: '#/practice' }, { label: 'Topic Question Bank' }],
-    actions: String(html`<select class="select" id="qb-subject" aria-label="Subject" style="width:auto">${subjects.map(s => html`<option value="${s.id}" ${s.id === subjectId ? 'selected' : ''}>${s.shortName || s.name}</option>`)}</select>`),
-  });
-  const tabItems = [['topics', 'Units & topics'], ['practice', 'Practice'], ['analytics', 'Analytics'], ['coverage', 'Coverage'], ['manage', 'Manage']];
-  let body;
-  if (tab === 'practice') body = practiceTab(d);
-  else if (tab === 'analytics') body = analyticsTab(d);
-  else if (tab === 'coverage') body = coverageTab(d);
-  else if (tab === 'manage') body = await manageTab(d, Number(query.page) || 0);
-  else body = topicsTab(d, query.unit);
-  view.innerHTML = String(html`${head}
-    <div class="notice" style="margin-bottom:14px">${icon('info')}<div><p>Authored questions are original practice questions written with AI from the official ${d.subject.name} syllabus. Every answer passed automated checks, but they are <b>pending expert review</b>; official previous-year questions carry their official key. Use <b>Report a problem</b> under any question you doubt.</p></div></div>
-    <div style="margin-bottom:16px">${tabs(tabItems, tab)}</div>
-    <div id="qb-body">${body}</div>`);
+  if (!d.subject) { view.innerHTML = String(html`${pageHead({ title: 'Question Bank' })}<div class="card">${emptyState({ iconName: 'database', title: 'Subject not found' })}</div>`); return; }
+  const tab = { practice: 'custom', analytics: 'progress' }[query.tab] || query.tab || '';
+  const unit = query.unit && d.units.find(u => u.id === query.unit);
+  const subjectSwitch = subjects.length > 1 ? html`<label class="qs-subject"><span class="sr-only">Subject</span><select class="select" id="qb-subject">${subjects.map(s => html`<option value="${s.id}" ${s.id === subjectId ? 'selected' : ''}>${s.shortName || s.name}</option>`)}</select></label>` : '';
+  const TOOL = { custom: 'Custom practice', progress: 'My progress', coverage: 'Question coverage', manage: 'Manage questions' };
+
+  let content;
+  if (TOOL[tab]) {
+    const body = tab === 'custom' ? practiceTab(d, query.topic) : tab === 'progress' ? analyticsTab(d) : tab === 'coverage' ? coverageTab(d) : await manageTab(d, Number(query.page) || 0);
+    content = html`<a class="qs-back" href="#/qbank/${subjectId}">${icon('arrow-left')} Question Bank</a>
+      <div class="qs-toolhead"><h1>${TOOL[tab]}</h1></div><div id="qb-body">${body}</div>`;
+  } else if (unit) content = unitScreen(d, unit);
+  else content = html`<header class="qs-head"><div style="min-width:0"><h1>${d.subject.shortName || d.subject.name} Question Bank</h1>
+      <p class="muted">Practise topic by topic, at your level.</p></div>${subjectSwitch}</header>${homeScreen(d, await lastSession(subjectId))}`;
+  view.innerHTML = String(html`<div class="qs">${content}</div>`);
   icons(view);
 
-  view.querySelector('#qb-subject').addEventListener('change', e => navigate(`/qbank/${e.target.value}?tab=${tab}`));
-  on(view, 'click', '[data-tab]', (e, b) => navigate(`/qbank/${subjectId}?tab=${b.dataset.tab}`));
-  on(view, 'click', '[data-launch]', async (e, b) => {
-    e.preventDefault();
-    const preset = b.dataset.launch === 'level' ? { topics: [b.dataset.topic], levels: [b.dataset.level], mode: 'learning' }
-      : b.dataset.launch === 'unit' ? { units: [b.dataset.unit], mode: 'practice', count: '20' } : { topics: [b.dataset.topic] };
-    if (preset.topics) preset.units = [d.topics.find(t => t.id === preset.topics[0])?.unitId].filter(Boolean);
-    let closeIt;
-    await modal({
-      title: 'Start practice', iconName: 'play', wide: true, body: String(launcherForm(d, preset)), actions: [],
-      onMount: el => { closeIt = () => el.querySelector('[data-close]')?.click(); wireLauncher(el, d, { onStart: () => closeIt() }); },
-    });
+  view.querySelector('#qb-subject')?.addEventListener('change', e => navigate(`/qbank/${e.target.value}`));
+  on(view, 'click', '[data-practise]', (e, b) => openPractiseSheet(d, b.dataset.practise));
+  on(view, 'click', '[data-quick]', async (e, b) => {
+    const k = b.dataset.quick; b.disabled = true;
+    try {
+      const route = k === 'quick' ? await startSession({ subjectId, examId: d.subject.examId, mode: 'random', count: '10', selection: {}, title: 'Quick 10' })
+        : k === 'mistakes' ? await startSession({ subjectId, examId: d.subject.examId, mode: 'revision', count: '20', selection: {}, title: 'Revise my mistakes' })
+        : await startSession({ subjectId, examId: d.subject.examId, mode: 'exam', count: '50', selection: {}, title: 'Timed mock: 50 questions' });
+      navigate(route);
+    } catch (err) { b.disabled = false; toast(err.message, 'warning'); }
   });
-  if (tab === 'practice') {
+  on(view, 'click', '[data-launch]', (e, b) => { e.preventDefault(); const tid = b.dataset.topic; if (tid) openPractiseSheet(d, tid); });
+  if (tab === 'custom') {
     wireLauncher(view, d);
     const out = view.querySelector('#qb-search-out');
     view.querySelector('#qb-search').addEventListener('input', debounce(async e => {
       const q = e.target.value.trim();
       if (q.length < 3) { out.innerHTML = ''; return; }
       const hits = await selectPool(subjectId, { search: q });
-      out.innerHTML = hits.length ? hits.slice(0, 20).map(x => String(html`<details class="card qb-hit"><summary><span class="badge">${LEVELS.find(l => l.id === x.difficulty)?.short || ''}</span> ${x.text.slice(0, 140)}</summary>${questionReview(x, { actions: true })}</details>`)).join('') + (hits.length > 20 ? `<p class="xs muted">${hits.length - 20} more. Refine the search.</p>` : '')
+      out.innerHTML = hits.length ? hits.slice(0, 20).map(x => String(html`<details class="card qb-hit"><summary><span class="badge">${LEVEL_NAME[x.difficulty] || ''}</span> ${x.text.slice(0, 140)}</summary>${questionReview(x, { actions: true })}</details>`)).join('') + (hits.length > 20 ? `<p class="xs muted">${hits.length - 20} more. Refine the search.</p>` : '')
         : '<p class="small muted">No questions match.</p>';
       icons(out);
     }, 250));
   }
-  if (tab === 'analytics' && view.querySelector('#qb-trend')) {
+  if (tab === 'progress' && view.querySelector('#qb-trend')) {
     const weeks = new Map();
     for (const s of d.stats.values()) for (const h of s.history) { if (h.status === 'unanswered') continue; const w = new Date(h.at); w.setHours(0, 0, 0, 0); w.setDate(w.getDate() - ((w.getDay() + 6) % 7)); const k = w.getTime(); const x = weeks.get(k) || { c: 0, n: 0 }; x.n++; if (h.status === 'correct') x.c++; weeks.set(k, x); }
     const keys = [...weeks.keys()].sort((a, b) => a - b).slice(-16); const c = chartColors();
