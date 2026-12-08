@@ -88,7 +88,10 @@
    "difficulty": "easy",
    "explanation": "The Reserve Bank of India acts as banker, fiscal agent and adviser to the Government in monetary and financial matters, besides managing public debt. NABARD and SBI have no such statutory advisory role.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c01-t03",
+   "chapterId": "ugc-p2-008-u07-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q002",
@@ -143,7 +146,10 @@
    "explanation": "Per the official key (B): NMCC – Competition Act, 2002 (competitiveness policy); National Investment Fund – Public Sector Undertakings (it holds disinvestment proceeds from PSUs); IDRA, 1951 – Industrial Licensing Policy (the Act is the basis of industrial licensing); increase in employment – Eleventh Five Year Plan (a stated target of the Plan).",
    "unitId": "ugc-p2-008-u01",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text was garbled (two-column list); list rebuilt from page image. The abbreviation is printed '(NIP)' (presumably NIF) and is kept as printed."
+   "reviewNotes": "Parser text was garbled (two-column list); list rebuilt from page image. The abbreviation is printed '(NIP)' (presumably NIF) and is kept as printed.",
+   "topicId": "ugc-p2-008-u01-c01-t02",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q003",
@@ -197,7 +203,10 @@
    "difficulty": "easy",
    "explanation": "The Kyoto Protocol (1997) under the UN Framework Convention on Climate Change binds developed countries to cut greenhouse-gas emissions, so it pertains to environmental protection.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t01",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q004",
@@ -251,7 +260,10 @@
    "difficulty": "easy",
    "explanation": "The Uruguay Round (1986–94) was the eighth round of multilateral trade negotiations under GATT; its outcome created the WTO in 1995. The round itself was conducted under GATT.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c03-t03",
+   "chapterId": "ugc-p2-008-u01-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q005",
@@ -304,8 +316,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "The official key is (D). The Act's definition of 'service' expressly excludes services rendered under a contract of personal service, and the key treats the newspaper industry as also outside the Act, whereas banking services are covered.",
-   "unitId": "ugc-p2-008-u09",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t03",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q006",
@@ -359,7 +374,10 @@
    "difficulty": "easy",
    "explanation": "Prudence (conservatism) means anticipating no profits but providing for all foreseeable losses. Hence it is about taking care of future losses.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c01-t01",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q007",
@@ -413,7 +431,10 @@
    "difficulty": "easy",
    "explanation": "Interest on loans is a financing cost, not a cost of carrying on the operations of the business, so it is treated as a non-operating expense. Managerial salary, depreciation and advertising are operating expenses.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c04-t01",
+   "chapterId": "ugc-p2-008-u02-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q008",
@@ -466,7 +487,10 @@
    "explanation": "This question was dropped in the official key, so no option is scored. C's ₹ 3,000 for a 1/4 share values the firm's goodwill at ₹ 12,000; under the old practice goodwill already in the books (₹ 3,000) would be raised by ₹ 9,000, while under AS-26 C's capital/current account would instead be debited, so more than one option is defensible.",
    "unitId": "ugc-p2-008-u02",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Rupee symbol was extracted as '`' and the fraction 1/4th was lost; fixed from page image."
+   "reviewNotes": "Rupee symbol was extracted as '`' and the fraction 1/4th was lost; fixed from page image.",
+   "topicId": "ugc-p2-008-u02-c01-t02",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q009",
@@ -520,7 +544,10 @@
    "difficulty": "medium",
    "explanation": "In an amalgamation, mutual debts between the transferor and transferee companies are cancelled in the transferee company's books after the take-over. No adjustment is needed in the transferor company's books, which are simply closed.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c02-t03",
+   "chapterId": "ugc-p2-008-u02-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q010",
@@ -631,7 +658,10 @@
    "difficulty": "easy",
    "explanation": "Business (managerial) economics applies economic theory and tools to business decision-making and forward planning. Aggregate-level study is macroeconomics, and the other options describe economics in general.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c01-t01",
+   "chapterId": "ugc-p2-008-u03-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q012",
@@ -686,7 +716,10 @@
    "explanation": "Zero cross elasticity means the goods are independent; a firm shuts down where price equals minimum AVC; Slutsky's theorem splits a price effect into substitution and income effects; the production possibility curve is also called the transformation line. So (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii).",
    "unitId": "ugc-p2-008-u03",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image.",
+   "topicId": "ugc-p2-008-u03-c02-t02",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q013",
@@ -740,7 +773,10 @@
    "difficulty": "easy",
    "explanation": "The demand curve normally slopes downward, showing the inverse price–quantity relation, so (A) is true. Giffen goods are the exception where the curve slopes upward, so (R) is false.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c02-t01",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q014",
@@ -795,7 +831,10 @@
    "explanation": "Under the law of equi-marginal utility the consumer is in equilibrium when the marginal utility per rupee is equal across all goods and equal to the marginal utility of money: MUx/Px = MUy/Py = MUz/Pz = MUm.",
    "unitId": "ugc-p2-008-u03",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Options are printed as fractions (MU over P); the parser dropped the MU numerators. Rebuilt from page image; option (A) is printed with 'Mz'."
+   "reviewNotes": "Options are printed as fractions (MU over P); the parser dropped the MU numerators. Rebuilt from page image; option (A) is printed with 'Mz'.",
+   "topicId": "ugc-p2-008-u03-c02-t03",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q015",
@@ -850,7 +889,10 @@
    "explanation": "A monopolist sets the price of its (single, homogeneous) product; monopolistic competition is marked by differentiated (heterogeneous) products; a perfectly competitive firm is a price taker; oligopoly is associated with price rigidity (kinked demand). So (a)-(ii), (b)-(iii), (c)-(i), (d)-(iv).",
    "unitId": "ugc-p2-008-u03",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image.",
+   "topicId": "ugc-p2-008-u03-c04-t01",
+   "chapterId": "ugc-p2-008-u03-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q016",
@@ -905,7 +947,10 @@
    "explanation": "Fisher is known for his ideal index number, Karl Pearson for the correlation coefficient, Bayes for inverse probability (Bayes' theorem), and Gauss for the normal distribution. So (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii).",
    "unitId": "ugc-p2-008-u05",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image.",
+   "topicId": "ugc-p2-008-u05-c02-t01",
+   "chapterId": "ugc-p2-008-u05-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q017",
@@ -959,7 +1004,10 @@
    "difficulty": "easy",
    "explanation": "The Law of Statistical Regularity says that a reasonably large sample drawn at random tends to have the characteristics of the population. The law of inertia of large numbers concerns the stability of large aggregates.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c04-t01",
+   "chapterId": "ugc-p2-008-u05-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q018",
@@ -1013,7 +1061,10 @@
    "difficulty": "easy",
    "explanation": "In a positively skewed distribution the long right tail pulls the mean up, giving Mean > Median > Mode. In a normal distribution all three are equal.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c01-t03",
+   "chapterId": "ugc-p2-008-u05-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q019",
@@ -1067,7 +1118,10 @@
    "difficulty": "easy",
    "explanation": "Growth rates compound, so the average rate of growth over several periods is found with the geometric mean, which averages ratios correctly.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c01-t01",
+   "chapterId": "ugc-p2-008-u05-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q020",
@@ -1121,7 +1175,10 @@
    "difficulty": "medium",
    "explanation": "The statement only describes a difference in a characteristic between two populations, without claiming a cause or an association between variables. It is therefore a descriptive hypothesis.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c03-t01",
+   "chapterId": "ugc-p2-008-u05-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q021",
@@ -1176,7 +1233,10 @@
    "explanation": "Per the official key (B): intrapersonal communication is thinking (communication within oneself); purpose is an element of a communication event; developing the 'will' to work is treated as the objective, and information sharing as the goal, of organisational communication. So (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i).",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser badly garbled this question (merged with code tables of Q15–Q17); text and options rebuilt from page image."
+   "reviewNotes": "Parser badly garbled this question (merged with code tables of Q15–Q17); text and options rebuilt from page image.",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q022",
@@ -1230,7 +1290,10 @@
    "difficulty": "easy",
    "explanation": "In the BCG growth-share matrix, a business in a high-growth market with low relative market share is a Question Mark (problem child). Stars have high share and high growth, cash cows high share and low growth, dogs low share and low growth.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c01-t02",
+   "chapterId": "ugc-p2-008-u08-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q023",
@@ -1285,7 +1348,10 @@
    "explanation": "Osborn's brainstorming rules are: no criticism of ideas, free-wheeling (the wilder the better), quantity of ideas, and combination/improvement of ideas. These are the rules quoted.",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser misplaced the word 'decision' between options (B) and (C); fixed from page image."
+   "reviewNotes": "Parser misplaced the word 'decision' between options (B) and (C); fixed from page image.",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q024",
@@ -1339,7 +1405,10 @@
    "difficulty": "easy",
    "explanation": "McClelland's acquired-needs theory identifies three needs: achievement, power and affiliation. The need for security belongs to Maslow's hierarchy, not McClelland's theory.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t04",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q025",
@@ -1393,7 +1462,10 @@
    "difficulty": "easy",
    "explanation": "On the Blake–Mouton grid the first number is concern for production and the second concern for people. High production with low people concern is the 9,1 (authority–compliance, task) style.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t05",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q026",
@@ -1447,7 +1519,10 @@
    "difficulty": "medium",
    "explanation": "Kotler's holistic marketing has four components: relationship marketing, integrated marketing, internal marketing and performance (socially responsible) marketing. Customer satisfaction is a goal of marketing, not one of these components.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c01-t01",
+   "chapterId": "ugc-p2-008-u08-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q027",
@@ -1502,7 +1577,10 @@
    "explanation": "The MRTP Act, 1969 was repealed and replaced by the Competition Act, 2002, and the Prevention of Food Adulteration Act, 1954 was replaced by the Food Safety and Standards Act, 2006. The Drugs and Cosmetics Act, 1940 is still in force, so (B) and (C) are no longer part of the legal marketing environment.",
    "unitId": "ugc-p2-008-u08",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Option (D) was truncated by the parser; fixed. Option (B) is transcribed as printed ('Food and Adulteration'); the Act's actual title is the Prevention of Food Adulteration Act, 1954."
+   "reviewNotes": "Option (D) was truncated by the parser; fixed. Option (B) is transcribed as printed ('Food and Adulteration'); the Act's actual title is the Prevention of Food Adulteration Act, 1954.",
+   "topicId": "ugc-p2-008-u08-c01-t01",
+   "chapterId": "ugc-p2-008-u08-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q028",
@@ -1556,7 +1634,10 @@
    "difficulty": "easy",
    "explanation": "Kotler defines a market as the set of all actual and potential buyers of a product. An industry is the set of sellers.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c01-t01",
+   "chapterId": "ugc-p2-008-u08-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q029",
@@ -1610,7 +1691,10 @@
    "difficulty": "easy",
    "explanation": "In Kotler's stimulus–response model of buyer behaviour, marketing stimuli are the four Ps (product, price, place, promotion); other stimuli come from the economic, technological, political and cultural environment.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c04-t01",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q030",
@@ -1664,7 +1748,10 @@
    "difficulty": "easy",
    "explanation": "Kotler states that cultural factors exert the broadest and deepest influence on consumer behaviour, culture being the most basic determinant of a person's wants and behaviour.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c04-t01",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q031",
@@ -1719,7 +1806,10 @@
    "explanation": "The official key is (C). Perfect capital markets, firms grouped into equivalent (homogeneous) risk classes and absence of corporate taxes are the core MM assumptions; the key treats a payout ratio of unity as not being one of them.",
    "unitId": "ugc-p2-008-u04",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "Standard texts (e.g. Prasanna Chandra, I.M. Pandey) list a 100% dividend payout as one of the MM (1958) capital-structure assumptions, alongside perfect markets, homogeneous risk classes and no taxes, so all four options can be read as MM assumptions; the item is arguable."
+   "keyConcern": "Standard texts (e.g. Prasanna Chandra, I.M. Pandey) list a 100% dividend payout as one of the MM (1958) capital-structure assumptions, alongside perfect markets, homogeneous risk classes and no taxes, so all four options can be read as MM assumptions; the item is arguable.",
+   "topicId": "ugc-p2-008-u04-c02-t01",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q032",
@@ -1773,7 +1863,10 @@
    "difficulty": "medium",
    "explanation": "Debt capacity depends on the cash a firm can generate to meet all fixed charges, so the cash flow coverage ratio (cash flows relative to interest plus principal repayments) is considered most suitable. Interest coverage ignores principal repayments.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c02-t01",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q033",
@@ -1827,7 +1920,10 @@
    "difficulty": "medium",
    "explanation": "The capital asset pricing model (Ke = Rf + β(Rm − Rf)) is the most widely used method of estimating the cost of equity in practice, because it does not depend on dividend forecasts.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c01-t03",
+   "chapterId": "ugc-p2-008-u04-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q034",
@@ -1881,7 +1977,10 @@
    "difficulty": "medium",
    "explanation": "Investment policy, capital structure and dividend policy are decisions the firm controls, so they are internal factors. The market risk premium is set by the capital market, so it is an external factor.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c01-t03",
+   "chapterId": "ugc-p2-008-u04-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q035",
@@ -1935,7 +2034,10 @@
    "difficulty": "medium",
    "explanation": "The official key is (C). Capital structure is usually analysed by comparing a firm's leverage and financing mix with those of similar firms and industry norms, so comparative analysis is treated as the most common approach.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c02-t01",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q036",
@@ -1989,7 +2091,10 @@
    "difficulty": "easy",
    "explanation": "Theory Z (1981), which describes the Japanese style of management (lifetime employment, collective decision-making), was propounded by William Ouchi. McGregor proposed Theories X and Y.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t04",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q037",
@@ -2044,7 +2149,10 @@
    "explanation": "A matrix organisation superimposes project teams on a functional structure, so it is also called a project (or grid) organisation.",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser scrambled the word order of the stem; fixed from page image."
+   "reviewNotes": "Parser scrambled the word order of the stem; fixed from page image.",
+   "topicId": "ugc-p2-008-u06-c01-t02",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q038",
@@ -2098,7 +2206,10 @@
    "difficulty": "medium",
    "explanation": "Coaching, demonstration and apprenticeship training happen at the workplace, so they are on-the-job methods. Vestibule training (a simulated workshop) and role-playing are off-the-job methods.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t03",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q039",
@@ -2152,7 +2263,10 @@
    "difficulty": "easy",
    "explanation": "The Peter Principle (Laurence J. Peter) says that in a hierarchy every employee tends to rise to his level of incompetence. Parkinson's law says that work expands to fill the time available.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t01",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q040",
@@ -2207,7 +2321,10 @@
    "explanation": "Since the Hawthorne studies, industrial psychology has moved from the isolated worker and physical conditions to motivation and morale, so (A) is correct. (R) is incorrect because high morale does not always lead to high productivity; other factors such as ability, methods and supervision also matter.",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser merged option (A) into the stem; fixed from page image."
+   "reviewNotes": "Parser merged option (A) into the stem; fixed from page image.",
+   "topicId": "ugc-p2-008-u06-c01-t04",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q041",
@@ -2262,7 +2379,10 @@
    "explanation": "Per the official key (B): issuing letters of reference is treated as an agency/utility service, sale of gold coins as a non-banking function, a recurring account as receiving deposits, and overdrafts as a form of advancing loans. So (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i).",
    "unitId": "ugc-p2-008-u07",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image.",
+   "topicId": "ugc-p2-008-u07-c01-t02",
+   "chapterId": "ugc-p2-008-u07-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q042",
@@ -2316,7 +2436,10 @@
    "difficulty": "medium",
    "explanation": "Representation (agency) functions are those a bank performs on behalf of customers: paying cheques and bills, providing remittance facilities, underwriting securities and buying and selling securities for them. Clean credit and overdrafts are lending functions.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c01-t02",
+   "chapterId": "ugc-p2-008-u07-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q043",
@@ -2370,7 +2493,10 @@
    "difficulty": "easy",
    "explanation": "Call money is very short-term (overnight to 14-day) lending and borrowing among banks in the inter-bank money market. The call money rate therefore applies to inter-bank advances.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c03-t01",
+   "chapterId": "ugc-p2-008-u07-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q044",
@@ -2425,7 +2551,10 @@
    "explanation": "Land development bank bonds are semi-government securities; Treasury Bills, being government-issued, are first-order (gilt-edged) securities; shares of a company are personal securities. So (a)-(i), (b)-(ii), (c)-(iii).",
    "unitId": "ugc-p2-008-u07",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image."
+   "reviewNotes": "Parser text was garbled (two-column list); rebuilt from page image.",
+   "topicId": "ugc-p2-008-u07-c03-t02",
+   "chapterId": "ugc-p2-008-u07-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q045",
@@ -2479,7 +2608,10 @@
    "difficulty": "easy",
    "explanation": "Under the Banking Regulation Act and the RBI Act, the Reserve Bank regulates commercial banks, cooperative banks, foreign banks operating in India and regional rural banks, so all four are covered.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c01-t03",
+   "chapterId": "ugc-p2-008-u07-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q046",
@@ -2534,7 +2666,10 @@
    "explanation": "Ricardo gave the comparative cost theory, Haberler restated trade theory in terms of opportunity cost, Heckscher and Ohlin gave the factor endowment theory, and J.S. Mill formulated the doctrine of reciprocal demand. So (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii).",
    "unitId": "ugc-p2-008-u01",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser scrambled the list and the code options; rebuilt from page image."
+   "reviewNotes": "Parser scrambled the list and the code options; rebuilt from page image.",
+   "topicId": "ugc-p2-008-u01-c02-t02",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q047",
@@ -2588,7 +2723,10 @@
    "difficulty": "medium",
    "explanation": "Balance of payments disequilibrium is classified as cyclical, secular (long-run), structural and temporary/fundamental. 'Sectoral disequilibrium' is not one of the standard types.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t05",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q048",
@@ -2641,8 +2779,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "easy",
    "explanation": "Arbitrageurs profit from price differences of the same currency in different markets by buying where it is cheap and selling where it is dear at the same time. Speculators take open positions on expected future rates, and hedgers reduce risk.",
-   "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c04-t02",
+   "chapterId": "ugc-p2-008-u04-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q049",
@@ -2695,8 +2836,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "An option buyer's maximum loss is limited to the premium paid, so (A) is correct. (R) is also correct: the buyer has a right, not an obligation, and can let the option lapse if the exchange rate is unfavourable. The codes for this item do not distinguish whether (R) explains (A).",
-   "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c04-t02",
+   "chapterId": "ugc-p2-008-u04-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-12-p2-008-q050",
@@ -2750,7 +2894,10 @@
    "difficulty": "easy",
    "explanation": "In Perlmutter's EPRG framework, a geocentric firm takes a world-oriented view that balances home-country and host-country orientations. Ethnocentric firms are home-oriented and polycentric firms host-oriented.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t01",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   }
  ],
  "answerKey": {

@@ -9757,6 +9757,1981 @@
    "verification": "unreviewed"
   },
   {
+   "id": "c08-u08-c02-t03-e01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Setting a high initial price for a new product to \"skim\" maximum revenue from segments willing to pay is called",
+   "options": [
+    {
+     "id": "A",
+     "text": "penetration pricing"
+    },
+    {
+     "id": "B",
+     "text": "market-skimming pricing"
+    },
+    {
+     "id": "C",
+     "text": "going-rate pricing"
+    },
+    {
+     "id": "D",
+     "text": "loss-leader pricing"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Skimming sets a high introductory price, then lowers it over time to draw in more price-sensitive layers of the market. Joel Dean (1950) discussed skimming and penetration as launch-pricing alternatives.",
+   "whyWrong": {
+    "A": "Penetration uses a low initial price.",
+    "C": "Going-rate pricing follows competitors' prices.",
+    "D": "Loss leaders are priced below cost to build traffic."
+   },
+   "concept": "Market-skimming pricing",
+   "takeaway": "Skimming = high initial price, lowered over time.",
+   "tags": [
+    "skimming"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Setting a low initial price to enter the market quickly and win a large market share is",
+   "options": [
+    {
+     "id": "A",
+     "text": "market-penetration pricing"
+    },
+    {
+     "id": "B",
+     "text": "prestige pricing"
+    },
+    {
+     "id": "C",
+     "text": "skimming pricing"
+    },
+    {
+     "id": "D",
+     "text": "captive-product pricing"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Penetration pricing sets a low price to attract many buyers quickly; it works when the market is price-sensitive and unit costs fall with volume.",
+   "whyWrong": {
+    "B": "Prestige pricing keeps prices high to signal status.",
+    "C": "Skimming starts high.",
+    "D": "Captive pricing concerns products used with a main product."
+   },
+   "concept": "Market-penetration pricing",
+   "takeaway": "Penetration = low price for fast share.",
+   "tags": [
+    "penetration"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Pricing a product at ₹999 instead of ₹1,000 is an example of",
+   "options": [
+    {
+     "id": "A",
+     "text": "cost-plus pricing"
+    },
+    {
+     "id": "B",
+     "text": "geographical pricing"
+    },
+    {
+     "id": "C",
+     "text": "psychological (odd) pricing"
+    },
+    {
+     "id": "D",
+     "text": "sealed-bid pricing"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Odd pricing is a psychological pricing tactic: ₹999 is perceived as \"under ₹1,000\" and as a bargain.",
+   "whyWrong": {
+    "A": "The ending digit is not chosen from cost.",
+    "B": "Geographical pricing varies prices by location.",
+    "D": "Sealed-bid pricing is used in tenders."
+   },
+   "concept": "Psychological pricing",
+   "takeaway": "Odd endings = psychological pricing.",
+   "tags": [
+    "psychological pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A trader buys a lamp for ₹200 and adds a markup of 25% on cost. What is the selling price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹225"
+    },
+    {
+     "id": "B",
+     "text": "₹266.67"
+    },
+    {
+     "id": "C",
+     "text": "₹250"
+    },
+    {
+     "id": "D",
+     "text": "₹275"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "200*1.25"
+   },
+   "explanation": "Markup on cost is added to the cost price: selling price = 200 + 25% × 200 = 200 + 50 = ₹250, i.e. P = C × (1 + 0.25).",
+   "whyWrong": {
+    "A": "Uses 12.5% instead of 25%.",
+    "B": "Treats 25% as markup on selling price.",
+    "D": "Uses 37.5%."
+   },
+   "concept": "Markup on cost",
+   "formula": "Price = Cost × (1 + Markup on cost)",
+   "takeaway": "Markup on cost: P = C(1 + m).",
+   "tags": [
+    "markup",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A shirt originally priced at ₹1,000 is sold for ₹800 in a sale. What is the markdown percentage on the original price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "25%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "80%"
+    },
+    {
+     "id": "D",
+     "text": "200%"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(1000-800)/1000*100"
+   },
+   "explanation": "Markdown is expressed on the original price: reduction = 1,000 − 800 = ₹200; markdown % = 200/1,000 × 100 = 20%.",
+   "whyWrong": {
+    "A": "Divides the reduction by the sale price.",
+    "C": "This is the sale price as a % of original.",
+    "D": "Confuses the rupee reduction with a percentage."
+   },
+   "concept": "Markdown",
+   "formula": "Markdown % = (Original price − Sale price)/Original price × 100",
+   "takeaway": "Markdown % is on the original price.",
+   "tags": [
+    "markdown",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "A firm that bases its price largely on competitors' prices, with less attention to its own costs or demand, uses",
+   "options": [
+    {
+     "id": "A",
+     "text": "target-return pricing"
+    },
+    {
+     "id": "B",
+     "text": "perceived-value pricing"
+    },
+    {
+     "id": "C",
+     "text": "markup pricing"
+    },
+    {
+     "id": "D",
+     "text": "going-rate pricing"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "In going-rate pricing the firm charges about the same as (or a fixed amount above or below) major competitors; common in oligopolies such as steel or fuel.",
+   "whyWrong": {
+    "A": "That is cost- and investment-based.",
+    "B": "That is based on buyers' perceived value.",
+    "C": "That is cost-based."
+   },
+   "concept": "Going-rate pricing",
+   "takeaway": "Follow the market price = going-rate pricing.",
+   "tags": [
+    "going-rate pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Selling printers cheaply but pricing the ink cartridges that must be used with them at high margins is",
+   "options": [
+    {
+     "id": "A",
+     "text": "captive-product pricing"
+    },
+    {
+     "id": "B",
+     "text": "by-product pricing"
+    },
+    {
+     "id": "C",
+     "text": "product-bundle pricing"
+    },
+    {
+     "id": "D",
+     "text": "optional-product pricing"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Captive-product pricing applies to products that must be used with a main product (blades, cartridges, game software): the main item is priced low and the captive item high.",
+   "whyWrong": {
+    "B": "By-product pricing prices waste or secondary output.",
+    "C": "Bundling sells several products together at a reduced price.",
+    "D": "Optional products are accessories not essential to use."
+   },
+   "concept": "Product-mix pricing",
+   "takeaway": "Must-use accessory priced high = captive pricing.",
+   "tags": [
+    "captive pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "A retailer sells a popular brand of sugar below cost to attract customers to the store. The sugar is a",
+   "options": [
+    {
+     "id": "A",
+     "text": "prestige item"
+    },
+    {
+     "id": "B",
+     "text": "loss leader"
+    },
+    {
+     "id": "C",
+     "text": "captive product"
+    },
+    {
+     "id": "D",
+     "text": "by-product"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Loss-leader pricing is a promotional pricing tactic: a product is priced below cost to build store traffic, hoping customers buy other, normally priced items.",
+   "whyWrong": {
+    "A": "Prestige items are priced high.",
+    "C": "Sugar is not used with a main product.",
+    "D": "Sugar is not a by-product of the retailer's operations."
+   },
+   "concept": "Loss-leader pricing",
+   "takeaway": "Loss leader = below-cost item to pull traffic.",
+   "tags": [
+    "promotional pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Which of the following is an internal factor affecting price determination?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nature of competition"
+    },
+    {
+     "id": "B",
+     "text": "Government price regulation"
+    },
+    {
+     "id": "C",
+     "text": "Costs of production and distribution"
+    },
+    {
+     "id": "D",
+     "text": "Consumer demand"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Internal factors include the firm's objectives, marketing-mix strategy, costs and organisational considerations; external factors include demand, competition, economic conditions and government policy.",
+   "whyWrong": {
+    "A": "This is external.",
+    "B": "This is external.",
+    "D": "This is external."
+   },
+   "concept": "Factors affecting pricing",
+   "takeaway": "Costs and objectives are internal; demand and competition external.",
+   "tags": [
+    "pricing factors"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Keeping prices deliberately high to project an image of exclusivity and quality is",
+   "options": [
+    {
+     "id": "A",
+     "text": "prestige pricing"
+    },
+    {
+     "id": "B",
+     "text": "odd pricing"
+    },
+    {
+     "id": "C",
+     "text": "penetration pricing"
+    },
+    {
+     "id": "D",
+     "text": "EDLP"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Prestige pricing sets high prices because buyers treat price as a signal of quality or status (e.g. luxury watches and perfumes).",
+   "whyWrong": {
+    "B": "Odd pricing uses prices just below round numbers.",
+    "C": "Penetration uses low prices.",
+    "D": "EDLP keeps prices consistently low."
+   },
+   "concept": "Prestige pricing",
+   "takeaway": "High price as a status signal = prestige pricing.",
+   "tags": [
+    "prestige pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "A retailer that charges constant low prices with few or no temporary price promotions follows",
+   "options": [
+    {
+     "id": "A",
+     "text": "high-low pricing"
+    },
+    {
+     "id": "B",
+     "text": "skimming pricing"
+    },
+    {
+     "id": "C",
+     "text": "everyday low pricing (EDLP)"
+    },
+    {
+     "id": "D",
+     "text": "sealed-bid pricing"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "EDLP keeps prices consistently low, avoiding the week-to-week swings of high-low pricing.",
+   "whyWrong": {
+    "A": "High-low uses higher regular prices with frequent promotions.",
+    "B": "Skimming starts high.",
+    "D": "That is used in tenders."
+   },
+   "concept": "Everyday low pricing (EDLP)",
+   "takeaway": "EDLP vs high-low pricing.",
+   "tags": [
+    "edlp"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-e12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A product has fixed costs of ₹1,00,000, a price of ₹50 and variable cost of ₹30 per unit. What is the break-even volume?",
+   "options": [
+    {
+     "id": "A",
+     "text": "2,000 units"
+    },
+    {
+     "id": "B",
+     "text": "3,333 units"
+    },
+    {
+     "id": "C",
+     "text": "1,250 units"
+    },
+    {
+     "id": "D",
+     "text": "5,000 units"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "100000/(50-30)"
+   },
+   "explanation": "Contribution per unit = 50 − 30 = ₹20. BEP = 1,00,000 / 20 = 5,000 units.",
+   "whyWrong": {
+    "A": "Divides by price.",
+    "B": "Divides by variable cost.",
+    "C": "Divides by the sum of price and variable cost."
+   },
+   "concept": "Break-even analysis",
+   "formula": "BEP (units) = Fixed costs / (Price − Variable cost per unit)",
+   "takeaway": "BEP = FC ÷ unit contribution.",
+   "tags": [
+    "break-even",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A retailer's unit cost is ₹16. It wants a markup of 20% on the selling price. What price should it charge?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹19.20"
+    },
+    {
+     "id": "B",
+     "text": "₹20"
+    },
+    {
+     "id": "C",
+     "text": "₹12.80"
+    },
+    {
+     "id": "D",
+     "text": "₹21.33"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "16/(1-0.2)"
+   },
+   "explanation": "Price = 16/(1 − 0.20) = 16/0.80 = ₹20. Check: markup = 4, which is 20% of ₹20.",
+   "whyWrong": {
+    "A": "Applies 20% on cost.",
+    "C": "Deducts the markup.",
+    "D": "Uses 25% on sales."
+   },
+   "concept": "Markup on selling price",
+   "formula": "Markup price = Unit cost / (1 − Desired markup on sales)",
+   "takeaway": "Markup on price: P = C/(1 − m).",
+   "tags": [
+    "markup",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A manufacturer has a unit cost of ₹16, invested ₹10,00,000 and wants a 25% return on investment. Expected sales are 50,000 units. What is the target-return price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹20"
+    },
+    {
+     "id": "B",
+     "text": "₹16.25"
+    },
+    {
+     "id": "C",
+     "text": "₹21"
+    },
+    {
+     "id": "D",
+     "text": "₹26"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "16+(0.25*1000000)/50000"
+   },
+   "explanation": "Required return = 25% × 10,00,000 = ₹2,50,000; per unit = 2,50,000/50,000 = ₹5. Price = 16 + 5 = ₹21.",
+   "whyWrong": {
+    "A": "Uses a 20% ROI.",
+    "B": "Adds ROI percentage as rupees.",
+    "D": "Uses ₹10 return per unit."
+   },
+   "concept": "Target-return pricing",
+   "formula": "Target-return price = Unit cost + (ROI × Invested capital)/Unit sales",
+   "takeaway": "Add required return per unit to unit cost.",
+   "tags": [
+    "target-return pricing",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A firm expects to sell 10,000 units. Fixed costs are ₹2,00,000 and variable cost is ₹60 per unit. What is the break-even price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹80"
+    },
+    {
+     "id": "B",
+     "text": "₹60"
+    },
+    {
+     "id": "C",
+     "text": "₹20"
+    },
+    {
+     "id": "D",
+     "text": "₹62"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "60+200000/10000"
+   },
+   "explanation": "Fixed cost per unit = 2,00,000/10,000 = ₹20. Break-even price = 60 + 20 = ₹80.",
+   "whyWrong": {
+    "B": "Covers only variable cost.",
+    "C": "This is fixed cost per unit only.",
+    "D": "Treats fixed cost per unit as ₹2."
+   },
+   "concept": "Break-even price",
+   "formula": "Break-even price = Variable cost per unit + Fixed costs/Expected units",
+   "takeaway": "BE price = VC + FC/expected units.",
+   "tags": [
+    "break-even",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (Product-mix pricing strategy) with List II (Example):\nList I\nA. Captive-product pricing\nB. By-product pricing\nC. Two-part pricing\nD. Product-bundle pricing\nList II\nI. A sugar mill sells molasses to distilleries\nII. A telephone plan with a fixed monthly rental plus usage charges\nIII. A razor sold cheaply with costly replacement blades\nIV. A fast-food combo of burger, fries and drink at a reduced price",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-I, B-III, C-II, D-IV"
+    },
+    {
+     "id": "B",
+     "text": "A-III, B-I, C-II, D-IV"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-I, C-IV, D-II"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-II, C-I, D-IV"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Captive – razor and blades; by-product – molasses from sugar; two-part – fixed fee plus variable usage fee; bundle – combo meal.",
+   "whyWrong": {
+    "A": "Swaps captive and by-product pricing.",
+    "C": "Swaps two-part and bundle pricing.",
+    "D": "Swaps by-product and two-part pricing."
+   },
+   "concept": "Product-mix pricing strategies",
+   "takeaway": "Learn one example for each product-mix pricing type.",
+   "tags": [
+    "product-mix pricing",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "trend-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): Penetration pricing suits a highly price-sensitive market.\nReason (R): Penetration pricing always gives higher unit margins than skimming.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "A low price attracts many buyers when demand is price-elastic, so A is true. Penetration sacrifices unit margin for volume; it gives lower, not higher, unit margins. R is false.",
+   "whyWrong": {
+    "A": "R is false.",
+    "B": "R is false.",
+    "D": "A is true."
+   },
+   "concept": "Penetration pricing",
+   "takeaway": "Penetration trades margin for volume.",
+   "tags": [
+    "penetration"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements on Kotler's price-setting procedure: (a) The first step is selecting the pricing objective. (b) Estimating costs comes before determining demand. (c) The last step is selecting the final price. Which of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (b) and (c)"
+    },
+    {
+     "id": "C",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a) and (c) only"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Six steps: select the pricing objective, determine demand, estimate costs, analyse competitors' costs, prices and offers, select a pricing method, select the final price. Demand comes before costs.",
+   "whyWrong": {
+    "A": "(c) is also correct.",
+    "B": "(b) is wrong.",
+    "C": "(b) is wrong."
+   },
+   "concept": "Steps in setting price",
+   "takeaway": "Objective, demand, costs, competitors, method, final price.",
+   "tags": [
+    "price setting"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "When a product's price is raised by 10%, quantity demanded falls by 25%. What is the price elasticity of demand (absolute value)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "0.4"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "2.5"
+    },
+    {
+     "id": "D",
+     "text": "0.25"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "25/10"
+   },
+   "explanation": "Ed = 25%/10% = 2.5. Demand is elastic (>1), so the price rise lowers total revenue.",
+   "whyWrong": {
+    "A": "Divides price change by quantity change.",
+    "B": "Subtracts instead of dividing.",
+    "D": "Uses only the quantity change."
+   },
+   "concept": "Price elasticity of demand",
+   "formula": "Ed = % change in quantity / % change in price",
+   "takeaway": "|Ed| > 1: price rise cuts revenue.",
+   "tags": [
+    "elasticity",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A tractor maker prices its model above rivals, justifying it to farmers through superior durability, service network, resale value and warranty that buyers value highly. Its pricing method is",
+   "options": [
+    {
+     "id": "A",
+     "text": "markup pricing"
+    },
+    {
+     "id": "B",
+     "text": "going-rate pricing"
+    },
+    {
+     "id": "C",
+     "text": "perceived-value pricing"
+    },
+    {
+     "id": "D",
+     "text": "sealed-bid pricing"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Perceived-value pricing bases price on the value buyers perceive from performance, warranty, service, reputation and support, communicated through the marketing mix.",
+   "whyWrong": {
+    "A": "Price is not set by adding a markup to cost.",
+    "B": "The firm deliberately prices above competitors.",
+    "D": "No tender is involved."
+   },
+   "concept": "Perceived-value pricing",
+   "takeaway": "Price to the value buyers perceive.",
+   "tags": [
+    "perceived-value pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "sequence",
+   "format": "sequence",
+   "difficulty": "medium",
+   "text": "Arrange Kotler's steps for setting a price in order:\n1. Selecting a pricing method\n2. Determining demand\n3. Analysing competitors' costs, prices and offers\n4. Selecting the pricing objective\n5. Estimating costs",
+   "options": [
+    {
+     "id": "A",
+     "text": "4, 5, 2, 3, 1"
+    },
+    {
+     "id": "B",
+     "text": "4, 2, 5, 3, 1"
+    },
+    {
+     "id": "C",
+     "text": "2, 4, 5, 3, 1"
+    },
+    {
+     "id": "D",
+     "text": "4, 2, 3, 5, 1"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Objective → demand → costs → competitors → pricing method → final price.",
+   "whyWrong": {
+    "A": "Demand is determined before costs.",
+    "C": "The objective comes first.",
+    "D": "Costs come before competitor analysis."
+   },
+   "concept": "Steps in setting price",
+   "takeaway": "Ends: objective first, final price last.",
+   "tags": [
+    "price setting",
+    "sequence"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A cement company charges the same delivered price to all customers in India, wherever they are located. This is",
+   "options": [
+    {
+     "id": "A",
+     "text": "FOB-origin pricing"
+    },
+    {
+     "id": "B",
+     "text": "zone pricing"
+    },
+    {
+     "id": "C",
+     "text": "basing-point pricing"
+    },
+    {
+     "id": "D",
+     "text": "uniform-delivered pricing"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Uniform-delivered pricing charges the same price plus an average freight amount to all customers regardless of location.",
+   "whyWrong": {
+    "A": "Under FOB-origin each customer pays its own freight, so prices differ.",
+    "B": "Zone pricing charges different prices for different zones.",
+    "C": "Basing-point pricing charges freight from a chosen city."
+   },
+   "concept": "Geographical pricing",
+   "takeaway": "Same price everywhere = uniform-delivered.",
+   "tags": [
+    "geographical pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A multiplex charges lower ticket prices for morning shows on weekdays than for evening shows at weekends. This form of price discrimination is",
+   "options": [
+    {
+     "id": "A",
+     "text": "customer-segment pricing"
+    },
+    {
+     "id": "B",
+     "text": "time pricing"
+    },
+    {
+     "id": "C",
+     "text": "image pricing"
+    },
+    {
+     "id": "D",
+     "text": "product-form pricing"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Time pricing varies prices by season, day or hour. Other forms are customer-segment, product-form, image, channel and location pricing.",
+   "whyWrong": {
+    "A": "Prices do not vary by type of customer.",
+    "C": "The product image is unchanged.",
+    "D": "The product form is the same show."
+   },
+   "concept": "Price discrimination",
+   "takeaway": "Varying price by time = time pricing.",
+   "tags": [
+    "price discrimination"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-m12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following conditions for price discrimination to work: (a) The market must be segmentable with segments showing different intensities of demand. (b) Members of the lower-price segment must not be able to resell to the higher-price segment. (c) Demand must be equally intense in all segments. Which of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) only"
+    },
+    {
+     "id": "C",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Price discrimination needs segmentable markets with different demand intensities, no resale (arbitrage) between segments, and costs of segmenting not exceeding extra revenue. Equal demand intensity removes the basis for discrimination.",
+   "whyWrong": {
+    "B": "(b) is also a condition.",
+    "C": "(c) contradicts (a).",
+    "D": "(c) is wrong."
+   },
+   "concept": "Conditions for price discrimination",
+   "takeaway": "Different demand intensities + no arbitrage.",
+   "tags": [
+    "price discrimination"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A manufacturer's cost is ₹100 and it adds 20% on cost. The wholesaler adds a markup of 25% on its selling price, and the retailer adds 20% on its selling price. What is the retail price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹180"
+    },
+    {
+     "id": "B",
+     "text": "₹172.80"
+    },
+    {
+     "id": "C",
+     "text": "₹200"
+    },
+    {
+     "id": "D",
+     "text": "₹190"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "100*1.2/0.75/0.8"
+   },
+   "explanation": "Manufacturer price = 100 × 1.2 = ₹120. Wholesaler price = 120/0.75 = ₹160. Retail price = 160/0.80 = ₹200.",
+   "whyWrong": {
+    "A": "Adds the three percentages to cost (65%) wrongly — uses 100 × 1.8.",
+    "B": "Treats every markup as markup on cost.",
+    "D": "Mixes markup bases."
+   },
+   "concept": "Markup chain",
+   "formula": "On cost: P = C(1 + m); on price: P = C/(1 − m)",
+   "takeaway": "Identify the base (cost or price) of each markup.",
+   "tags": [
+    "markup",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A retailer buys a jacket at ₹600, marks it up 50% on cost, and later gives a 20% markdown on the marked price. What is the profit as a percentage of cost?",
+   "options": [
+    {
+     "id": "A",
+     "text": "30%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "10%"
+    },
+    {
+     "id": "D",
+     "text": "16.67%"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(600*1.5*0.8-600)/600*100"
+   },
+   "explanation": "Marked price = 600 × 1.5 = ₹900. Sale price = 900 × 0.8 = ₹720. Profit = 120; 120/600 = 20% of cost.",
+   "whyWrong": {
+    "A": "Subtracts the percentages (50 − 20).",
+    "C": "Applies the markdown to cost.",
+    "D": "Expresses profit on the sale price."
+   },
+   "concept": "Markup and markdown",
+   "formula": "Sale price = Cost × (1 + markup) × (1 − markdown)",
+   "takeaway": "Markdowns apply to the marked price, not cost.",
+   "tags": [
+    "markdown",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm sells 10,000 units at ₹100 with variable cost ₹60 per unit. It plans to cut price by 10%. How many units must it sell to keep total contribution unchanged?",
+   "options": [
+    {
+     "id": "A",
+     "text": "11,112 units"
+    },
+    {
+     "id": "B",
+     "text": "10,000 units"
+    },
+    {
+     "id": "C",
+     "text": "12,000 units"
+    },
+    {
+     "id": "D",
+     "text": "13,334 units"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "10000*(100-60)/(90-60)"
+   },
+   "explanation": "Present contribution = 10,000 × (100 − 60) = ₹4,00,000. New price = 90; new unit contribution = 30. Units needed = 4,00,000/30 = 13,333.3 ≈ 13,334 units (a 33% rise).",
+   "whyWrong": {
+    "A": "Raises volume only in proportion to the price cut.",
+    "B": "Ignores the margin squeeze.",
+    "C": "Assumes contribution falls by only 20%."
+   },
+   "concept": "Price cuts and contribution",
+   "formula": "Required units = Present total contribution / New unit contribution",
+   "takeaway": "A small price cut can need a large volume rise.",
+   "tags": [
+    "price change",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm has fixed costs of ₹5,00,000, variable cost ₹40 per unit, expected sales of 25,000 units and invested capital of ₹10,00,000. It wants a 15% return on investment. What is the target-return price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹66"
+    },
+    {
+     "id": "B",
+     "text": "₹60"
+    },
+    {
+     "id": "C",
+     "text": "₹46"
+    },
+    {
+     "id": "D",
+     "text": "₹61.50"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "40+500000/25000+0.15*1000000/25000"
+   },
+   "explanation": "Unit cost = 40 + 5,00,000/25,000 = 40 + 20 = ₹60. Return per unit = 0.15 × 10,00,000 / 25,000 = ₹6. Price = ₹66.",
+   "whyWrong": {
+    "B": "Ignores the required return.",
+    "C": "Ignores fixed costs.",
+    "D": "Adds 15% of 10 instead of the return per unit."
+   },
+   "concept": "Target-return pricing",
+   "formula": "Price = VC + FC/Q + (ROI × Investment)/Q",
+   "takeaway": "Target-return price is valid only if planned volume is achieved.",
+   "tags": [
+    "target-return pricing",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "Which launch pricing strategy is most appropriate?",
+   "passage": "A pharmaceutical firm has a patented medicine with no close substitute. Doctors and patients pay mainly for effectiveness and are not price-sensitive. Rivals cannot enter for several years, production costs are fairly flat at small volume, and the firm wants to recover heavy R&D costs quickly.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Market-skimming pricing"
+    },
+    {
+     "id": "B",
+     "text": "Market-penetration pricing"
+    },
+    {
+     "id": "C",
+     "text": "Going-rate pricing"
+    },
+    {
+     "id": "D",
+     "text": "Loss-leader pricing"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Inelastic demand, entry barriers (patent), little cost advantage from volume, and a goal of fast cost recovery are the classic conditions for skimming.",
+   "whyWrong": {
+    "B": "Demand is inelastic and there are no scale economies to exploit.",
+    "C": "There are no close competitors to follow.",
+    "D": "Pricing below cost conflicts with recovering R&D."
+   },
+   "concept": "Skimming vs penetration",
+   "takeaway": "Inelastic demand + entry barriers → skimming.",
+   "tags": [
+    "skimming",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I (Pricing method) with List II (Basis of price):\nList I\nA. Markup pricing\nB. Target-return pricing\nC. Perceived-value pricing\nD. Going-rate pricing\nList II\nI. Buyers' perception of benefits\nII. Competitors' prices\nIII. Standard addition to unit cost\nIV. Required return on invested capital",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "B",
+     "text": "A-IV, B-III, C-I, D-II"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-IV, C-II, D-I"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-I, C-IV, D-II"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Markup – cost plus a standard markup; target-return – ROI on investment; perceived-value – buyer perception; going-rate – competitors' prices.",
+   "whyWrong": {
+    "B": "Swaps markup and target-return.",
+    "C": "Swaps perceived-value and going-rate.",
+    "D": "Target-return is based on ROI, not perception."
+   },
+   "concept": "Pricing methods",
+   "takeaway": "Cost-, return-, value- and competition-based methods.",
+   "tags": [
+    "pricing methods",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I (Product-mix pricing) with List II (Description):\nList I\nA. Product-line pricing\nB. Optional-feature pricing\nC. By-product pricing\nD. Product-bundle pricing\nList II\nI. Pricing extras such as navigation systems offered with a car\nII. Setting price steps between items in a line\nIII. Combining several products at a reduced overall price\nIV. Pricing low-value secondary output to make the main product more competitive",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "B",
+     "text": "A-I, B-II, C-IV, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-II, B-I, C-III, D-IV"
+    },
+    {
+     "id": "D",
+     "text": "A-II, B-I, C-IV, D-III"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Product-line pricing sets price steps; optional-feature pricing prices extras; by-product pricing prices secondary output; bundle pricing sells combinations at a discount.",
+   "whyWrong": {
+    "A": "Swaps optional-feature and by-product.",
+    "B": "Swaps line and optional pricing.",
+    "C": "Swaps by-product and bundle."
+   },
+   "concept": "Product-mix pricing strategies",
+   "takeaway": "Line, optional, captive, by-product, two-part, bundle.",
+   "tags": [
+    "product-mix pricing",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements on psychological pricing: (a) Consumers often compare a price with an internal reference price. (b) Odd endings such as ₹499 can make a price seem lower. (c) Many consumers use price as an indicator of quality. (d) Psychological pricing sets price purely on the basis of cost. Which of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b), (c) and (d)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Psychological pricing works on perceptions: reference prices, odd endings and price–quality inferences. It is not cost-based, so (d) is wrong.",
+   "whyWrong": {
+    "A": "(c) is also correct.",
+    "C": "(d) is wrong.",
+    "D": "(d) is wrong."
+   },
+   "concept": "Psychological pricing",
+   "takeaway": "Psychological pricing works on perceptions, not costs.",
+   "tags": [
+    "psychological pricing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): Under value pricing, a firm charges a high price to signal superior quality.\nReason (R): Everyday low pricing (EDLP) at the retail level is a form of value pricing.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Value pricing means winning loyal customers by charging a fairly low price for a high-quality offering, so A is false (it describes prestige pricing). Kotler calls EDLP an important type of value pricing at retail, so R is true.",
+   "whyWrong": {
+    "A": "A is false.",
+    "B": "A is false.",
+    "C": "A is false and R is true, the reverse of this option."
+   },
+   "concept": "Value pricing",
+   "takeaway": "Value pricing = good quality at a fair, lowish price.",
+   "tags": [
+    "value pricing",
+    "edlp"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): A firm may charge different prices for the same product in different markets.\nReason (R): Price is the only element of the marketing mix that produces revenue; the others represent costs.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "A is true: price discrimination is possible when markets are segmentable with different demand intensities. R is also true, but the revenue-generating role of price does not explain why prices can differ across markets.",
+   "whyWrong": {
+    "A": "R is true but is a general statement about price; it does not explain why discrimination across markets is possible.",
+    "C": "R is true; Kotler states it.",
+    "D": "A is true; this is price discrimination."
+   },
+   "concept": "Price discrimination",
+   "takeaway": "Both true but unrelated → option B.",
+   "tags": [
+    "price discrimination"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Pricing policies and strategies",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "hard",
+   "text": "In Kotler's nine price–quality strategies, offering low-quality products at a high price is termed",
+   "options": [
+    {
+     "id": "A",
+     "text": "false economy"
+    },
+    {
+     "id": "B",
+     "text": "overcharging"
+    },
+    {
+     "id": "C",
+     "text": "rip-off"
+    },
+    {
+     "id": "D",
+     "text": "economy strategy"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The diagonal strategies are premium, medium-value and economy. High-quality, lower-price options (high-value, super-value, good-value) attack the diagonal; overcharging, rip-off and false economy overprice relative to quality.",
+   "whyWrong": {
+    "A": "False economy is low quality at a medium price.",
+    "B": "Overcharging is medium quality at a high price.",
+    "D": "Economy is low quality at a low price."
+   },
+   "concept": "Price–quality strategies",
+   "takeaway": "Low quality + high price = rip-off.",
+   "tags": [
+    "price-quality"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c02-t03-h12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "subtopic": "Factors affecting price determination",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's fixed costs are ₹3,00,000 and its contribution margin (P/V) ratio is 25%. What sales value is required to break even?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹75,000"
+    },
+    {
+     "id": "B",
+     "text": "₹4,00,000"
+    },
+    {
+     "id": "C",
+     "text": "₹12,00,000"
+    },
+    {
+     "id": "D",
+     "text": "₹3,75,000"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "300000/0.25"
+   },
+   "explanation": "Break-even sales value is the sales at which contribution just covers fixed costs: BEP (₹) = Fixed costs / P/V ratio = 3,00,000 / 0.25 = ₹12,00,000.",
+   "whyWrong": {
+    "A": "Multiplies fixed costs by the ratio.",
+    "B": "Divides by 75%.",
+    "D": "Adds 25% to fixed costs."
+   },
+   "concept": "Break-even sales value",
+   "formula": "BEP (₹) = Fixed costs / P/V ratio",
+   "takeaway": "BE sales value = FC ÷ P/V ratio.",
+   "tags": [
+    "break-even",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
    "id": "c08-u08-c03-t01-e01",
    "examId": "ugc-net",
    "subjectId": "ugc-p2-008",
@@ -17316,6 +19291,4056 @@
     "label": "AI-generated practice question",
     "author": "Claude (AI)",
     "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Which of the following is NOT one of the four commonly cited characteristics of services?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Intangibility"
+    },
+    {
+     "id": "B",
+     "text": "Perishability"
+    },
+    {
+     "id": "C",
+     "text": "Transfer of ownership"
+    },
+    {
+     "id": "D",
+     "text": "Inseparability"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The four characteristics of services (IHIP) are intangibility, heterogeneity (variability), inseparability and perishability. A purchase of a service generally does not result in ownership of anything; the lack of ownership is sometimes added as a fifth characteristic.",
+   "whyWrong": {
+    "A": "Intangibility is a core service characteristic.",
+    "B": "Perishability is a core service characteristic.",
+    "D": "Inseparability is a core service characteristic."
+   },
+   "concept": "Characteristics of services",
+   "takeaway": "IHIP: intangibility, heterogeneity, inseparability, perishability.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "ihip",
+    "services"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "An empty seat on a flight that has departed represents revenue that can never be recovered. This illustrates the service characteristic of",
+   "options": [
+    {
+     "id": "A",
+     "text": "perishability"
+    },
+    {
+     "id": "B",
+     "text": "heterogeneity"
+    },
+    {
+     "id": "C",
+     "text": "intangibility"
+    },
+    {
+     "id": "D",
+     "text": "inseparability"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Perishability means services cannot be stored, saved or inventoried. Unused capacity - an empty seat, an unsold hotel room, an idle doctor's hour - is lost for ever.",
+   "whyWrong": {
+    "B": "Heterogeneity refers to variability in service quality.",
+    "C": "Intangibility refers to the inability to see or touch a service before purchase.",
+    "D": "Inseparability refers to simultaneous production and consumption."
+   },
+   "concept": "Perishability",
+   "takeaway": "Perishability = services cannot be stored; unused capacity is lost.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "perishability"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "A haircut is produced and consumed at the same time with the customer present. This illustrates",
+   "options": [
+    {
+     "id": "A",
+     "text": "perishability"
+    },
+    {
+     "id": "B",
+     "text": "inseparability"
+    },
+    {
+     "id": "C",
+     "text": "intangibility"
+    },
+    {
+     "id": "D",
+     "text": "heterogeneity"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Inseparability means services are typically produced and consumed simultaneously, and the provider and often the customer are part of the service.",
+   "whyWrong": {
+    "A": "Perishability concerns the inability to store services.",
+    "C": "Intangibility concerns the lack of physical form.",
+    "D": "Heterogeneity concerns variability of quality."
+   },
+   "concept": "Inseparability",
+   "takeaway": "Inseparability = simultaneous production and consumption.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "inseparability"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The extension of the marketing mix from 4Ps to 7Ps for services, adding people, process and physical evidence, is credited to",
+   "options": [
+    {
+     "id": "A",
+     "text": "Neil Borden"
+    },
+    {
+     "id": "B",
+     "text": "E. Jerome McCarthy"
+    },
+    {
+     "id": "C",
+     "text": "Booms and Bitner"
+    },
+    {
+     "id": "D",
+     "text": "Philip Kotler and Sidney Levy"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Bernard Booms and Mary Jo Bitner (1981) proposed adding people, process and physical evidence to McCarthy's 4Ps for services marketing.",
+   "whyWrong": {
+    "A": "Neil Borden coined the term \"marketing mix\".",
+    "B": "McCarthy popularised the 4Ps.",
+    "D": "Kotler and Levy are known for broadening the concept of marketing."
+   },
+   "concept": "Extended marketing mix",
+   "takeaway": "7Ps = 4Ps + people, process, physical evidence (Booms and Bitner, 1981).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "7ps",
+    "booms bitner"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "In the services marketing mix, the décor of a restaurant, the uniforms of staff and the design of its menu card are part of",
+   "options": [
+    {
+     "id": "A",
+     "text": "process"
+    },
+    {
+     "id": "B",
+     "text": "people"
+    },
+    {
+     "id": "C",
+     "text": "promotion"
+    },
+    {
+     "id": "D",
+     "text": "physical evidence"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Physical evidence is the environment in which the service is delivered (servicescape) and any tangible components that facilitate performance or communication - décor, uniforms, brochures, signage.",
+   "whyWrong": {
+    "A": "Process is the procedures and flow of activities by which the service is delivered.",
+    "B": "People are the staff and customers involved in delivery.",
+    "C": "Promotion is communication with the market."
+   },
+   "concept": "Physical evidence",
+   "takeaway": "Physical evidence = servicescape + tangible cues.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "physical evidence",
+    "servicescape"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The SERVQUAL instrument for measuring service quality was developed by",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cronin and Taylor"
+    },
+    {
+     "id": "B",
+     "text": "Booms and Bitner"
+    },
+    {
+     "id": "C",
+     "text": "Grönroos"
+    },
+    {
+     "id": "D",
+     "text": "Parasuraman, Zeithaml and Berry"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "SERVQUAL was developed by A. Parasuraman, Valarie Zeithaml and Leonard Berry (1985 gap model; 1988 SERVQUAL scale with five dimensions and 22 items).",
+   "whyWrong": {
+    "A": "Cronin and Taylor proposed SERVPERF (1992).",
+    "B": "Booms and Bitner extended the marketing mix.",
+    "C": "Grönroos proposed the technical/functional quality model."
+   },
+   "concept": "SERVQUAL",
+   "takeaway": "SERVQUAL = Parasuraman, Zeithaml and Berry (PZB).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servqual"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Which of the following is NOT one of the five SERVQUAL dimensions?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reliability"
+    },
+    {
+     "id": "B",
+     "text": "Empathy"
+    },
+    {
+     "id": "C",
+     "text": "Responsiveness"
+    },
+    {
+     "id": "D",
+     "text": "Profitability"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "The five SERVQUAL dimensions (RATER) are Reliability, Assurance, Tangibles, Empathy and Responsiveness. Profitability is a business outcome, not a dimension of customer-perceived quality.",
+   "whyWrong": {
+    "A": "Reliability is a SERVQUAL dimension.",
+    "B": "Empathy is a SERVQUAL dimension.",
+    "C": "Responsiveness is a SERVQUAL dimension."
+   },
+   "concept": "SERVQUAL dimensions",
+   "takeaway": "RATER: Reliability, Assurance, Tangibles, Empathy, Responsiveness.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servqual",
+    "rater"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "In SERVQUAL, the ability to perform the promised service dependably and accurately is called",
+   "options": [
+    {
+     "id": "A",
+     "text": "responsiveness"
+    },
+    {
+     "id": "B",
+     "text": "reliability"
+    },
+    {
+     "id": "C",
+     "text": "assurance"
+    },
+    {
+     "id": "D",
+     "text": "tangibles"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Reliability is the ability to perform the promised service dependably and accurately; research found it to be the most important dimension to customers.",
+   "whyWrong": {
+    "A": "Responsiveness is willingness to help customers and provide prompt service.",
+    "C": "Assurance is knowledge and courtesy of employees and their ability to inspire trust and confidence.",
+    "D": "Tangibles are physical facilities, equipment and appearance of personnel."
+   },
+   "concept": "Reliability",
+   "takeaway": "Reliability = doing what you promised, accurately - usually the most important dimension.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "reliability",
+    "servqual"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A bank customer's expectation score for responsiveness is 4.5 and the perception score is 3.8 (7-point scale). What is the SERVQUAL gap score for this dimension?",
+   "options": [
+    {
+     "id": "A",
+     "text": "+0.7"
+    },
+    {
+     "id": "B",
+     "text": "8.3"
+    },
+    {
+     "id": "C",
+     "text": "-0.7"
+    },
+    {
+     "id": "D",
+     "text": "0.84"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "3.8-4.5"
+   },
+   "explanation": "SERVQUAL gap = Perception - Expectation = 3.8 - 4.5 = -0.7. A negative score means service falls short of expectations.",
+   "whyWrong": {
+    "A": "+0.7 computes E - P, reversing the sign.",
+    "B": "8.3 adds the two scores.",
+    "D": "0.84 is the ratio P/E, not the gap."
+   },
+   "concept": "SERVQUAL gap score",
+   "formula": "Gap score = P - E",
+   "takeaway": "SERVQUAL score = Perception - Expectation; negative = shortfall.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servqual",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Because service quality depends on who provides it, when and where, the same service may vary from one occasion to another. This characteristic is",
+   "options": [
+    {
+     "id": "A",
+     "text": "perishability"
+    },
+    {
+     "id": "B",
+     "text": "intangibility"
+    },
+    {
+     "id": "C",
+     "text": "heterogeneity (variability)"
+    },
+    {
+     "id": "D",
+     "text": "inseparability"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Heterogeneity (variability) means service quality varies with the provider, time, place and customer. Firms address it through careful hiring, training, standardisation of processes and monitoring customer satisfaction.",
+   "whyWrong": {
+    "A": "Perishability is about inability to store services.",
+    "B": "Intangibility is about lack of physical form.",
+    "D": "Inseparability is about simultaneous production and consumption."
+   },
+   "concept": "Heterogeneity",
+   "takeaway": "Heterogeneity -> standardise, train and monitor.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "heterogeneity",
+    "variability"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Lynn Shostack's tangibility spectrum (goods-services continuum) places which of the following closest to the intangible-dominant end?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Salt"
+    },
+    {
+     "id": "B",
+     "text": "Soft drinks"
+    },
+    {
+     "id": "C",
+     "text": "Fast-food outlet"
+    },
+    {
+     "id": "D",
+     "text": "Teaching"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Shostack (1977) arranged offerings from tangible-dominant (salt, soft drinks, detergents) through mixed (fast-food outlets) to intangible-dominant (teaching, consulting, investment management).",
+   "whyWrong": {
+    "A": "Salt is at the tangible-dominant end.",
+    "B": "Soft drinks are tangible-dominant.",
+    "C": "A fast-food outlet is a near-equal mix of goods and services."
+   },
+   "concept": "Tangibility spectrum",
+   "takeaway": "Shostack: salt (tangible) ... fast food (mixed) ... teaching (intangible).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "shostack",
+    "tangibility spectrum"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-e12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Attributes that customers find difficult to evaluate even after purchase and consumption, such as the quality of a surgery or legal advice, are called",
+   "options": [
+    {
+     "id": "A",
+     "text": "search qualities"
+    },
+    {
+     "id": "B",
+     "text": "experience qualities"
+    },
+    {
+     "id": "C",
+     "text": "credence qualities"
+    },
+    {
+     "id": "D",
+     "text": "core qualities"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Search qualities can be evaluated before purchase (colour, price); experience qualities only after consumption (a meal, a holiday); credence qualities are hard to judge even after consumption (surgery, legal or auditing services). Most services are high in experience and credence qualities.",
+   "whyWrong": {
+    "A": "Search qualities can be judged before purchase.",
+    "B": "Experience qualities can be judged after consumption.",
+    "D": "\"Core qualities\" is not part of this classification."
+   },
+   "concept": "Search, experience and credence qualities",
+   "takeaway": "Credence = hard to judge even after use (surgery, legal advice).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "credence",
+    "evaluation"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (service characteristic) with List II (marketing response).\nList I:\nA. Intangibility\nB. Inseparability\nC. Heterogeneity\nD. Perishability\nList II:\nI. Differential pricing and reservation systems to match demand and supply\nII. Standardising procedures and training staff\nIII. Providing tangible cues such as certificates and a well-designed office\nIV. Training customers and contact staff who co-produce the service",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-IV, C-II, D-I"
+    },
+    {
+     "id": "B",
+     "text": "A-IV, B-III, C-II, D-I"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-II, C-IV, D-I"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-IV, C-I, D-II"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Intangibility -> tangibilise through physical evidence (A-III). Inseparability -> manage the provider-customer interaction and train both (B-IV). Heterogeneity -> standardise and train (C-II). Perishability -> manage demand and supply via pricing and reservations (D-I).",
+   "whyWrong": {
+    "B": "Swaps intangibility and inseparability.",
+    "C": "Swaps inseparability and heterogeneity.",
+    "D": "Swaps heterogeneity and perishability."
+   },
+   "concept": "Marketing implications of service characteristics",
+   "takeaway": "Tangibilise; manage interaction; standardise; synchronise demand and supply.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "ihip",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (gap in the PZB service quality model) with List II (description).\nList I:\nA. Gap 1\nB. Gap 2\nC. Gap 3\nD. Gap 4\nList II:\nI. Service delivery differs from external communications to customers\nII. Management perceptions are not translated into proper service quality specifications\nIII. Management does not know what customers expect\nIV. Service delivered does not match the service quality specifications",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-IV, C-II, D-I"
+    },
+    {
+     "id": "B",
+     "text": "A-III, B-II, C-IV, D-I"
+    },
+    {
+     "id": "C",
+     "text": "A-II, B-III, C-IV, D-I"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-II, C-I, D-IV"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Gap 1 (listening/knowledge gap): customer expectations vs management perceptions (A-III). Gap 2 (design/standards gap): management perceptions vs service specifications (B-II). Gap 3 (performance/delivery gap): specifications vs actual delivery (C-IV). Gap 4 (communication gap): delivery vs external communications (D-I). Gap 5 is the customer gap.",
+   "whyWrong": {
+    "A": "Swaps gaps 2 and 3.",
+    "C": "Swaps gaps 1 and 2.",
+    "D": "Swaps gaps 3 and 4."
+   },
+   "concept": "Gap model of service quality",
+   "takeaway": "Gap 1 listening; Gap 2 design; Gap 3 delivery; Gap 4 communication; Gap 5 customer.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "gap model",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A hotel's SERVQUAL gap scores (P - E) and importance weights are: Tangibles -0.2 (10%), Reliability -1.0 (30%), Responsiveness -0.6 (25%), Assurance -0.4 (20%), Empathy -0.5 (15%). What is the weighted SERVQUAL score?",
+   "options": [
+    {
+     "id": "A",
+     "text": "-0.540"
+    },
+    {
+     "id": "B",
+     "text": "-0.625"
+    },
+    {
+     "id": "C",
+     "text": "-2.700"
+    },
+    {
+     "id": "D",
+     "text": "-0.700"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "-0.2*0.1-1.0*0.3-0.6*0.25-0.4*0.2-0.5*0.15"
+   },
+   "explanation": "Weighted score = Σ(weight x gap) = 0.10(-0.2) + 0.30(-1.0) + 0.25(-0.6) + 0.20(-0.4) + 0.15(-0.5) = -0.02 - 0.30 - 0.15 - 0.08 - 0.075 = -0.625.",
+   "whyWrong": {
+    "A": "-0.540 is the simple (unweighted) average of the five gaps.",
+    "C": "-2.700 is the unweighted sum of the gaps.",
+    "D": "-0.700 does not follow from the weights given."
+   },
+   "concept": "Weighted SERVQUAL score",
+   "formula": "Weighted score = Σ w_i (P_i - E_i)",
+   "takeaway": "Weighting gaps by importance highlights reliability, usually the biggest driver.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servqual",
+    "weighted",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A hotel has 200 rooms and an average room rate of ₹4,000 per night. In a 30-day month its occupancy is 70%. What is the room revenue lost because of unsold (perished) room-nights?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹1,68,00,000"
+    },
+    {
+     "id": "B",
+     "text": "₹2,40,00,000"
+    },
+    {
+     "id": "C",
+     "text": "₹72,00,000"
+    },
+    {
+     "id": "D",
+     "text": "₹7,20,000"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "200*30*(1-0.7)*4000"
+   },
+   "explanation": "Available room-nights = 200 x 30 = 6,000. Unsold = 30% x 6,000 = 1,800. Lost revenue = 1,800 x ₹4,000 = ₹72,00,000. This lost revenue illustrates perishability.",
+   "whyWrong": {
+    "A": "₹1,68,00,000 is the revenue actually earned (70%).",
+    "B": "₹2,40,00,000 is the full capacity revenue.",
+    "D": "₹7,20,000 misplaces a zero."
+   },
+   "concept": "Perishability and capacity",
+   "formula": "Lost revenue = rooms x nights x (1 - occupancy) x rate",
+   "takeaway": "Unsold service capacity is revenue lost for ever.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "perishability",
+    "occupancy",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): Cinemas and airlines charge lower prices for off-peak shows and flights.\nReason (R): Services are perishable, so firms try to shift demand to periods of spare capacity.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Because unused capacity cannot be stored, service firms use differential (off-peak) pricing, reservation systems and complementary services to smooth demand. R explains A.",
+   "whyWrong": {
+    "B": "R is the reason for off-peak pricing.",
+    "C": "R is true.",
+    "D": "A is true."
+   },
+   "concept": "Demand management for perishable services",
+   "takeaway": "Perishability -> off-peak pricing, reservations, demand shifting.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "perishability",
+    "pricing",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements about service blueprinting:\n(a) It was introduced by G. Lynn Shostack.\n(b) The line of visibility separates onstage contact employee actions from backstage actions.\n(c) The line of interaction separates customer actions from those of onstage contact employees.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b) and (c)"
+    },
+    {
+     "id": "D",
+     "text": "(b) only"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Shostack introduced service blueprinting in the early 1980s. A blueprint shows customer actions, onstage and backstage employee actions and support processes, separated by the line of interaction, the line of visibility and the line of internal interaction. All three statements are correct.",
+   "whyWrong": {
+    "A": "(c) is also correct.",
+    "B": "(a) is also correct.",
+    "D": "(a) and (c) are also correct."
+   },
+   "concept": "Service blueprinting",
+   "takeaway": "Blueprint lines: interaction, visibility, internal interaction.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "service blueprint",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A new diagnostic clinic displays its NABL accreditation certificate, keeps a bright, clean reception and gives patients printed reports in a branded folder. These steps mainly address",
+   "options": [
+    {
+     "id": "A",
+     "text": "the perishability of services through physical evidence"
+    },
+    {
+     "id": "B",
+     "text": "the intangibility of services through physical evidence"
+    },
+    {
+     "id": "C",
+     "text": "the heterogeneity of services through process"
+    },
+    {
+     "id": "D",
+     "text": "the inseparability of services through promotion"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Customers cannot see a diagnostic service before buying it. Certificates, a clean environment and branded reports are tangible cues (physical evidence) that reduce perceived risk arising from intangibility.",
+   "whyWrong": {
+    "A": "These steps do not address the inability to store capacity.",
+    "C": "They are physical evidence, not process standardisation.",
+    "D": "They are not aimed at simultaneous production and consumption."
+   },
+   "concept": "Tangibilising the intangible",
+   "takeaway": "Physical evidence makes intangible services more concrete and credible.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "physical evidence",
+    "application"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "sequence",
+   "format": "sequence",
+   "difficulty": "medium",
+   "text": "Arrange the components of a service blueprint from top to bottom as usually drawn:\n(a) Backstage contact employee actions\n(b) Customer actions\n(c) Physical evidence\n(d) Support processes\n(e) Onstage contact employee actions",
+   "options": [
+    {
+     "id": "A",
+     "text": "(c), (b), (e), (a), (d)"
+    },
+    {
+     "id": "B",
+     "text": "(b), (c), (e), (a), (d)"
+    },
+    {
+     "id": "C",
+     "text": "(c), (e), (b), (a), (d)"
+    },
+    {
+     "id": "D",
+     "text": "(c), (b), (a), (e), (d)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "A standard blueprint shows physical evidence at the top, then customer actions, then (below the line of interaction) onstage contact employee actions, then (below the line of visibility) backstage actions, and finally (below the line of internal interaction) support processes.",
+   "whyWrong": {
+    "B": "Physical evidence is shown above customer actions.",
+    "C": "Customer actions come above onstage employee actions.",
+    "D": "Onstage actions come above backstage actions."
+   },
+   "concept": "Service blueprint structure",
+   "takeaway": "Evidence -> customer -> onstage -> backstage -> support.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "service blueprint",
+    "sequence"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements about the \"zone of tolerance\":\n(a) It lies between the desired service level and the adequate service level.\n(b) The desired service level fluctuates more than the adequate service level.\n(c) It can differ across customers and across service dimensions.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) only"
+    },
+    {
+     "id": "C",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Zeithaml, Berry and Parasuraman describe the zone of tolerance as the range between desired service (what customers hope for) and adequate service (what they will accept). The adequate level is more variable than the desired level, so (b) is wrong. The zone varies across customers and dimensions (narrower for reliability).",
+   "whyWrong": {
+    "B": "(c) is also correct.",
+    "C": "(b) is wrong; the adequate level fluctuates more.",
+    "D": "(b) is wrong."
+   },
+   "concept": "Zone of tolerance",
+   "takeaway": "Zone of tolerance = desired to adequate; adequate level is more volatile.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "zone of tolerance",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "In a customer survey of 500 respondents on a 0-10 scale, 280 give 9 or 10, 120 give 7 or 8 and 100 give 0 to 6. What is the Net Promoter Score?",
+   "options": [
+    {
+     "id": "A",
+     "text": "56"
+    },
+    {
+     "id": "B",
+     "text": "80"
+    },
+    {
+     "id": "C",
+     "text": "36"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "(280-100)/500*100"
+   },
+   "explanation": "Promoters = 280/500 = 56%; detractors = 100/500 = 20%; passives (7-8) are ignored. NPS = 56 - 20 = 36.",
+   "whyWrong": {
+    "A": "56 is the percentage of promoters only.",
+    "B": "80 adds promoters and passives.",
+    "D": "20 is the percentage of detractors only."
+   },
+   "concept": "Net Promoter Score",
+   "formula": "NPS = % promoters - % detractors",
+   "takeaway": "NPS ignores passives: promoters % minus detractors %.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "nps",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (Lovelock's category of service process) with List II (example).\nList I:\nA. People processing\nB. Possession processing\nC. Mental stimulus processing\nD. Information processing\nList II:\nI. Car repair\nII. Accounting and data processing\nIII. Haircut\nIV. Education\n",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-I, C-IV, D-II"
+    },
+    {
+     "id": "B",
+     "text": "A-I, B-III, C-IV, D-II"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-I, C-II, D-IV"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Lovelock classified services by the nature of the process: people processing (tangible actions to people's bodies - haircut) A-III; possession processing (tangible actions to physical possessions - car repair) B-I; mental stimulus processing (intangible actions to minds - education) C-IV; information processing (intangible actions to intangible assets - accounting) D-II.",
+   "whyWrong": {
+    "B": "Swaps people and possession processing.",
+    "C": "Swaps possession and mental stimulus processing.",
+    "D": "Swaps mental stimulus and information processing."
+   },
+   "concept": "Lovelock's classification",
+   "takeaway": "People, possession, mental stimulus and information processing.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "lovelock",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-m12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): SERVPERF measures service quality using only customers' perceptions of performance.\nReason (R): Cronin and Taylor argued that performance-only scores explain overall service quality better than perception-minus-expectation gap scores.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Cronin and Taylor (1992) proposed SERVPERF, a performance-only measure using the SERVQUAL items, arguing that it captures more variation in overall quality and avoids problems in measuring expectations. R explains why SERVPERF uses perceptions only.",
+   "whyWrong": {
+    "B": "R is the rationale for A.",
+    "C": "R correctly states Cronin and Taylor's argument.",
+    "D": "A is true."
+   },
+   "concept": "SERVPERF vs SERVQUAL",
+   "takeaway": "SERVPERF (Cronin & Taylor, 1992) = perceptions only.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servperf",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "The root problem in the bank's service quality, in terms of the gap model, is",
+   "passage": "A private bank's managers believe customers most value quick counter service, so they set a 3-minute transaction-time standard and train tellers for speed. A customer study later shows that customers care most about error-free transactions and being informed accurately about charges.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Gap 1 - the listening (knowledge) gap"
+    },
+    {
+     "id": "B",
+     "text": "Gap 3 - the delivery (performance) gap"
+    },
+    {
+     "id": "C",
+     "text": "Gap 4 - the communication gap"
+    },
+    {
+     "id": "D",
+     "text": "Gap 2 - the design (standards) gap"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Management misunderstood what customers expect (accuracy rather than speed). This is Gap 1: the difference between customer expectations and management's perception of those expectations. Standards were then designed around the wrong priority, but the root cause is the listening gap.",
+   "whyWrong": {
+    "B": "Tellers are meeting the speed standard; delivery is not the root problem.",
+    "C": "There is no mismatch between promises in advertising and delivery described.",
+    "D": "Standards follow management's (wrong) perceptions faithfully; the error originates in Gap 1."
+   },
+   "concept": "Gap 1 (listening gap)",
+   "takeaway": "Wrong idea of what customers want = Gap 1; fix through research and upward communication.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "gap model",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "Which gap mainly explains the poor ratings?",
+   "passage": "A food-delivery app's advertisements promise \"delivery in 10 minutes\". Internally, its operating standard is 20 minutes, and riders usually meet this 20-minute standard. Customers rate the service poorly and complain that delivery is \"always late\".",
+   "options": [
+    {
+     "id": "A",
+     "text": "Gap 2 - service design and standards"
+    },
+    {
+     "id": "B",
+     "text": "Gap 4 - external communications exceed actual delivery"
+    },
+    {
+     "id": "C",
+     "text": "Gap 1 - not knowing customer expectations"
+    },
+    {
+     "id": "D",
+     "text": "Gap 3 - employees fail to meet standards"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Riders meet the internal standard (no Gap 3) and standards reflect operational reality. The problem is over-promising in advertising, which inflates expectations beyond what is delivered - Gap 4, the communication gap, which then widens Gap 5 (customer gap).",
+   "whyWrong": {
+    "A": "Standards exist and are met; the design is not the issue described.",
+    "C": "There is no evidence management misunderstood expectations; the ads themselves created them.",
+    "D": "Riders meet the 20-minute standard."
+   },
+   "concept": "Gap 4 (communication gap)",
+   "takeaway": "Over-promising in communications -> Gap 4 -> larger customer gap.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "gap model",
+    "communication gap",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A clinic's mean scores on a 5-point scale are (Expectation, Perception): Tangibles (4.0, 4.2), Reliability (4.8, 3.6), Responsiveness (4.5, 3.9), Assurance (4.4, 4.1), Empathy (4.1, 3.8). What is the unweighted overall SERVQUAL score?",
+   "options": [
+    {
+     "id": "A",
+     "text": "-0.44"
+    },
+    {
+     "id": "B",
+     "text": "-2.20"
+    },
+    {
+     "id": "C",
+     "text": "-0.48"
+    },
+    {
+     "id": "D",
+     "text": "+0.44"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "((4.2-4.0)+(3.6-4.8)+(3.9-4.5)+(4.1-4.4)+(3.8-4.1))/5"
+   },
+   "explanation": "Gap scores (P - E): Tangibles +0.2, Reliability -1.2, Responsiveness -0.6, Assurance -0.3, Empathy -0.3. Sum = -2.2. Unweighted average = -2.2/5 = -0.44. Reliability has the largest shortfall and should be the priority.",
+   "whyWrong": {
+    "B": "-2.20 is the sum, not the average.",
+    "C": "-0.48 ignores the positive tangibles gap (sums only the four negative gaps, -2.4, and divides by 5).",
+    "D": "+0.44 reverses the sign (E - P)."
+   },
+   "concept": "SERVQUAL score computation",
+   "formula": "Overall SERVQUAL = Σ(P - E)/number of dimensions",
+   "takeaway": "Compute P - E per dimension; the largest negative gap shows the priority.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servqual",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements about the PZB gap model:\n(a) The customer gap (Gap 5) is a function of the four provider gaps.\n(b) Gap 3 can arise from poor employee-job fit, role conflict or inappropriate technology.\n(c) Gap 2 is the difference between customer expectations and customer perceptions.\n(d) Gap 4 can be reduced by managing customer expectations and integrating marketing communications.\nWhich of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a) and (d) only"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "(a) True: Gap 5 = f(Gap 1, 2, 3, 4). (b) True: the delivery gap stems from HR and technology issues such as role conflict and poor fit. (c) False: expectation vs perception is Gap 5; Gap 2 is between management perceptions and service specifications. (d) True: the communication gap is closed by managing promises and expectations.",
+   "whyWrong": {
+    "A": "(c) is false and (d) is true.",
+    "B": "(c) is false and (a) is true.",
+    "D": "(b) is also correct."
+   },
+   "concept": "Gap model",
+   "takeaway": "Gap 5 (customer gap) results from provider gaps 1-4.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "gap model",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I (element of the services marketing mix) with List II (managerial decision).\nList I:\nA. People\nB. Process\nC. Physical evidence\nD. Price\nList II:\nI. Designing the queue system and the number of steps a customer goes through\nII. Yield management to vary fares by booking time\nIII. Recruiting and empowering front-line employees\nIV. Designing the servicescape - layout, ambience and signage",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "B",
+     "text": "A-I, B-III, C-IV, D-II"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-I, C-II, D-IV"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-I, C-IV, D-II"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "People: recruiting, training and empowering staff (A-III). Process: service flow, steps, queues (B-I). Physical evidence: servicescape (C-IV). Price: yield/revenue management varying prices with demand (D-II).",
+   "whyWrong": {
+    "A": "Swaps process and physical evidence.",
+    "B": "Swaps people and process.",
+    "C": "Swaps physical evidence and price."
+   },
+   "concept": "7Ps decisions",
+   "takeaway": "People-staff; process-flow; physical evidence-servicescape; price-yield management.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "7ps",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "An airline flight has 180 seats. A uniform fare of ₹5,000 fills 120 seats. Under yield management it instead sells 50 seats at ₹7,000 to late business bookers and 110 seats at ₹4,000 to early leisure bookers. By how much does revenue increase?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹7,90,000"
+    },
+    {
+     "id": "B",
+     "text": "₹6,00,000"
+    },
+    {
+     "id": "C",
+     "text": "₹1,90,000"
+    },
+    {
+     "id": "D",
+     "text": "₹2,10,000"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "(50*7000+110*4000)-120*5000"
+   },
+   "explanation": "Uniform revenue = 120 x 5,000 = ₹6,00,000. Yield management revenue = 50 x 7,000 + 110 x 4,000 = 3,50,000 + 4,40,000 = ₹7,90,000. Increase = ₹1,90,000. Differential pricing fills perishable seats and captures willingness to pay.",
+   "whyWrong": {
+    "A": "₹7,90,000 is the new total revenue, not the increase.",
+    "B": "₹6,00,000 is the uniform-fare revenue.",
+    "D": "₹2,10,000 does not follow from the data."
+   },
+   "concept": "Yield (revenue) management",
+   "formula": "Increase = Σ(seats x fare) under YM - uniform revenue",
+   "takeaway": "Yield management raises revenue from perishable capacity through price discrimination.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "yield management",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): Word-of-mouth and reputation strongly influence the purchase of professional services.\nReason (R): Such services are high in experience and credence qualities, making them difficult to evaluate before purchase and raising perceived risk.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Since customers cannot judge services like medical or legal advice before (or even after) buying them, they face high perceived risk and rely on personal sources, referrals and reputation. R explains A.",
+   "whyWrong": {
+    "B": "R gives the reason for A.",
+    "C": "R is true.",
+    "D": "A is true."
+   },
+   "concept": "Consumer evaluation of services",
+   "takeaway": "High credence/experience qualities -> reliance on word-of-mouth and reputation.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "credence",
+    "word of mouth",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "This phenomenon is known as",
+   "passage": "A hotel guest's room booking is lost. The duty manager apologises, upgrades him to a suite at no cost and later calls to confirm he is satisfied. Surveys show that this guest now rates the hotel higher, and is more likely to recommend it, than guests who never had a problem.",
+   "options": [
+    {
+     "id": "A",
+     "text": "the zone of tolerance"
+    },
+    {
+     "id": "B",
+     "text": "the service recovery paradox"
+    },
+    {
+     "id": "C",
+     "text": "the moment of truth"
+    },
+    {
+     "id": "D",
+     "text": "the halo effect of tangibles"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "The service recovery paradox describes the situation in which a customer who experiences a failure followed by excellent recovery ends up more satisfied or loyal than if no failure had occurred.",
+   "whyWrong": {
+    "A": "The zone of tolerance is the range between desired and adequate service.",
+    "C": "Moments of truth are customer-firm encounters (Normann, Carlzon), not the post-recovery effect.",
+    "D": "The case is not about tangibles colouring judgement."
+   },
+   "concept": "Service recovery",
+   "takeaway": "Excellent recovery can make customers more loyal than no failure - the recovery paradox.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "service recovery",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Characteristics of services",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements:\n(a) Inseparability implies that customers often participate in producing the service.\n(b) Intangibility makes services easy to protect through patents.\n(c) Perishability creates problems mainly when demand fluctuates.\n(d) Heterogeneity arises because quality depends on who provides the service, and when and where.\nWhich of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (c) and (d) only"
+    },
+    {
+     "id": "C",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b), (c) and (d)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "(a) True: customer co-production is typical. (b) False: intangibility makes services hard to patent and easy to copy. (c) True: with steady demand, capacity can be planned; fluctuating demand causes idle or insufficient capacity. (d) True by definition of heterogeneity.",
+   "whyWrong": {
+    "A": "(b) is false and (d) is true.",
+    "C": "(b) is false.",
+    "D": "(b) is false."
+   },
+   "concept": "Implications of service characteristics",
+   "takeaway": "Services are hard to patent; perishability bites when demand fluctuates.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "ihip",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "At peak hour, 75 customers arrive per hour at a bank branch. Each teller can serve 15 customers per hour. Management wants teller utilisation not to exceed 85% to keep queues short. What is the minimum number of tellers needed?",
+   "options": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "Math.ceil(75/(15*0.85))"
+   },
+   "explanation": "Required capacity = 75/0.85 = 88.2 customers per hour. Tellers needed = 88.2/15 = 5.88, rounded up to 6. Check: with 6 tellers utilisation = 75/90 = 83.3% (within 85%); with 5 tellers utilisation would be 100%.",
+   "whyWrong": {
+    "A": "5 tellers would run at 100% utilisation, causing long queues.",
+    "C": "4 tellers (capacity 60) cannot even handle the arrivals.",
+    "D": "7 tellers exceed the minimum needed."
+   },
+   "concept": "Capacity planning in services",
+   "formula": "Servers = ceiling(arrival rate / (service rate x target utilisation))",
+   "takeaway": "Plan service capacity with a utilisation buffer; perishable capacity cannot be stocked.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "capacity",
+    "process",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Service quality",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I (SERVQUAL dimension) with List II (example of a survey item).\nList I:\nA. Assurance\nB. Reliability\nC. Responsiveness\nD. Empathy\nList II:\nI. \"Employees give you prompt service\"\nII. \"The firm gives you individual attention and has your best interests at heart\"\nIII. \"The behaviour of employees instils confidence in you\"\nIV. \"When the firm promises to do something by a certain time, it does so\"",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-I, C-IV, D-II"
+    },
+    {
+     "id": "B",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-IV, C-II, D-I"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Assurance - instilling confidence and trust (A-III). Reliability - keeping promises dependably (B-IV). Responsiveness - prompt service and willingness to help (C-I). Empathy - individual attention and caring (D-II).",
+   "whyWrong": {
+    "A": "Swaps reliability and responsiveness.",
+    "B": "Swaps assurance and empathy.",
+    "D": "Swaps responsiveness and empathy."
+   },
+   "concept": "SERVQUAL dimensions",
+   "takeaway": "Assurance = confidence; empathy = individual care; responsiveness = promptness; reliability = keeping promises.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "servqual",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t02-h12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t02",
+   "subtopic": "Extended marketing mix",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): The services marketing mix adds people, process and physical evidence to the traditional 4Ps.\nReason (R): These elements were added because services, like goods, can be stored and inventoried.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "A is true: Booms and Bitner extended the mix to 7Ps. R is false: services cannot be stored (perishability). The extra Ps were added because services are intangible, inseparable and variable - people deliver them, processes shape the experience and physical evidence tangibilises them.",
+   "whyWrong": {
+    "A": "R is false.",
+    "B": "R is false.",
+    "D": "A is true."
+   },
+   "concept": "Rationale for the extended mix",
+   "takeaway": "The extra 3Ps exist because services are intangible, inseparable and variable - not storable.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "7ps",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Social marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The term \"social marketing\" was introduced in a 1971 article by",
+   "options": [
+    {
+     "id": "A",
+     "text": "Philip Kotler and Gerald Zaltman"
+    },
+    {
+     "id": "B",
+     "text": "Theodore Levitt"
+    },
+    {
+     "id": "C",
+     "text": "Seth Godin"
+    },
+    {
+     "id": "D",
+     "text": "Neil Borden"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Philip Kotler and Gerald Zaltman introduced \"social marketing\" in 1971 (Journal of Marketing), describing the use of marketing principles to influence the acceptability of social ideas.",
+   "whyWrong": {
+    "B": "Levitt is known for \"Marketing Myopia\" (1960).",
+    "C": "Godin is known for permission marketing (1999).",
+    "D": "Borden coined \"marketing mix\"."
+   },
+   "concept": "Origin of social marketing",
+   "takeaway": "Social marketing: Kotler and Zaltman, 1971.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "social marketing",
+    "kotler zaltman"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Social marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Which of the following is the best example of social marketing?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A soft-drink brand's festive discount"
+    },
+    {
+     "id": "B",
+     "text": "A government campaign encouraging people to stop smoking"
+    },
+    {
+     "id": "C",
+     "text": "A bank's campaign for credit cards"
+    },
+    {
+     "id": "D",
+     "text": "A car company's sponsorship of a cricket series"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Social marketing applies marketing techniques to change voluntary behaviour for the benefit of individuals and society - e.g. anti-smoking, family planning, handwashing, road-safety campaigns. The others are commercial marketing.",
+   "whyWrong": {
+    "A": "A discount promotes sales of a commercial product.",
+    "C": "Selling credit cards is commercial marketing.",
+    "D": "Sponsorship builds a commercial brand."
+   },
+   "concept": "Social marketing",
+   "takeaway": "Social marketing aims at behaviour change for social good.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "social marketing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Green marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Making exaggerated or misleading claims about the environmental benefits of a product is called",
+   "options": [
+    {
+     "id": "A",
+     "text": "green marketing"
+    },
+    {
+     "id": "B",
+     "text": "eco-labelling"
+    },
+    {
+     "id": "C",
+     "text": "greenwashing"
+    },
+    {
+     "id": "D",
+     "text": "demarketing"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Greenwashing is the practice of misleading consumers about a company's environmental practices or a product's environmental benefits. Genuine green marketing involves real changes in products, processes and packaging.",
+   "whyWrong": {
+    "A": "Green marketing is the genuine marketing of environmentally preferable products.",
+    "B": "Eco-labelling is certification of environmentally preferable products.",
+    "D": "Demarketing deliberately reduces demand."
+   },
+   "concept": "Greenwashing",
+   "takeaway": "Greenwashing = false or exaggerated green claims.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "greenwashing",
+    "green marketing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Green marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "India's eco-labelling scheme for environment-friendly products, launched by the Government in 1991, is known as",
+   "options": [
+    {
+     "id": "A",
+     "text": "Agmark"
+    },
+    {
+     "id": "B",
+     "text": "Ecomark"
+    },
+    {
+     "id": "C",
+     "text": "Hallmark"
+    },
+    {
+     "id": "D",
+     "text": "Silk Mark"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "The Ecomark scheme was instituted by the Government of India in 1991 to label consumer products that meet specified environmental criteria; its logo is an earthen pot.",
+   "whyWrong": {
+    "A": "Agmark certifies agricultural produce quality.",
+    "C": "Hallmark certifies purity of precious metals.",
+    "D": "Silk Mark certifies pure silk."
+   },
+   "concept": "Eco-labelling in India",
+   "takeaway": "Ecomark (1991) = India's eco-label (earthen pot logo).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "ecomark",
+    "eco-label"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "An online display advertisement receives 1,20,000 impressions and 1,800 clicks. What is its click-through rate (CTR)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "1.5%"
+    },
+    {
+     "id": "B",
+     "text": "15%"
+    },
+    {
+     "id": "C",
+     "text": "0.15%"
+    },
+    {
+     "id": "D",
+     "text": "6.67%"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "1800/120000*100"
+   },
+   "explanation": "CTR = Clicks / Impressions x 100 = 1,800/1,20,000 x 100 = 1.5%.",
+   "whyWrong": {
+    "B": "15% misplaces the decimal.",
+    "C": "0.15% misplaces the decimal the other way.",
+    "D": "6.67% inverts the ratio (1,20,000/1,800 = 66.7) and misplaces the decimal."
+   },
+   "concept": "Click-through rate",
+   "formula": "CTR = Clicks / Impressions x 100",
+   "takeaway": "CTR = clicks per 100 impressions.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "ctr",
+    "online marketing",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Search engine optimisation (SEO) aims to",
+   "options": [
+    {
+     "id": "A",
+     "text": "buy sponsored links at the top of search results"
+    },
+    {
+     "id": "B",
+     "text": "improve a website's ranking in unpaid (organic) search results"
+    },
+    {
+     "id": "C",
+     "text": "send bulk e-mails to purchased lists"
+    },
+    {
+     "id": "D",
+     "text": "display banner ads on partner websites"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "SEO improves a site's visibility in organic (unpaid) search results through relevant content, keywords, site structure and links. Paid placements in search results are search advertising (part of SEM).",
+   "whyWrong": {
+    "A": "Buying sponsored links is paid search advertising.",
+    "C": "Bulk e-mails are e-mail marketing (often spam if unsolicited).",
+    "D": "Banner ads on other sites are display advertising."
+   },
+   "concept": "Search engine optimisation",
+   "takeaway": "SEO = organic ranking; paid search = sponsored ranking.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "seo",
+    "online marketing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Direct marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The concept of \"permission marketing\", where consumers agree in advance to receive marketing messages, was popularised by",
+   "options": [
+    {
+     "id": "A",
+     "text": "Philip Kotler"
+    },
+    {
+     "id": "B",
+     "text": "C.K. Prahalad"
+    },
+    {
+     "id": "C",
+     "text": "Seth Godin"
+    },
+    {
+     "id": "D",
+     "text": "Jay Conrad Levinson"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Seth Godin's book Permission Marketing (1999) contrasted interruption marketing with messages that consumers opt in to receive, which are anticipated, personal and relevant.",
+   "whyWrong": {
+    "A": "Kotler is a general marketing authority, not the originator of this term.",
+    "B": "Prahalad is known for the \"bottom of the pyramid\".",
+    "D": "Levinson is known for guerrilla marketing."
+   },
+   "concept": "Permission marketing",
+   "takeaway": "Permission marketing (Seth Godin): anticipated, personal, relevant.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "permission marketing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The \"4As\" framework for rural marketing in India consists of",
+   "options": [
+    {
+     "id": "A",
+     "text": "Attention, Interest, Desire, Action"
+    },
+    {
+     "id": "B",
+     "text": "Availability, Affordability, Acceptability, Awareness"
+    },
+    {
+     "id": "C",
+     "text": "Analysis, Allocation, Action, Audit"
+    },
+    {
+     "id": "D",
+     "text": "Attitude, Ability, Access, Adoption"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Rural marketing in India is often framed in terms of the 4As - Availability (reaching scattered villages), Affordability (small packs, low unit prices), Acceptability (products suited to rural needs) and Awareness (communicating through suitable media).",
+   "whyWrong": {
+    "A": "AIDA is a model of advertising response.",
+    "C": "These are not the 4As of rural marketing.",
+    "D": "These are not the 4As of rural marketing."
+   },
+   "concept": "4As of rural marketing",
+   "takeaway": "Rural 4As: availability, affordability, acceptability, awareness.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "rural marketing",
+    "4as"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Direct marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Direct marketing is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "selling through wholesalers and retailers"
+    },
+    {
+     "id": "B",
+     "text": "mass advertising on national television without any response mechanism"
+    },
+    {
+     "id": "C",
+     "text": "communicating directly with carefully targeted individual consumers to obtain an immediate response and build relationships"
+    },
+    {
+     "id": "D",
+     "text": "sponsorship of sports and cultural events"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Direct marketing involves direct connections with carefully targeted consumers - by mail, telephone, e-mail, catalogue, kiosk or online - to obtain an immediate, measurable response, without intermediaries.",
+   "whyWrong": {
+    "A": "Selling through wholesalers and retailers is indirect distribution.",
+    "B": "Mass advertising without a response mechanism is not direct marketing.",
+    "D": "Sponsorship is a public-relations/promotion tool."
+   },
+   "concept": "Direct marketing",
+   "takeaway": "Direct marketing = targeted, direct, response-oriented, no intermediaries.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "direct marketing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The main objective of customer relationship management (CRM) is to",
+   "options": [
+    {
+     "id": "A",
+     "text": "maximise one-time transactions with new customers"
+    },
+    {
+     "id": "B",
+     "text": "acquire, retain and grow profitable customers by managing customer data and interactions"
+    },
+    {
+     "id": "C",
+     "text": "reduce the number of customers"
+    },
+    {
+     "id": "D",
+     "text": "replace all salespeople with software"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "CRM is the overall process of building and maintaining profitable customer relationships by delivering superior value and satisfaction, using detailed information about individual customers and managing all customer touch points.",
+   "whyWrong": {
+    "A": "CRM focuses on long-term relationships, not one-time transactions.",
+    "C": "CRM aims to grow profitable relationships, not reduce customers.",
+    "D": "CRM software supports, not replaces, people."
+   },
+   "concept": "Meaning of CRM",
+   "takeaway": "CRM = acquire, retain and grow profitable customers.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "crm"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A pay-per-click campaign costs ₹30,000 and generates 1,500 clicks. What is the cost per click (CPC)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹50"
+    },
+    {
+     "id": "B",
+     "text": "₹2"
+    },
+    {
+     "id": "C",
+     "text": "₹20"
+    },
+    {
+     "id": "D",
+     "text": "₹200"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "30000/1500"
+   },
+   "explanation": "Cost per click = Total campaign spend / Number of clicks = ₹30,000 / 1,500 clicks = ₹20 per click.",
+   "whyWrong": {
+    "A": "₹50 does not follow from these figures.",
+    "B": "₹2 misplaces a decimal.",
+    "D": "₹200 misplaces a decimal."
+   },
+   "concept": "Cost per click",
+   "formula": "CPC = Spend / Clicks",
+   "takeaway": "CPC = ad spend divided by clicks.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "cpc",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-e12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "\"The Fortune at the Bottom of the Pyramid\", which argues that low-income consumers form a large and profitable market, was written by",
+   "options": [
+    {
+     "id": "A",
+     "text": "C.K. Prahalad"
+    },
+    {
+     "id": "B",
+     "text": "Peter Drucker"
+    },
+    {
+     "id": "C",
+     "text": "Michael Porter"
+    },
+    {
+     "id": "D",
+     "text": "Pradeep Kashyap"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "C.K. Prahalad's book The Fortune at the Bottom of the Pyramid (2004) argued that firms can serve the world's poor profitably through innovation in products, pricing and distribution.",
+   "whyWrong": {
+    "B": "Drucker wrote on management broadly.",
+    "C": "Porter is known for competitive strategy.",
+    "D": "Pradeep Kashyap is a rural marketing practitioner associated with the 4As."
+   },
+   "concept": "Bottom of the pyramid",
+   "takeaway": "BoP: C.K. Prahalad (2004).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "bop",
+    "rural marketing"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Social marketing",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (concept) with List II (associated name).\nList I:\nA. Social marketing\nB. Permission marketing\nC. Guerrilla marketing\nD. Bottom of the pyramid\nList II:\nI. Jay Conrad Levinson\nII. C.K. Prahalad\nIII. Seth Godin\nIV. Kotler and Zaltman",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-IV, B-I, C-III, D-II"
+    },
+    {
+     "id": "B",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "C",
+     "text": "A-IV, B-III, C-II, D-I"
+    },
+    {
+     "id": "D",
+     "text": "A-IV, B-III, C-I, D-II"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Social marketing - Kotler and Zaltman (A-IV); permission marketing - Seth Godin (B-III); guerrilla marketing - Jay Conrad Levinson (C-I); bottom of the pyramid - C.K. Prahalad (D-II).",
+   "whyWrong": {
+    "A": "Swaps Godin and Levinson.",
+    "B": "Swaps Kotler-Zaltman and Godin.",
+    "C": "Swaps Levinson and Prahalad."
+   },
+   "concept": "Contributors to marketing trends",
+   "takeaway": "Social-Kotler/Zaltman; permission-Godin; guerrilla-Levinson; BoP-Prahalad.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "marketing trends",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A campaign delivers 2,00,000 impressions with a CTR of 2%, and 5% of the visitors who click make a purchase. The campaign costs ₹1,00,000. What is the cost per acquisition (cost per purchase)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹25"
+    },
+    {
+     "id": "B",
+     "text": "₹500"
+    },
+    {
+     "id": "C",
+     "text": "₹250"
+    },
+    {
+     "id": "D",
+     "text": "₹50"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "100000/(200000*0.02*0.05)"
+   },
+   "explanation": "Clicks = 2% x 2,00,000 = 4,000. Purchases = 5% x 4,000 = 200. CPA = ₹1,00,000/200 = ₹500.",
+   "whyWrong": {
+    "A": "₹25 is the cost per click (1,00,000/4,000).",
+    "C": "₹250 halves the correct figure, using 10% conversion.",
+    "D": "₹50 misplaces a decimal."
+   },
+   "concept": "Online funnel metrics",
+   "formula": "CPA = Spend / (Impressions x CTR x Conversion rate)",
+   "takeaway": "CPA = spend per conversion; CPC = spend per click.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "cpa",
+    "conversion",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A publisher charges ₹45,000 for an online ad that delivers 3,00,000 impressions. What is the cost per thousand impressions (CPM)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹15"
+    },
+    {
+     "id": "B",
+     "text": "₹1,500"
+    },
+    {
+     "id": "C",
+     "text": "₹0.15"
+    },
+    {
+     "id": "D",
+     "text": "₹150"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "45000/300000*1000"
+   },
+   "explanation": "CPM = Cost / Impressions x 1,000 = 45,000/3,00,000 x 1,000 = ₹150.",
+   "whyWrong": {
+    "A": "₹15 misplaces a decimal.",
+    "B": "₹1,500 misplaces a decimal the other way.",
+    "C": "₹0.15 is the cost per single impression."
+   },
+   "concept": "Cost per thousand impressions (CPM)",
+   "formula": "CPM = Cost / Impressions x 1,000",
+   "takeaway": "CPM = cost per thousand impressions.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "cpm",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (type of CRM) with List II (focus).\nList I:\nA. Strategic CRM\nB. Operational CRM\nC. Analytical CRM\nD. Collaborative CRM\nList II:\nI. Mining customer data to segment customers and predict behaviour\nII. Automating customer-facing processes such as sales force, marketing and service\nIII. Sharing customer information across departments, channels and partners\nIV. A customer-centric business strategy to win and keep profitable customers",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-IV, B-II, C-I, D-III"
+    },
+    {
+     "id": "B",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-IV, B-I, C-II, D-III"
+    },
+    {
+     "id": "D",
+     "text": "A-IV, B-II, C-III, D-I"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Strategic CRM is a customer-centric business strategy (A-IV); operational CRM automates sales, marketing and service processes (B-II); analytical CRM analyses customer data (C-I); collaborative CRM shares information across units, channels and partners (D-III).",
+   "whyWrong": {
+    "B": "Swaps strategic and operational CRM.",
+    "C": "Swaps operational and analytical CRM.",
+    "D": "Swaps analytical and collaborative CRM."
+   },
+   "concept": "Types of CRM",
+   "takeaway": "Strategic, operational, analytical, collaborative CRM.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "crm types",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A company runs internet kiosks in villages, managed by a local farmer, through which farmers check crop prices and weather and sell soybeans directly to the company instead of through mandi intermediaries. This initiative is",
+   "options": [
+    {
+     "id": "A",
+     "text": "HUL's Project Shakti"
+    },
+    {
+     "id": "B",
+     "text": "ITC's e-Choupal"
+    },
+    {
+     "id": "C",
+     "text": "Amul's cooperative model"
+    },
+    {
+     "id": "D",
+     "text": "Hero's rural dealership network"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "ITC's e-Choupal (launched in 2000, beginning with soybean farmers in Madhya Pradesh) uses village internet kiosks run by a local farmer (sanchalak) to provide information and enable direct procurement, reducing intermediaries.",
+   "whyWrong": {
+    "A": "Project Shakti uses rural women entrepreneurs to distribute HUL products.",
+    "C": "Amul is a dairy cooperative model, not internet kiosks.",
+    "D": "A dealership network is conventional distribution."
+   },
+   "concept": "Rural marketing innovations",
+   "takeaway": "e-Choupal = ITC village internet kiosks (sanchalak).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "e-choupal",
+    "rural marketing",
+    "application"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): Sachet packaging helped FMCG companies to penetrate rural India.\nReason (R): Small packs lower the unit price, improving affordability for consumers with low and irregular incomes.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Rural consumers often have low, daily or seasonal cash incomes. Sachets reduce the price per purchase, addressing the affordability \"A\" of rural marketing and allowing trial. R explains A.",
+   "whyWrong": {
+    "B": "R is the reason sachets succeeded.",
+    "C": "R is true.",
+    "D": "A is true."
+   },
+   "concept": "Affordability in rural marketing",
+   "takeaway": "Sachets = affordability through low unit price.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "sachet",
+    "rural",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Green marketing",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements about green marketing:\n(a) It may involve product modification, changes to the production process, packaging changes and modified advertising.\n(b) Greenwashing can damage credibility when consumers discover that claims are false.\n(c) Green products are always cheaper to produce than conventional products.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(b) only"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b) and (c)"
+    },
+    {
+     "id": "D",
+     "text": "(a) and (c) only"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "(a) True: green marketing covers a broad range of activities across the mix. (b) True: misleading green claims erode trust. (c) False: green products often cost more because of costlier materials, processes and certification, though they may save costs over time.",
+   "whyWrong": {
+    "B": "(a) is also correct.",
+    "C": "(c) is false.",
+    "D": "(c) is false and (b) is true."
+   },
+   "concept": "Green marketing",
+   "takeaway": "Green marketing spans product, process, packaging and promotion; it is not necessarily cheaper.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "green marketing",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Direct marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A direct-mail piece costs ₹25 to produce and send. Each order generates a contribution (after product costs) of ₹500. What response rate is needed to break even?",
+   "options": [
+    {
+     "id": "A",
+     "text": "20%"
+    },
+    {
+     "id": "B",
+     "text": "5%"
+    },
+    {
+     "id": "C",
+     "text": "2.5%"
+    },
+    {
+     "id": "D",
+     "text": "50%"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "25/500*100"
+   },
+   "explanation": "Break-even response rate = Cost per piece / Contribution per order x 100 = 25/500 x 100 = 5%. Each 100 pieces cost ₹2,500, so 5 orders (5 x ₹500) are needed.",
+   "whyWrong": {
+    "A": "20% inverts the ratio (500/25 = 20).",
+    "C": "2.5% halves the correct figure.",
+    "D": "50% misplaces the decimal (uses 250/500)."
+   },
+   "concept": "Break-even response rate",
+   "formula": "BE response rate = Cost per contact / Contribution per order",
+   "takeaway": "Direct marketing is measurable: compare the response rate with the break-even rate.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "direct mail",
+    "break-even",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A company had 1,000 customers at the start of the year and 1,050 at the end, after acquiring 200 new customers during the year. What is its customer retention rate?",
+   "options": [
+    {
+     "id": "A",
+     "text": "85%"
+    },
+    {
+     "id": "B",
+     "text": "105%"
+    },
+    {
+     "id": "C",
+     "text": "80%"
+    },
+    {
+     "id": "D",
+     "text": "95%"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "(1050-200)/1000*100"
+   },
+   "explanation": "Retention rate = (Customers at end - New customers acquired) / Customers at start x 100 = (1,050 - 200)/1,000 x 100 = 85%. Churn = 15%.",
+   "whyWrong": {
+    "B": "105% ignores new customers (1,050/1,000).",
+    "C": "80% (= 1 - 200/1,000) wrongly uses the number of new customers as the number lost.",
+    "D": "95% does not follow from the formula."
+   },
+   "concept": "Customer retention rate",
+   "formula": "CRR = (E - N)/S x 100",
+   "takeaway": "Exclude new customers when computing retention.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "retention",
+    "crm",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Social marketing",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements:\n(a) Social marketing applies marketing principles to influence voluntary behaviour for the benefit of the target audience and society.\n(b) The societal marketing concept asks commercial firms to balance company profits, consumer wants and society's long-term interests.\n(c) Social marketing and the societal marketing concept mean exactly the same thing.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (c)"
+    },
+    {
+     "id": "B",
+     "text": "(b) only"
+    },
+    {
+     "id": "C",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "D",
+     "text": "(a) only"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "(a) and (b) are correct. (c) is wrong: social marketing is the use of marketing to promote social causes and behaviour change (often by governments and NGOs), whereas the societal marketing concept is a business philosophy for commercial firms.",
+   "whyWrong": {
+    "A": "(c) is false.",
+    "B": "(a) is also correct.",
+    "D": "(b) is also correct."
+   },
+   "concept": "Social vs societal marketing",
+   "takeaway": "Social marketing = behaviour change for social good; societal marketing = business philosophy.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "social marketing",
+    "societal marketing",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "sequence",
+   "format": "sequence",
+   "difficulty": "medium",
+   "text": "Arrange the rungs of the relationship marketing \"ladder of loyalty\" from lowest to highest:\n(a) Advocate\n(b) Customer\n(c) Prospect\n(d) Supporter\n(e) Client",
+   "options": [
+    {
+     "id": "A",
+     "text": "(c), (b), (e), (d), (a)"
+    },
+    {
+     "id": "B",
+     "text": "(b), (c), (e), (d), (a)"
+    },
+    {
+     "id": "C",
+     "text": "(c), (e), (b), (d), (a)"
+    },
+    {
+     "id": "D",
+     "text": "(c), (b), (d), (e), (a)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "The ladder of loyalty (Christopher, Payne and Ballantyne) moves from prospect -> customer (one-time buyer) -> client (repeat buyer) -> supporter (likes the firm but passively) -> advocate (actively recommends), with partner sometimes added at the top.",
+   "whyWrong": {
+    "B": "A prospect is below a customer.",
+    "C": "A customer comes before a client (repeat buyer).",
+    "D": "A client comes before a supporter."
+   },
+   "concept": "Ladder of loyalty",
+   "takeaway": "Prospect -> customer -> client -> supporter -> advocate (-> partner).",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "relationship marketing",
+    "sequence"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-m12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Under the Census of India 2011, a \"census town\" must satisfy which criteria?\n(a) A minimum population of 5,000\n(b) At least 75% of the male main working population engaged in non-agricultural pursuits\n(c) A population density of at least 400 persons per sq. km\n(d) A municipal corporation or notified town area committee\nSelect the correct answer.",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (d) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (b), (c) and (d)"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(b), (c) and (d) only"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Census towns are places without statutory urban local bodies that meet all three criteria: population at least 5,000, at least 75% of male main workers in non-agricultural pursuits, and density at least 400 per sq. km. Places with a municipality, corporation, cantonment board or notified town area committee are statutory towns. All areas not urban are rural - the base definition used in rural marketing.",
+   "whyWrong": {
+    "A": "(d) defines statutory towns; (c) is a census-town criterion.",
+    "B": "(d) is not a census-town criterion.",
+    "D": "(a) is required; (d) is not."
+   },
+   "concept": "Defining rural India",
+   "takeaway": "Census town: 5,000+ population, 75% male non-farm workers, 400/sq km density.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "census",
+    "rural definition",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "An e-commerce firm spends ₹2,00,000 on an online campaign that delivers 5,00,000 impressions. The CTR is 2%, 3% of visitors buy, and the average order value is ₹2,000. What is the return on ad spend (ROAS)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "2.0"
+    },
+    {
+     "id": "B",
+     "text": "3.0"
+    },
+    {
+     "id": "C",
+     "text": "6.0"
+    },
+    {
+     "id": "D",
+     "text": "0.33"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(500000*0.02*0.03*2000)/200000"
+   },
+   "explanation": "Clicks = 2% x 5,00,000 = 10,000. Orders = 3% x 10,000 = 300. Revenue = 300 x 2,000 = ₹6,00,000. ROAS = Revenue / Ad spend = 6,00,000/2,00,000 = 3.0.",
+   "whyWrong": {
+    "A": "2.0 does not follow from the data.",
+    "C": "6.0 confuses revenue in lakh with the ratio.",
+    "D": "0.33 inverts the ratio (spend/revenue)."
+   },
+   "concept": "Return on ad spend",
+   "formula": "ROAS = Revenue attributable to ads / Ad spend",
+   "takeaway": "Work down the funnel: impressions -> clicks -> orders -> revenue.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "roas",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "Using CLV = m x (1 + d)/(1 + d - r), where m is the annual margin (received at the start of each year), r the retention rate and d the discount rate, what is the lifetime value of a customer with m = ₹3,000, r = 75% and d = 10% (to the nearest rupee)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹6,429"
+    },
+    {
+     "id": "B",
+     "text": "₹12,000"
+    },
+    {
+     "id": "C",
+     "text": "₹9,429"
+    },
+    {
+     "id": "D",
+     "text": "₹8,571"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "3000*1.1/(1+0.1-0.75)"
+   },
+   "explanation": "CLV = 3,000 x 1.10/(1.10 - 0.75) = 3,300/0.35 = ₹9,428.57, i.e. ₹9,429.",
+   "whyWrong": {
+    "A": "₹6,429 uses m x r/(1 + d - r) = 2,250/0.35, the end-of-year margin version.",
+    "B": "₹12,000 = m/(1 - r), ignoring discounting.",
+    "D": "₹8,571 = 3,000/0.35, omitting the (1 + d) factor."
+   },
+   "concept": "Customer lifetime value",
+   "formula": "CLV = m(1 + d)/(1 + d - r)",
+   "takeaway": "CLV rises with margin and retention, falls with the discount rate.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "clv",
+    "crm",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Direct marketing",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A direct-mail campaign sends 50,000 pieces at ₹20 each. The response rate is 3%, the average order is ₹1,500 and the gross margin is 40%. What is the campaign's profit or loss?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Loss of ₹1,00,000"
+    },
+    {
+     "id": "B",
+     "text": "Profit of ₹12,50,000"
+    },
+    {
+     "id": "C",
+     "text": "Profit of ₹9,00,000"
+    },
+    {
+     "id": "D",
+     "text": "Loss of ₹10,00,000"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "50000*0.03*1500*0.4-50000*20"
+   },
+   "explanation": "Orders = 3% x 50,000 = 1,500. Revenue = 1,500 x 1,500 = ₹22,50,000. Gross margin = 40% = ₹9,00,000. Cost = 50,000 x 20 = ₹10,00,000. Result = 9,00,000 - 10,00,000 = loss of ₹1,00,000. The break-even response rate would be 20/600 = 3.33%.",
+   "whyWrong": {
+    "B": "₹12,50,000 = revenue minus mailing cost, ignoring product costs.",
+    "C": "₹9,00,000 is the gross margin before mailing costs.",
+    "D": "₹10,00,000 is the mailing cost, not the net result."
+   },
+   "concept": "Direct marketing profitability",
+   "formula": "Profit = pieces x response x AOV x margin - pieces x cost per piece",
+   "takeaway": "Direct marketing must be judged on contribution, not revenue.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "direct mail",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Social marketing",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "Which statement best evaluates the programme?",
+   "passage": "A state health department wants villagers to wash hands with soap before meals. It studies local habits, designs a low-cost soap-and-water station, offers free demonstrations at weekly haats, uses folk theatre and school children as messengers, and measures changes in handwashing rates and diarrhoea cases.",
+   "options": [
+    {
+     "id": "A",
+     "text": "It is commercial marketing because a product (soap) is involved"
+    },
+    {
+     "id": "B",
+     "text": "It is green marketing because it reduces water use"
+    },
+    {
+     "id": "C",
+     "text": "It is social marketing, applying the marketing mix and research to change voluntary behaviour for social benefit"
+    },
+    {
+     "id": "D",
+     "text": "It is direct marketing because messages go to individuals"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The department researches the audience, offers a product (the behaviour supported by a station), lowers costs (price), uses accessible places (haats) and channels (folk theatre, children) and measures behaviour change - the hallmarks of social marketing, whose aim is the welfare of the target audience and society.",
+   "whyWrong": {
+    "A": "The objective is behaviour change for health, not profit from soap sales.",
+    "B": "The aim is hygiene, not environmental impact.",
+    "D": "Messages go through mass and community channels; the purpose is social behaviour change."
+   },
+   "concept": "Social marketing in practice",
+   "takeaway": "Social marketing = audience research + marketing mix + behaviour-change goal.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "social marketing",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements about CRM:\n(a) Analytical CRM uses data mining to segment customers and predict behaviour.\n(b) A small share of customers often accounts for a large share of a firm's profits.\n(c) CRM focuses only on acquiring new customers rather than retaining existing ones.\n(d) CRM assumes that retaining existing customers is generally less costly than acquiring new ones.\nWhich of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "C",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (d) only"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "(a) True. (b) True: the Pareto principle often applies to customer profitability. (c) False: CRM emphasises retention and growth of profitable customers, not just acquisition. (d) True: retention is generally cheaper than acquisition, which is the economic rationale of CRM.",
+   "whyWrong": {
+    "A": "(c) is false and (d) is true.",
+    "B": "(d) is also correct.",
+    "C": "(c) is false."
+   },
+   "concept": "Rationale of CRM",
+   "takeaway": "CRM: focus on profitable customers; retention is cheaper than acquisition.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "crm",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Green marketing",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I (concept) with List II (description).\nList I:\nA. Greenwashing\nB. Ecomark\nC. Triple bottom line\nD. Carbon footprint\nList II:\nI. Total greenhouse gas emissions caused by a product, firm or person\nII. Reporting on economic, social and environmental performance (profit, people, planet)\nIII. Misleading claims about environmental benefits\nIV. Government of India eco-label for environment-friendly products",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-IV, C-II, D-I"
+    },
+    {
+     "id": "B",
+     "text": "A-IV, B-III, C-II, D-I"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-II, C-IV, D-I"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-IV, C-I, D-II"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Greenwashing - misleading environmental claims (A-III); Ecomark - India's eco-label (B-IV); triple bottom line - John Elkington's profit-people-planet reporting (C-II); carbon footprint - total greenhouse gas emissions (D-I).",
+   "whyWrong": {
+    "B": "Swaps greenwashing and Ecomark.",
+    "C": "Swaps Ecomark and triple bottom line.",
+    "D": "Swaps triple bottom line and carbon footprint."
+   },
+   "concept": "Green marketing concepts",
+   "takeaway": "Greenwashing, Ecomark, triple bottom line (Elkington), carbon footprint.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "green marketing",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): Firms cannot succeed in rural India merely by extending their urban marketing strategies.\nReason (R): Rural markets differ in income seasonality, media reach, distribution infrastructure and buying behaviour.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Rural incomes depend on harvests (seasonal), media reach and literacy differ, villages are scattered with weak infrastructure, and buying is influenced by opinion leaders and haats. Hence strategies must be adapted (4As). R explains A.",
+   "whyWrong": {
+    "B": "R is the reason urban strategies cannot simply be extended.",
+    "C": "R is true.",
+    "D": "A is true."
+   },
+   "concept": "Distinctiveness of rural markets",
+   "takeaway": "Rural marketing needs adapted strategy because of seasonality, reach and infrastructure.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "rural marketing",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Rural marketing",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "This model, exemplified by HUL's Project Shakti, primarily addresses which challenge of rural marketing, and through which approach?",
+   "passage": "An FMCG company recruits women from self-help groups in villages as micro-entrepreneurs. They buy the company's soaps, detergents and shampoos in small quantities, sell door-to-door within their own and neighbouring villages, and earn a margin. The company reaches villages its distributors could not cover economically.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Awareness, through mass-media advertising"
+    },
+    {
+     "id": "B",
+     "text": "Acceptability, through product redesign"
+    },
+    {
+     "id": "C",
+     "text": "Affordability, through price cuts"
+    },
+    {
+     "id": "D",
+     "text": "Availability, through an innovative last-mile distribution network that also empowers women"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Project Shakti tackles the availability challenge - reaching small, scattered villages - by building a last-mile network of women entrepreneurs, who also provide word-of-mouth awareness and earn income.",
+   "whyWrong": {
+    "A": "The model relies on personal selling, not mass media.",
+    "B": "Products are not redesigned in the case.",
+    "C": "Prices are not cut; distribution is the innovation."
+   },
+   "concept": "Rural distribution innovation",
+   "takeaway": "Project Shakti = availability through women micro-entrepreneurs.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "project shakti",
+    "rural distribution",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's RFM model weights Recency 50%, Frequency 30% and Monetary value 20%, each scored 1-5. Customer X scores R = 4, F = 5, M = 3. What is X's weighted RFM score?",
+   "options": [
+    {
+     "id": "A",
+     "text": "4.00"
+    },
+    {
+     "id": "B",
+     "text": "4.10"
+    },
+    {
+     "id": "C",
+     "text": "4.30"
+    },
+    {
+     "id": "D",
+     "text": "12.00"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "0.5*4+0.3*5+0.2*3"
+   },
+   "explanation": "Weighted score = 0.5 x 4 + 0.3 x 5 + 0.2 x 3 = 2.0 + 1.5 + 0.6 = 4.10.",
+   "whyWrong": {
+    "A": "4.00 is the simple average of the three scores.",
+    "C": "4.30 applies the weights to the wrong scores (0.5 x 5 + 0.3 x 4 + 0.2 x 3).",
+    "D": "12.00 is the unweighted sum."
+   },
+   "concept": "RFM analysis",
+   "formula": "RFM score = wR x R + wF x F + wM x M",
+   "takeaway": "RFM ranks customers by recency, frequency and monetary value for targeting.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "rfm",
+    "crm",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Online marketing",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements about online marketing:\n(a) Search engine marketing (SEM) includes paid search advertising.\n(b) Results obtained through SEO are organic (unpaid) listings.\n(c) A higher click-through rate always means a more profitable campaign.\n(d) In affiliate marketing, partners earn a commission for sales or leads they refer.\nWhich of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b), (c) and (d)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "(a), (b) and (d) are correct. (c) is false: a high CTR may come with low conversion, high CPC or low order value; profitability depends on conversions, margins and cost (CPA, ROAS).",
+   "whyWrong": {
+    "A": "(c) is false and (d) is true.",
+    "B": "(c) is false and (a) is true.",
+    "D": "(c) is false."
+   },
+   "concept": "Online marketing metrics and channels",
+   "takeaway": "CTR is a traffic metric, not a profit metric.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "sem",
+    "seo",
+    "affiliate",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "Social marketing",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): The primary aim of social marketing is to maximise the profit of the sponsoring organisation.\nReason (R): Social marketing applies marketing techniques to influence voluntary behaviour for the benefit of individuals and society.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "A is false: the primary beneficiary of social marketing is the target audience and society, not the sponsor's profit. R is true: it uses marketing techniques (research, segmentation, the mix) to bring about voluntary behaviour change for social good.",
+   "whyWrong": {
+    "A": "A is false.",
+    "B": "A is false.",
+    "C": "A is false and R is true, the reverse of this option."
+   },
+   "concept": "Objective of social marketing",
+   "takeaway": "Social marketing benefits the audience/society, not the marketer's profit.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "social marketing",
+    "assertion reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u08-c04-t03-h12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u08",
+   "chapterId": "ugc-p2-008-u08-c04",
+   "topicId": "ugc-p2-008-u08-c04-t03",
+   "subtopic": "CRM",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A telecom firm has 10,000 subscribers, each giving an annual margin of ₹1,200. A loyalty programme costing ₹4,00,000 a year is expected to reduce annual churn from 20% to 15%. What is the net annual gain from the programme?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹6,00,000"
+    },
+    {
+     "id": "B",
+     "text": "₹4,00,000"
+    },
+    {
+     "id": "C",
+     "text": "₹10,00,000"
+    },
+    {
+     "id": "D",
+     "text": "₹2,00,000"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "10000*(0.20-0.15)*1200-400000"
+   },
+   "explanation": "Customers saved = 10,000 x (20% - 15%) = 500. Margin retained = 500 x ₹1,200 = ₹6,00,000. Net gain = 6,00,000 - 4,00,000 = ₹2,00,000.",
+   "whyWrong": {
+    "A": "₹6,00,000 ignores the programme cost.",
+    "B": "₹4,00,000 is the programme cost.",
+    "C": "₹10,00,000 adds cost to margin."
+   },
+   "concept": "Economics of retention",
+   "formula": "Net gain = customers saved x margin - programme cost",
+   "takeaway": "Evaluate retention programmes by margin saved minus programme cost.",
+   "lawAsOf": "2026-12-01",
+   "tags": [
+    "churn",
+    "retention",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
    },
    "verification": "unreviewed"
   }

@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.08-b188",
+  "version": "2026.12.08-6602",
   "files": [
     {
       "path": "data/exam-config/exams.json",
@@ -70,7 +70,7 @@
     {
       "path": "data/pyq/index.json",
       "kind": "pyq-index",
-      "version": "b8d1d9a0ca4e"
+      "version": "c18d50afbd4a"
     },
     {
       "path": "data/content/formulas.json",
@@ -81,61 +81,61 @@
     {
       "path": "data/question-bank/commerce-u01.json",
       "kind": "questions",
-      "version": "de173e1d1112",
+      "version": "abe84ebd79ca",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u02.json",
       "kind": "questions",
-      "version": "0ec292031e84",
+      "version": "057f79daa961",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u03.json",
       "kind": "questions",
-      "version": "bae0a56f3ffd",
+      "version": "d6cafe463c60",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u04.json",
       "kind": "questions",
-      "version": "b4190e931a9a",
+      "version": "185b203e7039",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u05.json",
       "kind": "questions",
-      "version": "89786fa2ef5d",
+      "version": "840a0d0cd1f7",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u06.json",
       "kind": "questions",
-      "version": "c2fcdfc2af13",
+      "version": "778a1da9a789",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u07.json",
       "kind": "questions",
-      "version": "77d444c82f47",
+      "version": "ee7a94e9e458",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u08.json",
       "kind": "questions",
-      "version": "373abe1e729d",
+      "version": "ab5e733e2683",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u09.json",
       "kind": "questions",
-      "version": "cadfd9f4d591",
+      "version": "ccad2f7d86a3",
       "optional": true
     },
     {
       "path": "data/question-bank/commerce-u10.json",
       "kind": "questions",
-      "version": "c8abc48a13b7",
+      "version": "eb0ce77aa8b0",
       "optional": true
     }
   ],

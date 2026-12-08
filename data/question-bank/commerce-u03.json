@@ -10120,6 +10120,3869 @@
    "verification": "unreviewed"
   },
   {
+   "id": "c08-u03-c03-t01-e01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The law of variable proportions operates when",
+   "options": [
+    {
+     "id": "A",
+     "text": "one factor is varied while at least one other factor is held fixed"
+    },
+    {
+     "id": "B",
+     "text": "all factors are increased in the same proportion"
+    },
+    {
+     "id": "C",
+     "text": "the firm changes the scale of its plant"
+    },
+    {
+     "id": "D",
+     "text": "factor prices change"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "The law of variable proportions is a short-run law: the quantity of one input (say labour) is increased while other inputs (capital, land) are held constant, so the proportion between factors changes.",
+   "whyWrong": {
+    "C": "Changing plant scale is a long-run decision.",
+    "D": "The law concerns physical input–output relations, not factor prices.",
+    "B": "Proportionate change in all factors is the subject of returns to scale (long run)."
+   },
+   "concept": "Short-run production function",
+   "takeaway": "Variable proportions: short run, one factor variable; returns to scale: long run, all factors variable.",
+   "tags": [
+    "variable proportions",
+    "short run"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "Workers (with fixed capital): 1, 2, 3, 4, 5, 6, 7. Total product: 10, 24, 36, 44, 48, 48, 45 units. What is the marginal product of the 4th worker?",
+   "options": [
+    {
+     "id": "A",
+     "text": "11 units"
+    },
+    {
+     "id": "B",
+     "text": "44 units"
+    },
+    {
+     "id": "C",
+     "text": "12 units"
+    },
+    {
+     "id": "D",
+     "text": "8 units"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "44-36"
+   },
+   "explanation": "Marginal product is the addition to total product from employing one more worker. MP of the 4th worker = TP(4) − TP(3) = 44 − 36 = 8 units.",
+   "whyWrong": {
+    "A": "11 is the average product at 4 workers (44/4).",
+    "B": "44 is total product at 4 workers.",
+    "C": "12 is the MP of the 3rd worker."
+   },
+   "concept": "Marginal product",
+   "formula": "MPn = TPn − TPn−1",
+   "takeaway": "MP is the change in total product from one more unit of the variable input.",
+   "tags": [
+    "marginal product",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "Workers (with fixed capital): 1, 2, 3, 4, 5, 6, 7. Total product: 10, 24, 36, 44, 48, 48, 45 units. What is the average product of labour when 5 workers are employed?",
+   "options": [
+    {
+     "id": "A",
+     "text": "9.6 units"
+    },
+    {
+     "id": "B",
+     "text": "4 units"
+    },
+    {
+     "id": "C",
+     "text": "48 units"
+    },
+    {
+     "id": "D",
+     "text": "12 units"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "48/5"
+   },
+   "explanation": "Average product is total product per unit of the variable input. With 5 workers, AP = TP/L = 48/5 = 9.6 units per worker.",
+   "whyWrong": {
+    "B": "4 is the MP of the 5th worker.",
+    "C": "48 is total product.",
+    "D": "12 is the maximum AP (at 2–3 workers)."
+   },
+   "concept": "Average product",
+   "formula": "AP = TP/L",
+   "takeaway": "AP = total product ÷ units of variable input.",
+   "tags": [
+    "average product",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "When marginal product of a variable factor is zero, total product is",
+   "options": [
+    {
+     "id": "A",
+     "text": "zero"
+    },
+    {
+     "id": "B",
+     "text": "minimum"
+    },
+    {
+     "id": "C",
+     "text": "maximum"
+    },
+    {
+     "id": "D",
+     "text": "falling"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Total product rises as long as MP is positive; when MP becomes zero, TP reaches its maximum, and when MP turns negative TP falls.",
+   "whyWrong": {
+    "A": "TP is at its maximum, not zero, when MP = 0.",
+    "D": "TP falls only when MP is negative.",
+    "B": "TP is not at a minimum; it has been rising until this point."
+   },
+   "concept": "TP and MP",
+   "takeaway": "MP = 0 ⇔ TP maximum.",
+   "tags": [
+    "tp",
+    "mp"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "If all inputs are doubled and output more than doubles, the firm experiences",
+   "options": [
+    {
+     "id": "A",
+     "text": "diminishing returns to a factor"
+    },
+    {
+     "id": "B",
+     "text": "constant returns to scale"
+    },
+    {
+     "id": "C",
+     "text": "increasing returns to scale"
+    },
+    {
+     "id": "D",
+     "text": "decreasing returns to scale"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Returns to scale describe how output responds when all inputs change in the same proportion. Output rising more than proportionately means increasing returns to scale.",
+   "whyWrong": {
+    "A": "Diminishing returns to a factor is a short-run concept with one variable input.",
+    "B": "Constant returns means output exactly doubles.",
+    "D": "Decreasing returns means output less than doubles."
+   },
+   "concept": "Returns to scale",
+   "takeaway": "IRS: output ↑ more than inputs; CRS: equal; DRS: less.",
+   "tags": [
+    "returns to scale"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "For the production function Q = 5L^0.5 K^0.7, the sum of the exponents shows returns to scale of degree",
+   "options": [
+    {
+     "id": "A",
+     "text": "5.0, increasing returns"
+    },
+    {
+     "id": "B",
+     "text": "0.35, decreasing returns"
+    },
+    {
+     "id": "C",
+     "text": "1.0, constant returns"
+    },
+    {
+     "id": "D",
+     "text": "1.2, increasing returns"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "0.5+0.7"
+   },
+   "explanation": "For a Cobb-Douglas function Q = A L^α K^β, the degree of homogeneity is α + β = 0.5 + 0.7 = 1.2 > 1, so the function shows increasing returns to scale.",
+   "whyWrong": {
+    "B": "Multiplies the exponents instead of adding.",
+    "C": "The exponents do not sum to 1.",
+    "A": "The constant A (= 5) does not determine returns to scale."
+   },
+   "concept": "Cobb-Douglas returns to scale",
+   "formula": "α + β > 1 IRS; = 1 CRS; < 1 DRS",
+   "takeaway": "Cobb-Douglas: returns to scale = sum of exponents.",
+   "tags": [
+    "cobb-douglas",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "An isoquant shows",
+   "options": [
+    {
+     "id": "A",
+     "text": "combinations of two inputs that produce the same output"
+    },
+    {
+     "id": "B",
+     "text": "combinations of two inputs that cost the same"
+    },
+    {
+     "id": "C",
+     "text": "combinations of two goods that give equal satisfaction"
+    },
+    {
+     "id": "D",
+     "text": "the maximum output from one input"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "An isoquant (equal-product curve) is the locus of combinations of two inputs, such as labour and capital, that yield the same level of output.",
+   "whyWrong": {
+    "C": "That is an indifference curve.",
+    "D": "That is a total product curve.",
+    "B": "That is an isocost line."
+   },
+   "concept": "Isoquant",
+   "takeaway": "Isoquant = equal output; isocost = equal cost.",
+   "tags": [
+    "isoquant"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "At a point on an isoquant, MP of labour is 20 and MP of capital is 5. What is the marginal rate of technical substitution of labour for capital (MRTS_LK)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "0.25"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "100"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "20/5"
+   },
+   "explanation": "MRTS_LK = MPL/MPK = 20/5 = 4. One more unit of labour can replace 4 units of capital while keeping output unchanged.",
+   "whyWrong": {
+    "A": "Inverts the ratio.",
+    "C": "Multiplies the MPs.",
+    "B": "Subtracts the MPs."
+   },
+   "concept": "Marginal rate of technical substitution",
+   "formula": "MRTS_LK = MPL/MPK",
+   "takeaway": "MRTS = ratio of marginal products = slope of the isoquant.",
+   "tags": [
+    "mrts",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "easy",
+   "text": "Consider the following statements about the law of variable proportions: (a) It assumes the state of technology is given. (b) It assumes at least one factor is fixed. (c) It assumes all units of the variable factor are not homogeneous. Which of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) only"
+    },
+    {
+     "id": "C",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The law assumes constant technology, at least one fixed factor and homogeneous (equally efficient) units of the variable factor. (c) is wrong because the law assumes homogeneous units, so diminishing returns are not due to less efficient workers.",
+   "whyWrong": {
+    "B": "(b) is also an assumption.",
+    "D": "(c) is wrong.",
+    "A": "(c) is the opposite of the actual assumption."
+   },
+   "concept": "Assumptions of the law of variable proportions",
+   "takeaway": "Given technology, a fixed factor and homogeneous variable units.",
+   "tags": [
+    "assumptions",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "A rational producer will operate in which stage of the law of variable proportions?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Stage I"
+    },
+    {
+     "id": "B",
+     "text": "Any stage"
+    },
+    {
+     "id": "C",
+     "text": "Stage III"
+    },
+    {
+     "id": "D",
+     "text": "Stage II"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "In Stage I, AP of the variable factor is still rising, so the fixed factor is under-utilised; in Stage III MP is negative. A rational producer operates in Stage II, where both AP and MP are positive but declining.",
+   "whyWrong": {
+    "A": "In Stage I it pays to add more of the variable factor.",
+    "C": "In Stage III MP is negative, so reducing the variable input raises output.",
+    "B": "Stages I and III are irrational."
+   },
+   "concept": "Stage of rational production",
+   "takeaway": "Rational production: Stage II (AP and MP positive and falling).",
+   "tags": [
+    "stages",
+    "rational stage"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "For Q = 2L^0.6 K^0.4, if labour and capital are both increased by 10%, output rises by",
+   "options": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "6%"
+    },
+    {
+     "id": "C",
+     "text": "24%"
+    },
+    {
+     "id": "D",
+     "text": "4%"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "(Math.pow(1.1,0.6+0.4)-1)*100"
+   },
+   "explanation": "Here α + β = 0.6 + 0.4 = 1, so the function is linearly homogeneous (constant returns to scale): a 10% rise in both inputs raises output by exactly 10%.",
+   "whyWrong": {
+    "B": "Only the labour exponent × 10%.",
+    "D": "Only the capital exponent × 10%.",
+    "C": "Doubles the input change, assuming increasing returns."
+   },
+   "concept": "Constant returns to scale",
+   "takeaway": "Linearly homogeneous function ⇒ output changes in the same proportion as inputs.",
+   "tags": [
+    "crs",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-e12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The slope of an isocost line (with capital on the vertical axis) equals",
+   "options": [
+    {
+     "id": "A",
+     "text": "the ratio of marginal products MPL/MPK"
+    },
+    {
+     "id": "B",
+     "text": "total cost divided by the wage"
+    },
+    {
+     "id": "C",
+     "text": "the ratio of factor prices w/r"
+    },
+    {
+     "id": "D",
+     "text": "the ratio of output to capital"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Isocost: wL + rK = C. Solving for K gives K = C/r − (w/r)L, so the absolute slope is w/r, the ratio of factor prices.",
+   "whyWrong": {
+    "A": "MPL/MPK is the slope of the isoquant (MRTS).",
+    "D": "Output/capital is the average product of capital.",
+    "B": "C/w is the labour intercept, not the slope."
+   },
+   "concept": "Isocost line",
+   "formula": "|slope| = w/r",
+   "takeaway": "Isocost slope = w/r; isoquant slope = MRTS.",
+   "tags": [
+    "isocost"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "Workers (with fixed capital): 1, 2, 3, 4, 5, 6, 7. Total product: 10, 24, 36, 44, 48, 48, 45 units. At how many workers does Stage II end?",
+   "options": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "6"
+   },
+   "explanation": "MPs: 10, 14, 12, 8, 4, 0, −3. Stage II ends where MP = 0 and TP is maximum, i.e., at the 6th worker (TP = 48). The 7th worker has negative MP (Stage III).",
+   "whyWrong": {
+    "A": "At 3 workers AP is at its maximum (12) — that is where Stage II begins.",
+    "B": "MP of the 5th worker is still positive (4).",
+    "D": "The 7th worker is in Stage III."
+   },
+   "concept": "Identifying stages of production",
+   "takeaway": "Stage II: from AP max to MP = 0.",
+   "tags": [
+    "stages",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "For Q = 4L^0.5 K^0.3, by what percentage does output rise if labour and capital are both doubled?",
+   "options": [
+    {
+     "id": "A",
+     "text": "100%"
+    },
+    {
+     "id": "B",
+     "text": "74.1%"
+    },
+    {
+     "id": "C",
+     "text": "60%"
+    },
+    {
+     "id": "D",
+     "text": "80%"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(Math.pow(2,0.8)-1)*100"
+   },
+   "explanation": "Degree of homogeneity = 0.5 + 0.3 = 0.8. Doubling inputs multiplies output by 2^0.8 = 1.741, a rise of 74.1% (less than 100%: decreasing returns to scale).",
+   "whyWrong": {
+    "A": "Assumes constant returns.",
+    "D": "Multiplies 0.8 by 100% (linear approximation).",
+    "C": "Treats the exponent sum (0.8) as if it applied to the percentage change, minus 20%."
+   },
+   "concept": "Degree of homogeneity",
+   "formula": "Q(λL, λK) = λ^(α+β) Q",
+   "takeaway": "Scale factor λ raises output by λ^(α+β).",
+   "tags": [
+    "returns to scale",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (stage) with List II (feature):\nList I\nA. Stage I\nB. Stage II\nC. Stage III\nD. Boundary between Stage I and II\nList II\nI. MP negative, TP falling\nII. AP rising, fixed factor under-utilised\nIII. AP = MP\nIV. AP and MP positive and falling",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-II, B-IV, C-III, D-I"
+    },
+    {
+     "id": "B",
+     "text": "A-IV, B-II, C-I, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "D",
+     "text": "A-II, B-I, C-IV, D-III"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Stage I: AP rises (II). Stage II: both AP and MP positive and falling (IV). Stage III: MP negative, TP falls (I). Stage I ends where AP is maximum and AP = MP (III).",
+   "whyWrong": {
+    "B": "Swaps Stage I and II features.",
+    "D": "Swaps Stage II and Stage III.",
+    "A": "Swaps Stage III and the boundary."
+   },
+   "concept": "Three stages of production",
+   "takeaway": "I: AP rising; II: AP, MP falling but positive; III: MP negative.",
+   "tags": [
+    "stages",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A firm uses labour (w = ₹10) and capital (r = ₹20). At its current input mix MPL = 30 and MPK = 40. To minimise cost for the same output, the firm should",
+   "options": [
+    {
+     "id": "A",
+     "text": "use more labour and less capital"
+    },
+    {
+     "id": "B",
+     "text": "use more capital and less labour"
+    },
+    {
+     "id": "C",
+     "text": "keep the mix unchanged"
+    },
+    {
+     "id": "D",
+     "text": "reduce both inputs"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "MPL/w = 30/10 = 3 units per rupee; MPK/r = 40/20 = 2 units per rupee. Labour gives more output per rupee, so substitute labour for capital until MPL/w = MPK/r.",
+   "whyWrong": {
+    "C": "The least-cost condition MPL/w = MPK/r is not satisfied.",
+    "D": "Reducing both would reduce output, which is to be held constant.",
+    "B": "Capital gives less output per rupee."
+   },
+   "concept": "Least-cost combination",
+   "formula": "MPL/w = MPK/r",
+   "takeaway": "Shift spending to the input with higher marginal product per rupee.",
+   "tags": [
+    "least cost",
+    "application"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): In the law of variable proportions, the marginal product curve cuts the average product curve at the maximum point of AP.\nReason (R): When MP exceeds AP, AP rises; when MP is below AP, AP falls.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "This is the standard average–marginal relationship. AP rises while MP > AP and falls when MP < AP; therefore MP must equal AP where AP is at its maximum. R explains A.",
+   "whyWrong": {
+    "B": "R is the reason MP cuts AP at its peak.",
+    "C": "R is a correct statement of the average–marginal relation.",
+    "D": "A is true."
+   },
+   "concept": "AP–MP relation",
+   "takeaway": "MP cuts AP at AP's maximum.",
+   "tags": [
+    "ap",
+    "mp",
+    "assertion-reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "For Q = 10L^0.5 K^0.5, what is the marginal product of labour when L = 16 and K = 25?",
+   "options": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "12.5"
+    },
+    {
+     "id": "D",
+     "text": "6.25"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "5*Math.sqrt(25/16)"
+   },
+   "explanation": "MPL = ∂Q/∂L = 5L^(−0.5)K^0.5 = 5 × √(25/16) = 5 × 1.25 = 6.25.",
+   "whyWrong": {
+    "B": "Takes MPL = 5, ignoring the K/L term.",
+    "C": "Forgets the 0.5 exponent (10 × 1.25).",
+    "A": "Uses √(16/25) instead of √(25/16) (5 × 0.8)."
+   },
+   "concept": "Marginal product in Cobb-Douglas",
+   "formula": "MPL = αQ/L",
+   "takeaway": "MPL = α × APL in a Cobb-Douglas function.",
+   "tags": [
+    "marginal product",
+    "cobb-douglas",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements about isoquants: (a) They slope downward in the economic region. (b) They are convex to the origin because of diminishing MRTS. (c) Two isoquants may intersect when returns to scale are increasing. Which of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "C",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "(a) True: in the economic region more of one input requires less of the other to keep output constant. (b) True: diminishing MRTS gives convexity. (c) False: isoquants never intersect, since one input combination cannot yield two different maximum outputs.",
+   "whyWrong": {
+    "C": "(c) is false.",
+    "D": "(c) is false.",
+    "A": "(b) is also correct."
+   },
+   "concept": "Properties of isoquants",
+   "takeaway": "Isoquants: downward sloping, convex, non-intersecting.",
+   "tags": [
+    "isoquant",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "sequence",
+   "format": "sequence",
+   "difficulty": "medium",
+   "text": "As the variable input is increased with other factors fixed, arrange the following points in the order in which they are reached:\n1. TP reaches its maximum\n2. MP reaches its maximum\n3. AP reaches its maximum\n4. MP becomes negative",
+   "options": [
+    {
+     "id": "A",
+     "text": "2, 3, 4, 1"
+    },
+    {
+     "id": "B",
+     "text": "3, 2, 1, 4"
+    },
+    {
+     "id": "C",
+     "text": "2, 1, 3, 4"
+    },
+    {
+     "id": "D",
+     "text": "2, 3, 1, 4"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "MP peaks first (inflection point of TP), then AP peaks (where MP = AP), then TP peaks (where MP = 0), and only after that does MP become negative.",
+   "whyWrong": {
+    "B": "AP peaks after MP, not before.",
+    "C": "TP peaks after AP.",
+    "A": "MP becomes negative only after TP reaches its maximum."
+   },
+   "concept": "Order of maxima",
+   "takeaway": "MP max → AP max → TP max (MP = 0).",
+   "tags": [
+    "sequence",
+    "stages"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A firm uses 10 workers and 5 machines to produce 200 units. When it uses 20 workers and 10 machines it produces 360 units. What type of returns to scale does it experience over this range?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Increasing returns to scale"
+    },
+    {
+     "id": "B",
+     "text": "Decreasing returns to scale"
+    },
+    {
+     "id": "C",
+     "text": "Constant returns to scale"
+    },
+    {
+     "id": "D",
+     "text": "Diminishing returns to a factor"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Inputs doubled (×2) but output increased by 360/200 = 1.8 times, less than proportionately. This is decreasing returns to scale. Diminishing returns to a factor refers to one variable input, not both.",
+   "whyWrong": {
+    "A": "Increasing returns would require output to more than double (above 400 units) when inputs double.",
+    "D": "Both inputs changed in the same proportion; diminishing returns to a factor concerns varying one input with others fixed.",
+    "C": "Constant returns would require output to double exactly to 400 units; it rose only to 360."
+   },
+   "concept": "Identifying returns to scale",
+   "takeaway": "Compare the output multiple with the input multiple.",
+   "tags": [
+    "returns to scale",
+    "application"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): A firm may experience diminishing marginal returns to labour and constant returns to scale at the same time.\nReason (R): Diminishing returns refers to adding one factor with others fixed, while returns to scale refers to changing all factors proportionately.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "The two laws are about different experiments. For example, Q = L^0.5K^0.5 has constant returns to scale, yet MPL = 0.5(K/L)^0.5 diminishes as L rises with K fixed. R explains why both can coexist.",
+   "whyWrong": {
+    "C": "R is true.",
+    "D": "A is true; Cobb-Douglas with α + β = 1 is an example.",
+    "A": "R is exactly why both can coexist."
+   },
+   "concept": "Variable proportions vs returns to scale",
+   "takeaway": "Diminishing marginal returns can coexist with constant returns to scale.",
+   "tags": [
+    "returns to scale",
+    "assertion-reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-m11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A firm has a budget of ₹12,000 for labour (wage ₹300 per worker-day) and capital (rent ₹600 per machine-day). If it hires 20 worker-days, how many machine-days can it rent?",
+   "options": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "(12000-300*20)/600"
+   },
+   "explanation": "Isocost: 300L + 600K = 12,000. With L = 20: 6,000 + 600K = 12,000 → K = 10 machine-days.",
+   "whyWrong": {
+    "B": "Assumes capital costs the same as labour.",
+    "D": "Divides the full budget by ₹300.",
+    "C": "Ignores the labour spending and divides ₹12,000 by ₹400."
+   },
+   "concept": "Isocost line",
+   "formula": "wL + rK = C",
+   "takeaway": "Use the isocost equation to find affordable input combinations.",
+   "tags": [
+    "isocost",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "Over what range of labour does Stage II (the rational stage) lie?",
+   "passage": "A firm's short-run production function with capital fixed is Q = 6L² − 0.2L³, where L is labour.",
+   "options": [
+    {
+     "id": "A",
+     "text": "L = 15 to L = 20"
+    },
+    {
+     "id": "B",
+     "text": "L = 0 to L = 15"
+    },
+    {
+     "id": "C",
+     "text": "L = 10 to L = 15"
+    },
+    {
+     "id": "D",
+     "text": "L = 20 to L = 30"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "MP = dQ/dL = 12L − 0.6L²; AP = Q/L = 6L − 0.2L². AP is maximum where dAP/dL = 6 − 0.4L = 0 → L = 15 (check: AP = MP = 45). MP = 0 where 12 − 0.6L = 0 → L = 20. Stage II runs from L = 15 to L = 20. (MP peaks at L = 10.)",
+   "whyWrong": {
+    "B": "That is Stage I.",
+    "D": "Beyond L = 20, MP is negative (Stage III).",
+    "C": "L = 10 is where MP peaks; Stage I continues until AP peaks at 15."
+   },
+   "concept": "Stages from a production function",
+   "formula": "Stage II: from max AP (AP = MP) to MP = 0",
+   "takeaway": "Stage II: between AP maximum and MP = 0.",
+   "tags": [
+    "stages",
+    "case",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's production function is Q = L^0.5 K^0.5, with w = ₹4 and r = ₹16. What is the minimum cost of producing 100 units?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹2,000"
+    },
+    {
+     "id": "B",
+     "text": "₹800"
+    },
+    {
+     "id": "C",
+     "text": "₹1,600"
+    },
+    {
+     "id": "D",
+     "text": "₹3,200"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "4*200+16*50"
+   },
+   "explanation": "Least-cost condition: MRTS = MPL/MPK = K/L = w/r = 4/16 → K = L/4. Then Q = √(L × L/4) = L/2 = 100 → L = 200, K = 50. Cost = 4 × 200 + 16 × 50 = 800 + 800 = ₹1,600.",
+   "whyWrong": {
+    "B": "Counts only labour cost (or only capital cost).",
+    "D": "Doubles the correct cost.",
+    "A": "Uses L = K = 100 (cost 400 + 1,600), which is not least-cost."
+   },
+   "concept": "Cost minimisation",
+   "formula": "MPL/MPK = w/r",
+   "takeaway": "Set MRTS = w/r, then use the output requirement to solve for inputs.",
+   "tags": [
+    "least cost",
+    "cobb-douglas",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "For Q = 5L^0.6 K^0.6, if both inputs rise by 10%, by what exact percentage (to two decimal places) does output rise?",
+   "options": [
+    {
+     "id": "A",
+     "text": "12.00%"
+    },
+    {
+     "id": "B",
+     "text": "6.00%"
+    },
+    {
+     "id": "C",
+     "text": "10.00%"
+    },
+    {
+     "id": "D",
+     "text": "12.12%"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "(Math.pow(1.1,1.2)-1)*100"
+   },
+   "explanation": "The function is homogeneous of degree 0.6 + 0.6 = 1.2. Multiplying both inputs by 1.1 multiplies output by 1.1^1.2 = 1.1212, an exact rise of about 12.12% (increasing returns to scale). The approximation 1.2 × 10% = 12.00% ignores compounding.",
+   "whyWrong": {
+    "A": "Uses the linear approximation (1.2 × 10%).",
+    "C": "Assumes constant returns.",
+    "B": "Uses only one exponent."
+   },
+   "concept": "Returns to scale computation",
+   "formula": "Q₁/Q₀ = λ^(α+β)",
+   "takeaway": "Use λ^(α+β) for exact output change under homogeneous functions.",
+   "tags": [
+    "returns to scale",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements: (a) Increasing returns to scale may arise from indivisibilities and specialisation. (b) Decreasing returns to scale may arise from difficulties of management and co-ordination. (c) Under constant returns to scale with competitive factor markets, paying each factor its marginal product exactly exhausts total output (Euler's theorem). (d) Returns to scale is a short-run concept. Which of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (d) only"
+    },
+    {
+     "id": "B",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "C",
+     "text": "(a) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c) only"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "(a) True: indivisible equipment and division of labour cause IRS. (b) True: managerial diseconomies cause DRS. (c) True: for linearly homogeneous functions, L·MPL + K·MPK = Q (product exhaustion). (d) False: returns to scale is a long-run concept because all inputs vary.",
+   "whyWrong": {
+    "A": "(d) is false.",
+    "B": "(d) is false and (a) is wrongly omitted.",
+    "C": "Omits (b), which is correct."
+   },
+   "concept": "Causes of returns to scale and Euler's theorem",
+   "takeaway": "Returns to scale is long-run; under CRS factor payments by MP exhaust output.",
+   "tags": [
+    "returns to scale",
+    "euler",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of returns to scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A competitive firm has Q = A L^0.7 K^0.3 and produces output worth ₹10,00,000. If labour and capital are each paid the value of their marginal products, how much is paid to labour?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹7,00,000"
+    },
+    {
+     "id": "B",
+     "text": "₹10,00,000"
+    },
+    {
+     "id": "C",
+     "text": "₹3,00,000"
+    },
+    {
+     "id": "D",
+     "text": "₹5,00,000"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "0.7*1000000"
+   },
+   "explanation": "In a Cobb-Douglas function MPL = 0.7Q/L, so L × MPL = 0.7Q. Labour's share = 70% of ₹10,00,000 = ₹7,00,000; capital gets ₹3,00,000. Since 0.7 + 0.3 = 1, the shares exhaust output (Euler's theorem).",
+   "whyWrong": {
+    "B": "That is the entire output.",
+    "D": "Assumes equal shares.",
+    "C": "That is capital's share."
+   },
+   "concept": "Factor shares in Cobb-Douglas",
+   "formula": "L·MPL = αQ",
+   "takeaway": "Cobb-Douglas exponents are factor shares under competitive payment.",
+   "tags": [
+    "cobb-douglas",
+    "factor shares",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): A producer never operates on the portion of an isoquant that slopes upward (outside the ridge lines).\nReason (R): On that portion, the marginal product of one of the inputs is negative, so the same output can be produced with less of both inputs.",
+   "options": [
+    {
+     "id": "A",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Ridge lines join points where MPL = 0 or MPK = 0. Outside them, one input has negative MP, so the isoquant bends upward and reducing that input would raise or keep output while lowering cost. A rational producer stays in the economic region. R explains A.",
+   "whyWrong": {
+    "B": "R is the reason for A.",
+    "D": "A is true.",
+    "A": "R is true: upward-sloping isoquant segments imply negative MP."
+   },
+   "concept": "Ridge lines and economic region",
+   "takeaway": "Production occurs only between ridge lines where both MPs are positive.",
+   "tags": [
+    "ridge lines",
+    "assertion-reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I with List II:\nList I\nA. Expansion path\nB. Ridge lines\nC. Least-cost combination\nD. Linear isoquant\nList II\nI. Locus of points where MP of a factor is zero\nII. Inputs are perfect substitutes\nIII. Locus of least-cost combinations as output expands at given factor prices\nIV. Tangency of isoquant and isocost: MRTS = w/r",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-I, C-II, D-IV"
+    },
+    {
+     "id": "B",
+     "text": "A-III, B-I, C-IV, D-II"
+    },
+    {
+     "id": "C",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "D",
+     "text": "A-I, B-III, C-IV, D-II"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Expansion path joins tangency points as output rises (III). Ridge lines mark MP = 0 boundaries (I). Least-cost combination is the tangency where MRTS = w/r (IV). A straight-line isoquant means inputs are perfect substitutes (II).",
+   "whyWrong": {
+    "A": "Swaps least-cost combination and linear isoquant.",
+    "C": "Swaps ridge lines and least-cost combination.",
+    "D": "Swaps expansion path and ridge lines."
+   },
+   "concept": "Isoquant map concepts",
+   "takeaway": "Expansion path = tangency points; ridge lines = MP zero.",
+   "tags": [
+    "match",
+    "isoquant"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "How many workers should the firm employ to maximise profit?",
+   "passage": "Workers (with fixed capital): 1, 2, 3, 4, 5, 6, 7. Total product: 10, 24, 36, 44, 48, 48, 45 units. Each worker is paid ₹50 a day and each unit of output sells for ₹10. Capital costs are fixed.",
+   "options": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "4"
+   },
+   "explanation": "Value of marginal product (VMP) = MP × price: 1st ₹100, 2nd ₹140, 3rd ₹120, 4th ₹80, 5th ₹40, 6th ₹0. Hire as long as VMP ≥ wage (₹50). The 4th worker adds ₹80 > ₹50; the 5th adds only ₹40 < ₹50. So employ 4 workers, within Stage II.",
+   "whyWrong": {
+    "A": "The 4th worker still adds more (₹80) than he costs (₹50).",
+    "C": "The 5th worker adds ₹40, less than the ₹50 wage.",
+    "B": "6 workers maximise output, not profit; the 6th worker adds nothing."
+   },
+   "concept": "Optimal employment of a variable factor",
+   "formula": "Hire until VMP = MP × P = w",
+   "takeaway": "Profit-maximising employment is in Stage II where VMP equals the wage.",
+   "tags": [
+    "vmp",
+    "case",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Law of variable proportions",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements: (a) In Stage I, MP of the fixed factor is negative. (b) In Stage III, MP of the variable factor is negative. (c) Stage I for the variable factor corresponds to Stage III for the fixed factor (symmetry of stages). (d) The point where MP of the variable factor is maximum marks the end of Stage I. Which of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(b) and (d) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b), (c) and (d)"
+    },
+    {
+     "id": "D",
+     "text": "(b), (c) and (d) only"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "(a) True: in Stage I there is too much of the fixed factor relative to the variable one, so its MP is negative. (b) True. (c) True: by symmetry, Stage I for labour is Stage III for capital. (d) False: Stage I ends where AP (not MP) is maximum.",
+   "whyWrong": {
+    "C": "(d) is false.",
+    "D": "(d) is false.",
+    "A": "(d) is false and (a), (c) are wrongly omitted."
+   },
+   "concept": "Symmetry of stages",
+   "takeaway": "Stage I of the variable factor = Stage III of the fixed factor; Stage I ends at AP max.",
+   "tags": [
+    "stages",
+    "symmetry",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t01-h10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "subtopic": "Isoquants and isocost lines (supplementary)",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's production function is Q = 2L + 4K (perfect substitutes). Wage is ₹6 per unit of labour and rent is ₹10 per unit of capital. What is the minimum cost of producing 200 units?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹600"
+    },
+    {
+     "id": "B",
+     "text": "₹1,100"
+    },
+    {
+     "id": "C",
+     "text": "₹500"
+    },
+    {
+     "id": "D",
+     "text": "₹400"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "Math.min(200/2*6, 200/4*10)"
+   },
+   "explanation": "Output per rupee: labour 2/6 = 0.333; capital 4/10 = 0.4. Capital is cheaper per unit of output, so use only capital: K = 200/4 = 50, cost = 50 × 10 = ₹500 (corner solution). Using only labour would cost 100 × 6 = ₹600.",
+   "whyWrong": {
+    "A": "Uses only labour, the more expensive option per unit of output.",
+    "D": "Misreads the capital requirement (40 units).",
+    "B": "Uses both inputs: 100 labour + 50 capital, double the required output."
+   },
+   "concept": "Corner solutions with perfect substitutes",
+   "takeaway": "With linear isoquants, use only the input with the highest MP per rupee.",
+   "tags": [
+    "perfect substitutes",
+    "least cost",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The average fixed cost (AFC) curve in the short run is",
+   "options": [
+    {
+     "id": "A",
+     "text": "U-shaped"
+    },
+    {
+     "id": "B",
+     "text": "a horizontal straight line"
+    },
+    {
+     "id": "C",
+     "text": "a rectangular hyperbola that keeps falling as output rises"
+    },
+    {
+     "id": "D",
+     "text": "a vertical straight line"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "AFC = TFC/Q. Since TFC is constant, AFC × Q is constant at every output, which is the property of a rectangular hyperbola. AFC keeps falling as output rises, approaching but never touching the output axis.",
+   "whyWrong": {
+    "A": "AVC, ATC and MC are U-shaped, not AFC.",
+    "B": "TFC (not AFC) is a horizontal line.",
+    "D": "No short-run cost curve is vertical."
+   },
+   "concept": "Average fixed cost",
+   "formula": "AFC = TFC / Q",
+   "takeaway": "AFC is a rectangular hyperbola: falls continuously, never zero.",
+   "tags": [
+    "afc",
+    "short run"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The marginal cost curve cuts the average variable cost and average total cost curves",
+   "options": [
+    {
+     "id": "A",
+     "text": "at their maximum points"
+    },
+    {
+     "id": "B",
+     "text": "where they are rising most steeply"
+    },
+    {
+     "id": "C",
+     "text": "never, since they are independent"
+    },
+    {
+     "id": "D",
+     "text": "at their minimum points"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "When MC < AC, AC falls; when MC > AC, AC rises. Hence MC passes through the minimum points of both AVC and ATC from below.",
+   "whyWrong": {
+    "A": "AVC and ATC are U-shaped, so they have minima, not maxima, where MC crosses.",
+    "B": "MC crosses them where their slope is zero.",
+    "C": "MC and average curves are mathematically related."
+   },
+   "concept": "MC-AC relationship",
+   "takeaway": "MC cuts AVC and ATC at their minimum points, from below.",
+   "tags": [
+    "marginal cost",
+    "average cost"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A firm's total fixed cost is ₹12,000 and total variable cost at 400 units is ₹20,000. Its average total cost at 400 units is",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹50"
+    },
+    {
+     "id": "B",
+     "text": "₹30"
+    },
+    {
+     "id": "C",
+     "text": "₹80"
+    },
+    {
+     "id": "D",
+     "text": "₹130"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "(12000+20000)/400"
+   },
+   "explanation": "ATC = (TFC + TVC)/Q = (12,000 + 20,000)/400 = 32,000/400 = ₹80. (AFC = 30, AVC = 50.)",
+   "whyWrong": {
+    "A": "₹50 is AVC only.",
+    "B": "₹30 is AFC only.",
+    "D": "₹130 adds AVC to the ATC instead of computing it."
+   },
+   "concept": "Average total cost",
+   "formula": "ATC = AFC + AVC = TC/Q",
+   "takeaway": "ATC = AFC + AVC.",
+   "tags": [
+    "atc",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "Total cost of producing 10 units is ₹1,500 and of producing 11 units is ₹1,620. The marginal cost of the 11th unit is",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹147.27"
+    },
+    {
+     "id": "B",
+     "text": "₹120"
+    },
+    {
+     "id": "C",
+     "text": "₹150"
+    },
+    {
+     "id": "D",
+     "text": "₹1,620"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "1620-1500"
+   },
+   "explanation": "MC of the 11th unit = TC(11) − TC(10) = 1,620 − 1,500 = ₹120.",
+   "whyWrong": {
+    "A": "147.27 is the average cost at 11 units (1,620/11).",
+    "C": "150 is the average cost at 10 units.",
+    "D": "1,620 is total cost, not the increment."
+   },
+   "concept": "Marginal cost",
+   "formula": "MC_n = TC_n − TC_(n−1)",
+   "takeaway": "MC = change in TC from one more unit.",
+   "tags": [
+    "marginal cost",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The long-run average cost curve is called an \"envelope curve\" because it",
+   "options": [
+    {
+     "id": "A",
+     "text": "envelops the marginal cost curve"
+    },
+    {
+     "id": "B",
+     "text": "is always horizontal"
+    },
+    {
+     "id": "C",
+     "text": "lies above all short-run average cost curves"
+    },
+    {
+     "id": "D",
+     "text": "is tangent to (envelops) a family of short-run average cost curves"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Each short-run average cost (SAC) curve corresponds to a plant size. The LAC shows the least cost of producing each output when all inputs can vary; it touches each SAC at one point and lies below or on all of them, enveloping them (Viner).",
+   "whyWrong": {
+    "A": "The LAC envelops SACs, not the MC curve.",
+    "B": "It is usually U-shaped (or L-shaped in modern theory), not necessarily horizontal.",
+    "C": "It lies on or below all SACs."
+   },
+   "concept": "Envelope curve",
+   "takeaway": "LAC = envelope of SACs; also called the planning curve.",
+   "tags": [
+    "lac",
+    "envelope"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The U-shape of the short-run average variable cost curve is mainly explained by",
+   "options": [
+    {
+     "id": "A",
+     "text": "the law of variable proportions"
+    },
+    {
+     "id": "B",
+     "text": "returns to scale"
+    },
+    {
+     "id": "C",
+     "text": "economies of scope"
+    },
+    {
+     "id": "D",
+     "text": "the law of demand"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "In the short run at least one input is fixed. Increasing returns to the variable factor first reduce AVC; diminishing returns later raise it. Hence the law of variable proportions explains the U-shaped AVC (and MC).",
+   "whyWrong": {
+    "B": "Returns to scale explain the long-run average cost curve.",
+    "C": "Economies of scope concern joint production of several products.",
+    "D": "The law of demand relates price and quantity demanded."
+   },
+   "concept": "Shape of short-run cost curves",
+   "takeaway": "Short-run U-shape: law of variable proportions; long-run U-shape: returns to scale.",
+   "tags": [
+    "avc",
+    "law of variable proportions"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Economies and diseconomies of scale",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Economies that arise to a firm from the growth of the industry as a whole, such as better infrastructure and skilled labour pools, are called",
+   "options": [
+    {
+     "id": "A",
+     "text": "Internal economies"
+    },
+    {
+     "id": "B",
+     "text": "Technical economies"
+    },
+    {
+     "id": "C",
+     "text": "Managerial economies"
+    },
+    {
+     "id": "D",
+     "text": "External economies"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "External economies are available to all firms in an industry due to its expansion or concentration (localisation), e.g. specialised suppliers, infrastructure, information and trained labour. Internal economies arise from the firm's own expansion.",
+   "whyWrong": {
+    "A": "Internal economies arise within the firm from its own scale.",
+    "B": "Technical economies are a type of internal economy.",
+    "C": "Managerial economies are internal, from specialisation of management."
+   },
+   "concept": "External economies",
+   "takeaway": "Internal = from the firm's growth; external = from the industry's growth.",
+   "tags": [
+    "economies of scale",
+    "external economies"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Which of the following is a fixed cost for a firm in the short run?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Wages of daily casual workers"
+    },
+    {
+     "id": "B",
+     "text": "Cost of raw materials"
+    },
+    {
+     "id": "C",
+     "text": "Rent of the factory building"
+    },
+    {
+     "id": "D",
+     "text": "Power consumed by machines"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Fixed costs do not vary with output in the short run, e.g. rent, interest on borrowed capital, insurance and salaries of permanent staff. Raw materials, casual wages and power vary with output.",
+   "whyWrong": {
+    "A": "Casual wages vary with output.",
+    "B": "Raw materials vary with output.",
+    "D": "Power for machines varies with machine hours."
+   },
+   "concept": "Fixed vs variable cost",
+   "takeaway": "Fixed cost = independent of output in the short run (rent, insurance, interest).",
+   "tags": [
+    "fixed cost"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A firm has total fixed cost of ₹9,000. What is its average fixed cost when output is 300 units?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹300"
+    },
+    {
+     "id": "B",
+     "text": "₹30"
+    },
+    {
+     "id": "C",
+     "text": "₹3"
+    },
+    {
+     "id": "D",
+     "text": "₹27,00,000"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "9000/300"
+   },
+   "explanation": "AFC = TFC / Q = 9,000 / 300 = ₹30. The same ₹9,000 spread over more units would give a still lower AFC.",
+   "whyWrong": {
+    "A": "300 is the output, not the cost per unit.",
+    "C": "₹3 misplaces the decimal.",
+    "D": "Multiplies TFC by output instead of dividing."
+   },
+   "concept": "Average fixed cost",
+   "formula": "AFC = TFC / Q",
+   "takeaway": "AFC falls as fixed cost is spread over more units.",
+   "tags": [
+    "afc",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "In the long run,",
+   "options": [
+    {
+     "id": "A",
+     "text": "all costs are fixed"
+    },
+    {
+     "id": "B",
+     "text": "only labour costs are variable"
+    },
+    {
+     "id": "C",
+     "text": "all costs are variable"
+    },
+    {
+     "id": "D",
+     "text": "average fixed cost is constant"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "The long run is a period long enough for the firm to vary all inputs, including plant size. Hence there are no fixed costs in the long run; all costs are variable.",
+   "whyWrong": {
+    "A": "The opposite is true: no cost is fixed in the long run.",
+    "B": "All inputs, including capital, can be varied.",
+    "D": "There is no fixed cost in the long run, so no AFC."
+   },
+   "concept": "Long run",
+   "takeaway": "Long run: all factors and costs are variable.",
+   "tags": [
+    "long run"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Economies and diseconomies of scale",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "When a firm's long-run average cost rises as it expands beyond a point because of problems of coordination and control, it is experiencing",
+   "options": [
+    {
+     "id": "A",
+     "text": "diseconomies of scale"
+    },
+    {
+     "id": "B",
+     "text": "economies of scale"
+    },
+    {
+     "id": "C",
+     "text": "increasing returns to a factor"
+    },
+    {
+     "id": "D",
+     "text": "external economies"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Beyond the optimum size, management becomes overstretched: communication, coordination and supervision costs rise, so LAC increases. This is internal diseconomies of scale (managerial diseconomies).",
+   "whyWrong": {
+    "B": "Economies of scale reduce LAC.",
+    "C": "Increasing returns to a factor concern the short run and reduce costs.",
+    "D": "External economies reduce costs."
+   },
+   "concept": "Diseconomies of scale",
+   "takeaway": "Rising LAC beyond optimum size = diseconomies of scale.",
+   "tags": [
+    "diseconomies of scale"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-e12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "At 50 units of output, a firm's total cost is ₹7,500 and its total fixed cost is ₹2,500. Its average variable cost is",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹150"
+    },
+    {
+     "id": "B",
+     "text": "₹50"
+    },
+    {
+     "id": "C",
+     "text": "₹200"
+    },
+    {
+     "id": "D",
+     "text": "₹100"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "(7500-2500)/50"
+   },
+   "explanation": "TVC = TC − TFC = 7,500 − 2,500 = ₹5,000. AVC = TVC / Q = 5,000 / 50 = ₹100.",
+   "whyWrong": {
+    "A": "₹150 is ATC (7,500/50).",
+    "B": "₹50 is AFC (2,500/50).",
+    "C": "₹200 adds ATC and AFC."
+   },
+   "concept": "Average variable cost",
+   "formula": "AVC = (TC − TFC) / Q",
+   "takeaway": "AVC = ATC − AFC.",
+   "tags": [
+    "avc",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A firm's total cost function is TC = 500 + 20Q − 3Q² + 0.2Q³. Its average variable cost is minimum at output",
+   "options": [
+    {
+     "id": "A",
+     "text": "5 units"
+    },
+    {
+     "id": "B",
+     "text": "7.5 units"
+    },
+    {
+     "id": "C",
+     "text": "10 units"
+    },
+    {
+     "id": "D",
+     "text": "15 units"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "3/(2*0.2)"
+   },
+   "explanation": "TVC = 20Q − 3Q² + 0.2Q³, so AVC = 20 − 3Q + 0.2Q². dAVC/dQ = −3 + 0.4Q = 0 → Q = 7.5 units. (Min AVC = 20 − 22.5 + 11.25 = ₹8.75.)",
+   "whyWrong": {
+    "A": "5 is where MC is minimum (MC = 20 − 6Q + 0.6Q², minimum at Q = 6/1.2 = 5).",
+    "C": "10 is not where AVC's slope is zero.",
+    "D": "15 is double the correct output (uses 3/0.2)."
+   },
+   "concept": "Minimum AVC from a cubic cost function",
+   "formula": "AVC = b − cQ + dQ²; min at Q = c / (2d)",
+   "takeaway": "MC reaches its minimum before AVC does.",
+   "tags": [
+    "avc",
+    "cost function",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "Using TC = 500 + 20Q − 3Q² + 0.2Q³, what is the marginal cost at Q = 10?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹10"
+    },
+    {
+     "id": "B",
+     "text": "₹60"
+    },
+    {
+     "id": "C",
+     "text": "₹20"
+    },
+    {
+     "id": "D",
+     "text": "₹50"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "20-6*10+0.6*10*10"
+   },
+   "explanation": "MC = dTC/dQ = 20 − 6Q + 0.6Q². At Q = 10: 20 − 60 + 60 = ₹20. For comparison, at Q = 10 AVC = 20 − 30 + 20 = ₹10, AFC = 500/10 = ₹50 and ATC = ₹60; since MC > AVC, AVC is rising at this output.",
+   "whyWrong": {
+    "A": "₹10 is AVC at Q = 10.",
+    "B": "₹60 is ATC at Q = 10.",
+    "D": "₹50 is AFC at Q = 10."
+   },
+   "concept": "Marginal cost from a TC function",
+   "formula": "MC = dTC/dQ",
+   "takeaway": "MC is the derivative of TC; fixed cost drops out.",
+   "tags": [
+    "marginal cost",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "A firm's total cost (₹) at outputs 0 to 6 units is: 120, 180, 220, 250, 300, 370, 460. At what output is average variable cost minimum, and what is that minimum AVC?",
+   "options": [
+    {
+     "id": "A",
+     "text": "2 units; ₹50"
+    },
+    {
+     "id": "B",
+     "text": "3 units; ₹43.33"
+    },
+    {
+     "id": "C",
+     "text": "4 units; ₹45"
+    },
+    {
+     "id": "D",
+     "text": "3 units; ₹83.33"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(250-120)/3"
+   },
+   "explanation": "TFC = TC at zero output = ₹120. TVC = 60, 100, 130, 180, 250, 340 for Q = 1…6. AVC = 60, 50, 43.33, 45, 50, 56.67. Minimum AVC = ₹43.33 at 3 units. MC (60, 40, 30, 50, 70, 90) is below AVC up to 3 units and above it after.",
+   "whyWrong": {
+    "A": "AVC is still falling at 2 units.",
+    "C": "AVC has started rising at 4 units (45 > 43.33).",
+    "D": "₹83.33 is ATC at 3 units (250/3), not AVC."
+   },
+   "concept": "Cost schedule analysis",
+   "formula": "AVC = (TC − TFC)/Q; TFC = TC at Q = 0",
+   "takeaway": "TFC = TC at zero output; AVC is minimum where MC rises above it.",
+   "tags": [
+    "avc",
+    "cost schedule",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements about short-run cost curves:\n(a) The minimum point of AVC occurs at a lower output than the minimum point of ATC.\n(b) The vertical gap between ATC and AVC narrows as output increases.\n(c) An increase in total fixed cost shifts the MC curve upward.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) only"
+    },
+    {
+     "id": "B",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "(a) True: because AFC keeps falling, ATC continues to decline for a while after AVC has started rising, so min ATC lies to the right of min AVC. (b) True: the gap is AFC, which falls as output rises. (c) False: MC depends only on variable cost, so a change in fixed cost leaves MC unchanged (it shifts ATC and AFC).",
+   "whyWrong": {
+    "A": "Omits the correct statement (b).",
+    "B": "(c) is false.",
+    "D": "(c) is false."
+   },
+   "concept": "Properties of short-run cost curves",
+   "takeaway": "Gap between ATC and AVC = AFC; fixed cost does not affect MC.",
+   "tags": [
+    "short-run costs",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): The long-run average cost curve is flatter than the short-run average cost curves.\nReason (R): In the long run the firm can vary all inputs and choose the plant size best suited to each output.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Because every input, including plant size, can be adjusted in the long run, the firm can produce each output at the least possible cost, avoiding the sharp rise in SAC that results from overusing or underusing a fixed plant. Hence the LAC is flatter (saucer-shaped) than SACs. R explains A.",
+   "whyWrong": {
+    "B": "Flexibility of all inputs is precisely why LAC is flatter.",
+    "C": "R is true: all inputs are variable in the long run.",
+    "D": "A is true: LAC is flatter than SACs."
+   },
+   "concept": "Shape of LAC",
+   "takeaway": "LAC is flatter than SACs because all inputs are adjustable.",
+   "tags": [
+    "lac",
+    "assertion-reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (cost curve) with List II (typical shape):\nList I\nA. Total fixed cost\nB. Average fixed cost\nC. Total variable cost\nD. Long-run average cost in the modern theory of costs\nList II\nI. Rectangular hyperbola\nII. Horizontal straight line\nIII. L-shaped\nIV. Rises from the origin, first at a decreasing and then at an increasing rate (inverse-S)",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-II, B-I, C-IV, D-III"
+    },
+    {
+     "id": "B",
+     "text": "A-I, B-II, C-IV, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-II, B-I, C-III, D-IV"
+    },
+    {
+     "id": "D",
+     "text": "A-II, B-IV, C-I, D-III"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "TFC is constant: a horizontal line (II). AFC = TFC/Q: rectangular hyperbola (I). TVC starts at the origin and, reflecting the law of variable proportions, rises at a decreasing then increasing rate (IV). Modern theory, supported by empirical studies, finds an L-shaped LAC (III).",
+   "whyWrong": {
+    "B": "Swaps TFC and AFC.",
+    "C": "Swaps TVC and the modern LAC.",
+    "D": "Swaps AFC and TVC."
+   },
+   "concept": "Shapes of cost curves",
+   "takeaway": "TFC flat; AFC hyperbola; TVC inverse-S from origin; modern LAC L-shaped.",
+   "tags": [
+    "cost curves",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "At an output of 200 units, a firm's ATC is ₹45 and its AVC is ₹30. What will its AFC be at an output of 300 units?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹15"
+    },
+    {
+     "id": "B",
+     "text": "₹10"
+    },
+    {
+     "id": "C",
+     "text": "₹22.50"
+    },
+    {
+     "id": "D",
+     "text": "₹4.50"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(45-30)*200/300"
+   },
+   "explanation": "AFC at 200 units = ATC − AVC = 45 − 30 = ₹15, so TFC = 15 × 200 = ₹3,000. At 300 units, AFC = 3,000/300 = ₹10.",
+   "whyWrong": {
+    "A": "₹15 is AFC at 200 units, not 300.",
+    "C": "₹22.50 scales AFC up instead of down (15 × 300/200).",
+    "D": "₹4.50 divides ₹45 ATC by 10; unrelated to fixed cost."
+   },
+   "concept": "AFC and TFC",
+   "formula": "TFC = (ATC − AVC) × Q; AFC = TFC/Q",
+   "takeaway": "Recover TFC from ATC − AVC, then spread it over the new output.",
+   "tags": [
+    "afc",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "application",
+   "difficulty": "medium",
+   "text": "A perfectly competitive firm's minimum average variable cost is ₹8.75 and its minimum average total cost is ₹14. If the market price falls to ₹8, the firm should in the short run",
+   "options": [
+    {
+     "id": "A",
+     "text": "continue production because price exceeds zero"
+    },
+    {
+     "id": "B",
+     "text": "continue production because it covers part of its fixed cost"
+    },
+    {
+     "id": "C",
+     "text": "shut down because price is below minimum AVC"
+    },
+    {
+     "id": "D",
+     "text": "expand output to reduce average fixed cost"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "In the short run a firm continues only if price ≥ minimum AVC (the shutdown point). At ₹8 < ₹8.75, revenue does not even cover variable cost, so producing adds to the loss; shutting down limits the loss to fixed cost.",
+   "whyWrong": {
+    "A": "A positive price is not enough; it must cover AVC.",
+    "B": "Price below AVC covers none of the fixed cost.",
+    "D": "Expanding output raises variable costs that are not recovered."
+   },
+   "concept": "Shutdown point",
+   "takeaway": "Shutdown point = minimum AVC; break-even point = minimum ATC.",
+   "tags": [
+    "shutdown point",
+    "application"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Economies and diseconomies of scale",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (internal economy) with List II (source):\nList I\nA. Technical economies\nB. Marketing economies\nC. Financial economies\nD. Risk-bearing economies\nList II\nI. Raising capital at lower interest because of size and reputation\nII. Using larger, more specialised and indivisible machinery\nIII. Diversifying products and markets\nIV. Bulk purchase discounts and spreading advertising costs",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-II, B-I, C-IV, D-III"
+    },
+    {
+     "id": "B",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-IV, B-II, C-I, D-III"
+    },
+    {
+     "id": "D",
+     "text": "A-II, B-IV, C-III, D-I"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Technical economies come from large/indivisible, specialised machinery (II); marketing economies from bulk buying and spreading selling costs (IV); financial economies from cheaper borrowing (I); risk-bearing economies from diversification (III).",
+   "whyWrong": {
+    "A": "Swaps marketing and financial economies.",
+    "C": "Swaps technical and marketing economies.",
+    "D": "Swaps financial and risk-bearing economies."
+   },
+   "concept": "Internal economies of scale",
+   "takeaway": "Internal economies: technical, managerial, marketing, financial, risk-bearing.",
+   "tags": [
+    "economies of scale",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Economies and diseconomies of scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "When a firm increases output by 30%, its total cost rises by 20%. The elasticity of total cost with respect to output and the conclusion about scale are",
+   "options": [
+    {
+     "id": "A",
+     "text": "0.67; economies of scale"
+    },
+    {
+     "id": "B",
+     "text": "1.5; diseconomies of scale"
+    },
+    {
+     "id": "C",
+     "text": "0.67; diseconomies of scale"
+    },
+    {
+     "id": "D",
+     "text": "1.5; economies of scale"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "20/30"
+   },
+   "explanation": "Cost-output elasticity = %ΔTC / %ΔQ = 20/30 = 0.67. Since it is less than 1, average cost falls as output expands, indicating economies of scale.",
+   "whyWrong": {
+    "B": "1.5 inverts the ratio (30/20), and the conclusion is wrong.",
+    "C": "The elasticity is correct but below 1 indicates economies, not diseconomies.",
+    "D": "1.5 inverts the ratio."
+   },
+   "concept": "Measuring economies of scale",
+   "formula": "Ec = %ΔTC / %ΔQ; Ec < 1 → economies",
+   "takeaway": "Cost elasticity < 1 → economies; > 1 → diseconomies.",
+   "tags": [
+    "economies of scale",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "medium",
+   "text": "On the falling (downward-sloping) portion of a U-shaped LAC curve, each SAC curve is tangent to the LAC",
+   "options": [
+    {
+     "id": "A",
+     "text": "at the minimum point of the SAC"
+    },
+    {
+     "id": "B",
+     "text": "to the right of the minimum point of the SAC (the plant is over-utilised)"
+    },
+    {
+     "id": "C",
+     "text": "at the point where SAC is rising"
+    },
+    {
+     "id": "D",
+     "text": "to the left of the minimum point of the SAC (the plant is under-utilised)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "When LAC is falling, tangency must occur where the SAC is also falling, i.e. to the left of SAC's minimum; the plant is operated below its optimum capacity. Only at the minimum of LAC does the tangency occur at the minimum of an SAC (the optimum plant). On the rising portion, tangency is to the right of SAC minima.",
+   "whyWrong": {
+    "A": "Tangency at SAC minimum occurs only for the optimum plant at LAC minimum.",
+    "B": "This happens on the rising portion of LAC.",
+    "C": "A rising SAC is tangent only on the rising portion of LAC."
+   },
+   "concept": "Envelope tangency",
+   "takeaway": "Falling LAC: tangency left of SAC minimum; LAC minimum: at SAC minimum; rising LAC: right of minimum.",
+   "tags": [
+    "lac",
+    "envelope",
+    "viner"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-m12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "Consider the following statements about the modern theory of costs:\n(a) It holds that the LAC curve is L-shaped rather than U-shaped.\n(b) It argues that production costs fall with scale while managerial costs may rise only slowly, so LAC tends to flatten out.\n(c) It assumes firms hold no reserve capacity.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) only"
+    },
+    {
+     "id": "C",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "The modern theory, supported by empirical cost studies, finds an L-shaped LAC: production costs fall with scale (technical economies) and, though managerial costs rise, the fall in production costs more than offsets them, so LAC falls and then flattens beyond a minimum efficient scale. It also holds that firms deliberately build in reserve capacity for flexibility, so (c) is false.",
+   "whyWrong": {
+    "B": "Omits (b), which is correct.",
+    "C": "(c) is false.",
+    "D": "(c) is false."
+   },
+   "concept": "Modern theory of costs",
+   "takeaway": "Modern theory: L-shaped LAC, saucer-shaped SAVC with reserve capacity.",
+   "tags": [
+    "modern theory",
+    "l-shaped lac"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's total cost function is TC = 1,000 + 40Q − 4Q² + 0.25Q³. Below what market price will a perfectly competitive firm shut down in the short run?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹24"
+    },
+    {
+     "id": "B",
+     "text": "₹8"
+    },
+    {
+     "id": "C",
+     "text": "₹40"
+    },
+    {
+     "id": "D",
+     "text": "₹149"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "40-4*8+0.25*8*8"
+   },
+   "explanation": "AVC = 40 − 4Q + 0.25Q². dAVC/dQ = −4 + 0.5Q = 0 → Q = 8. Minimum AVC = 40 − 32 + 16 = ₹24. Price below ₹24 means the firm cannot cover variable cost, so it shuts down.",
+   "whyWrong": {
+    "B": "8 is the output at which AVC is minimum, not the price.",
+    "C": "40 is AVC at zero output (the intercept).",
+    "D": "₹149 is ATC at Q = 8 (125 + 24), the wrong benchmark for shutdown."
+   },
+   "concept": "Shutdown price",
+   "formula": "Shutdown price = min AVC; AVC min at Q = c/(2d)",
+   "takeaway": "Shutdown price = minimum AVC.",
+   "tags": [
+    "shutdown",
+    "cost function",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's total cost function is TC = 200 + 5Q + 2Q². What is the minimum average total cost?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹25"
+    },
+    {
+     "id": "B",
+     "text": "₹45"
+    },
+    {
+     "id": "C",
+     "text": "₹10"
+    },
+    {
+     "id": "D",
+     "text": "₹55"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "200/10+5+2*10"
+   },
+   "explanation": "ATC = 200/Q + 5 + 2Q. dATC/dQ = −200/Q² + 2 = 0 → Q² = 100 → Q = 10. Min ATC = 20 + 5 + 20 = ₹45. Check: MC = 5 + 4Q = 45 at Q = 10, confirming MC = ATC at the minimum.",
+   "whyWrong": {
+    "A": "₹25 is AVC at Q = 10 (5 + 20).",
+    "C": "10 is the output, not the cost.",
+    "D": "₹55 is ATC at Q = 20 (10 + 5 + 40), a non-optimal output."
+   },
+   "concept": "Minimum ATC",
+   "formula": "ATC = a/Q + b + cQ; min at Q = √(a/c)",
+   "takeaway": "At minimum ATC, MC = ATC.",
+   "tags": [
+    "atc",
+    "cost function",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "What is the firm's profit or loss, and should it continue production in the short run?",
+   "passage": "A perfectly competitive firm has the short-run total cost function TC = 200 + 5Q + 2Q² (₹). The market price is ₹33. The firm produces where price equals marginal cost, where MC = 5 + 4Q.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Profit of ₹98; continue"
+    },
+    {
+     "id": "B",
+     "text": "Loss of ₹200; shut down"
+    },
+    {
+     "id": "C",
+     "text": "Loss of ₹102; continue, since the loss is less than fixed cost"
+    },
+    {
+     "id": "D",
+     "text": "Loss of ₹102; shut down, since there is a loss"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "P = MC: 33 = 5 + 4Q → Q = 7. TR = 33 × 7 = ₹231. TC = 200 + 35 + 98 = ₹333. Loss = ₹102. Since AVC at Q = 7 is 5 + 14 = ₹19 < ₹33, price covers variable cost and part of fixed cost; shutting down would mean a loss of ₹200 (the fixed cost). So continue.",
+   "whyWrong": {
+    "A": "TR is less than TC; there is a loss.",
+    "B": "Shutting down would give a ₹200 loss, bigger than ₹102.",
+    "D": "A short-run loss smaller than fixed cost is not a reason to shut down."
+   },
+   "concept": "Short-run loss minimisation",
+   "formula": "Continue if P ≥ AVC",
+   "takeaway": "In the short run, produce at a loss as long as P ≥ AVC.",
+   "tags": [
+    "short run",
+    "loss minimisation",
+    "case"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): The U-shaped LAC curve touches every SAC curve at the minimum point of that SAC.\nReason (R): The LAC curve is the envelope of the SAC curves and shows the lowest cost of producing each output when all inputs are variable.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "A is false: the LAC touches an SAC at its minimum point only at the optimum plant (minimum of LAC). On the falling portion, tangency is to the left of SAC minima; on the rising portion, to the right (Viner's draftsman was asked to do the impossible). R is true: LAC is the envelope.",
+   "whyWrong": {
+    "A": "A is false, so it cannot be explained.",
+    "B": "A is false.",
+    "C": "A is false and R is true, not the reverse."
+   },
+   "concept": "Viner's envelope theorem",
+   "takeaway": "Only the optimum plant is used at its SAC minimum on the LAC.",
+   "tags": [
+    "envelope",
+    "viner",
+    "assertion-reason"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Economies and diseconomies of scale",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements:\n(a) Economies of scope exist when the cost of producing two products jointly is less than producing them separately.\n(b) Minimum efficient scale is the smallest output at which long-run average cost reaches its minimum.\n(c) External diseconomies of scale shift a firm's LAC curve upwards.\n(d) Internal economies of scale shift the LAC curve downwards.\nWhich of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (d) only"
+    },
+    {
+     "id": "B",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "C",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b), (c) and (d)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "(a) True: definition of economies of scope. (b) True: MES is the lowest output where LAC reaches its minimum. (c) True: external economies/diseconomies arise outside the firm and shift its LAC down/up. (d) False: internal economies are reflected as movements along the (falling part of) the LAC, not shifts of it.",
+   "whyWrong": {
+    "A": "(d) is false and (c) is omitted.",
+    "B": "(d) is false and (a) is omitted.",
+    "D": "(d) is false."
+   },
+   "concept": "Economies of scale vs scope",
+   "takeaway": "Internal economies → movement along LAC; external economies → shift of LAC.",
+   "tags": [
+    "economies of scope",
+    "mes",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's TFC is ₹600. Its AVC at outputs of 10, 20, 30 and 40 units is ₹50, ₹40, ₹38 and ₹42 respectively. What is the marginal cost per unit when output rises from 30 to 40 units?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹42"
+    },
+    {
+     "id": "B",
+     "text": "₹57"
+    },
+    {
+     "id": "C",
+     "text": "₹4"
+    },
+    {
+     "id": "D",
+     "text": "₹54"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "(40*42-30*38)/10"
+   },
+   "explanation": "TVC(30) = 30 × 38 = ₹1,140; TVC(40) = 40 × 42 = ₹1,680. MC per unit = (1,680 − 1,140)/10 = ₹54. Since MC (54) exceeds AVC (42), AVC is rising, consistent with the data. ATC at 40 = (600 + 1,680)/40 = ₹57.",
+   "whyWrong": {
+    "A": "₹42 is AVC at 40 units.",
+    "B": "₹57 is ATC at 40 units.",
+    "C": "₹4 is the change in AVC, not the marginal cost."
+   },
+   "concept": "Marginal cost from AVC data",
+   "formula": "MC = ΔTVC/ΔQ, TVC = AVC × Q",
+   "takeaway": "Convert averages to totals before computing MC.",
+   "tags": [
+    "marginal cost",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "For the cost function TC = a + bQ + cQ² (a, b, c > 0), match List I with List II:\nList I\nA. AFC\nB. AVC\nC. MC\nD. Output at minimum ATC\nList II\nI. b + 2cQ\nII. √(a/c)\nIII. a/Q\nIV. b + cQ",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-III, B-I, C-IV, D-II"
+    },
+    {
+     "id": "B",
+     "text": "A-III, B-IV, C-I, D-II"
+    },
+    {
+     "id": "C",
+     "text": "A-IV, B-III, C-I, D-II"
+    },
+    {
+     "id": "D",
+     "text": "A-III, B-IV, C-II, D-I"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "AFC = a/Q (III). AVC = (bQ + cQ²)/Q = b + cQ (IV). MC = dTC/dQ = b + 2cQ (I). ATC = a/Q + b + cQ is minimum where −a/Q² + c = 0 → Q = √(a/c) (II).",
+   "whyWrong": {
+    "A": "Swaps AVC and MC.",
+    "C": "Swaps AFC and AVC.",
+    "D": "Swaps MC and the minimum-ATC output."
+   },
+   "concept": "Cost functions and derivatives",
+   "formula": "MC = dTC/dQ; ATC min where dATC/dQ = 0",
+   "takeaway": "With quadratic TC, MC rises twice as steeply as AVC.",
+   "tags": [
+    "cost function",
+    "match"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Short-run cost curves",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): The MC curve cuts the AVC curve at a lower level of output than that at which it cuts the ATC curve.\nReason (R): Because AFC falls continuously, ATC continues to fall for some range of output after AVC has begun to rise.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "MC cuts each average curve at its minimum. As AFC keeps falling, ATC continues to fall even when AVC has started to rise, as long as the fall in AFC outweighs the rise in AVC. Therefore min ATC (and the MC-ATC intersection) lies to the right of min AVC. R explains A.",
+   "whyWrong": {
+    "B": "R is exactly why the minimum of ATC lies to the right of the minimum of AVC.",
+    "C": "R is true.",
+    "D": "A is true."
+   },
+   "concept": "Relative positions of AVC and ATC minima",
+   "takeaway": "Min MC < min AVC output < min ATC output.",
+   "tags": [
+    "mc",
+    "avc",
+    "atc"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's long-run average cost function is LAC = 100 − 4Q + 0.1Q² (Q in thousand units, LAC in ₹). What is the minimum long-run average cost?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹60"
+    },
+    {
+     "id": "B",
+     "text": "₹20"
+    },
+    {
+     "id": "C",
+     "text": "₹100"
+    },
+    {
+     "id": "D",
+     "text": "₹40"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "100-4*20+0.1*20*20"
+   },
+   "explanation": "dLAC/dQ = −4 + 0.2Q = 0 → Q = 20 thousand units (minimum efficient scale). LAC = 100 − 80 + 40 = ₹60. Below 20 thousand units the firm enjoys economies of scale; beyond it, diseconomies.",
+   "whyWrong": {
+    "B": "20 (thousand units) is the output at minimum LAC, not the cost.",
+    "C": "₹100 is LAC at zero output (the intercept).",
+    "D": "₹40 is just the 0.1Q² term at Q = 20."
+   },
+   "concept": "Minimum efficient scale",
+   "formula": "LAC min where dLAC/dQ = 0",
+   "takeaway": "MES is where LAC first reaches its minimum.",
+   "tags": [
+    "lac",
+    "mes",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm can choose between Plant A (TFC ₹30,000; AVC ₹25 per unit, constant) and Plant B (TFC ₹45,000; AVC ₹18 per unit, constant). Above what annual output (approximately) does Plant B give lower average total cost?",
+   "options": [
+    {
+     "id": "A",
+     "text": "600 units"
+    },
+    {
+     "id": "B",
+     "text": "2,143 units"
+    },
+    {
+     "id": "C",
+     "text": "2,500 units"
+    },
+    {
+     "id": "D",
+     "text": "6,429 units"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(45000-30000)/(25-18)"
+   },
+   "explanation": "Equate total costs: 30,000 + 25Q = 45,000 + 18Q → 7Q = 15,000 → Q = 2,142.86 ≈ 2,143 units. Above this output the larger plant's lower AVC more than offsets its higher fixed cost, so it lies on the LAC (envelope) for larger outputs.",
+   "whyWrong": {
+    "A": "600 divides the difference in fixed cost by Plant A's AVC instead of by the difference in AVCs.",
+    "C": "2,500 divides ₹45,000 by 18, Plant B's own ratio, not the indifference point.",
+    "D": "6,429 divides ₹45,000 by 7, ignoring Plant A's fixed cost."
+   },
+   "concept": "Choice of plant size",
+   "formula": "Indifference output = ΔTFC / ΔAVC",
+   "takeaway": "Larger plants become cheaper beyond the cost-indifference output.",
+   "tags": [
+    "plant choice",
+    "lac",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h11",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Long-run cost curves",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements about long-run cost curves:\n(a) The LMC curve cuts the LAC curve at the minimum point of LAC.\n(b) At the optimum plant size, SAC = LAC = SMC = LMC at the minimum point of LAC.\n(c) The LMC curve is the envelope of the short-run marginal cost curves.\nWhich of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(a) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b) and (c)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "(a) True: as with any average-marginal pair, LMC cuts LAC at its minimum. (b) True: at the minimum of LAC the optimum plant's SAC is tangent to LAC at its own minimum, where SMC passes, and LMC equals LAC. (c) False: LMC is not an envelope of SMCs; it is derived from the points of tangency, passing through the SMC values at those outputs.",
+   "whyWrong": {
+    "B": "(c) is false and (a) is omitted.",
+    "C": "Omits (b), which is correct.",
+    "D": "(c) is false."
+   },
+   "concept": "LMC and LAC",
+   "takeaway": "LMC is not an envelope; only LAC envelops the SACs.",
+   "tags": [
+    "lmc",
+    "lac",
+    "statement"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c03-t02-h12",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicId": "ugc-p2-008-u03-c03-t02",
+   "subtopic": "Economies and diseconomies of scale",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A firm's first unit of a complex product takes 100 labour hours. It experiences an 80% learning curve (each doubling of cumulative output reduces cumulative average time per unit to 80% of its previous level). Total labour hours for the first 4 units are",
+   "options": [
+    {
+     "id": "A",
+     "text": "400 hours"
+    },
+    {
+     "id": "B",
+     "text": "320 hours"
+    },
+    {
+     "id": "C",
+     "text": "256 hours"
+    },
+    {
+     "id": "D",
+     "text": "204.8 hours"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "100*0.8*0.8*4"
+   },
+   "explanation": "Cumulative average time: 1 unit = 100; 2 units = 80; 4 units = 64 hours. Total for 4 units = 64 × 4 = 256 hours. Learning economies reduce costs with cumulative output, a dynamic source of cost decline different from static economies of scale.",
+   "whyWrong": {
+    "A": "400 ignores learning.",
+    "B": "320 applies only one doubling (80 × 4).",
+    "D": "204.8 applies three doublings (51.2 × 4)."
+   },
+   "concept": "Learning curve",
+   "formula": "Cumulative average at 2ⁿ units = first unit time × r^n",
+   "takeaway": "Learning curve: average cost falls with cumulative output.",
+   "tags": [
+    "learning curve",
+    "numerical"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-08"
+   },
+   "verification": "unreviewed"
+  },
+  {
    "id": "c08-u03-c04-t01-e01",
    "examId": "ugc-net",
    "subjectId": "ugc-p2-008",
@@ -20067,6 +23930,1698 @@
    "tags": [
     "skimming",
     "average price"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Gross National Product (GNP) is equal to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "GDP minus depreciation"
+    },
+    {
+     "id": "B",
+     "text": "GDP plus net factor income from abroad"
+    },
+    {
+     "id": "C",
+     "text": "GDP minus net indirect taxes"
+    },
+    {
+     "id": "D",
+     "text": "GDP plus transfer payments"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "GDP measures output produced within the domestic territory. Adding net factor income from abroad (factor income earned by residents abroad minus factor income paid to non-residents) gives GNP, the output attributable to the country's normal residents.",
+   "whyWrong": {
+    "A": "GDP minus depreciation is NDP.",
+    "C": "GDP minus net indirect taxes converts market price to factor cost.",
+    "D": "Transfer payments are not part of GNP."
+   },
+   "concept": "GDP and GNP",
+   "formula": "GNP = GDP + NFIA",
+   "takeaway": "Domestic + NFIA = National.",
+   "tags": [
+    "gnp",
+    "gdp",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "An economy's GDP at market price is ₹500 crore and consumption of fixed capital (depreciation) is ₹50 crore. What is its NDP at market price?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹550 crore"
+    },
+    {
+     "id": "B",
+     "text": "₹10 crore"
+    },
+    {
+     "id": "C",
+     "text": "₹450 crore"
+    },
+    {
+     "id": "D",
+     "text": "₹500 crore"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "500-50"
+   },
+   "explanation": "Net domestic product deducts consumption of fixed capital from gross product. NDP at market price = GDP at MP − depreciation = 500 − 50 = ₹450 crore.",
+   "whyWrong": {
+    "A": "₹550 crore adds depreciation instead of subtracting it.",
+    "B": "₹10 crore divides GDP by depreciation.",
+    "D": "₹500 crore is GDP itself."
+   },
+   "concept": "Gross versus net",
+   "formula": "NDP = GDP − depreciation",
+   "takeaway": "Net = Gross − depreciation.",
+   "tags": [
+    "ndp",
+    "depreciation",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Inflation is best defined as:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A rise in the price of one important commodity"
+    },
+    {
+     "id": "B",
+     "text": "A one-time increase in the price level"
+    },
+    {
+     "id": "C",
+     "text": "A rise in nominal GDP"
+    },
+    {
+     "id": "D",
+     "text": "A sustained rise in the general price level"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Inflation is a persistent (sustained) increase in the general level of prices, which reduces the purchasing power of money.",
+   "whyWrong": {
+    "A": "A single commodity's price change is a relative price change, not inflation.",
+    "B": "A one-time jump is not a sustained rise.",
+    "C": "Nominal GDP can rise because of higher real output, not only prices."
+   },
+   "concept": "Meaning of inflation",
+   "takeaway": "Inflation = sustained rise in the general price level.",
+   "tags": [
+    "inflation",
+    "definition",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Business cycles",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "The lowest point of a business cycle, after which recovery begins, is called the:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Trough"
+    },
+    {
+     "id": "B",
+     "text": "Peak"
+    },
+    {
+     "id": "C",
+     "text": "Boom"
+    },
+    {
+     "id": "D",
+     "text": "Recession"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "A business cycle moves through expansion, peak, contraction (recession) and trough. The trough is the lowest point of economic activity, from which recovery starts.",
+   "whyWrong": {
+    "B": "The peak is the highest point, at the end of expansion.",
+    "C": "Boom is the upper phase of expansion.",
+    "D": "Recession is the falling phase between peak and trough."
+   },
+   "concept": "Phases of the business cycle",
+   "takeaway": "Trough = bottom of the cycle.",
+   "tags": [
+    "business cycle",
+    "trough",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "A consumer price index rises from 200 to 210 over a year. What is the rate of inflation?",
+   "options": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "4.76%"
+    },
+    {
+     "id": "C",
+     "text": "2%"
+    },
+    {
+     "id": "D",
+     "text": "5%"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "(210-200)/200*100"
+   },
+   "explanation": "The inflation rate is the percentage change in the price index over the base-period index: (210 − 200)/200 × 100 = 10/200 × 100 = 5%.",
+   "whyWrong": {
+    "A": "10% is the index-point change, not the percentage.",
+    "B": "4.76% divides by the new index (10/210).",
+    "C": "2% is not supported by the data."
+   },
+   "concept": "Measuring inflation",
+   "formula": "Inflation % = (I₁ − I₀)/I₀ × 100",
+   "takeaway": "Inflation = % change in the price index over the base-period index.",
+   "tags": [
+    "cpi",
+    "inflation rate",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "\"Too much money chasing too few goods\" describes:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cost-push inflation"
+    },
+    {
+     "id": "B",
+     "text": "Demand-pull inflation"
+    },
+    {
+     "id": "C",
+     "text": "Deflation"
+    },
+    {
+     "id": "D",
+     "text": "Stagflation"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Demand-pull inflation arises when aggregate demand exceeds the economy's capacity to supply at existing prices, pulling the price level up.",
+   "whyWrong": {
+    "A": "Cost-push inflation comes from rising input costs, not excess demand.",
+    "C": "Deflation is a falling price level.",
+    "D": "Stagflation combines inflation with stagnant output and high unemployment."
+   },
+   "concept": "Demand-pull inflation",
+   "takeaway": "Excess demand ⇒ demand-pull inflation.",
+   "tags": [
+    "demand-pull",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Stagflation refers to a situation of:",
+   "options": [
+    {
+     "id": "A",
+     "text": "High inflation together with stagnant output and high unemployment"
+    },
+    {
+     "id": "B",
+     "text": "Falling prices with rising output"
+    },
+    {
+     "id": "C",
+     "text": "Rapid growth with stable prices"
+    },
+    {
+     "id": "D",
+     "text": "Hyperinflation with full employment"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Stagflation (stagnation + inflation) is a combination of rising prices and weak growth with high unemployment, as experienced by many economies after the oil shocks of the 1970s.",
+   "whyWrong": {
+    "B": "Falling prices with rising output is not stagflation.",
+    "C": "Rapid growth with stable prices is the opposite.",
+    "D": "Stagflation involves high unemployment, not full employment."
+   },
+   "concept": "Stagflation",
+   "takeaway": "Stagflation = inflation + stagnation.",
+   "tags": [
+    "stagflation",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "easy",
+   "text": "In an economy, C = ₹600 crore, I = ₹200 crore, G = ₹150 crore, exports = ₹100 crore and imports = ₹120 crore. What is GDP by the expenditure method?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹930 crore"
+    },
+    {
+     "id": "B",
+     "text": "₹1,170 crore"
+    },
+    {
+     "id": "C",
+     "text": "₹950 crore"
+    },
+    {
+     "id": "D",
+     "text": "₹1,050 crore"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "check": {
+    "expr": "600+200+150+100-120"
+   },
+   "explanation": "GDP = C + I + G + (X − M) = 600 + 200 + 150 + (100 − 120) = ₹930 crore.",
+   "whyWrong": {
+    "B": "₹1,170 crore adds imports instead of subtracting them.",
+    "C": "₹950 crore ignores net exports entirely.",
+    "D": "₹1,050 crore adds exports but ignores imports."
+   },
+   "concept": "Expenditure method",
+   "formula": "GDP = C + I + G + (X − M)",
+   "takeaway": "Net exports (X − M) can be negative and reduce GDP.",
+   "tags": [
+    "expenditure method",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "easy",
+   "text": "Which of the following is excluded from national income?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Wages paid to factory workers"
+    },
+    {
+     "id": "B",
+     "text": "Rent of a commercial building"
+    },
+    {
+     "id": "C",
+     "text": "Old-age pension paid by the government"
+    },
+    {
+     "id": "D",
+     "text": "Profits of a company"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Old-age pensions are transfer payments: they are not paid in return for current productive services, so they are excluded from national income. Wages, rent and profits are factor incomes.",
+   "whyWrong": {
+    "A": "Wages are compensation of employees, a factor income.",
+    "B": "Rent is a factor income.",
+    "D": "Profits are a factor income."
+   },
+   "concept": "Transfer payments",
+   "takeaway": "Transfer payments are excluded from national income.",
+   "tags": [
+    "transfer payments",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-e10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "easy",
+   "text": "Consider the following statements: (a) Deflation is a sustained fall in the general price level. (b) Disinflation is a fall in the rate of inflation while prices are still rising. Which of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) only"
+    },
+    {
+     "id": "B",
+     "text": "(b) only"
+    },
+    {
+     "id": "C",
+     "text": "Neither (a) nor (b)"
+    },
+    {
+     "id": "D",
+     "text": "Both (a) and (b)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "Deflation means the price level itself is falling (negative inflation). Disinflation means inflation is slowing (e.g. from 8% to 5%), but prices are still rising. Both statements are correct.",
+   "whyWrong": {
+    "A": "(b) is also correct.",
+    "B": "(a) is also correct.",
+    "C": "Both statements are correct."
+   },
+   "concept": "Deflation and disinflation",
+   "takeaway": "Deflation: prices fall; disinflation: inflation slows.",
+   "tags": [
+    "deflation",
+    "disinflation",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "GDP at market price is ₹1,000 crore, depreciation ₹100 crore, net factor income from abroad −₹20 crore, indirect taxes ₹120 crore and subsidies ₹40 crore. What is national income (NNP at factor cost)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹840 crore"
+    },
+    {
+     "id": "B",
+     "text": "₹800 crore"
+    },
+    {
+     "id": "C",
+     "text": "₹880 crore"
+    },
+    {
+     "id": "D",
+     "text": "₹760 crore"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "1000-100-20-120+40"
+   },
+   "explanation": "NNP at FC = GDP at MP − depreciation + NFIA − indirect taxes + subsidies = 1,000 − 100 − 20 − 120 + 40 = ₹800 crore.",
+   "whyWrong": {
+    "A": "₹840 crore adds NFIA as +20 instead of −20.",
+    "C": "₹880 crore ignores subsidies and indirect taxes are taken net wrongly (omits −120 + 40 = −80).",
+    "D": "₹760 crore subtracts subsidies instead of adding them."
+   },
+   "concept": "Deriving national income",
+   "formula": "NNP_FC = GDP_MP − Dep + NFIA − NIT",
+   "takeaway": "National income = NNP at factor cost.",
+   "tags": [
+    "national income",
+    "numerical",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "Nominal GDP is ₹1,200 crore and real GDP (at base-year prices) is ₹1,000 crore. What is the GDP deflator?",
+   "options": [
+    {
+     "id": "A",
+     "text": "83.3"
+    },
+    {
+     "id": "B",
+     "text": "120"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "200"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "1200/1000*100"
+   },
+   "explanation": "GDP deflator = nominal GDP/real GDP × 100 = 1,200/1,000 × 100 = 120. Prices are 20% above the base year.",
+   "whyWrong": {
+    "A": "83.3 inverts the ratio (real/nominal).",
+    "C": "20 is the percentage rise in prices, not the index.",
+    "D": "200 is not supported by the data."
+   },
+   "concept": "GDP deflator",
+   "formula": "Deflator = Nominal GDP/Real GDP × 100",
+   "takeaway": "GDP deflator converts nominal into real GDP.",
+   "tags": [
+    "gdp deflator",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Business cycles",
+   "type": "match",
+   "format": "match",
+   "difficulty": "medium",
+   "text": "Match List I (theory of business cycles) with List II (main cause emphasised):\nList I\nA. Hawtrey\nB. Schumpeter\nC. Keynes\nD. Samuelson and Hicks\nList II\nI. Interaction of the multiplier and the accelerator\nII. Expansion and contraction of bank credit (purely monetary)\nIII. Fluctuations in the marginal efficiency of capital\nIV. Innovations by entrepreneurs",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-II, B-IV, C-III, D-I"
+    },
+    {
+     "id": "B",
+     "text": "A-IV, B-II, C-III, D-I"
+    },
+    {
+     "id": "C",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "D",
+     "text": "A-II, B-III, C-IV, D-I"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Hawtrey: the trade cycle is a purely monetary phenomenon driven by bank credit. Schumpeter: cycles result from clusters of innovations. Keynes: cycles stem chiefly from changes in the marginal efficiency of capital. Samuelson and Hicks: multiplier-accelerator interaction.",
+   "whyWrong": {
+    "B": "Swaps Hawtrey and Schumpeter.",
+    "C": "Swaps Keynes and the multiplier-accelerator theory.",
+    "D": "Swaps Schumpeter and Keynes."
+   },
+   "concept": "Theories of trade cycles",
+   "takeaway": "Hawtrey – credit; Schumpeter – innovation; Keynes – MEC; Samuelson/Hicks – multiplier-accelerator.",
+   "tags": [
+    "trade cycle theories",
+    "match",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): Cost-push inflation can occur even when there is unemployment in the economy.\nReason (R): Cost-push inflation arises from increases in costs such as wages or raw-material prices, which shift aggregate supply to the left.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Because cost-push inflation originates on the supply side, prices can rise while output falls and unemployment rises, unlike demand-pull inflation, which is typically associated with near-full employment. R explains A.",
+   "whyWrong": {
+    "B": "R gives the supply-side origin that explains A.",
+    "C": "R is true.",
+    "D": "A is true."
+   },
+   "concept": "Cost-push inflation",
+   "takeaway": "Supply-side cost shocks raise prices even with slack in the economy.",
+   "tags": [
+    "cost-push",
+    "assertion-reason",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Business cycles",
+   "type": "sequence",
+   "format": "sequence",
+   "difficulty": "medium",
+   "text": "Arrange the phases of a business cycle in the correct order starting from expansion:\n1. Trough\n2. Peak\n3. Expansion\n4. Recovery\n5. Contraction (recession)",
+   "options": [
+    {
+     "id": "A",
+     "text": "3, 5, 2, 1, 4"
+    },
+    {
+     "id": "B",
+     "text": "3, 2, 1, 5, 4"
+    },
+    {
+     "id": "C",
+     "text": "3, 2, 5, 1, 4"
+    },
+    {
+     "id": "D",
+     "text": "3, 2, 5, 4, 1"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "Expansion rises to a peak, followed by contraction (recession) down to the trough, after which recovery begins and leads into a new expansion.",
+   "whyWrong": {
+    "A": "Contraction follows the peak, not precedes it.",
+    "B": "The trough comes at the end of contraction.",
+    "D": "Recovery follows the trough."
+   },
+   "concept": "Business-cycle phases",
+   "takeaway": "Expansion → peak → contraction → trough → recovery.",
+   "tags": [
+    "business cycle",
+    "sequence",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "medium",
+   "text": "To avoid double counting in measuring national income: (a) The value-added method may be used. (b) Only final goods and services are counted. (c) The full value of sales of second-hand goods is included. Which of the above is/are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (b) and (c)"
+    },
+    {
+     "id": "C",
+     "text": "(b) and (c) only"
+    },
+    {
+     "id": "D",
+     "text": "(a) only"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "(a) Adding the value added at each stage counts each rupee of output once. (b) Counting only final goods avoids counting intermediate goods twice. (c) is false: second-hand goods were counted when first produced; only the commission or brokerage on their sale is included.",
+   "whyWrong": {
+    "B": "(c) is false.",
+    "C": "(c) is false and (a) is omitted.",
+    "D": "(b) is also correct."
+   },
+   "concept": "Double counting",
+   "takeaway": "Count final goods or value added; second-hand sales only for brokerage.",
+   "tags": [
+    "double counting",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "The marginal propensity to consume is 0.8. If investment rises by ₹100 crore, by how much will national income eventually increase (simple Keynesian multiplier)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹80 crore"
+    },
+    {
+     "id": "B",
+     "text": "₹125 crore"
+    },
+    {
+     "id": "C",
+     "text": "₹180 crore"
+    },
+    {
+     "id": "D",
+     "text": "₹500 crore"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "100/(1-0.8)"
+   },
+   "explanation": "Multiplier k = 1/(1 − MPC) = 1/0.2 = 5. ΔY = k × ΔI = 5 × 100 = ₹500 crore.",
+   "whyWrong": {
+    "A": "₹80 crore multiplies by the MPC.",
+    "B": "₹125 crore divides by MPC (100/0.8).",
+    "C": "₹180 crore adds the first-round consumption to the investment only."
+   },
+   "concept": "Investment multiplier",
+   "formula": "k = 1/(1 − MPC) = 1/MPS",
+   "takeaway": "Multiplier = 1/MPS.",
+   "tags": [
+    "multiplier",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "medium",
+   "text": "Nominal GDP rises from ₹1,000 crore to ₹1,155 crore while the GDP deflator rises from 100 to 105. What is the growth rate of real GDP?",
+   "options": [
+    {
+     "id": "A",
+     "text": "15.5%"
+    },
+    {
+     "id": "B",
+     "text": "10%"
+    },
+    {
+     "id": "C",
+     "text": "5%"
+    },
+    {
+     "id": "D",
+     "text": "10.5%"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "(1155/1.05-1000)/1000*100"
+   },
+   "explanation": "Real GDP in year 2 = 1,155/1.05 = ₹1,100 crore. Real growth = (1,100 − 1,000)/1,000 × 100 = 10%. (Approximation: 15.5% − 5% ≈ 10.5%, but the exact figure is 10%.)",
+   "whyWrong": {
+    "A": "15.5% is nominal growth.",
+    "C": "5% is the inflation rate.",
+    "D": "10.5% is the approximate subtraction, not the exact real growth."
+   },
+   "concept": "Nominal and real growth",
+   "formula": "Real GDP = Nominal GDP/(Deflator/100)",
+   "takeaway": "Deflate nominal GDP before computing real growth.",
+   "tags": [
+    "real gdp",
+    "growth",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "direct",
+   "difficulty": "medium",
+   "text": "The Phillips curve originally showed an inverse relationship between:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Inflation and the interest rate"
+    },
+    {
+     "id": "B",
+     "text": "Money supply and output"
+    },
+    {
+     "id": "C",
+     "text": "Unemployment and the rate of change of money wages"
+    },
+    {
+     "id": "D",
+     "text": "Tax rates and tax revenue"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "A.W. Phillips (1958), using UK data, found that money-wage inflation was higher when unemployment was lower. It was later restated as a trade-off between price inflation and unemployment.",
+   "whyWrong": {
+    "A": "That is not the Phillips relationship.",
+    "B": "Money supply and output relate to the quantity theory.",
+    "D": "Tax rates and revenue are the Laffer curve."
+   },
+   "concept": "Phillips curve",
+   "takeaway": "Phillips curve: wage inflation vs unemployment (inverse).",
+   "tags": [
+    "phillips curve",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-m10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "medium",
+   "text": "Assertion (A): Unanticipated inflation redistributes wealth from creditors to debtors.\nReason (R): Unanticipated inflation increases the real value of fixed money debts.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "explanation": "A is true: debtors repay loans in money of lower purchasing power. R is false: inflation reduces, not increases, the real value of debts fixed in money terms; that reduction is why creditors lose.",
+   "whyWrong": {
+    "A": "R is false.",
+    "B": "R is false.",
+    "D": "A is true."
+   },
+   "concept": "Redistributive effects of inflation",
+   "takeaway": "Inflation erodes the real value of nominal debts.",
+   "tags": [
+    "inflation effects",
+    "assertion-reason",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h01",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "From the following data (₹ crore) find GNP at market price: compensation of employees 600; operating surplus 250; mixed income of self-employed 100; net factor income from abroad −10; consumption of fixed capital 60; net indirect taxes 90.",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹1,100 crore"
+    },
+    {
+     "id": "B",
+     "text": "₹940 crore"
+    },
+    {
+     "id": "C",
+     "text": "₹1,110 crore"
+    },
+    {
+     "id": "D",
+     "text": "₹1,090 crore"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "600+250+100+60+90-10"
+   },
+   "explanation": "NDP at FC = 600 + 250 + 100 = 950. GDP at MP = 950 + 60 + 90 = 1,100. GNP at MP = 1,100 + (−10) = ₹1,090 crore. (National income = NNP at FC = 950 − 10 = 940.)",
+   "whyWrong": {
+    "A": "₹1,100 crore is GDP at market price.",
+    "B": "₹940 crore is NNP at factor cost (national income).",
+    "C": "₹1,110 crore adds NFIA as +10."
+   },
+   "concept": "Income method",
+   "formula": "GNP_MP = NDP_FC + Dep + NIT + NFIA",
+   "takeaway": "Build up from factor incomes, then add depreciation, NIT and NFIA.",
+   "tags": [
+    "income method",
+    "numerical",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "trend-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h02",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "Nominal per capita income rises by 8% in a year while the price level rises by 5%. What is the exact growth of real per capita income?",
+   "options": [
+    {
+     "id": "A",
+     "text": "3.00%"
+    },
+    {
+     "id": "B",
+     "text": "13.00%"
+    },
+    {
+     "id": "C",
+     "text": "2.86%"
+    },
+    {
+     "id": "D",
+     "text": "1.60%"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "(1.08/1.05-1)*100"
+   },
+   "explanation": "Real growth = (1 + nominal growth)/(1 + inflation) − 1 = 1.08/1.05 − 1 = 0.02857 ≈ 2.86%. The quick approximation 8 − 5 = 3% slightly overstates it.",
+   "whyWrong": {
+    "A": "3% is the approximation, not the exact figure.",
+    "B": "13% adds inflation to nominal growth.",
+    "D": "1.6% divides 8 by 5."
+   },
+   "concept": "Real versus nominal income",
+   "formula": "Real growth = (1 + g_n)/(1 + π) − 1",
+   "takeaway": "Exact real growth uses division, not subtraction.",
+   "tags": [
+    "real income",
+    "numerical",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h03",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements: (a) GDP at factor cost = GDP at market price − net indirect taxes. (b) NNP at factor cost is national income. (c) Imputed rent of owner-occupied houses is included in national income. (d) The value of services of homemakers within their own household is included in national income. Which of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a) and (b) only"
+    },
+    {
+     "id": "B",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b), (c) and (d)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "(a) Market price includes indirect taxes net of subsidies. (b) Standard definition. (c) Owner-occupied housing produces a service whose imputed rent is included. (d) False: unpaid household services of homemakers are excluded from national income.",
+   "whyWrong": {
+    "A": "(c) is also correct.",
+    "C": "(d) is false.",
+    "D": "(d) is false."
+   },
+   "concept": "Coverage of national income",
+   "takeaway": "Imputed rent: included; homemakers' unpaid services: excluded.",
+   "tags": [
+    "national income",
+    "coverage",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h04",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "assertion-reason",
+   "format": "assertion-reason",
+   "difficulty": "hard",
+   "text": "Assertion (A): A rise in the GDP deflator always means that real GDP has fallen.\nReason (R): The GDP deflator is the ratio of nominal GDP to real GDP multiplied by 100.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+    },
+    {
+     "id": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+    },
+    {
+     "id": "C",
+     "text": "(A) is true but (R) is false"
+    },
+    {
+     "id": "D",
+     "text": "(A) is false but (R) is true"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "explanation": "R is the definition of the deflator, so it is true. A is false: the deflator rises when prices rise; real GDP can rise, fall or stay unchanged at the same time (nominal GDP simply rises faster than real GDP).",
+   "whyWrong": {
+    "A": "A is false.",
+    "B": "A is false.",
+    "C": "A is false and R is true, not the reverse."
+   },
+   "concept": "GDP deflator interpretation",
+   "takeaway": "A rising deflator signals rising prices, not necessarily falling output.",
+   "tags": [
+    "gdp deflator",
+    "assertion-reason",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h05",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "match",
+   "format": "match",
+   "difficulty": "hard",
+   "text": "Match List I (type of inflation) with List II (description):\nList I\nA. Creeping inflation\nB. Galloping inflation\nC. Hyperinflation\nD. Stagflation\nList II\nI. Prices rise so fast that money loses its functions as a store of value and medium of exchange\nII. Slow, mild and steady rise in prices\nIII. High inflation together with high unemployment and stagnant output\nIV. Very rapid inflation, often in double or triple digits per year",
+   "options": [
+    {
+     "id": "A",
+     "text": "A-II, B-I, C-IV, D-III"
+    },
+    {
+     "id": "B",
+     "text": "A-II, B-IV, C-I, D-III"
+    },
+    {
+     "id": "C",
+     "text": "A-IV, B-II, C-I, D-III"
+    },
+    {
+     "id": "D",
+     "text": "A-II, B-IV, C-III, D-I"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "explanation": "Creeping: mild, slow rise. Galloping (or running): very rapid, double/triple-digit annual rates. Hyperinflation: extreme, money ceases to function properly. Stagflation: inflation with stagnation and unemployment.",
+   "whyWrong": {
+    "A": "Swaps galloping inflation and hyperinflation.",
+    "C": "Swaps creeping and galloping inflation.",
+    "D": "Swaps hyperinflation and stagflation."
+   },
+   "concept": "Types of inflation",
+   "takeaway": "Creeping < galloping < hyperinflation, by speed of price rise.",
+   "tags": [
+    "types of inflation",
+    "match",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h06",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "In a simple Keynesian economy the MPC is 0.75. The government wants national income to rise by ₹400 crore. How much additional autonomous investment is needed?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹300 crore"
+    },
+    {
+     "id": "B",
+     "text": "₹100 crore"
+    },
+    {
+     "id": "C",
+     "text": "₹1,600 crore"
+    },
+    {
+     "id": "D",
+     "text": "₹533 crore"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "check": {
+    "expr": "400*(1-0.75)"
+   },
+   "explanation": "Multiplier k = 1/(1 − 0.75) = 4. Required ΔI = ΔY/k = 400/4 = ₹100 crore.",
+   "whyWrong": {
+    "A": "₹300 crore multiplies ΔY by the MPC.",
+    "C": "₹1,600 crore multiplies ΔY by the multiplier instead of dividing.",
+    "D": "₹533 crore divides ΔY by the MPC."
+   },
+   "concept": "Working back from the multiplier",
+   "formula": "ΔI = ΔY/k = ΔY × MPS",
+   "takeaway": "Required injection = target ΔY × MPS.",
+   "tags": [
+    "multiplier",
+    "numerical",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h07",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Business cycles",
+   "type": "mcq",
+   "format": "case",
+   "difficulty": "hard",
+   "text": "Which phase of the business cycle is the economy most likely in?",
+   "passage": "For three consecutive quarters an economy shows falling industrial output, rising unemployment, unsold inventories piling up with manufacturers, declining business confidence, falling demand for bank credit and softening interest rates. Prices are rising more slowly than before.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Contraction (recession)"
+    },
+    {
+     "id": "B",
+     "text": "Peak"
+    },
+    {
+     "id": "C",
+     "text": "Recovery"
+    },
+    {
+     "id": "D",
+     "text": "Expansion"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Falling output and employment, inventory accumulation, low business confidence, weak credit demand and easing interest rates and inflation are the hallmarks of the contraction (recession) phase between the peak and the trough.",
+   "whyWrong": {
+    "B": "At the peak output is at its highest and capacity is stretched, not falling.",
+    "C": "Recovery shows rising output and employment from the trough.",
+    "D": "Expansion shows rising output, employment and credit demand."
+   },
+   "concept": "Identifying cycle phases",
+   "takeaway": "Falling output + rising unemployment + piling inventories ⇒ contraction.",
+   "tags": [
+    "business cycle",
+    "case",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "trend-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h08",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "The GDP deflator rises from 125 in one year to 135 in the next. What is the inflation rate measured by the deflator?",
+   "options": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "7.41%"
+    },
+    {
+     "id": "C",
+     "text": "35%"
+    },
+    {
+     "id": "D",
+     "text": "8%"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "check": {
+    "expr": "(135-125)/125*100"
+   },
+   "explanation": "Inflation measured by the GDP deflator is the percentage change in the deflator over its previous value: (135 − 125)/125 × 100 = 10/125 × 100 = 8%.",
+   "whyWrong": {
+    "A": "10% is the change in index points.",
+    "B": "7.41% divides by the new value (10/135).",
+    "C": "35% is the rise relative to the original base of 100."
+   },
+   "concept": "Inflation from the deflator",
+   "formula": "π = (D₁ − D₀)/D₀ × 100",
+   "takeaway": "Inflation is the percentage change of the index, not the point change.",
+   "tags": [
+    "gdp deflator",
+    "inflation",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h09",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "Inflation and deflation",
+   "type": "mcq",
+   "format": "statement",
+   "difficulty": "hard",
+   "text": "Consider the following statements: (a) The original Phillips curve related wage inflation to unemployment using UK data. (b) The stagflation of the 1970s cast doubt on a stable inflation–unemployment trade-off. (c) According to Friedman's natural-rate hypothesis, the long-run Phillips curve is vertical. (d) The Phillips curve implies that inflation and unemployment rise together. Which of the above are correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "(a), (b) and (c) only"
+    },
+    {
+     "id": "B",
+     "text": "(a) and (c) only"
+    },
+    {
+     "id": "C",
+     "text": "(b), (c) and (d) only"
+    },
+    {
+     "id": "D",
+     "text": "(a), (b), (c) and (d)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "(a) Phillips (1958) used UK data on wage changes and unemployment. (b) Simultaneous high inflation and unemployment in the 1970s contradicted a stable trade-off. (c) Friedman (and Phelps) argued that in the long run unemployment returns to its natural rate whatever the inflation rate, so the long-run curve is vertical. (d) is false: the curve shows an inverse relationship.",
+   "whyWrong": {
+    "B": "(b) is also correct.",
+    "C": "(d) is false.",
+    "D": "(d) is false."
+   },
+   "concept": "Phillips curve debate",
+   "takeaway": "Short-run trade-off; long-run Phillips curve vertical (Friedman).",
+   "tags": [
+    "phillips curve",
+    "natural rate",
+    "supplementary"
+   ],
+   "source": {
+    "type": "ai-generated",
+    "authoring": "concept-based",
+    "label": "AI-generated practice question",
+    "author": "Claude (AI)",
+    "createdOn": "2026-12-07"
+   },
+   "verification": "unreviewed"
+  },
+  {
+   "id": "c08-u03-c05-t01-h10",
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "unitId": "ugc-p2-008-u03",
+   "chapterId": "ugc-p2-008-u03-c05",
+   "topicId": "ugc-p2-008-u03-c05-t01",
+   "subtopic": "National income concepts",
+   "type": "mcq",
+   "format": "numerical",
+   "difficulty": "hard",
+   "text": "A farmer sells wheat worth ₹100 to a miller (no inputs purchased). The miller sells flour worth ₹160 to a baker, who sells bread worth ₹250 to consumers. What is the total value added (contribution to GDP)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "₹510"
+    },
+    {
+     "id": "B",
+     "text": "₹160"
+    },
+    {
+     "id": "C",
+     "text": "₹250"
+    },
+    {
+     "id": "D",
+     "text": "₹410"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "check": {
+    "expr": "100+(160-100)+(250-160)"
+   },
+   "explanation": "Value added: farmer 100; miller 160 − 100 = 60; baker 250 − 160 = 90. Total = 100 + 60 + 90 = ₹250, equal to the value of the final good (bread).",
+   "whyWrong": {
+    "A": "₹510 adds all sales and double-counts intermediate goods.",
+    "B": "₹160 is the value of flour, an intermediate good.",
+    "D": "₹410 adds the flour and bread values, double-counting."
+   },
+   "concept": "Value-added method",
+   "formula": "Value added = Output − intermediate consumption",
+   "takeaway": "Sum of value added = value of final output.",
+   "tags": [
+    "value added",
+    "numerical",
+    "supplementary"
    ],
    "source": {
     "type": "ai-generated",

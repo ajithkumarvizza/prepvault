@@ -88,7 +88,10 @@
    "difficulty": "easy",
    "explanation": "The basic purpose of government regulation is to protect the public (consumers, workers, society) from harmful consequences of business behaviour such as monopoly, unfair trade practices and pollution. Guaranteeing every firm's success or merely warning consumers are not its basic aim, and social responsibility is a narrower outcome of that protective goal.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t03",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q002",
@@ -142,7 +145,10 @@
    "difficulty": "easy",
    "explanation": "Diversion of large tracts of agricultural land to Special Economic Zones is a widely criticised drawback of SEZs, not an advantage. Better infrastructure and attracting foreign investment are among the intended benefits of SEZs.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t03",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q003",
@@ -195,8 +201,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "Under the Consumer Protection Act, 1986, a 'service' means a service availed for consideration; services rendered free of charge are excluded, so a person receiving free service is not a 'consumer' and the forum cannot entertain the complaint. Defective goods within the limitation period of two years, misleading advertisements and tie-in sales (unfair/restrictive trade practices) are all covered.",
-   "unitId": "ugc-p2-008-u09",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t03",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q004",
@@ -250,7 +259,10 @@
    "difficulty": "easy",
    "explanation": "The WTO's central mechanism is promoting free (liberalised) trade through reduction of tariff and non-tariff barriers under negotiated multilateral agreements, which drives globalisation. Budgetary subsidies, shipping costs and portfolio investment flows are not the WTO's core procedures.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c03-t03",
+   "chapterId": "ugc-p2-008-u01-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q005",
@@ -305,7 +317,10 @@
    "explanation": "Disinvestment began with the Chandrashekhar Government's policy in 1991-92 (III = a); the Rangarajan Committee reported in 1993 (IV = b); the Disinvestment Commission was set up in 1996 (II = d); and public enterprises were classified into strategic and non-strategic in 1999 (I = c). Reading the codes against I, II, III, IV gives (c), (d), (a), (b), i.e. option A.",
    "unitId": "ugc-p2-008-u01",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Codes are headed I II III IV (List-II) and list the matching List-I items."
+   "reviewNotes": "Codes are headed I II III IV (List-II) and list the matching List-I items.",
+   "topicId": "ugc-p2-008-u01-c01-t02",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q006",
@@ -359,7 +374,10 @@
    "difficulty": "easy",
    "explanation": "Under Section 48 of the Indian Partnership Act and piecemeal distribution practice, cash realised is applied first to realisation (dissolution) expenses, then to outside creditors, then to partners' loans, and finally to partners' capital and current account balances. This gives (c), (d), (a), (b).",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c01-t03",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q007",
@@ -413,7 +431,10 @@
    "difficulty": "easy",
    "explanation": "Revenue from a sale is recognised when significant risks and rewards of ownership have passed to the buyer, the price is determinable (agreed), and it is reasonably certain that consideration will be collected (AS 9). All three conditions apply, so the answer is 'All of the above'.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c01-t01",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q008",
@@ -525,7 +546,10 @@
    "difficulty": "medium",
    "explanation": "Debenture interest is a charge against profit (a finance cost payable whether or not profits are earned), not an appropriation of profit. Dividends on ordinary and preference shares are appropriations; the key treats corporate tax as appropriated from profit in the traditional P&L appropriation format.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c01-t01",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q010",
@@ -636,7 +660,10 @@
    "difficulty": "medium",
    "explanation": "Marshallian cardinal utility analysis assumes rational consumers, cardinally measurable utility, independent (additive) utilities and constant marginal utility of money. Diminishing marginal utility of money is therefore not one of its assumptions.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c02-t03",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q012",
@@ -690,7 +717,10 @@
    "difficulty": "easy",
    "explanation": "Indifference curves slope downward, are convex to the origin and never intersect, but they need not be parallel to one another. Hence (C) is not a property.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c02-t04",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q013",
@@ -745,7 +775,10 @@
    "explanation": "A leftward (upward) movement along the demand curve is a contraction of demand (i-b); a rightward shift is an increase in demand (ii-a); demand for several goods to satisfy one want is joint demand (iii-d); and the response of demand to another good's price is cross demand (iv-c). Read under (i)-(iv) this gives (b), (a), (d), (c).",
    "unitId": "ugc-p2-008-u03",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Codes are headed (i)-(iv) (List-II) and list the matching List-I letters."
+   "reviewNotes": "Codes are headed (i)-(iv) (List-II) and list the matching List-I letters.",
+   "topicId": "ugc-p2-008-u03-c02-t01",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q014",
@@ -799,7 +832,10 @@
    "difficulty": "medium",
    "explanation": "Stage II of the law of variable proportions runs from the point where AP is maximum (AP = MP) to the point where MP of the variable input becomes zero (total product maximum). At that point AP is still positive; beyond it MP is negative (Stage III).",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c03-t01",
+   "chapterId": "ugc-p2-008-u03-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q015",
@@ -853,7 +889,10 @@
    "difficulty": "medium",
    "explanation": "Profit is maximised where MR = MC. MR = dTR/dQ = 480 – 16Q and MC = dTC/dQ = 16Q, so 480 = 32Q and Q = 15. The second-order condition holds since the slope of MR (–16) is less than that of MC (+16).",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c04-t01",
+   "chapterId": "ugc-p2-008-u03-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q016",
@@ -907,7 +946,10 @@
    "difficulty": "easy",
    "explanation": "The standard error of the sample mean is σ/√n = 30/√36 = 30/6 = 5.0.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c04-t01",
+   "chapterId": "ugc-p2-008-u05-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q017",
@@ -962,7 +1004,10 @@
    "explanation": "P = C(4,2) × C(7,4) / C(11,6) = 6 × 35 / 462 = 210/462 ≈ 0.4545, which rounds to 0.455 rather than 0.456. On that basis the official key treats none of the listed values as exact and gives (D).",
    "unitId": "ugc-p2-008-u05",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "The computed probability 0.4545 is very close to option (A) 0.456; the official answer (D) relies on the rounding difference, so (A) may also be argued."
+   "keyConcern": "The computed probability 0.4545 is very close to option (A) 0.456; the official answer (D) relies on the rounding difference, so (A) may also be argued.",
+   "topicId": "ugc-p2-008-u05-c02-t01",
+   "chapterId": "ugc-p2-008-u05-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q018",
@@ -1017,7 +1062,10 @@
    "explanation": "Mean square between columns = 100/3 = 33.33; mean square for the other (error) source = 24/16 = 1.5. F = 33.33/1.5 ≈ 22.2.",
    "unitId": "ugc-p2-008-u05",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser merged the ANOVA table into Q19 and lost Q18's options; fixed from PDF."
+   "reviewNotes": "Parser merged the ANOVA table into Q19 and lost Q18's options; fixed from PDF.",
+   "topicId": "ugc-p2-008-u05-c04-t02",
+   "chapterId": "ugc-p2-008-u05-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q019",
@@ -1072,7 +1120,10 @@
    "explanation": "The power of a test is the probability of correctly rejecting a false null hypothesis, i.e. 1 – β = 1 – 0.10 = 0.90. Alpha is the Type I error level and does not enter the power calculation here.",
    "unitId": "ugc-p2-008-u05",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser text for this question was the Q18 table; fixed from PDF."
+   "reviewNotes": "Parser text for this question was the Q18 table; fixed from PDF.",
+   "topicId": "ugc-p2-008-u05-c04-t02",
+   "chapterId": "ugc-p2-008-u05-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q020",
@@ -1127,7 +1178,10 @@
    "explanation": "The official key is (C): (i), (ii) and (iii). A DSS is used mainly by middle (and senior) managers and relies on analytical/mathematical models and data to support decisions. Textbooks, however, describe DSS as supporting semi-structured and unstructured problems, which makes statement (ii) doubtful.",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "Standard MIS texts say DSS supports semi-structured/unstructured problems (structured problems are handled by TPS/MIS), so (ii) appears false and (B) '(i) and (iii)' would be the better answer; official key is (C)."
+   "keyConcern": "Standard MIS texts say DSS supports semi-structured/unstructured problems (structured problems are handled by TPS/MIS), so (ii) appears false and (B) '(i) and (iii)' would be the better answer; official key is (C).",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q021",
@@ -1181,7 +1235,10 @@
    "difficulty": "easy",
    "explanation": "Strategy must be adapted as the environment changes, so (A) is correct; and competitive organisations do develop strategies that create customer value, so (R) is also correct. The codes here only ask about correctness, so (B) applies.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q022",
@@ -1235,7 +1292,10 @@
    "difficulty": "easy",
    "explanation": "Proactive planning anticipates future contingencies and prepares alternatives in advance. Merely reacting to external events after they occur describes reactive planning, so (C) is not true of proactive planning.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q023",
@@ -1289,7 +1349,10 @@
    "difficulty": "easy",
    "explanation": "Non-programmed decisions deal with novel, unstructured problems for which no standing procedures exist, and are usually made by top management under conditions of uncertainty and risk. High certainty characterises programmed (routine) decisions, so (C) is not a characteristic.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q024",
@@ -1343,7 +1406,10 @@
    "difficulty": "easy",
    "explanation": "Keeping the employer's trade secrets confidential is ethical conduct. Insider trading and padding expense accounts are dishonest, and harshly disparaging competitors is unprofessional.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t06",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q025",
@@ -1397,7 +1463,10 @@
    "difficulty": "easy",
    "explanation": "In Blake and Mouton's Managerial Grid, the 9,9 'team management' style, with high concern for both people and production, is presented as the most effective leadership style.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t05",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q026",
@@ -1451,7 +1520,10 @@
    "difficulty": "medium",
    "explanation": "The marketing concept starts from customer needs and wants. Benefit segmentation groups buyers by the benefits they seek from a product, directly reflecting those needs, whereas income, social class and family size are descriptive demographic/socio-economic bases.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c01-t03",
+   "chapterId": "ugc-p2-008-u08-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q027",
@@ -1505,7 +1577,10 @@
    "difficulty": "medium",
    "explanation": "Test marketing is costly and time-consuming and may reveal plans to competitors, so firms often skip it (e.g. for simple line extensions or when confidence is high). Idea screening, business analysis and product testing are essential stages.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c02-t02",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q028",
@@ -1559,7 +1634,10 @@
    "difficulty": "medium",
    "explanation": "Perceived-value pricing sets price according to the value buyers perceive, which is built through the product's positioning and the other marketing-mix elements (Kotler). Cost-plus and going-rate pricing are based on costs and competitors rather than customer perception of the positioned offer.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q029",
@@ -1613,7 +1691,10 @@
    "difficulty": "easy",
    "explanation": "Retailers must first define their target market; decisions on product assortment, service level, store atmosphere, price and location all follow from it. Kotler describes the target market decision as the most important retail marketing decision.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c03-t02",
+   "chapterId": "ugc-p2-008-u08-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q030",
@@ -1667,7 +1748,10 @@
    "difficulty": "medium",
    "explanation": "Wholesalers deal with a limited number of business customers (retailers and institutions) and rely mainly on their sales force, so personal selling is their principal promotion tool. Advertising and public relations are used far less.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c03-t01",
+   "chapterId": "ugc-p2-008-u08-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q031",
@@ -1721,7 +1805,10 @@
    "difficulty": "easy",
    "explanation": "IRR, Profitability Index and NPV all discount future cash flows and so are discounted cash flow techniques. The (traditional) payback period ignores the time value of money and is a non-discounted method.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c02-t02",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q032",
@@ -1775,7 +1862,10 @@
    "difficulty": "medium",
    "explanation": "At the EBIT–EPS indifference point both plans give the same EPS. Above it, the fixed interest burden of debt is more than covered and financial leverage magnifies EPS, so debt financing gives higher EPS than equity financing.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c02-t01",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q033",
@@ -1830,7 +1920,10 @@
    "explanation": "MM's dividend irrelevance theory assumes perfect capital markets with no taxes, no flotation/transaction costs, and a fixed investment policy independent of dividends. It holds that dividend policy does not affect the firm's value or cost of equity, so (B) is not an assumption.",
    "unitId": "ugc-p2-008-u04",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Parser lost this question's stem and options and shifted them into Q34; fixed from PDF."
+   "reviewNotes": "Parser lost this question's stem and options and shifted them into Q34; fixed from PDF.",
+   "topicId": "ugc-p2-008-u04-c02-t03",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q034",
@@ -1885,7 +1978,10 @@
    "explanation": "The discount rate at which NPV is zero is the IRR (a-iii); a constant overall cost of capital regardless of leverage is the Net Operating Income approach (b-iv); studying fixed costs, variable costs, volume and profit is CVP analysis (c-ii); and the minimum EBIT to cover fixed financial charges is the financial break-even point (d-i).",
    "unitId": "ugc-p2-008-u04",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Codes are headed (a)-(d) (List-II) and list the matching List-I numerals. Parser had shifted Q33's text into this entry; fixed from PDF."
+   "reviewNotes": "Codes are headed (a)-(d) (List-II) and list the matching List-I numerals. Parser had shifted Q33's text into this entry; fixed from PDF.",
+   "topicId": "ugc-p2-008-u04-c02-t01",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q035",
@@ -1940,7 +2036,10 @@
    "explanation": "Working capital management centres on the operating cycle (conversion of cash into inventory, receivables and back into cash), so (A) is true; and the operating cycle concept is indeed used to estimate the cash needed for operating expenses of a going concern, so (R) is also true. Of the codes printed, only (A) states that both are true.",
    "unitId": "ugc-p2-008-u04",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "The printed options omit the usual 'R is the correct explanation' code; option (A) wording is reproduced as printed."
+   "reviewNotes": "The printed options omit the usual 'R is the correct explanation' code; option (A) wording is reproduced as printed.",
+   "topicId": "ugc-p2-008-u04-c03-t01",
+   "chapterId": "ugc-p2-008-u04-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q036",
@@ -1994,7 +2093,10 @@
    "difficulty": "easy",
    "explanation": "Job analysis is the systematic study of a job to determine its tasks, duties, responsibilities and the skills required, producing the job description and job specification. Job evaluation rates the relative worth of jobs, while enrichment and enlargement are job design techniques.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t01",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q037",
@@ -2048,7 +2150,10 @@
    "difficulty": "easy",
    "explanation": "Simple ranking orders employees from best to worst (1-b); paired comparison compares each employee with every other (2-d); 360-degree appraisal uses evaluations by superiors, peers and subordinates (3-a); and graphic rating scales give standardised quantitative ratings (4-c).",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t05",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q038",
@@ -2102,7 +2207,10 @@
    "difficulty": "easy",
    "explanation": "In the critical incidents method the appraiser records notable examples of an employee's good or poor behaviour in key events during the appraisal period and uses them for evaluation.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t05",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q039",
@@ -2157,7 +2265,10 @@
    "explanation": "The official key is (D) 'It is an integrated system'. HRD is described in the literature as a planned, proactive, integrated system of interrelated sub-systems that develops the whole organisation, which makes 'It is a reactive function' the statement that is incorrect.",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "HRD is standardly characterised as a proactive (not reactive) function and as an integrated system, so (A) appears to be the incorrect statement; the official key (D) looks doubtful."
+   "keyConcern": "HRD is standardly characterised as a proactive (not reactive) function and as an integrated system, so (A) appears to be the incorrect statement; the official key (D) looks doubtful.",
+   "topicId": "ugc-p2-008-u06-c02-t03",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q040",
@@ -2211,7 +2322,10 @@
    "difficulty": "easy",
    "explanation": "Vestibule training is conducted in a separate area set up to replicate the actual work environment with the same equipment and machines, so trainees learn without disrupting production.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t03",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q041",
@@ -2265,7 +2379,10 @@
    "difficulty": "medium",
    "explanation": "Banks measure market risk in their trading book using Value at Risk (VaR), which estimates the maximum loss over a given horizon at a given confidence level; RBI guidelines and Basel norms use VaR-based measures for trading risk.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c02-t02",
+   "chapterId": "ugc-p2-008-u07-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q042",
@@ -2319,7 +2436,10 @@
    "difficulty": "easy",
    "explanation": "The Kisan Credit Card scheme (1998), designed by NABARD on the recommendation of the R.V. Gupta Committee, provides timely and adequate short-term credit to farmers. RIDF finances rural infrastructure, and the Co-operative Development Fund strengthens co-operative institutions.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c03-t03",
+   "chapterId": "ugc-p2-008-u07-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q043",
@@ -2373,7 +2493,10 @@
    "difficulty": "medium",
    "explanation": "National Electronic Clearing Service (NECS), introduced by RBI in 2008 for centralised bulk electronic transactions, was the most recent of the listed initiatives at the time; RTGS (2004), NEFT (2005) and internet banking were older.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c04-t01",
+   "chapterId": "ugc-p2-008-u07-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q044",
@@ -2428,7 +2551,10 @@
    "explanation": "The official key gives (i), (ii) and (iv). IDBI's fee-based services include loan/credit syndication, corporate trustee (debenture trusteeship) services and foreign (forex and related) services, in addition to merchant banking.",
    "unitId": "ugc-p2-008-u07",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Answer depends on how IDBI described its fee-based services at the time; accepted on the basis of the official key."
+   "reviewNotes": "Answer depends on how IDBI described its fee-based services at the time; accepted on the basis of the official key.",
+   "topicId": "ugc-p2-008-u07-c03-t03",
+   "chapterId": "ugc-p2-008-u07-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q045",
@@ -2483,7 +2609,10 @@
    "explanation": "The official key gives (iii), (i), (iv) and (ii). SIDBI's assistance began mainly as indirect refinance to primary lending institutions, followed by bills (re)discounting, resource support to state-level institutions and then direct project finance, so the key's order reflects how its assistance channels are usually listed.",
    "unitId": "ugc-p2-008-u07",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "The stem does not say what the 'sequence' is based on (chronology or volume of assistance), so the basis of the keyed order (C) is unclear."
+   "keyConcern": "The stem does not say what the 'sequence' is based on (chronology or volume of assistance), so the basis of the keyed order (C) is unclear.",
+   "topicId": "ugc-p2-008-u07-c03-t03",
+   "chapterId": "ugc-p2-008-u07-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q046",
@@ -2537,7 +2666,10 @@
    "difficulty": "medium",
    "explanation": "India's balance-of-payments difficulties arose from large trade deficits, volatile NRI deposits and creditor confidence, and reduced concessional aid. An increase in the invisibles surplus actually eases BOP pressure, so it cannot be a cause.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t05",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q047",
@@ -2591,7 +2723,10 @@
    "difficulty": "medium",
    "explanation": "An anti-dumping petition is first screened, unsubstantiated applications are rejected, and only then is an investigation formally initiated. The exporters are given an opportunity to modify their practices (price undertakings) before provisional findings, and the process ends with final findings and measures, giving (ii), (iii), (i), (vi), (iv), (v).",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c03-t03",
+   "chapterId": "ugc-p2-008-u01-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q048",
@@ -2645,7 +2780,10 @@
    "difficulty": "easy",
    "explanation": "The Most-Favoured-Nation principle (GATT Article I) requires that any advantage, favour or privilege granted by a WTO member to one country be extended immediately and unconditionally to all other members.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c03-t03",
+   "chapterId": "ugc-p2-008-u01-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q049",
@@ -2698,8 +2836,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "Robert Triffin pointed out that under Bretton Woods the US had to run deficits to supply dollar reserves to the world, which would eventually undermine confidence in the dollar's gold convertibility. This dilemma contributed to the collapse of the Bretton Woods system in 1971-73.",
-   "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c04-t01",
+   "chapterId": "ugc-p2-008-u04-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2013-06r-p2-008-q050",
@@ -2752,8 +2893,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "The Law of One Price holds that identical goods sell for the same price across countries (in a common currency) when there are no transport costs, tariffs or other trade barriers. Restriction on the movement of goods contradicts it, so only (ii) and (iii) are assumptions.",
-   "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c04-t02",
+   "chapterId": "ugc-p2-008-u04-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   }
  ],
  "answerKey": {

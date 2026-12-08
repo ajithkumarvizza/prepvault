@@ -132,7 +132,7 @@
   {
    "id": "ugc-2013-06r-p2-008",
    "path": "data/pyq/ugc/ugc-2013-06r-p2-008.json",
-   "hash": "f98122b653a2",
+   "hash": "3d18a504df64",
    "questions": 50,
    "verified": 50,
    "keyed": 50
@@ -172,7 +172,7 @@
   {
    "id": "ugc-2013-12-p2-008",
    "path": "data/pyq/ugc/ugc-2013-12-p2-008.json",
-   "hash": "4198401ddb79",
+   "hash": "de24f8ec6c55",
    "questions": 50,
    "verified": 50,
    "keyed": 50
@@ -196,7 +196,7 @@
   {
    "id": "ugc-2014-06-p2-008",
    "path": "data/pyq/ugc/ugc-2014-06-p2-008.json",
-   "hash": "9965f77fc55f",
+   "hash": "4b330191bba1",
    "questions": 50,
    "verified": 50,
    "keyed": 50

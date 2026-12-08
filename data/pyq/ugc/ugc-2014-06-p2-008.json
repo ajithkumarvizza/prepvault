@@ -88,7 +88,10 @@
    "difficulty": "easy",
    "explanation": "Electricity supply is part of a country's infrastructure, which is a component of the economic environment of business. An acute power shortage therefore reflects a problem in the economic environment rather than demographic, political-legal or socio-cultural factors.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t01",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q002",
@@ -142,7 +145,10 @@
    "difficulty": "medium",
    "explanation": "Economic liberalisation opened markets and increased competition; outsourcing is closely linked with IT-enabled services; corporate frauds are investigated by the Serious Fraud Investigation Office (SFIO); and second-generation reforms aim at macro-economic stability. This gives (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii).",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t02",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q003",
@@ -195,9 +201,12 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "The official key treats (A) as true: consumer fora under the Consumer Protection Act, 1986 were not given contempt powers (they could only penalise non-compliance with their orders under Section 27). Professional services such as medical services are covered by the Act (IMA v. V.P. Shantha), and consumer courts can order corrective advertisement to neutralise misleading advertising, so (B) and (C) are false.",
-   "unitId": "ugc-p2-008-u09",
+   "unitId": "ugc-p2-008-u01",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "'confess his quit' is printed as such (presumably 'guilt')."
+   "reviewNotes": "'confess his quit' is printed as such (presumably 'guilt').",
+   "topicId": "ugc-p2-008-u01-c01-t03",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q004",
@@ -251,7 +260,10 @@
    "difficulty": "medium",
    "explanation": "The Bureau of Indian Standards certifies the quality of manufactured products; the Consumer Education and Research Centre (CERC) does comparative product testing; the Commission for Agricultural Costs and Prices recommends minimum support prices; and the Press Council of India regulates print media. Hence (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i).",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t03",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q005",
@@ -305,7 +317,10 @@
    "difficulty": "easy",
    "explanation": "The New Industrial Policy of 1991 expanded the private sector, redefined the role of the public sector and pruned reservations, while deliberately exposing Indian industry to greater foreign competition through liberalised imports and foreign investment. 'Limited exposure to foreign competition' is therefore not one of its features.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t02",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q006",
@@ -360,7 +375,10 @@
    "explanation": "Twelve equal drawings made around the middle of each month remain outstanding, on average, for half the year: the first for about 11½ months and the last for about ½ month, averaging 6 months. Interest on total drawings of ₹ 6,000 is therefore charged for 6 months.",
    "unitId": "ugc-p2-008-u02",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "The rupee sign is printed with a font that extracts as a backtick; shown as ₹."
+   "reviewNotes": "The rupee sign is printed with a font that extracts as a backtick; shown as ₹.",
+   "topicId": "ugc-p2-008-u02-c01-t02",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q007",
@@ -414,7 +432,10 @@
    "difficulty": "easy",
    "explanation": "Expenditure that extends an asset's useful life, improves the quality of its output or reduces its operating costs beyond the originally estimated level yields benefits over future periods. It is therefore capitalised as capital expenditure rather than charged to revenue.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c01-t01",
+   "chapterId": "ugc-p2-008-u02-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q008",
@@ -582,7 +603,10 @@
    "difficulty": "medium",
    "explanation": "Issuing equity shares raises equity and reduces the ratio; collecting from debtors only changes one current asset into another, so there is no change; redeeming debentures cuts long-term debt and reduces the ratio; buying goods on credit raises current liabilities, not long-term debt, so there is no change. That gives (a)-2, (b)-3, (c)-4, (d)-1.",
    "unitId": "ugc-p2-008-u02",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c04-t01",
+   "chapterId": "ugc-p2-008-u02-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q011",
@@ -636,7 +660,10 @@
    "difficulty": "medium",
    "explanation": "Business (managerial) economics studies firm behaviour, applies economic tools to business problems and integrates economic theory with business practice for decision-making. The theory of distribution (rent, wages, interest and profit) belongs to macro and general economic theory, not to the core of business economics.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c01-t01",
+   "chapterId": "ugc-p2-008-u03-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q012",
@@ -690,7 +717,10 @@
    "difficulty": "easy",
    "explanation": "At the point of satiety, total utility is at its maximum. The next unit adds nothing to total utility, so marginal utility is zero; beyond that point it becomes negative.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c02-t03",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q013",
@@ -744,7 +774,10 @@
    "difficulty": "medium",
    "explanation": "A demand curve shaped as a rectangular hyperbola (P × Q = constant) has unit price elasticity at every point. Its slope changes along the curve, so it has unequal slopes but equal point elasticities.",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c02-t02",
+   "chapterId": "ugc-p2-008-u03-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q014",
@@ -798,7 +831,10 @@
    "difficulty": "medium",
    "explanation": "A perfectly competitive firm is a price-taker because price is set by industry demand and supply, so (A) is true. The firm does decide only its level of output, but that is a consequence of the market structure, not the reason it is a price-taker, so the official key holds that (R) does not explain (A).",
    "unitId": "ugc-p2-008-u03",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u03-c04-t01",
+   "chapterId": "ugc-p2-008-u03-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q015",
@@ -852,7 +888,10 @@
    "difficulty": "medium",
    "explanation": "Skimming pricing suits a market with price-inelastic demand (b). Differential pricing suits a market with segments of differing price elasticities (c). Penetration pricing suits a highly price-elastic market (a). Reading under I, II, III gives (b), (c), (a).",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c02-t03",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q016",
@@ -906,7 +945,10 @@
    "difficulty": "easy",
    "explanation": "Inferential statistics uses sample data to make estimates, predictions and decisions about a population. Descriptive statistics only summarises the data at hand.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c04-t01",
+   "chapterId": "ugc-p2-008-u05-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q017",
@@ -960,7 +1002,10 @@
    "difficulty": "easy",
    "explanation": "Alpha is the probability of a Type-I error. When a Type-I error is very costly and a Type-II error is cheap, the smallest significance level among the choices, 0.01, should be used.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c04-t02",
+   "chapterId": "ugc-p2-008-u05-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q018",
@@ -1014,7 +1059,10 @@
    "difficulty": "easy",
    "explanation": "If the dependent variable rises as the independent variable rises, the relationship is positive. The coefficient of correlation then lies between 0 and +1.",
    "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c01-t04",
+   "chapterId": "ugc-p2-008-u05-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q019",
@@ -1069,7 +1117,10 @@
    "explanation": "A statistical (linear) association between two variables does not necessarily mean that one depends on the other: correlation does not establish causation. The official key accepts (R), that an observed causal-looking relationship need not reflect a sound theoretical relationship, as true and as the explanation of (A).",
    "unitId": "ugc-p2-008-u05",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "Option (A) printed as 'Both (A) and (R) are true and (R) is the correct explanation.'"
+   "reviewNotes": "Option (A) printed as 'Both (A) and (R) are true and (R) is the correct explanation.'",
+   "topicId": "ugc-p2-008-u05-c01-t04",
+   "chapterId": "ugc-p2-008-u05-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q020",
@@ -1122,8 +1173,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "medium",
    "explanation": "A Decision Support System is used interactively by managers, so its user interface (dialogue management) is a critical design element and (A) is correct. DSS are internal tools used by managers and decision-makers, not frequently by outside customers, so (R) is wrong.",
-   "unitId": "ugc-p2-008-u05",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t01",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q021",
@@ -1177,7 +1231,10 @@
    "difficulty": "medium",
    "explanation": "A matrix organisation is relatively permanent, distributes authority between project and functional managers, and requires project heads to share resources with functional heads. Its dual reporting lines are designed to speed up lateral information processing, so 'slow information processing' is not true of it.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t02",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q022",
@@ -1232,7 +1289,10 @@
    "explanation": "Hersey and Blanchard's situational leadership model has four styles matched to follower readiness: Telling (S1), Selling (S2), Participating (S3) and Delegating (S4). These are items 1, 3, 5 and 6.",
    "unitId": "ugc-p2-008-u06",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "'Blauchard' is the printed spelling (Blanchard)."
+   "reviewNotes": "'Blauchard' is the printed spelling (Blanchard).",
+   "topicId": "ugc-p2-008-u06-c01-t05",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q023",
@@ -1286,7 +1346,10 @@
    "difficulty": "easy",
    "explanation": "Classical theorists such as Fayol and Weber relied on hierarchy and formal authority to coordinate activities, so (A) is correct. They treated the organisation as a closed system; the open-system view came later with systems theory, so (R) is incorrect.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t02",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q024",
@@ -1340,7 +1403,10 @@
    "difficulty": "easy",
    "explanation": "Clayton Alderfer reorganised Maslow's five needs into three groups: Existence, Relatedness and Growth (ERG theory).",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t04",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q025",
@@ -1394,7 +1460,10 @@
    "difficulty": "easy",
    "explanation": "Under Taylor's differential piece-rate system, two piece rates are set. Workers who reach or exceed the standard output are paid at the higher rate, and those below standard are paid at the lower rate.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t04",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q026",
@@ -1447,8 +1516,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "easy",
    "explanation": "In the marketing research process, collecting the data, especially field work through surveys and interviews, is usually the most expensive stage and the one most prone to error.",
-   "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u05",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u05-c03-t01",
+   "chapterId": "ugc-p2-008-u05-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q027",
@@ -1502,7 +1574,10 @@
    "difficulty": "easy",
    "explanation": "In Rogers' diffusion-of-innovation categories, the first 2.5% of people to adopt a new product are called innovators. They are followed by early adopters, the early majority, the late majority and laggards.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c02-t02",
+   "chapterId": "ugc-p2-008-u08-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q028",
@@ -1556,7 +1631,10 @@
    "difficulty": "easy",
    "explanation": "The 'wheel of retailing' hypothesis explains how new retailers emerge. They enter as low-cost, low-price, low-service formats, then trade up over time, which leaves room for newer low-cost entrants.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c03-t02",
+   "chapterId": "ugc-p2-008-u08-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q029",
@@ -1611,7 +1689,10 @@
    "explanation": "The official key gives 'restrictive' distribution: car and motorcycle makers restrict their products to a limited number of authorised dealers rather than distributing them through every possible outlet. In standard terminology this limited-dealer arrangement is usually described as exclusive (or selective) distribution.",
    "unitId": "ugc-p2-008-u08",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "Standard texts (e.g. Kotler) cite automobile dealerships as the typical example of exclusive distribution (or selective distribution for some products); 'restrictive' is not a standard intensity-of-distribution category. Option (C) looks better supported than the official (D)."
+   "keyConcern": "Standard texts (e.g. Kotler) cite automobile dealerships as the typical example of exclusive distribution (or selective distribution for some products); 'restrictive' is not a standard intensity-of-distribution category. Option (C) looks better supported than the official (D).",
+   "topicId": "ugc-p2-008-u08-c03-t02",
+   "chapterId": "ugc-p2-008-u08-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q030",
@@ -1665,7 +1746,10 @@
    "difficulty": "easy",
    "explanation": "The objective-and-task method builds the advertising budget by setting specific objectives, identifying the tasks needed to achieve them and costing those tasks. That makes it the most logical and scientific of the methods listed.",
    "unitId": "ugc-p2-008-u08",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u08-c03-t01",
+   "chapterId": "ugc-p2-008-u08-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q031",
@@ -1719,7 +1803,10 @@
    "difficulty": "medium",
    "explanation": "The weighted average cost of capital is the minimum return a project must earn, so it is used as the hurdle (cut-off) rate in capital budgeting. Projects that earn more than the WACC, financed in the target proportions, raise shareholder wealth and the market price of the stock, so both statements are true.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c01-t03",
+   "chapterId": "ugc-p2-008-u04-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q032",
@@ -1773,7 +1860,10 @@
    "difficulty": "medium",
    "explanation": "DOL can be measured as sales ÷ (sales − break-even sales), which is the reciprocal of the margin of safety ratio. Here DOL = 6000 ÷ (6000 − 4000) = 3.00.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c02-t01",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q033",
@@ -1828,7 +1918,10 @@
    "explanation": "Mutually exclusive projects can be ranked differently by NPV, IRR and PI, so (A) is true. Differences in investment scale, cash-flow pattern and project life create the possibility of conflict. In the official key's view they are necessary but not sufficient, because a conflict also depends on the discount rate relative to the crossover (Fisher) rate and on the reinvestment-rate assumptions.",
    "unitId": "ugc-p2-008-u04",
    "explanationSource": "ai-drafted-official-key",
-   "keyConcern": "Standard texts attribute NPV–IRR–PI ranking conflicts precisely to differences in scale, timing of cash flows and project life (along with the reinvestment-rate assumption), which would support (D); the official choice (B) rests on the view that these differences are necessary but not sufficient for a conflict."
+   "keyConcern": "Standard texts attribute NPV–IRR–PI ranking conflicts precisely to differences in scale, timing of cash flows and project life (along with the reinvestment-rate assumption), which would support (D); the official choice (B) rests on the view that these differences are necessary but not sufficient for a conflict.",
+   "topicId": "ugc-p2-008-u04-c02-t02",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q034",
@@ -1882,7 +1975,10 @@
    "difficulty": "medium",
    "explanation": "Walter's model assumes all financing is by retained earnings, constant business risk (constant r and k), an infinite life of the firm and constant EPS and DPS. A statement that EPS and DPS keep changing contradicts its assumptions.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c02-t03",
+   "chapterId": "ugc-p2-008-u04-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q035",
@@ -1936,7 +2032,10 @@
    "difficulty": "medium",
    "explanation": "Net working capital (current assets minus current liabilities) is the qualitative concept of working capital. It shows the liquidity position and the margin of safety for short-term creditors, whereas gross working capital is a quantitative concept.",
    "unitId": "ugc-p2-008-u04",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c03-t01",
+   "chapterId": "ugc-p2-008-u04-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q036",
@@ -1990,7 +2089,10 @@
    "difficulty": "easy",
    "explanation": "Orientation (induction) familiarises newly recruited employees with the organisation, its business functions, divisions, departments, policies and people. Vestibule training and role playing teach specific job or interpersonal skills.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t03",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q037",
@@ -2044,7 +2146,10 @@
    "difficulty": "easy",
    "explanation": "Herzberg proposed the two-factor theory, McGregor Theory X and Theory Y, Alderfer ERG theory, and McClelland the three-need theory. This gives 1-d, 2-c, 3-a, 4-b.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c01-t04",
+   "chapterId": "ugc-p2-008-u06-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q038",
@@ -2098,7 +2203,10 @@
    "difficulty": "easy",
    "explanation": "V.V. Giri, a trade union leader and Union Labour Minister who later became President of India, is closely associated with industrial relations. The 'Giri approach' favoured bipartite settlement of disputes through collective bargaining.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t06",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q039",
@@ -2151,8 +2259,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "easy",
    "explanation": "Under Section 4 of the Trade Unions Act, 1926, any seven or more members of a trade union may apply for its registration (subject to the later added 10%/100-member condition).",
-   "unitId": "ugc-p2-008-u09",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t06",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q040",
@@ -2206,7 +2317,10 @@
    "difficulty": "easy",
    "explanation": "The Peter Principle, formulated by Laurence J. Peter, says that in a hierarchy every employee tends to be promoted until reaching their level of incompetence.",
    "unitId": "ugc-p2-008-u06",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u06-c02-t01",
+   "chapterId": "ugc-p2-008-u06-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q041",
@@ -2261,7 +2375,10 @@
    "explanation": "The Sukhamoy Chakravarty Committee (report 1985) was set up by the RBI to review the working of the monetary system in India. The Narasimham, Tandon and Dahejia committees dealt with the financial and banking system and with working-capital finance.",
    "unitId": "ugc-p2-008-u07",
    "explanationSource": "ai-drafted-official-key",
-   "reviewNotes": "'monetory' is the printed spelling."
+   "reviewNotes": "'monetory' is the printed spelling.",
+   "topicId": "ugc-p2-008-u07-c01-t03",
+   "chapterId": "ugc-p2-008-u07-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q042",
@@ -2315,7 +2432,10 @@
    "difficulty": "medium",
    "explanation": "Bank rate policy works by altering the discount rate; credit rationing restricts rediscounting, for example by shortening the currency of eligible bills; the variable reserve system varies minimum reserve requirements; and open market operations involve buying and selling securities. Hence (a)-3, (b)-1, (c)-4, (d)-2.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c01-t03",
+   "chapterId": "ugc-p2-008-u07-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q043",
@@ -2369,7 +2489,10 @@
    "difficulty": "medium",
    "explanation": "The Rural Industries Programme promotes the commercial exploitation of local resources; Mahila Vikas Nidhi (SIDBI) assists voluntary organisations working for women; Entrepreneurship Development Programmes target groups such as rural youth, ex-servicemen, women and SC/ST; and micro-credit schemes ensure a flow of credit to disadvantaged sections. Hence (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii).",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c01-t02",
+   "chapterId": "ugc-p2-008-u01-c01",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q044",
@@ -2423,7 +2546,10 @@
    "difficulty": "medium",
    "explanation": "Under India's consolidated FDI policy of 2012, foreign investment in public-sector (nationalised) banks was capped at 20%, and in private-sector banks at 74% (49% automatic route, beyond that with government approval).",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c02-t01",
+   "chapterId": "ugc-p2-008-u07-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q045",
@@ -2477,7 +2603,10 @@
    "difficulty": "medium",
    "explanation": "The RBI's February 2013 guidelines for licensing new private-sector banks required a minimum paid-up voting equity capital of ₹ 500 crore.",
    "unitId": "ugc-p2-008-u07",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u07-c02-t01",
+   "chapterId": "ugc-p2-008-u07-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q046",
@@ -2531,7 +2660,10 @@
    "difficulty": "medium",
    "explanation": "Leontief's 1953 study found that the USA, the most capital-abundant country, exported relatively labour-intensive goods and imported capital-intensive goods, contrary to the Heckscher-Ohlin prediction. This is the Leontief Paradox.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t02",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q047",
@@ -2585,7 +2717,10 @@
    "difficulty": "medium",
    "explanation": "The recognised forms (stages) of regional economic integration include the free trade area, customs union, common market and economic union, and the European Union is the leading example of an economic union. The African Union is primarily a political and continental organisation, so the official key treats it as not a form of economic integration.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c03-t01",
+   "chapterId": "ugc-p2-008-u01-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q048",
@@ -2638,8 +2773,11 @@
    "verification": "verified-against-pdf",
    "difficulty": "easy",
    "explanation": "Under a crawling peg, the exchange rate is fixed (pegged) but adjusted in small, frequent steps over time. It is therefore a hybrid of fixed and floating exchange-rate systems.",
-   "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u04-c04-t01",
+   "chapterId": "ugc-p2-008-u04-c04",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q049",
@@ -2693,7 +2831,10 @@
    "difficulty": "easy",
    "explanation": "A joint venture is an equity-based strategic alliance in which two or more firms share ownership, control and risk of a new enterprise. Franchising, leasing and turnkey projects are contractual entry modes.",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t01",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   },
   {
    "id": "ugc-2014-06-p2-008-q050",
@@ -2747,7 +2888,10 @@
    "difficulty": "easy",
    "explanation": "Currency (exchange) control, tariffs and non-tariff barriers all restrict imports. Establishing export processing zones promotes exports and tariff cuts liberalise imports, so the correct set is (i), (iv) and (v).",
    "unitId": "ugc-p2-008-u01",
-   "explanationSource": "ai-drafted-official-key"
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u01-c02-t03",
+   "chapterId": "ugc-p2-008-u01-c02",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
   }
  ],
  "answerKey": {

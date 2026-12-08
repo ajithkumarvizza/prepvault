@@ -1,327 +1,25 @@
 {
  "subjectId": "ugc-p2-008",
- "builtAt": "2026-12-08T04:53:40.042Z",
- "files": 97,
- "total": 3502,
+ "builtAt": "2026-12-08T05:21:17.160Z",
+ "files": 140,
+ "total": 5039,
  "topics": 140,
- "populated": 97,
- "full": 97,
+ "populated": 140,
+ "full": 140,
  "levels": {
-  "easy": 1170,
-  "medium": 1168,
-  "hard": 1164
+  "easy": 1684,
+  "medium": 1680,
+  "hard": 1675
  },
  "duplicates": {
   "removed": 0,
-  "nearChecked": 61530,
+  "nearChecked": 88254,
   "note": "The quality gate rejects exact and near duplicates (Jaccard ≥ 0.8 within a topic, ≥ 0.75 against official Commerce PYQs); none remain."
  },
  "pyqTotal": 150,
- "pyqMapped": 5,
+ "pyqMapped": 150,
  "pyqConflicts": [],
- "shortTopics": [
-  {
-   "id": "ugc-p2-008-u01-c02-t04",
-   "name": "Foreign direct investment and foreign portfolio investment",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u01-c02-t05",
-   "name": "Balance of payments",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u01-c03-t02",
-   "name": "International economic institutions: IMF, World Bank and UNCTAD",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u01-c03-t03",
-   "name": "World Trade Organisation and its agreements",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u02-c02-t02",
-   "name": "Liquidation of companies",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u02-c02-t03",
-   "name": "Acquisition, merger, amalgamation and reconstruction",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u02-c02-t04",
-   "name": "Holding company accounts",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u02-c05-t02",
-   "name": "Audit of financial statements, audit report and cost audit",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u02-c05-t03",
-   "name": "Recent trends in auditing",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u03-c03-t01",
-   "name": "Law of variable proportions and returns to scale",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u03-c03-t02",
-   "name": "Theory of cost: short-run and long-run cost curves",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u03-c05-t01",
-   "name": "National income, inflation and business cycles",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u04-c02-t03",
-   "name": "Dividend decision: theories and policies",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u04-c04-t02",
-   "name": "Foreign exchange market, exchange rate risk and hedging",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u04-c04-t03",
-   "name": "International financial markets and instruments: Euro currency, GDRs and ADRs",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u04-c04-t04",
-   "name": "International arbitrage and multinational capital budgeting",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u05-c02-t01",
-   "name": "Approaches to probability and Bayes' theorem",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u05-c02-t02",
-   "name": "Probability distributions: binomial, Poisson and normal",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u05-c04-t02",
-   "name": "Hypothesis testing: z-test, t-test and ANOVA",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u05-c04-t03",
-   "name": "Chi-square and non-parametric tests",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u06-c01-t06",
-   "name": "Corporate governance and business ethics",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u06-c02-t05",
-   "name": "Performance appraisal including 360 degree appraisal",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u06-c02-t06",
-   "name": "Collective bargaining and workers' participation in management",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u06-c03-t04",
-   "name": "Organizational culture, organizational development and change",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u07-c02-t03",
-   "name": "Financial sector reforms including financial inclusion",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u07-c04-t01",
-   "name": "Digitisation of banking and financial services",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u07-c04-t02",
-   "name": "Insurance: types, risk classification and management, insurability and re-insurance",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u07-c04-t03",
-   "name": "Regulatory framework of insurance: IRDA and its role",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u08-c02-t03",
-   "name": "Pricing decisions: factors, policies and strategies",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u08-c04-t02",
-   "name": "Service marketing",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u08-c04-t03",
-   "name": "Trends in marketing",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u09-c02-t01",
-   "name": "Sale of Goods Act, 1930",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u09-c02-t02",
-   "name": "Negotiable Instruments Act, 1881",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u09-c04-t01",
-   "name": "The Information Technology Act, 2000",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u09-c04-t02",
-   "name": "The Right to Information Act, 2005",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u09-c04-t03",
-   "name": "Intellectual Property Rights",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u09-c04-t04",
-   "name": "Goods and Services Tax (GST)",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u10-c02-t03",
-   "name": "Profits and gains of business or profession",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u10-c02-t04",
-   "name": "Capital gains",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u10-c02-t05",
-   "name": "Income from other sources",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u10-c05-t01",
-   "name": "Corporate tax planning: concepts, avoidance versus evasion and techniques",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u10-c05-t02",
-   "name": "Tax considerations in specific business situations",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  },
-  {
-   "id": "ugc-p2-008-u10-c06-t01",
-   "name": "Deduction and collection of tax at source, advance tax and e-filing",
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
-  }
- ],
+ "shortTopics": [],
  "perTopic": [
   {
    "id": "ugc-p2-008-u01-c01-t01",
@@ -391,18 +89,18 @@
    "name": "Foreign direct investment and foreign portfolio investment",
    "unit": 1,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u01-c02-t05",
    "name": "Balance of payments",
    "unit": 1,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u01-c03-t01",
@@ -418,18 +116,18 @@
    "name": "International economic institutions: IMF, World Bank and UNCTAD",
    "unit": 1,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u01-c03-t03",
    "name": "World Trade Organisation and its agreements",
    "unit": 1,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u02-c01-t01",
@@ -472,27 +170,27 @@
    "name": "Liquidation of companies",
    "unit": 2,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u02-c02-t03",
    "name": "Acquisition, merger, amalgamation and reconstruction",
    "unit": 2,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u02-c02-t04",
    "name": "Holding company accounts",
    "unit": 2,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u02-c03-t01",
@@ -589,18 +287,18 @@
    "name": "Audit of financial statements, audit report and cost audit",
    "unit": 2,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u02-c05-t03",
    "name": "Recent trends in auditing",
    "unit": 2,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u03-c01-t01",
@@ -652,18 +350,18 @@
    "name": "Law of variable proportions and returns to scale",
    "unit": 3,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 11,
+   "hard": 10
   },
   {
    "id": "ugc-p2-008-u03-c03-t02",
    "name": "Theory of cost: short-run and long-run cost curves",
    "unit": 3,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u03-c04-t01",
@@ -715,9 +413,9 @@
    "name": "National income, inflation and business cycles",
    "unit": 3,
    "supplementary": true,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 10,
+   "medium": 10,
+   "hard": 10
   },
   {
    "id": "ugc-p2-008-u04-c01-t01",
@@ -769,9 +467,9 @@
    "name": "Dividend decision: theories and policies",
    "unit": 4,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u04-c03-t01",
@@ -814,27 +512,27 @@
    "name": "Foreign exchange market, exchange rate risk and hedging",
    "unit": 4,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u04-c04-t03",
    "name": "International financial markets and instruments: Euro currency, GDRs and ADRs",
    "unit": 4,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u04-c04-t04",
    "name": "International arbitrage and multinational capital budgeting",
    "unit": 4,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u05-c01-t01",
@@ -877,18 +575,18 @@
    "name": "Approaches to probability and Bayes' theorem",
    "unit": 5,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u05-c02-t02",
    "name": "Probability distributions: binomial, Poisson and normal",
    "unit": 5,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u05-c03-t01",
@@ -931,18 +629,18 @@
    "name": "Hypothesis testing: z-test, t-test and ANOVA",
    "unit": 5,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u05-c04-t03",
    "name": "Chi-square and non-parametric tests",
    "unit": 5,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u06-c01-t01",
@@ -994,9 +692,9 @@
    "name": "Corporate governance and business ethics",
    "unit": 6,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u06-c02-t01",
@@ -1039,18 +737,18 @@
    "name": "Performance appraisal including 360 degree appraisal",
    "unit": 6,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u06-c02-t06",
    "name": "Collective bargaining and workers' participation in management",
    "unit": 6,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u06-c03-t01",
@@ -1084,9 +782,9 @@
    "name": "Organizational culture, organizational development and change",
    "unit": 6,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u07-c01-t01",
@@ -1138,9 +836,9 @@
    "name": "Financial sector reforms including financial inclusion",
    "unit": 7,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u07-c03-t01",
@@ -1183,27 +881,27 @@
    "name": "Digitisation of banking and financial services",
    "unit": 7,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 11,
+   "hard": 11
   },
   {
    "id": "ugc-p2-008-u07-c04-t02",
    "name": "Insurance: types, risk classification and management, insurability and re-insurance",
    "unit": 7,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u07-c04-t03",
    "name": "Regulatory framework of insurance: IRDA and its role",
    "unit": 7,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u08-c01-t01",
@@ -1255,9 +953,9 @@
    "name": "Pricing decisions: factors, policies and strategies",
    "unit": 8,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u08-c03-t01",
@@ -1300,18 +998,18 @@
    "name": "Service marketing",
    "unit": 8,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u08-c04-t03",
    "name": "Trends in marketing",
    "unit": 8,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u09-c01-t01",
@@ -1363,18 +1061,18 @@
    "name": "Sale of Goods Act, 1930",
    "unit": 9,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u09-c02-t02",
    "name": "Negotiable Instruments Act, 1881",
    "unit": 9,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u09-c03-t01",
@@ -1417,36 +1115,36 @@
    "name": "The Information Technology Act, 2000",
    "unit": 9,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u09-c04-t02",
    "name": "The Right to Information Act, 2005",
    "unit": 9,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u09-c04-t03",
    "name": "Intellectual Property Rights",
    "unit": 9,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u09-c04-t04",
    "name": "Goods and Services Tax (GST)",
    "unit": 9,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u10-c01-t01",
@@ -1498,27 +1196,27 @@
    "name": "Profits and gains of business or profession",
    "unit": 10,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u10-c02-t04",
    "name": "Capital gains",
    "unit": 10,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u10-c02-t05",
    "name": "Income from other sources",
    "unit": 10,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u10-c03-t01",
@@ -1561,27 +1259,27 @@
    "name": "Corporate tax planning: concepts, avoidance versus evasion and techniques",
    "unit": 10,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u10-c05-t02",
    "name": "Tax considerations in specific business situations",
    "unit": 10,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   },
   {
    "id": "ugc-p2-008-u10-c06-t01",
    "name": "Deduction and collection of tax at source, advance tax and e-filing",
    "unit": 10,
    "supplementary": false,
-   "easy": 0,
-   "medium": 0,
-   "hard": 0
+   "easy": 12,
+   "medium": 12,
+   "hard": 12
   }
  ]
 }
