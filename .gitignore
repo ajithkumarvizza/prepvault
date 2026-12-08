@@ -31,3 +31,6 @@ tools/pyq/cache/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Question authoring work area (validated output is merged into data/question-bank/)
+tools/qbank/staging/

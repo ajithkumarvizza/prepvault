@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.07-2",
+  "version": "2026.12.08-b188",
   "files": [
     {
       "path": "data/exam-config/exams.json",
@@ -14,7 +14,7 @@
     {
       "path": "data/syllabus/ugc-p2.json",
       "kind": "syllabus",
-      "version": "1"
+      "version": "218010da93f2"
     },
     {
       "path": "data/syllabus/rbi-general.json",
@@ -70,12 +70,72 @@
     {
       "path": "data/pyq/index.json",
       "kind": "pyq-index",
-      "version": "f317247b6c5f"
+      "version": "b8d1d9a0ca4e"
     },
     {
       "path": "data/content/formulas.json",
       "kind": "formulas",
       "version": "1",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u01.json",
+      "kind": "questions",
+      "version": "de173e1d1112",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u02.json",
+      "kind": "questions",
+      "version": "0ec292031e84",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u03.json",
+      "kind": "questions",
+      "version": "bae0a56f3ffd",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u04.json",
+      "kind": "questions",
+      "version": "b4190e931a9a",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u05.json",
+      "kind": "questions",
+      "version": "89786fa2ef5d",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u06.json",
+      "kind": "questions",
+      "version": "c2fcdfc2af13",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u07.json",
+      "kind": "questions",
+      "version": "77d444c82f47",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u08.json",
+      "kind": "questions",
+      "version": "373abe1e729d",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u09.json",
+      "kind": "questions",
+      "version": "cadfd9f4d591",
+      "optional": true
+    },
+    {
+      "path": "data/question-bank/commerce-u10.json",
+      "kind": "questions",
+      "version": "c8abc48a13b7",
       "optional": true
     }
   ],

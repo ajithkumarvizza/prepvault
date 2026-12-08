@@ -12,6 +12,7 @@ export const USER_TABLES = [
   'bookmarks', 'personalNotes', 'highlights', 'mistakeNotebook', 'revisionSchedule', 'studyPlanner',
   'studySessions', 'readingProgress', 'activityLog', 'descriptiveAnswers', 'cutoffs', 'appSettings',
   'mockTests', 'importHistory', 'practiceTests', 'topicPerformance', 'difficultyPerformance',
+  'questionReports', 'questionAudit',
 ];
 // Tables filled from bundled or imported content. User-imported content (source.origin === 'user-import') is also backed up.
 export const CONTENT_TABLES = [
@@ -70,6 +71,16 @@ db.version(2).stores({
   topicPerformance: 'id, examId, scopeId, level, updatedAt',
   difficultyPerformance: 'id, examId, level, updatedAt',
 });
+
+// v3 (topic question bank). Adds tables only; every earlier table and record is kept.
+//   questionReports: a student's report that a question is wrong, ambiguous or outdated
+//   questionAudit:   history of edits, verification changes and report resolutions per question
+// The other requested commerce_* stores map onto existing tables (see js/qbank.js).
+db.version(3).stores({
+  questionReports: 'id, questionId, subjectId, status, createdAt',
+  questionAudit: '++seq, questionId, at, action',
+});
+
 // Performance snapshots for results recorded before v2 are back-filled from examResults by
 // practice-engine.js ensurePerformance() the first time the analytics need them.
 

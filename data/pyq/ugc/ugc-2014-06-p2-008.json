@@ -1,2821 +1,2827 @@
 {
-"paperId": "ugc-2014-06-p2-008",
-"catalog": {
-"id": "ugc-2014-06-p2-008",
-"examId": "ugc-net",
-"cycleId": "ugc-2014-06",
-"cycle": "June 2014",
-"year": 2014,
-"month": 6,
-"paper": "Paper II",
-"paperCode": "II",
-"subjectCode": "08",
-"subjectName": "Commerce",
-"subjectId": "ugc-p2-008",
-"set": null,
-"otherSets": [],
-"language": "As published (most subjects English & Hindi; language papers in that language)",
-"authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
-"sourceUrl": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"sourcePage": "https://ugcnetonline.in/question_papers_june2014.php",
-"answerKeyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2014.php",
-"answerKeyStatus": "official-final-revised",
-"availability": "official-paper-available",
-"importStatus": "not-imported",
-"verificationStatus": "not-verified",
-"materialType": "official-original",
-"copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
-},
-"info": {
-"questions": 50,
-"maxMarks": 100,
-"durationMin": 75
-},
-"parseMode": "columns",
-"issues": [],
-"attemptAny": null,
-"questions": [
-{
-"id": "ugc-2014-06-p2-008-q001",
-"number": 1,
-"page": 2,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "There is acute shortage of electricity in some of the states in India. This reflects a problem in which type of business environment ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Economic"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Demographic"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Politico-legal"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Socio-cultural"
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.1",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 2
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Electricity supply is part of a country's infrastructure, which is a component of the economic environment of business. An acute power shortage therefore reflects a problem in the economic environment rather than demographic, political-legal or socio-cultural factors.",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q002",
-"number": 2,
-"page": 2,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "Match the items given in List-I and List-II.\nList – I | List – II\n(a) Economic liberalisation | (i) IT-enabled services\n(b) Out sourcing | (ii) SFIO\n(c) Corporate frauds | (iii) Macro economic stability\n(d) Second generation reforms | (iv) Increased competition\nIndicate the correct combination :\nCodes :\n(a) (b) (c) (d)",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(i) (ii) (iii) (iv)"
-},
-{
-"id": "B",
-"label": "B",
-"text": "(i) (iii) (ii) (iv)"
-},
-{
-"id": "C",
-"label": "C",
-"text": "(ii) (iii) (iv) (i)"
-},
-{
-"id": "D",
-"label": "D",
-"text": "(iv) (i) (ii) (iii)"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.2",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 2
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Economic liberalisation opened markets and increased competition; outsourcing is closely linked with IT-enabled services; corporate frauds are investigated by the Serious Fraud Investigation Office (SFIO); and second-generation reforms aim at macro-economic stability. This gives (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii).",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q003",
-"number": 3,
-"page": 2,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which of the following is true ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "A consumer court setup under the Consumer Protection Act, does not have the power to punish for its contempt."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Professional services are outside the purview of the CPA."
-},
-{
-"id": "C",
-"label": "C",
-"text": "A consumer court cannot force a person indulging in misleading advertising to confess his quit."
-},
-{
-"id": "D",
-"label": "D",
-"text": "None of the above."
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.3",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 2
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The official key treats (A) as true: consumer fora under the Consumer Protection Act, 1986 were not given contempt powers (they could only penalise non-compliance with their orders under Section 27). Professional services such as medical services are covered by the Act (IMA v. V.P. Shantha), and consumer courts can order corrective advertisement to neutralise misleading advertising, so (B) and (C) are false.",
-"unitId": "ugc-p2-008-u09",
-"explanationSource": "ai-drafted-official-key",
-"reviewNotes": "'confess his quit' is printed as such (presumably 'guilt')."
-},
-{
-"id": "ugc-2014-06-p2-008-q004",
-"number": 4,
-"page": 2,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "Match the items/terms given in List-I with those given in and List-II.\nList – I | List – II\n(a) BIS | (i) Print Media\n(b) CERC | (ii) Minimum support price for agricultural products.\n(c) CACP | (iii) Quality of manufactured products.\n(d) PCI | (iv) Comparative product testing.\nIndicate the correct answer :\nCodes :\n(a) (b) (c) (d)",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(iv) (iii) (ii) (i)"
-},
-{
-"id": "B",
-"label": "B",
-"text": "(i) (ii) (iii) (iv)"
-},
-{
-"id": "C",
-"label": "C",
-"text": "(iii) (iv) (ii) (i)"
-},
-{
-"id": "D",
-"label": "D",
-"text": "(ii) (iii) (iv) (i)"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.4",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 2
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The Bureau of Indian Standards certifies the quality of manufactured products; the Consumer Education and Research Centre (CERC) does comparative product testing; the Commission for Agricultural Costs and Prices recommends minimum support prices; and the Press Council of India regulates print media. Hence (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i).",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q005",
-"number": 5,
-"page": 2,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one among the following is not the salient feature of industrial policy since 1991 ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Enormous expansion of the private sector."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Redefining the role of public sector."
-},
-{
-"id": "C",
-"label": "C",
-"text": "Limited exposure of Indian industry to foreign competition."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Pruning of the list of items reserved for SSI units."
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.5",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 2
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "The New Industrial Policy of 1991 expanded the private sector, redefined the role of the public sector and pruned reservations, while deliberately exposing Indian industry to greater foreign competition through liberalised imports and foreign investment. 'Limited exposure to foreign competition' is therefore not one of its features.",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q006",
-"number": 6,
-"page": 2,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "A, a partner in a firm, is drawing ₹ 500 regularly on the 16th of every month. He will have to pay interest at the given rate in a year on ₹ 6000 for the total period of",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "5 months"
-},
-{
-"id": "B",
-"label": "B",
-"text": "6 months"
-},
-{
-"id": "C",
-"label": "C",
-"text": "7 months"
-},
-{
-"id": "D",
-"label": "D",
-"text": "12 months"
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.6",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 2
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Twelve equal drawings made around the middle of each month remain outstanding, on average, for half the year: the first for about 11½ months and the last for about ½ month, averaging 6 months. Interest on total drawings of ₹ 6,000 is therefore charged for 6 months.",
-"unitId": "ugc-p2-008-u02",
-"explanationSource": "ai-drafted-official-key",
-"reviewNotes": "The rupee sign is printed with a font that extracts as a backtick; shown as ₹."
-},
-{
-"id": "ugc-2014-06-p2-008-q007",
-"number": 7,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Subsequent expenditures that extend the useful life, improve the quality of output, or reduce operating costs of an existing asset beyond their originally estimated levels are",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Capital expenditures"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Revenue expenditures"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Deferred Revenue expenditures"
-},
-{
-"id": "D",
-"label": "D",
-"text": "None of the above"
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.7",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Expenditure that extends an asset's useful life, improves the quality of its output or reduces its operating costs beyond the originally estimated level yields benefits over future periods. It is therefore capitalised as capital expenditure rather than charged to revenue.",
-"unitId": "ugc-p2-008-u02",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q008",
-"number": 8,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Marginal-costing technique is useful for",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Make or Buy decisions"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Profit planning"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Shut-down decisions"
-},
-{
-"id": "D",
-"label": "D",
-"text": "All of the above"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.8",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Marginal costing separates fixed and variable costs and focuses on contribution. That makes it useful for make-or-buy decisions, profit planning (cost-volume-profit analysis) and shut-down decisions, so all the listed uses apply.",
-"unitId": "ugc-p2-008-u02",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q009",
-"number": 9,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one is not a feature of budgetary control ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "A tool for management control."
-},
-{
-"id": "B",
-"label": "B",
-"text": "An instrument of delegation and authority."
-},
-{
-"id": "C",
-"label": "C",
-"text": "An instrument for evaluating the overall performance."
-},
-{
-"id": "D",
-"label": "D",
-"text": "A statement of budget and forecasts."
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.9",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Budgetary control is a management-control tool that delegates authority through responsibility budgets and evaluates performance by comparing actuals with budgets. A mere statement of budgets and forecasts is only the budget itself, not a feature of the control process, so the official key picks (D).",
-"unitId": "ugc-p2-008-u02",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q010",
-"number": 10,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "The Debt-Equity Ratio of a company is 2 : 1. In this relation, match the following :\nList – I | List – II\n(a) Issue of equity shares | 1. No change on the ratio\n(b) Cash received from debtors | 2. Reduce the ratio\n(c) Redemption of debentures | 3. No change on the ratio\n(d) Purchased goods on credit | 4. Reduce the ratio\nCodes :\n(a) (b) (c) (d)",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "1 2 3 4"
-},
-{
-"id": "B",
-"label": "B",
-"text": "2 3 4 1"
-},
-{
-"id": "C",
-"label": "C",
-"text": "1 3 4 2"
-},
-{
-"id": "D",
-"label": "D",
-"text": "2 4 1 3"
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.10",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Issuing equity shares raises equity and reduces the ratio; collecting from debtors only changes one current asset into another, so there is no change; redeeming debentures cuts long-term debt and reduces the ratio; buying goods on credit raises current liabilities, not long-term debt, so there is no change. That gives (a)-2, (b)-3, (c)-4, (d)-1.",
-"unitId": "ugc-p2-008-u02",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q011",
-"number": 11,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one of the following does not explain the basic nature of Business economics ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Behaviour of firms in theory and practice."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Distribution theories like rent, wages and interest along with the theory of profit."
-},
-{
-"id": "C",
-"label": "C",
-"text": "Use of the tools of economic analysis in clarifying problems in organising and evaluating information and in comparing alternative courses of action."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Integration of economic theory with business practices for the purpose of facilitating decisionmaking."
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.11",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Business (managerial) economics studies firm behaviour, applies economic tools to business problems and integrates economic theory with business practice for decision-making. The theory of distribution (rent, wages, interest and profit) belongs to macro and general economic theory, not to the core of business economics.",
-"unitId": "ugc-p2-008-u03",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q012",
-"number": 12,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "At a point of satiety for a commodity the marginal utility is",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Negative"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Positive"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Zero"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Highly positive"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.12",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "At the point of satiety, total utility is at its maximum. The next unit adds nothing to total utility, so marginal utility is zero; beyond that point it becomes negative.",
-"unitId": "ugc-p2-008-u03",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q013",
-"number": 13,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "A rectangular hyperbola shaped demand curve on all its points has",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Equal slopes and equal point elasticities."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Unequal slopes and unequal point elasticities."
-},
-{
-"id": "C",
-"label": "C",
-"text": "Unequal slopes and equal point elasticities."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Equal slopes and unequal point elasticities."
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.13",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "A demand curve shaped as a rectangular hyperbola (P × Q = constant) has unit price elasticity at every point. Its slope changes along the curve, so it has unequal slopes but equal point elasticities.",
-"unitId": "ugc-p2-008-u03",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q014",
-"number": 14,
-"page": 4,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "assertion-reason",
-"text": "Assertion (A) : A perfectly competitive firm is not a pricemaker but is a price-taker.\nReason (R) : The firm is interested in deciding the level of output\nonly.\nCodes :",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Both (A) and (R) are true."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Both (A) and (R) are false."
-},
-{
-"id": "C",
-"label": "C",
-"text": "(A) is false, while (R) is true."
-},
-{
-"id": "D",
-"label": "D",
-"text": "(A) is true, but (R) is not a correct explanation of (A)."
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.14",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 4
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "A perfectly competitive firm is a price-taker because price is set by industry demand and supply, so (A) is true. The firm does decide only its level of output, but that is a consequence of the market structure, not the reason it is a price-taker, so the official key holds that (R) does not explain (A).",
-"unitId": "ugc-p2-008-u03",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q015",
-"number": 15,
-"page": 6,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "Match the items of List-I with the items of List-II.\nList – I | List – II\n(a) A market having high price elasticity. | I. Skimming pricing\n(b) A market having high price inelasticity | II. Differential pricing\n(c) A market having several segments differing prominently with regard to price elasticities of their demand. | III. Penetrating pricing\nCodes :\nI II III",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(b), (c), (a)"
-},
-{
-"id": "B",
-"label": "B",
-"text": "(a), (b), (c)"
-},
-{
-"id": "C",
-"label": "C",
-"text": "(b), (a), (c)"
-},
-{
-"id": "D",
-"label": "D",
-"text": "(a), (c), (b)"
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.15",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 6
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Skimming pricing suits a market with price-inelastic demand (b). Differential pricing suits a market with segments of differing price elasticities (c). Penetration pricing suits a highly price-elastic market (a). Reading under I, II, III gives (b), (c), (a).",
-"unitId": "ugc-p2-008-u08",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q016",
-"number": 16,
-"page": 6,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one of the following options deals with the process of making estimates, predictions and decisions ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Descriptive statistics"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Inferential statistics"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Probability theory"
-},
-{
-"id": "D",
-"label": "D",
-"text": "None of the above"
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.16",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 6
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Inferential statistics uses sample data to make estimates, predictions and decisions about a population. Descriptive statistics only summarises the data at hand.",
-"unitId": "ugc-p2-008-u05",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q017",
-"number": 17,
-"page": 6,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "A hypothesis test is being performed for a process in which a Type-I error will be very costly, but a Type-II error will be relatively inexpensive and unimportant. Which of the following would be the best choice for alpha (α) in this test ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "0.10"
-},
-{
-"id": "B",
-"label": "B",
-"text": "0.05"
-},
-{
-"id": "C",
-"label": "C",
-"text": "0.01"
-},
-{
-"id": "D",
-"label": "D",
-"text": "0.50"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.17",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 6
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Alpha is the probability of a Type-I error. When a Type-I error is very costly and a Type-II error is cheap, the smallest significance level among the choices, 0.01, should be used.",
-"unitId": "ugc-p2-008-u05",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q018",
-"number": 18,
-"page": 6,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "If the dependent variable increases as the independent variable increases in an estimating equation, the coefficient of correlation will be in the range",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "0 to (–) 1"
-},
-{
-"id": "B",
-"label": "B",
-"text": "0 to (–) 0"
-},
-{
-"id": "C",
-"label": "C",
-"text": "0 to (–) 0.05"
-},
-{
-"id": "D",
-"label": "D",
-"text": "0 to 1"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.18",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 6
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "If the dependent variable rises as the independent variable rises, the relationship is positive. The coefficient of correlation then lies between 0 and +1.",
-"unitId": "ugc-p2-008-u05",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q019",
-"number": 19,
-"page": 6,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "assertion-reason",
-"text": "Assertion (A) : When there is an evidence of a linear relationship between two variables, it may not always mean an independentdependent relationship between the two variables.\nReason (R) : The causal relationship between the two variables may not imply a reasonable theoretical relationship between the two. Choose the right answer from the following statements :\nCodes :",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Both (A) and (R) are true and\n(R) is the correct explanation."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Both (A) and (R) are true, but\n(R) is not the correct explanation."
-},
-{
-"id": "C",
-"label": "C",
-"text": "(A) is true, but (R) is false."
-},
-{
-"id": "D",
-"label": "D",
-"text": "(A) is false, but (R) is true."
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.19",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 6
-},
-"verification": "verified-against-pdf",
-"difficulty": "hard",
-"explanation": "A statistical (linear) association between two variables does not necessarily mean that one depends on the other: correlation does not establish causation. The official key accepts (R), that an observed causal-looking relationship need not reflect a sound theoretical relationship, as true and as the explanation of (A).",
-"unitId": "ugc-p2-008-u05",
-"explanationSource": "ai-drafted-official-key",
-"reviewNotes": "Option (A) printed as 'Both (A) and (R) are true and (R) is the correct explanation.'"
-},
-{
-"id": "ugc-2014-06-p2-008-q020",
-"number": 20,
-"page": 6,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "assertion-reason",
-"text": "Assertion (A) : User interface is most critical task in DSS design\nReason (R) : DSS is used by outside Customers frequently.",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(A) is correct, but (R) is wrong."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Both (A) and (R) are wrong."
-},
-{
-"id": "C",
-"label": "C",
-"text": "(A) is wrong, but (R) is correct."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Both (A) and (R) are correct."
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.20",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 6
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "A Decision Support System is used interactively by managers, so its user interface (dialogue management) is a critical design element and (A) is correct. DSS are internal tools used by managers and decision-makers, not frequently by outside customers, so (R) is wrong.",
-"unitId": "ugc-p2-008-u05",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q021",
-"number": 21,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which of the following is not true about Matrix Organisation ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "It is relatively permanent."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Its project managers authority is distributed reasonably."
-},
-{
-"id": "C",
-"label": "C",
-"text": "There is slow information processing."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Its project heads have to share resources with functional heads."
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.21",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "A matrix organisation is relatively permanent, distributes authority between project and functional managers, and requires project heads to share resources with functional heads. Its dual reporting lines are designed to speed up lateral information processing, so 'slow information processing' is not true of it.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q022",
-"number": 22,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Consider the following leadership styles :\n1. Telling 2. Autocratic\n3. Selling 4. Motivating\n5. Participating 6. Delegating\n7. Charismatic\nSelect the four styles of leadership explained by Hersey and Blauchard.",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "1, 2, 6 and 7"
-},
-{
-"id": "B",
-"label": "B",
-"text": "2, 3, 4 and 5"
-},
-{
-"id": "C",
-"label": "C",
-"text": "1, 3, 5 and 6"
-},
-{
-"id": "D",
-"label": "D",
-"text": "4, 5, 6 and 7"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.22",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Hersey and Blanchard's situational leadership model has four styles matched to follower readiness: Telling (S1), Selling (S2), Participating (S3) and Delegating (S4). These are items 1, 3, 5 and 6.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key",
-"reviewNotes": "'Blauchard' is the printed spelling (Blanchard)."
-},
-{
-"id": "ugc-2014-06-p2-008-q023",
-"number": 23,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "assertion-reason",
-"text": "Given below are two statements, one labelled as Assertion (A), and the other labelled as Reason (R).\nAssertion (A) : Classical organisations believed in the use of authority to achieve coordination.\nReason (R) : Classical thinkers consider organisation is an open system.\nCodes :",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(A) is correct, but (R) is incorrect."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Both (A) and (R) are correct."
-},
-{
-"id": "C",
-"label": "C",
-"text": "(A) is incorrect, but (R) is correct."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Both (A) and (R) are incorrect."
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.23",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Classical theorists such as Fayol and Weber relied on hierarchy and formal authority to coordinate activities, so (A) is correct. They treated the organisation as a closed system; the open-system view came later with systems theory, so (R) is incorrect.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q024",
-"number": 24,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Who has modified Maslow’s Hierarchical levels of needs and developed ERG model ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Frederick Herzberg"
-},
-{
-"id": "B",
-"label": "B",
-"text": "David C. McClelland"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Douglas McGregor"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Clayton Alderfer"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.24",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Clayton Alderfer reorganised Maslow's five needs into three groups: Existence, Relatedness and Growth (ERG theory).",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q025",
-"number": 25,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Taylor’s differential piece work plan provides that\n(A) All labourers should be assigned different amount of work.\n(B) All labourers should be put in different time-period.\n(C) Those who produce above standard should receive higher wages than those producing below standard.\n(D) Payment should be the same on a fixed standard.",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "All labourers should be assigned different amount of work."
-},
-{
-"id": "B",
-"label": "B",
-"text": "All labourers should be put in different time-period."
-},
-{
-"id": "C",
-"label": "C",
-"text": "Those who produce above standard should receive higher wages than those producing below standard."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Payment should be the same on a fixed standard."
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.25",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Under Taylor's differential piece-rate system, two piece rates are set. Workers who reach or exceed the standard output are paid at the higher rate, and those below standard are paid at the lower rate.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q026",
-"number": 26,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one of the following stages of the marketing research process is most expensive ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Data analysis"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Data collection"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Developing the research plan"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Report writing"
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.26",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "In the marketing research process, collecting the data, especially field work through surveys and interviews, is usually the most expensive stage and the one most prone to error.",
-"unitId": "ugc-p2-008-u08",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q027",
-"number": 27,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "The people to adopt a new product first are called",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Early adopters"
-},
-{
-"id": "B",
-"label": "B",
-"text": "First users"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Initial adopters"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Innovators"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.27",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "In Rogers' diffusion-of-innovation categories, the first 2.5% of people to adopt a new product are called innovators. They are followed by early adopters, the early majority, the late majority and laggards.",
-"unitId": "ugc-p2-008-u08",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q028",
-"number": 28,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "A concept in retailing that helps explain the emergence of new retailers is called the ______ hypothesis.",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Product life cycle"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Service assortment"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Retail life cycle"
-},
-{
-"id": "D",
-"label": "D",
-"text": "‘Wheel-of-retailing’"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.28",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "The 'wheel of retailing' hypothesis explains how new retailers emerge. They enter as low-cost, low-price, low-service formats, then trade up over time, which leaves room for newer low-cost entrants.",
-"unitId": "ugc-p2-008-u08",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q029",
-"number": 29,
-"page": 8,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Manufacturers of cars and motor cycles typically seek_______ distribution.",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "selective"
-},
-{
-"id": "B",
-"label": "B",
-"text": "intensive"
-},
-{
-"id": "C",
-"label": "C",
-"text": "exclusive"
-},
-{
-"id": "D",
-"label": "D",
-"text": "restrictive"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.29",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 8
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The official key gives 'restrictive' distribution: car and motorcycle makers restrict their products to a limited number of authorised dealers rather than distributing them through every possible outlet. In standard terminology this limited-dealer arrangement is usually described as exclusive (or selective) distribution.",
-"unitId": "ugc-p2-008-u08",
-"explanationSource": "ai-drafted-official-key",
-"keyConcern": "Standard texts (e.g. Kotler) cite automobile dealerships as the typical example of exclusive distribution (or selective distribution for some products); 'restrictive' is not a standard intensity-of-distribution category. Option (C) looks better supported than the official (D)."
-},
-{
-"id": "ugc-2014-06-p2-008-q030",
-"number": 30,
-"page": 10,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which method of setting advertising budget is most scientific and logical ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "All-you-can afford method"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Competitive parity method"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Objective-and-task method"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Percentage-of-sales method"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.30",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 10
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "The objective-and-task method builds the advertising budget by setting specific objectives, identifying the tasks needed to achieve them and costing those tasks. That makes it the most logical and scientific of the methods listed.",
-"unitId": "ugc-p2-008-u08",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q031",
-"number": 31,
-"page": 10,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "assertion-reason",
-"text": "Assertion (A) : Weighted average cost of capital should be used as a hurdle rate for accepting or rejecting a capital budgeting proposal.\nReason (R) : It is because by financing in the proportions specified and accepting the project, yielding more than the weighted average required return, the firm is able to increase the market price of its stock.\nCodes :",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Both (A) and (R) are false."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Both (A) and (R) are true."
-},
-{
-"id": "C",
-"label": "C",
-"text": "(A) is true, while (R) is false."
-},
-{
-"id": "D",
-"label": "D",
-"text": "(A) is false, while (R) is true."
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.31",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 10
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The weighted average cost of capital is the minimum return a project must earn, so it is used as the hurdle (cut-off) rate in capital budgeting. Projects that earn more than the WACC, financed in the target proportions, raise shareholder wealth and the market price of the stock, so both statements are true.",
-"unitId": "ugc-p2-008-u04",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q032",
-"number": 32,
-"page": 10,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "A firm wants to know the Degree of Operating Leverage (DOL) with the following information :\nCurrent level of sales : 6000 units\nBreak-even point sales : 4000 units\nWhat would be the DOL ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "1.50"
-},
-{
-"id": "B",
-"label": "B",
-"text": "0.67"
-},
-{
-"id": "C",
-"label": "C",
-"text": "3.00"
-},
-{
-"id": "D",
-"label": "D",
-"text": "None of the above"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.32",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 10
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "DOL can be measured as sales ÷ (sales − break-even sales), which is the reciprocal of the margin of safety ratio. Here DOL = 6000 ÷ (6000 − 4000) = 3.00.",
-"unitId": "ugc-p2-008-u04",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q033",
-"number": 33,
-"page": 10,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "assertion-reason",
-"text": "Assertion (A) : When two or more investment proposals are mutually exclusive, ranking the proposals on the basis of IRR, NPV and PI methods may give contradictory results.\nReason (R) : The contradictory results in the ranking are due to differing dimensions relating to the scale of investments, cash flow patterns and project lives.\nIndicate the correct answer :\nCodes :",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Both (A) and (R) are true."
-},
-{
-"id": "B",
-"label": "B",
-"text": "(A) is true, but (R) is a necessary condition, but not a sufficient condition."
-},
-{
-"id": "C",
-"label": "C",
-"text": "Both (A) and (R) are false."
-},
-{
-"id": "D",
-"label": "D",
-"text": "Both (A) and (R) are true and (R) explains the reason sufficiently."
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.33",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 10
-},
-"verification": "verified-against-pdf",
-"difficulty": "hard",
-"explanation": "Mutually exclusive projects can be ranked differently by NPV, IRR and PI, so (A) is true. Differences in investment scale, cash-flow pattern and project life create the possibility of conflict. In the official key's view they are necessary but not sufficient, because a conflict also depends on the discount rate relative to the crossover (Fisher) rate and on the reinvestment-rate assumptions.",
-"unitId": "ugc-p2-008-u04",
-"explanationSource": "ai-drafted-official-key",
-"keyConcern": "Standard texts attribute NPV–IRR–PI ranking conflicts precisely to differences in scale, timing of cash flows and project life (along with the reinvestment-rate assumption), which would support (D); the official choice (B) rests on the view that these differences are necessary but not sufficient for a conflict."
-},
-{
-"id": "ugc-2014-06-p2-008-q034",
-"number": 34,
-"page": 10,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one of the following assumptions is not covered in the Walter’s Model of the dividend policy ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "All financing is done through retained earnings."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Firm’s business risk does not change due to additional investments."
-},
-{
-"id": "C",
-"label": "C",
-"text": "The firm has an infinite life."
-},
-{
-"id": "D",
-"label": "D",
-"text": "The key variables like EPS and DPS keep on changing."
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.34",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 10
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Walter's model assumes all financing is by retained earnings, constant business risk (constant r and k), an infinite life of the firm and constant EPS and DPS. A statement that EPS and DPS keep changing contradicts its assumptions.",
-"unitId": "ugc-p2-008-u04",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q035",
-"number": 35,
-"page": 10,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which one of the following emphasizes the qualitative aspects of working capital management ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Gross working capital"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Quick working capital"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Net working capital"
-},
-{
-"id": "D",
-"label": "D",
-"text": "None of the above"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.35",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 10
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Net working capital (current assets minus current liabilities) is the qualitative concept of working capital. It shows the liquidity position and the margin of safety for short-term creditors, whereas gross working capital is a quantitative concept.",
-"unitId": "ugc-p2-008-u04",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q036",
-"number": 36,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which of the following training methods exposes the newly recruited employee to the various business functions, divisions and departments ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Orientation"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Vestibule Training"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Transition Analysis"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Role playing"
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.36",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Orientation (induction) familiarises newly recruited employees with the organisation, its business functions, divisions, departments, policies and people. Vestibule training and role playing teach specific job or interpersonal skills.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q037",
-"number": 37,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "Match the names of the Authors given below with the motivational theories they are associated with\nList-I | List-II\n1. Herzberg | a. ERG Theory\n2. McGregor | b. Three-need theory\n3. Alderfer | c. Theory X and Theory Y\n4. David McClelland | d. Two-factor theory\nCodes :\n1 2 3 4",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "a b c d"
-},
-{
-"id": "B",
-"label": "B",
-"text": "d c b a"
-},
-{
-"id": "C",
-"label": "C",
-"text": "b a d c"
-},
-{
-"id": "D",
-"label": "D",
-"text": "d c a b"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.37",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Herzberg proposed the two-factor theory, McGregor Theory X and Theory Y, Alderfer ERG theory, and McClelland the three-need theory. This gives 1-d, 2-c, 3-a, 4-b.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q038",
-"number": 38,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Who was closely associated with industrial relations in India ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "B. Kurien"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Gadgil"
-},
-{
-"id": "C",
-"label": "C",
-"text": "V.V. Giri"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Vinoba Bhave"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.38",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "V.V. Giri, a trade union leader and Union Labour Minister who later became President of India, is closely associated with industrial relations. The 'Giri approach' favoured bipartite settlement of disputes through collective bargaining.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q039",
-"number": 39,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Under the Trade Union Act 1926, how many minimum number of members are required for a trade union to be registered ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "5"
-},
-{
-"id": "B",
-"label": "B",
-"text": "7"
-},
-{
-"id": "C",
-"label": "C",
-"text": "9"
-},
-{
-"id": "D",
-"label": "D",
-"text": "11"
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.39",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Under Section 4 of the Trade Unions Act, 1926, any seven or more members of a trade union may apply for its registration (subject to the later added 10%/100-member condition).",
-"unitId": "ugc-p2-008-u09",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q040",
-"number": 40,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "The idea that a manager tends to be promoted to a level of his incompetence is referred to as",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "the advancement principle"
-},
-{
-"id": "B",
-"label": "B",
-"text": "the Paul principle"
-},
-{
-"id": "C",
-"label": "C",
-"text": "the Peter principle"
-},
-{
-"id": "D",
-"label": "D",
-"text": "the job design principle"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.40",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "The Peter Principle, formulated by Laurence J. Peter, says that in a hierarchy every employee tends to be promoted until reaching their level of incompetence.",
-"unitId": "ugc-p2-008-u06",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q041",
-"number": 41,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which of the following committees is intended to review the working of the monetory system in India ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Narasimham Committee"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Tandon Committee"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Sukhamoy Chakravarty Committee"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Deheja Committee"
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.41",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "The Sukhamoy Chakravarty Committee (report 1985) was set up by the RBI to review the working of the monetary system in India. The Narasimham, Tandon and Dahejia committees dealt with the financial and banking system and with working-capital finance.",
-"unitId": "ugc-p2-008-u07",
-"explanationSource": "ai-drafted-official-key",
-"reviewNotes": "'monetory' is the printed spelling."
-},
-{
-"id": "ugc-2014-06-p2-008-q042",
-"number": 42,
-"page": 12,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "Match the items of List-I with those in List-II and select the correct answer.\nList-I | List-II\n(a) Bank Rate Policy | 1. Involving the shortening of the currency of bills eligible for rediscount.\n(b) Credit Rationing | 2. Involving the Purchase and sale of securities in the open market.\n(c) Variable Reserve System | 3. Involving the alteration of discount rate.\n(d) Open Market Operations | 4. Involving the variation of the minimum reserves\nCodes :\n(a) (b) (c) (d)",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "1 4 2 3"
-},
-{
-"id": "B",
-"label": "B",
-"text": "2 1 3 4"
-},
-{
-"id": "C",
-"label": "C",
-"text": "4 2 1 3"
-},
-{
-"id": "D",
-"label": "D",
-"text": "3 1 4 2"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.42",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 12
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Bank rate policy works by altering the discount rate; credit rationing restricts rediscounting, for example by shortening the currency of eligible bills; the variable reserve system varies minimum reserve requirements; and open market operations involve buying and selling securities. Hence (a)-3, (b)-1, (c)-4, (d)-2.",
-"unitId": "ugc-p2-008-u07",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q043",
-"number": 43,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "match",
-"text": "Match the items of List-I with the items of List-II and select the correct answer using the codes given below the lists.\nList-I | List-II\n(a) Rural Industries Programme | (i) Meant for various target groups like Rural youth, Ex-serviceman, women and Scheduled Castes/Tribes\n(b) Mahila Vikas Nidhi Scheme | (ii) Aim at ensuring flow of credit to the disadvantaged sections of the society.\n(c) Entrepreneurship Development Programme | (iii) Commercial exploitation of local resources.\n(d) Micro Credit Scheme | (iv) Provides assistance to voluntary organizations for the benefit of women.\nCodes :\n(a) (b) (c) (d)",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(i) (iii) (ii) (iv)"
-},
-{
-"id": "B",
-"label": "B",
-"text": "(ii) (iv) (i) (iii)"
-},
-{
-"id": "C",
-"label": "C",
-"text": "(iv) (ii) (iii) (i)"
-},
-{
-"id": "D",
-"label": "D",
-"text": "(iii) (iv) (i) (ii)"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.43",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The Rural Industries Programme promotes the commercial exploitation of local resources; Mahila Vikas Nidhi (SIDBI) assists voluntary organisations working for women; Entrepreneurship Development Programmes target groups such as rural youth, ex-servicemen, women and SC/ST; and micro-credit schemes ensure a flow of credit to disadvantaged sections. Hence (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii).",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q044",
-"number": 44,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "According to the FDI Policy of the Government of India (2012), the FDI in banks is limited to",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "20% in Nationalised Banks and 74% in Private Sector Banks."
-},
-{
-"id": "B",
-"label": "B",
-"text": "20% in Nationalised Banks and 49% in Private Sector Banks."
-},
-{
-"id": "C",
-"label": "C",
-"text": "16% in Nationalised Banks and 74% in Private Sector Banks."
-},
-{
-"id": "D",
-"label": "D",
-"text": "49% in Nationalised Banks and 51% in Private Sector Banks."
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.44",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Under India's consolidated FDI policy of 2012, foreign investment in public-sector (nationalised) banks was capped at 20%, and in private-sector banks at 74% (49% automatic route, beyond that with government approval).",
-"unitId": "ugc-p2-008-u07",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q045",
-"number": 45,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "According to the recent guidelines (2013) of the Reserve Bank of India the Private Sector Banks are required to have a minimum paid up equity capital of",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "₹ 300 crores"
-},
-{
-"id": "B",
-"label": "B",
-"text": "₹ 200 crores"
-},
-{
-"id": "C",
-"label": "C",
-"text": "₹ 400 crores"
-},
-{
-"id": "D",
-"label": "D",
-"text": "₹ 500 crores"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.45",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The RBI's February 2013 guidelines for licensing new private-sector banks required a minimum paid-up voting equity capital of ₹ 500 crore.",
-"unitId": "ugc-p2-008-u07",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q046",
-"number": 46,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "International trade theory which provides that capital intensive country should export labourintensive goods and import capital goods is referred to as",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Leontief Paradox"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Heckscher-Ohlin Theory"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Mercantilism Theory"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Theory of Comparative Advantage"
-}
-],
-"passage": null,
-"answer": [
-"A"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.46",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "Leontief's 1953 study found that the USA, the most capital-abundant country, exported relatively labour-intensive goods and imported capital-intensive goods, contrary to the Heckscher-Ohlin prediction. This is the Leontief Paradox.",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q047",
-"number": 47,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which of the following is not a form of economic integration in the context of intra-regional trade ?",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Customs Union"
-},
-{
-"id": "B",
-"label": "B",
-"text": "European Union"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Economic Union"
-},
-{
-"id": "D",
-"label": "D",
-"text": "African Union"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.47",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "medium",
-"explanation": "The recognised forms (stages) of regional economic integration include the free trade area, customs union, common market and economic union, and the European Union is the leading example of an economic union. The African Union is primarily a political and continental organisation, so the official key treats it as not a form of economic integration.",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q048",
-"number": 48,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "‘Crawling Peg System’ means",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Fixed Exchange Rate System."
-},
-{
-"id": "B",
-"label": "B",
-"text": "Floating Exchange Rate System."
-},
-{
-"id": "C",
-"label": "C",
-"text": "Hybrid of Fixed and Floating Exchange System."
-},
-{
-"id": "D",
-"label": "D",
-"text": "None of the above."
-}
-],
-"passage": null,
-"answer": [
-"C"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.48",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Under a crawling peg, the exchange rate is fixed (pegged) but adjusted in small, frequent steps over time. It is therefore a hybrid of fixed and floating exchange-rate systems.",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q049",
-"number": 49,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "From the following modes of international business, identify the mode which involves strategic alliance",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "Franchising"
-},
-{
-"id": "B",
-"label": "B",
-"text": "Leasing"
-},
-{
-"id": "C",
-"label": "C",
-"text": "Turnkey Project"
-},
-{
-"id": "D",
-"label": "D",
-"text": "Joint venture"
-}
-],
-"passage": null,
-"answer": [
-"D"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.49",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "A joint venture is an equity-based strategic alliance in which two or more firms share ownership, control and risk of a new enterprise. Franchising, leasing and turnkey projects are contractual entry modes.",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-},
-{
-"id": "ugc-2014-06-p2-008-q050",
-"number": 50,
-"page": 14,
-"examId": "ugc-net",
-"subjectId": "ugc-p2-008",
-"paperId": "ugc-2014-06-p2-008",
-"year": 2014,
-"cycle": "June 2014",
-"type": "mcq",
-"text": "Which of the following expressions amount to the import restriction measures ?\n(i) Currency control\n(ii) Establishment of EPZs\n(iii) Tariff cuts\n(iv) Imposition of tariffs\n(v) Imposition of non-tariff barriers\nCodes :",
-"options": [
-{
-"id": "A",
-"label": "A",
-"text": "(i), (ii) and (iii)"
-},
-{
-"id": "B",
-"label": "B",
-"text": "(i), (iv) and (v)"
-},
-{
-"id": "C",
-"label": "C",
-"text": "(iii), (iv) and (v)"
-},
-{
-"id": "D",
-"label": "D",
-"text": "(ii), (iii) and (v)"
-}
-],
-"passage": null,
-"answer": [
-"B"
-],
-"acceptAny": false,
-"keyStatus": "official",
-"answerKeyType": "official-final",
-"flags": [],
-"source": {
-"type": "official-key-verified",
-"label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.50",
-"url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
-"keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"page": 14
-},
-"verification": "verified-against-pdf",
-"difficulty": "easy",
-"explanation": "Currency (exchange) control, tariffs and non-tariff barriers all restrict imports. Establishing export processing zones promotes exports and tariff cuts liberalise imports, so the correct set is (i), (iv) and (v).",
-"unitId": "ugc-p2-008-u01",
-"explanationSource": "ai-drafted-official-key"
-}
-],
-"answerKey": {
-"id": "ugc-2014-06-p2-008-key",
-"paperId": "ugc-2014-06-p2-008",
-"type": "official-final-revised",
-"url": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"versions": [
-{
-"label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
-"url": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
-"answers": {
-"1": "A",
-"2": "D",
-"3": "A",
-"4": "C",
-"5": "C",
-"6": "B",
-"7": "A",
-"8": "D",
-"9": "D",
-"10": "B",
-"11": "B",
-"12": "C",
-"13": "C",
-"14": "D",
-"15": "A",
-"16": "B",
-"17": "C",
-"18": "D",
-"19": "A",
-"20": "A",
-"21": "C",
-"22": "C",
-"23": "A",
-"24": "D",
-"25": "C",
-"26": "B",
-"27": "D",
-"28": "D",
-"29": "D",
-"30": "C",
-"31": "B",
-"32": "C",
-"33": "B",
-"34": "D",
-"35": "C",
-"36": "A",
-"37": "D",
-"38": "C",
-"39": "B",
-"40": "C",
-"41": "C",
-"42": "D",
-"43": "D",
-"44": "A",
-"45": "D",
-"46": "A",
-"47": "D",
-"48": "C",
-"49": "D",
-"50": "B"
-}
-}
-]
-},
-"review": {
-"by": "Claude (AI) — checked against official PDF",
-"pages": "2-14",
-"reviewed": 50,
-"verified": 50,
-"added": 0,
-"concerns": 2,
-"badTopic": 0,
-"suggested": 0
-}
+ "paperId": "ugc-2014-06-p2-008",
+ "catalog": {
+  "id": "ugc-2014-06-p2-008",
+  "examId": "ugc-net",
+  "cycleId": "ugc-2014-06",
+  "cycle": "June 2014",
+  "year": 2014,
+  "month": 6,
+  "paper": "Paper II",
+  "paperCode": "II",
+  "subjectCode": "08",
+  "subjectName": "Commerce",
+  "subjectId": "ugc-p2-008",
+  "set": null,
+  "otherSets": [],
+  "language": "As published (most subjects English & Hindi; language papers in that language)",
+  "authority": "UGC NET Bureau (conducted by UGC until June 2014; by CBSE from December 2014 to July 2018)",
+  "sourceUrl": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+  "sourcePage": "https://ugcnetonline.in/question_papers_june2014.php",
+  "answerKeyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+  "answerKeyPage": "https://ugcnetonline.in/Updated_keys_june2014.php",
+  "answerKeyStatus": "official-final-revised",
+  "availability": "official-paper-available",
+  "importStatus": "not-imported",
+  "verificationStatus": "not-verified",
+  "materialType": "official-original",
+  "copyrightStatus": "Official public document published by the UGC NET Bureau. Reproduced for personal, non-commercial study with attribution."
+ },
+ "info": {
+  "questions": 50,
+  "maxMarks": 100,
+  "durationMin": 75
+ },
+ "parseMode": "columns",
+ "issues": [],
+ "attemptAny": null,
+ "questions": [
+  {
+   "id": "ugc-2014-06-p2-008-q001",
+   "number": 1,
+   "page": 2,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "There is acute shortage of electricity in some of the states in India. This reflects a problem in which type of business environment ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Economic"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Demographic"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Politico-legal"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Socio-cultural"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.1",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 2
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Electricity supply is part of a country's infrastructure, which is a component of the economic environment of business. An acute power shortage therefore reflects a problem in the economic environment rather than demographic, political-legal or socio-cultural factors.",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q002",
+   "number": 2,
+   "page": 2,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "Match the items given in List-I and List-II.\nList – I | List – II\n(a) Economic liberalisation | (i) IT-enabled services\n(b) Out sourcing | (ii) SFIO\n(c) Corporate frauds | (iii) Macro economic stability\n(d) Second generation reforms | (iv) Increased competition\nIndicate the correct combination :\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(i) (ii) (iii) (iv)"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "(i) (iii) (ii) (iv)"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(ii) (iii) (iv) (i)"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(iv) (i) (ii) (iii)"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.2",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 2
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Economic liberalisation opened markets and increased competition; outsourcing is closely linked with IT-enabled services; corporate frauds are investigated by the Serious Fraud Investigation Office (SFIO); and second-generation reforms aim at macro-economic stability. This gives (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii).",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q003",
+   "number": 3,
+   "page": 2,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which of the following is true ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "A consumer court setup under the Consumer Protection Act, does not have the power to punish for its contempt."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Professional services are outside the purview of the CPA."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "A consumer court cannot force a person indulging in misleading advertising to confess his quit."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "None of the above."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.3",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 2
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The official key treats (A) as true: consumer fora under the Consumer Protection Act, 1986 were not given contempt powers (they could only penalise non-compliance with their orders under Section 27). Professional services such as medical services are covered by the Act (IMA v. V.P. Shantha), and consumer courts can order corrective advertisement to neutralise misleading advertising, so (B) and (C) are false.",
+   "unitId": "ugc-p2-008-u09",
+   "explanationSource": "ai-drafted-official-key",
+   "reviewNotes": "'confess his quit' is printed as such (presumably 'guilt')."
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q004",
+   "number": 4,
+   "page": 2,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "Match the items/terms given in List-I with those given in and List-II.\nList – I | List – II\n(a) BIS | (i) Print Media\n(b) CERC | (ii) Minimum support price for agricultural products.\n(c) CACP | (iii) Quality of manufactured products.\n(d) PCI | (iv) Comparative product testing.\nIndicate the correct answer :\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(iv) (iii) (ii) (i)"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "(i) (ii) (iii) (iv)"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(iii) (iv) (ii) (i)"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(ii) (iii) (iv) (i)"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.4",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 2
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The Bureau of Indian Standards certifies the quality of manufactured products; the Consumer Education and Research Centre (CERC) does comparative product testing; the Commission for Agricultural Costs and Prices recommends minimum support prices; and the Press Council of India regulates print media. Hence (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i).",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q005",
+   "number": 5,
+   "page": 2,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one among the following is not the salient feature of industrial policy since 1991 ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Enormous expansion of the private sector."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Redefining the role of public sector."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Limited exposure of Indian industry to foreign competition."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Pruning of the list of items reserved for SSI units."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.5",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 2
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "The New Industrial Policy of 1991 expanded the private sector, redefined the role of the public sector and pruned reservations, while deliberately exposing Indian industry to greater foreign competition through liberalised imports and foreign investment. 'Limited exposure to foreign competition' is therefore not one of its features.",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q006",
+   "number": 6,
+   "page": 2,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "A, a partner in a firm, is drawing ₹ 500 regularly on the 16th of every month. He will have to pay interest at the given rate in a year on ₹ 6000 for the total period of",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "5 months"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "6 months"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "7 months"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "12 months"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.6",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 2
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Twelve equal drawings made around the middle of each month remain outstanding, on average, for half the year: the first for about 11½ months and the last for about ½ month, averaging 6 months. Interest on total drawings of ₹ 6,000 is therefore charged for 6 months.",
+   "unitId": "ugc-p2-008-u02",
+   "explanationSource": "ai-drafted-official-key",
+   "reviewNotes": "The rupee sign is printed with a font that extracts as a backtick; shown as ₹."
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q007",
+   "number": 7,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Subsequent expenditures that extend the useful life, improve the quality of output, or reduce operating costs of an existing asset beyond their originally estimated levels are",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Capital expenditures"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Revenue expenditures"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Deferred Revenue expenditures"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "None of the above"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.7",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Expenditure that extends an asset's useful life, improves the quality of its output or reduces its operating costs beyond the originally estimated level yields benefits over future periods. It is therefore capitalised as capital expenditure rather than charged to revenue.",
+   "unitId": "ugc-p2-008-u02",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q008",
+   "number": 8,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Marginal-costing technique is useful for",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Make or Buy decisions"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Profit planning"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Shut-down decisions"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "All of the above"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.8",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Marginal costing separates fixed and variable costs and focuses on contribution. That makes it useful for make-or-buy decisions, profit planning (cost-volume-profit analysis) and shut-down decisions, so all the listed uses apply.",
+   "unitId": "ugc-p2-008-u02",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c03-t01",
+   "chapterId": "ugc-p2-008-u02-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q009",
+   "number": 9,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one is not a feature of budgetary control ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "A tool for management control."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "An instrument of delegation and authority."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "An instrument for evaluating the overall performance."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "A statement of budget and forecasts."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.9",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Budgetary control is a management-control tool that delegates authority through responsibility budgets and evaluates performance by comparing actuals with budgets. A mere statement of budgets and forecasts is only the budget itself, not a feature of the control process, so the official key picks (D).",
+   "unitId": "ugc-p2-008-u02",
+   "explanationSource": "ai-drafted-official-key",
+   "topicId": "ugc-p2-008-u02-c03-t03",
+   "chapterId": "ugc-p2-008-u02-c03",
+   "topicAssignment": "ai-review (topic tag only; official text and key unchanged)"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q010",
+   "number": 10,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "The Debt-Equity Ratio of a company is 2 : 1. In this relation, match the following :\nList – I | List – II\n(a) Issue of equity shares | 1. No change on the ratio\n(b) Cash received from debtors | 2. Reduce the ratio\n(c) Redemption of debentures | 3. No change on the ratio\n(d) Purchased goods on credit | 4. Reduce the ratio\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "1 2 3 4"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "2 3 4 1"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "1 3 4 2"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "2 4 1 3"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.10",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Issuing equity shares raises equity and reduces the ratio; collecting from debtors only changes one current asset into another, so there is no change; redeeming debentures cuts long-term debt and reduces the ratio; buying goods on credit raises current liabilities, not long-term debt, so there is no change. That gives (a)-2, (b)-3, (c)-4, (d)-1.",
+   "unitId": "ugc-p2-008-u02",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q011",
+   "number": 11,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one of the following does not explain the basic nature of Business economics ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Behaviour of firms in theory and practice."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Distribution theories like rent, wages and interest along with the theory of profit."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Use of the tools of economic analysis in clarifying problems in organising and evaluating information and in comparing alternative courses of action."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Integration of economic theory with business practices for the purpose of facilitating decisionmaking."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.11",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Business (managerial) economics studies firm behaviour, applies economic tools to business problems and integrates economic theory with business practice for decision-making. The theory of distribution (rent, wages, interest and profit) belongs to macro and general economic theory, not to the core of business economics.",
+   "unitId": "ugc-p2-008-u03",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q012",
+   "number": 12,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "At a point of satiety for a commodity the marginal utility is",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Negative"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Positive"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Zero"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Highly positive"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.12",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "At the point of satiety, total utility is at its maximum. The next unit adds nothing to total utility, so marginal utility is zero; beyond that point it becomes negative.",
+   "unitId": "ugc-p2-008-u03",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q013",
+   "number": 13,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "A rectangular hyperbola shaped demand curve on all its points has",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Equal slopes and equal point elasticities."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Unequal slopes and unequal point elasticities."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Unequal slopes and equal point elasticities."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Equal slopes and unequal point elasticities."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.13",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "A demand curve shaped as a rectangular hyperbola (P × Q = constant) has unit price elasticity at every point. Its slope changes along the curve, so it has unequal slopes but equal point elasticities.",
+   "unitId": "ugc-p2-008-u03",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q014",
+   "number": 14,
+   "page": 4,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "assertion-reason",
+   "text": "Assertion (A) : A perfectly competitive firm is not a pricemaker but is a price-taker.\nReason (R) : The firm is interested in deciding the level of output\nonly.\nCodes :",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Both (A) and (R) are true."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Both (A) and (R) are false."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(A) is false, while (R) is true."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(A) is true, but (R) is not a correct explanation of (A)."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.14",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 4
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "A perfectly competitive firm is a price-taker because price is set by industry demand and supply, so (A) is true. The firm does decide only its level of output, but that is a consequence of the market structure, not the reason it is a price-taker, so the official key holds that (R) does not explain (A).",
+   "unitId": "ugc-p2-008-u03",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q015",
+   "number": 15,
+   "page": 6,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "Match the items of List-I with the items of List-II.\nList – I | List – II\n(a) A market having high price elasticity. | I. Skimming pricing\n(b) A market having high price inelasticity | II. Differential pricing\n(c) A market having several segments differing prominently with regard to price elasticities of their demand. | III. Penetrating pricing\nCodes :\nI II III",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(b), (c), (a)"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "(a), (b), (c)"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(b), (a), (c)"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(a), (c), (b)"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.15",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 6
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Skimming pricing suits a market with price-inelastic demand (b). Differential pricing suits a market with segments of differing price elasticities (c). Penetration pricing suits a highly price-elastic market (a). Reading under I, II, III gives (b), (c), (a).",
+   "unitId": "ugc-p2-008-u08",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q016",
+   "number": 16,
+   "page": 6,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one of the following options deals with the process of making estimates, predictions and decisions ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Descriptive statistics"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Inferential statistics"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Probability theory"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "None of the above"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.16",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 6
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Inferential statistics uses sample data to make estimates, predictions and decisions about a population. Descriptive statistics only summarises the data at hand.",
+   "unitId": "ugc-p2-008-u05",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q017",
+   "number": 17,
+   "page": 6,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "A hypothesis test is being performed for a process in which a Type-I error will be very costly, but a Type-II error will be relatively inexpensive and unimportant. Which of the following would be the best choice for alpha (α) in this test ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "0.10"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "0.05"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "0.01"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "0.50"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.17",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 6
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Alpha is the probability of a Type-I error. When a Type-I error is very costly and a Type-II error is cheap, the smallest significance level among the choices, 0.01, should be used.",
+   "unitId": "ugc-p2-008-u05",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q018",
+   "number": 18,
+   "page": 6,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "If the dependent variable increases as the independent variable increases in an estimating equation, the coefficient of correlation will be in the range",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "0 to (–) 1"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "0 to (–) 0"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "0 to (–) 0.05"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "0 to 1"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.18",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 6
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "If the dependent variable rises as the independent variable rises, the relationship is positive. The coefficient of correlation then lies between 0 and +1.",
+   "unitId": "ugc-p2-008-u05",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q019",
+   "number": 19,
+   "page": 6,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "assertion-reason",
+   "text": "Assertion (A) : When there is an evidence of a linear relationship between two variables, it may not always mean an independentdependent relationship between the two variables.\nReason (R) : The causal relationship between the two variables may not imply a reasonable theoretical relationship between the two. Choose the right answer from the following statements :\nCodes :",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Both (A) and (R) are true and\n(R) is the correct explanation."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Both (A) and (R) are true, but\n(R) is not the correct explanation."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(A) is true, but (R) is false."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(A) is false, but (R) is true."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.19",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 6
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "hard",
+   "explanation": "A statistical (linear) association between two variables does not necessarily mean that one depends on the other: correlation does not establish causation. The official key accepts (R), that an observed causal-looking relationship need not reflect a sound theoretical relationship, as true and as the explanation of (A).",
+   "unitId": "ugc-p2-008-u05",
+   "explanationSource": "ai-drafted-official-key",
+   "reviewNotes": "Option (A) printed as 'Both (A) and (R) are true and (R) is the correct explanation.'"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q020",
+   "number": 20,
+   "page": 6,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "assertion-reason",
+   "text": "Assertion (A) : User interface is most critical task in DSS design\nReason (R) : DSS is used by outside Customers frequently.",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(A) is correct, but (R) is wrong."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Both (A) and (R) are wrong."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(A) is wrong, but (R) is correct."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Both (A) and (R) are correct."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.20",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 6
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "A Decision Support System is used interactively by managers, so its user interface (dialogue management) is a critical design element and (A) is correct. DSS are internal tools used by managers and decision-makers, not frequently by outside customers, so (R) is wrong.",
+   "unitId": "ugc-p2-008-u05",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q021",
+   "number": 21,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which of the following is not true about Matrix Organisation ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "It is relatively permanent."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Its project managers authority is distributed reasonably."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "There is slow information processing."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Its project heads have to share resources with functional heads."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.21",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "A matrix organisation is relatively permanent, distributes authority between project and functional managers, and requires project heads to share resources with functional heads. Its dual reporting lines are designed to speed up lateral information processing, so 'slow information processing' is not true of it.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q022",
+   "number": 22,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Consider the following leadership styles :\n1. Telling 2. Autocratic\n3. Selling 4. Motivating\n5. Participating 6. Delegating\n7. Charismatic\nSelect the four styles of leadership explained by Hersey and Blauchard.",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "1, 2, 6 and 7"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "2, 3, 4 and 5"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "1, 3, 5 and 6"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "4, 5, 6 and 7"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.22",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Hersey and Blanchard's situational leadership model has four styles matched to follower readiness: Telling (S1), Selling (S2), Participating (S3) and Delegating (S4). These are items 1, 3, 5 and 6.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key",
+   "reviewNotes": "'Blauchard' is the printed spelling (Blanchard)."
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q023",
+   "number": 23,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "assertion-reason",
+   "text": "Given below are two statements, one labelled as Assertion (A), and the other labelled as Reason (R).\nAssertion (A) : Classical organisations believed in the use of authority to achieve coordination.\nReason (R) : Classical thinkers consider organisation is an open system.\nCodes :",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(A) is correct, but (R) is incorrect."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Both (A) and (R) are correct."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(A) is incorrect, but (R) is correct."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Both (A) and (R) are incorrect."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.23",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Classical theorists such as Fayol and Weber relied on hierarchy and formal authority to coordinate activities, so (A) is correct. They treated the organisation as a closed system; the open-system view came later with systems theory, so (R) is incorrect.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q024",
+   "number": 24,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Who has modified Maslow’s Hierarchical levels of needs and developed ERG model ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Frederick Herzberg"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "David C. McClelland"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Douglas McGregor"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Clayton Alderfer"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.24",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Clayton Alderfer reorganised Maslow's five needs into three groups: Existence, Relatedness and Growth (ERG theory).",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q025",
+   "number": 25,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Taylor’s differential piece work plan provides that\n(A) All labourers should be assigned different amount of work.\n(B) All labourers should be put in different time-period.\n(C) Those who produce above standard should receive higher wages than those producing below standard.\n(D) Payment should be the same on a fixed standard.",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "All labourers should be assigned different amount of work."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "All labourers should be put in different time-period."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Those who produce above standard should receive higher wages than those producing below standard."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Payment should be the same on a fixed standard."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.25",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Under Taylor's differential piece-rate system, two piece rates are set. Workers who reach or exceed the standard output are paid at the higher rate, and those below standard are paid at the lower rate.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q026",
+   "number": 26,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one of the following stages of the marketing research process is most expensive ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Data analysis"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Data collection"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Developing the research plan"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Report writing"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.26",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "In the marketing research process, collecting the data, especially field work through surveys and interviews, is usually the most expensive stage and the one most prone to error.",
+   "unitId": "ugc-p2-008-u08",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q027",
+   "number": 27,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "The people to adopt a new product first are called",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Early adopters"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "First users"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Initial adopters"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Innovators"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.27",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "In Rogers' diffusion-of-innovation categories, the first 2.5% of people to adopt a new product are called innovators. They are followed by early adopters, the early majority, the late majority and laggards.",
+   "unitId": "ugc-p2-008-u08",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q028",
+   "number": 28,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "A concept in retailing that helps explain the emergence of new retailers is called the ______ hypothesis.",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Product life cycle"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Service assortment"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Retail life cycle"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "‘Wheel-of-retailing’"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.28",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "The 'wheel of retailing' hypothesis explains how new retailers emerge. They enter as low-cost, low-price, low-service formats, then trade up over time, which leaves room for newer low-cost entrants.",
+   "unitId": "ugc-p2-008-u08",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q029",
+   "number": 29,
+   "page": 8,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Manufacturers of cars and motor cycles typically seek_______ distribution.",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "selective"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "intensive"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "exclusive"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "restrictive"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.29",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 8
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The official key gives 'restrictive' distribution: car and motorcycle makers restrict their products to a limited number of authorised dealers rather than distributing them through every possible outlet. In standard terminology this limited-dealer arrangement is usually described as exclusive (or selective) distribution.",
+   "unitId": "ugc-p2-008-u08",
+   "explanationSource": "ai-drafted-official-key",
+   "keyConcern": "Standard texts (e.g. Kotler) cite automobile dealerships as the typical example of exclusive distribution (or selective distribution for some products); 'restrictive' is not a standard intensity-of-distribution category. Option (C) looks better supported than the official (D)."
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q030",
+   "number": 30,
+   "page": 10,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which method of setting advertising budget is most scientific and logical ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "All-you-can afford method"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Competitive parity method"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Objective-and-task method"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Percentage-of-sales method"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.30",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 10
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "The objective-and-task method builds the advertising budget by setting specific objectives, identifying the tasks needed to achieve them and costing those tasks. That makes it the most logical and scientific of the methods listed.",
+   "unitId": "ugc-p2-008-u08",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q031",
+   "number": 31,
+   "page": 10,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "assertion-reason",
+   "text": "Assertion (A) : Weighted average cost of capital should be used as a hurdle rate for accepting or rejecting a capital budgeting proposal.\nReason (R) : It is because by financing in the proportions specified and accepting the project, yielding more than the weighted average required return, the firm is able to increase the market price of its stock.\nCodes :",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Both (A) and (R) are false."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Both (A) and (R) are true."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(A) is true, while (R) is false."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(A) is false, while (R) is true."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.31",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 10
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The weighted average cost of capital is the minimum return a project must earn, so it is used as the hurdle (cut-off) rate in capital budgeting. Projects that earn more than the WACC, financed in the target proportions, raise shareholder wealth and the market price of the stock, so both statements are true.",
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q032",
+   "number": 32,
+   "page": 10,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "A firm wants to know the Degree of Operating Leverage (DOL) with the following information :\nCurrent level of sales : 6000 units\nBreak-even point sales : 4000 units\nWhat would be the DOL ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "1.50"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "0.67"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "3.00"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "None of the above"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.32",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 10
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "DOL can be measured as sales ÷ (sales − break-even sales), which is the reciprocal of the margin of safety ratio. Here DOL = 6000 ÷ (6000 − 4000) = 3.00.",
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q033",
+   "number": 33,
+   "page": 10,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "assertion-reason",
+   "text": "Assertion (A) : When two or more investment proposals are mutually exclusive, ranking the proposals on the basis of IRR, NPV and PI methods may give contradictory results.\nReason (R) : The contradictory results in the ranking are due to differing dimensions relating to the scale of investments, cash flow patterns and project lives.\nIndicate the correct answer :\nCodes :",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Both (A) and (R) are true."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "(A) is true, but (R) is a necessary condition, but not a sufficient condition."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Both (A) and (R) are false."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Both (A) and (R) are true and (R) explains the reason sufficiently."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.33",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 10
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "hard",
+   "explanation": "Mutually exclusive projects can be ranked differently by NPV, IRR and PI, so (A) is true. Differences in investment scale, cash-flow pattern and project life create the possibility of conflict. In the official key's view they are necessary but not sufficient, because a conflict also depends on the discount rate relative to the crossover (Fisher) rate and on the reinvestment-rate assumptions.",
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key",
+   "keyConcern": "Standard texts attribute NPV–IRR–PI ranking conflicts precisely to differences in scale, timing of cash flows and project life (along with the reinvestment-rate assumption), which would support (D); the official choice (B) rests on the view that these differences are necessary but not sufficient for a conflict."
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q034",
+   "number": 34,
+   "page": 10,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one of the following assumptions is not covered in the Walter’s Model of the dividend policy ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "All financing is done through retained earnings."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Firm’s business risk does not change due to additional investments."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "The firm has an infinite life."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "The key variables like EPS and DPS keep on changing."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.34",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 10
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Walter's model assumes all financing is by retained earnings, constant business risk (constant r and k), an infinite life of the firm and constant EPS and DPS. A statement that EPS and DPS keep changing contradicts its assumptions.",
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q035",
+   "number": 35,
+   "page": 10,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which one of the following emphasizes the qualitative aspects of working capital management ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Gross working capital"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Quick working capital"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Net working capital"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "None of the above"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.35",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 10
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Net working capital (current assets minus current liabilities) is the qualitative concept of working capital. It shows the liquidity position and the margin of safety for short-term creditors, whereas gross working capital is a quantitative concept.",
+   "unitId": "ugc-p2-008-u04",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q036",
+   "number": 36,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which of the following training methods exposes the newly recruited employee to the various business functions, divisions and departments ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Orientation"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Vestibule Training"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Transition Analysis"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Role playing"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.36",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Orientation (induction) familiarises newly recruited employees with the organisation, its business functions, divisions, departments, policies and people. Vestibule training and role playing teach specific job or interpersonal skills.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q037",
+   "number": 37,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "Match the names of the Authors given below with the motivational theories they are associated with\nList-I | List-II\n1. Herzberg | a. ERG Theory\n2. McGregor | b. Three-need theory\n3. Alderfer | c. Theory X and Theory Y\n4. David McClelland | d. Two-factor theory\nCodes :\n1 2 3 4",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "a b c d"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "d c b a"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "b a d c"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "d c a b"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.37",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Herzberg proposed the two-factor theory, McGregor Theory X and Theory Y, Alderfer ERG theory, and McClelland the three-need theory. This gives 1-d, 2-c, 3-a, 4-b.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q038",
+   "number": 38,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Who was closely associated with industrial relations in India ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "B. Kurien"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Gadgil"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "V.V. Giri"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Vinoba Bhave"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.38",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "V.V. Giri, a trade union leader and Union Labour Minister who later became President of India, is closely associated with industrial relations. The 'Giri approach' favoured bipartite settlement of disputes through collective bargaining.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q039",
+   "number": 39,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Under the Trade Union Act 1926, how many minimum number of members are required for a trade union to be registered ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "11"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.39",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Under Section 4 of the Trade Unions Act, 1926, any seven or more members of a trade union may apply for its registration (subject to the later added 10%/100-member condition).",
+   "unitId": "ugc-p2-008-u09",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q040",
+   "number": 40,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "The idea that a manager tends to be promoted to a level of his incompetence is referred to as",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "the advancement principle"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "the Paul principle"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "the Peter principle"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "the job design principle"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.40",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "The Peter Principle, formulated by Laurence J. Peter, says that in a hierarchy every employee tends to be promoted until reaching their level of incompetence.",
+   "unitId": "ugc-p2-008-u06",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q041",
+   "number": 41,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which of the following committees is intended to review the working of the monetory system in India ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Narasimham Committee"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Tandon Committee"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Sukhamoy Chakravarty Committee"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Deheja Committee"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.41",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "The Sukhamoy Chakravarty Committee (report 1985) was set up by the RBI to review the working of the monetary system in India. The Narasimham, Tandon and Dahejia committees dealt with the financial and banking system and with working-capital finance.",
+   "unitId": "ugc-p2-008-u07",
+   "explanationSource": "ai-drafted-official-key",
+   "reviewNotes": "'monetory' is the printed spelling."
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q042",
+   "number": 42,
+   "page": 12,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "Match the items of List-I with those in List-II and select the correct answer.\nList-I | List-II\n(a) Bank Rate Policy | 1. Involving the shortening of the currency of bills eligible for rediscount.\n(b) Credit Rationing | 2. Involving the Purchase and sale of securities in the open market.\n(c) Variable Reserve System | 3. Involving the alteration of discount rate.\n(d) Open Market Operations | 4. Involving the variation of the minimum reserves\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "1 4 2 3"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "2 1 3 4"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "4 2 1 3"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "3 1 4 2"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.42",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 12
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Bank rate policy works by altering the discount rate; credit rationing restricts rediscounting, for example by shortening the currency of eligible bills; the variable reserve system varies minimum reserve requirements; and open market operations involve buying and selling securities. Hence (a)-3, (b)-1, (c)-4, (d)-2.",
+   "unitId": "ugc-p2-008-u07",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q043",
+   "number": 43,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "match",
+   "text": "Match the items of List-I with the items of List-II and select the correct answer using the codes given below the lists.\nList-I | List-II\n(a) Rural Industries Programme | (i) Meant for various target groups like Rural youth, Ex-serviceman, women and Scheduled Castes/Tribes\n(b) Mahila Vikas Nidhi Scheme | (ii) Aim at ensuring flow of credit to the disadvantaged sections of the society.\n(c) Entrepreneurship Development Programme | (iii) Commercial exploitation of local resources.\n(d) Micro Credit Scheme | (iv) Provides assistance to voluntary organizations for the benefit of women.\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(i) (iii) (ii) (iv)"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "(ii) (iv) (i) (iii)"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(iv) (ii) (iii) (i)"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(iii) (iv) (i) (ii)"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.43",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The Rural Industries Programme promotes the commercial exploitation of local resources; Mahila Vikas Nidhi (SIDBI) assists voluntary organisations working for women; Entrepreneurship Development Programmes target groups such as rural youth, ex-servicemen, women and SC/ST; and micro-credit schemes ensure a flow of credit to disadvantaged sections. Hence (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii).",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q044",
+   "number": 44,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "According to the FDI Policy of the Government of India (2012), the FDI in banks is limited to",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "20% in Nationalised Banks and 74% in Private Sector Banks."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "20% in Nationalised Banks and 49% in Private Sector Banks."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "16% in Nationalised Banks and 74% in Private Sector Banks."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "49% in Nationalised Banks and 51% in Private Sector Banks."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.44",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Under India's consolidated FDI policy of 2012, foreign investment in public-sector (nationalised) banks was capped at 20%, and in private-sector banks at 74% (49% automatic route, beyond that with government approval).",
+   "unitId": "ugc-p2-008-u07",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q045",
+   "number": 45,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "According to the recent guidelines (2013) of the Reserve Bank of India the Private Sector Banks are required to have a minimum paid up equity capital of",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "₹ 300 crores"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "₹ 200 crores"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "₹ 400 crores"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "₹ 500 crores"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.45",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The RBI's February 2013 guidelines for licensing new private-sector banks required a minimum paid-up voting equity capital of ₹ 500 crore.",
+   "unitId": "ugc-p2-008-u07",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q046",
+   "number": 46,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "International trade theory which provides that capital intensive country should export labourintensive goods and import capital goods is referred to as",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Leontief Paradox"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Heckscher-Ohlin Theory"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Mercantilism Theory"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Theory of Comparative Advantage"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "A"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.46",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "Leontief's 1953 study found that the USA, the most capital-abundant country, exported relatively labour-intensive goods and imported capital-intensive goods, contrary to the Heckscher-Ohlin prediction. This is the Leontief Paradox.",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q047",
+   "number": 47,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which of the following is not a form of economic integration in the context of intra-regional trade ?",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Customs Union"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "European Union"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Economic Union"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "African Union"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.47",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "medium",
+   "explanation": "The recognised forms (stages) of regional economic integration include the free trade area, customs union, common market and economic union, and the European Union is the leading example of an economic union. The African Union is primarily a political and continental organisation, so the official key treats it as not a form of economic integration.",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q048",
+   "number": 48,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "‘Crawling Peg System’ means",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Fixed Exchange Rate System."
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Floating Exchange Rate System."
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Hybrid of Fixed and Floating Exchange System."
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "None of the above."
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "C"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.48",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Under a crawling peg, the exchange rate is fixed (pegged) but adjusted in small, frequent steps over time. It is therefore a hybrid of fixed and floating exchange-rate systems.",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q049",
+   "number": 49,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "From the following modes of international business, identify the mode which involves strategic alliance",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "Franchising"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "Leasing"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "Turnkey Project"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "Joint venture"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "D"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.49",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "A joint venture is an equity-based strategic alliance in which two or more firms share ownership, control and risk of a new enterprise. Franchising, leasing and turnkey projects are contractual entry modes.",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q050",
+   "number": 50,
+   "page": 14,
+   "examId": "ugc-net",
+   "subjectId": "ugc-p2-008",
+   "paperId": "ugc-2014-06-p2-008",
+   "year": 2014,
+   "cycle": "June 2014",
+   "type": "mcq",
+   "text": "Which of the following expressions amount to the import restriction measures ?\n(i) Currency control\n(ii) Establishment of EPZs\n(iii) Tariff cuts\n(iv) Imposition of tariffs\n(v) Imposition of non-tariff barriers\nCodes :",
+   "options": [
+    {
+     "id": "A",
+     "label": "A",
+     "text": "(i), (ii) and (iii)"
+    },
+    {
+     "id": "B",
+     "label": "B",
+     "text": "(i), (iv) and (v)"
+    },
+    {
+     "id": "C",
+     "label": "C",
+     "text": "(iii), (iv) and (v)"
+    },
+    {
+     "id": "D",
+     "label": "D",
+     "text": "(ii), (iii) and (v)"
+    }
+   ],
+   "passage": null,
+   "answer": [
+    "B"
+   ],
+   "acceptAny": false,
+   "keyStatus": "official",
+   "answerKeyType": "official-final",
+   "flags": [],
+   "source": {
+    "type": "official-key-verified",
+    "label": "UGC NET June 2014, Paper II (Commerce), Set —, Q.50",
+    "url": "https://ugcnetonline.in/question_papers/June2014_paper-II/J-08-14-II.pdf",
+    "keyUrl": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "page": 14
+   },
+   "verification": "verified-against-pdf",
+   "difficulty": "easy",
+   "explanation": "Currency (exchange) control, tariffs and non-tariff barriers all restrict imports. Establishing export processing zones promotes exports and tariff cuts liberalise imports, so the correct set is (i), (iv) and (v).",
+   "unitId": "ugc-p2-008-u01",
+   "explanationSource": "ai-drafted-official-key"
+  }
+ ],
+ "answerKey": {
+  "id": "ugc-2014-06-p2-008-key",
+  "paperId": "ugc-2014-06-p2-008",
+  "type": "official-final-revised",
+  "url": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+  "versions": [
+   {
+    "label": "Revised (after grievances) key as published on the UGC NET Bureau archive",
+    "url": "https://ugcnetonline.in/J2014_2906_updatekeys/SC08_II.pdf",
+    "answers": {
+     "1": "A",
+     "2": "D",
+     "3": "A",
+     "4": "C",
+     "5": "C",
+     "6": "B",
+     "7": "A",
+     "8": "D",
+     "9": "D",
+     "10": "B",
+     "11": "B",
+     "12": "C",
+     "13": "C",
+     "14": "D",
+     "15": "A",
+     "16": "B",
+     "17": "C",
+     "18": "D",
+     "19": "A",
+     "20": "A",
+     "21": "C",
+     "22": "C",
+     "23": "A",
+     "24": "D",
+     "25": "C",
+     "26": "B",
+     "27": "D",
+     "28": "D",
+     "29": "D",
+     "30": "C",
+     "31": "B",
+     "32": "C",
+     "33": "B",
+     "34": "D",
+     "35": "C",
+     "36": "A",
+     "37": "D",
+     "38": "C",
+     "39": "B",
+     "40": "C",
+     "41": "C",
+     "42": "D",
+     "43": "D",
+     "44": "A",
+     "45": "D",
+     "46": "A",
+     "47": "D",
+     "48": "C",
+     "49": "D",
+     "50": "B"
+    }
+   }
+  ]
+ },
+ "review": {
+  "by": "Claude (AI) — checked against official PDF",
+  "pages": "2-14",
+  "reviewed": 50,
+  "verified": 50,
+  "added": 0,
+  "concerns": 2,
+  "badTopic": 0,
+  "suggested": 0
+ }
 }

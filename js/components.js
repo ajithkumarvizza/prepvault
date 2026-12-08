@@ -41,7 +41,7 @@ export function keyTypeBadge(t) {
   return html`<span class="badge ${m[0] ? 'badge-' + m[0] : ''}">${m[1]}</span>`;
 }
 
-export function questionReview(q, { selected = null, status = null, showKey = true, index = null, extra = '' } = {}) {
+export function questionReview(q, { selected = null, status = null, showKey = true, index = null, extra = '', actions = false } = {}) {
   const sel = new Set((Array.isArray(selected) ? selected : selected ? [selected] : []).map(String));
   const key = new Set((Array.isArray(q.answer) ? q.answer : []).map(String));
   const isPyq = q.bank === 'pyq' || !!q.paperId;
@@ -69,9 +69,34 @@ export function questionReview(q, { selected = null, status = null, showKey = tr
       ${showKey && unverified ? html`<div class="notice warning mt-2">${icon('alert-triangle')}<div><p><strong>Answer not officially verified.</strong> ${suggested.size ? html`No official answer key is available for this paper. The suggested answer (${[...suggested].join(', ')}) was worked out independently and is not official; it is not used for grading.` : 'No official answer key is available for this question, so it is not graded.'}</p></div></div>` : ''}
       ${showKey && q.acceptAny && key.size > 1 ? html`<p class="small muted mt-2">The official key accepts any of: ${[...key].join(', ')}.</p>` : ''}
       ${showKey && q.explanation ? html`<div class="notice mt-4" style="background:var(--bg-sunken);border-color:var(--border)">${icon('lightbulb')}<div><p><strong>Explanation.</strong> ${q.explanation}</p>${q.explanationSource ? html`<p class="xs muted mt-2">${EXPLANATION_SOURCES[q.explanationSource] || q.explanationSource}</p>` : ''}</div></div>` : ''}
+      ${showKey ? studyNotes(q) : ''}
+      ${actions ? questionActions(q) : ''}
       ${isPyq ? html`<p class="xs muted mt-2">${[q.cycle && 'UGC NET ' + q.cycle, q.source?.label, q.source?.page && 'page ' + q.source.page].filter(Boolean).join(' · ')}${q.source?.url ? html` · <a href="${q.source.url}" target="_blank" rel="noopener noreferrer">official PDF</a>` : ''}${q.source?.keyUrl ? html` · <a href="${q.source.keyUrl}" target="_blank" rel="noopener noreferrer">official key</a>` : ''}</p>` : ''}
       ${raw(extra)}
     </article>`;
+}
+
+/** Extra teaching fields of authored questions: why each distractor is wrong, concept, formula, takeaway. */
+function studyNotes(q) {
+  const ww = q.whyWrong && Object.entries(q.whyWrong).filter(([, v]) => v);
+  if (!ww?.length && !q.concept && !q.formula && !q.takeaway) return '';
+  return html`<div class="q-notes mt-2">
+    ${ww?.length ? html`<details class="q-notes__why"><summary>Why the other options are wrong</summary><ul>${ww.sort().map(([k, v]) => html`<li><strong>${k}.</strong> ${v}</li>`)}</ul></details>` : ''}
+    <dl class="q-notes__dl">
+      ${q.concept ? html`<div><dt>Concept</dt><dd>${q.concept}${q.subtopic ? html` <span class="muted">· ${q.subtopic}</span>` : ''}</dd></div>` : ''}
+      ${q.formula ? html`<div><dt>Formula</dt><dd class="mono">${q.formula}</dd></div>` : ''}
+      ${q.takeaway ? html`<div><dt>Exam takeaway</dt><dd>${q.takeaway}</dd></div>` : ''}
+      ${q.lawAsOf ? html`<div><dt>Legal position checked</dt><dd>${q.lawAsOf}. Laws and tax rates change; verify against the current Act before relying on a figure.</dd></div>` : ''}
+    </dl></div>`;
+}
+
+/** Bookmark / add to revision / report buttons; handled by a delegated listener in js/app.js. */
+export function questionActions(q) {
+  return html`<div class="q-actions" data-qid="${q.id}">
+    <button class="btn btn-sm btn-ghost" type="button" data-qact="bookmark">${icon('bookmark')} Bookmark</button>
+    <button class="btn btn-sm btn-ghost" type="button" data-qact="revise">${icon('repeat')} Add to revision</button>
+    <button class="btn btn-sm btn-ghost" type="button" data-qact="report">${icon('flag')} Report a problem</button>
+  </div>`;
 }
 
 export const EXPLANATION_SOURCES = {

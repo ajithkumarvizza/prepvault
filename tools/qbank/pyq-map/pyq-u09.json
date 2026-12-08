@@ -1,0 +1,49 @@
+{
+ "unitId": "ugc-p2-008-u09",
+ "questions": [
+  {
+   "id": "ugc-2013-06r-p2-008-q003",
+   "text": "Which type of the complaints are not to be entertained by Consumer Forums under the Consumer Protection Act, 1986 ?",
+   "options": [
+    "A defective product purchased 1\u00bd years back.",
+    "Misleading advertisement in a newspaper.",
+    "Services provided free of cost.",
+    "Tie in sales."
+   ],
+   "currentUnit": "ugc-p2-008-u09"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q005",
+   "text": "Which of the following are outside the scope of the Consumer Protection Act, 1986 ?",
+   "options": [
+    "Newspaper industry",
+    "Services provided under contract of personal service",
+    "Banking industry",
+    "Both (A) and (B)"
+   ],
+   "currentUnit": "ugc-p2-008-u09"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q003",
+   "text": "Which of the following is true ?",
+   "options": [
+    "A consumer court setup under the Consumer Protection Act, does not have the power to punish for its contempt.",
+    "Professional services are outside the purview of the CPA.",
+    "A consumer court cannot force a person indulging in misleading advertising to confess his quit.",
+    "None of the above."
+   ],
+   "currentUnit": "ugc-p2-008-u09"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q039",
+   "text": "Under the Trade Union Act 1926, how many minimum number of members are required for a trade union to be registered ?",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "currentUnit": "ugc-p2-008-u09"
+  }
+ ]
+}

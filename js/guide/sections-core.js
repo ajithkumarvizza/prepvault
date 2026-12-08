@@ -340,7 +340,7 @@ export const CORE_SECTIONS = [
   {
     id: 'practice', n: 8, group: 'practice', icon: 'layers-3', title: 'Practice & Preparation Centre',
     summary: 'Every topic has Beginner, Moderate and High Level tests, 10 of each: 30 separate tests per topic, each with its own fixed question set and history.',
-    keywords: ['practice', 'beginner', 'moderate', 'high level', 'difficulty', 'level tests', '30 tests', 'gap', 'retake', 'level analytics'],
+    keywords: ['practice', 'question bank', 'commerce', 'learning mode', 'jrf', 'beginner', 'moderate', 'high level', 'difficulty', 'level tests', '30 tests', 'gap', 'retake', 'level analytics'],
     open: [{ href: '#/practice', label: 'Open Practice Centre', icon: 'layers-3' }, { href: '#/level-analytics', label: 'Level Analytics', icon: 'signal' }],
     parts: [
       P('levels', 'The three difficulty levels',
@@ -380,6 +380,24 @@ export const CORE_SECTIONS = [
           ['Not started', '**Start**'], ['In progress', '**Resume** or **Restart** (same questions)'],
           ['Completed', '**Review** or **Retake**'], ['Not enough questions', '**Gap report**'],
         ] }),
+      P('qbank', 'Topic Question Bank (UGC NET Commerce)',
+        { t: 'lead', text: 'The **Topic Question Bank** organises Commerce (code 08) Paper 2 questions by the official syllabus: 10 units, their chapters and topics. Every topic offers three practice levels: **LOW – Beginner**, **MEDIUM – Intermediate** and **HIGH – Advanced / JRF**.' },
+        { t: 'steps', items: [
+          'Open **Topic Question Bank** in the Practice group of the sidebar.',
+          'Choose a unit card. Each topic shows how many questions it has at each level, how many you have attempted, your correct and incorrect counts and your accuracy.',
+          'Press **LOW**, **MEDIUM** or **HIGH** on a topic, or **More options** to choose the mode, question type, source and number of questions.',
+          'Use the **Practice** tab to combine units, filter by question type (statement, assertion–reason, match, sequence, numerical, case-based) and include only unanswered, previously incorrect or bookmarked questions.',
+        ] },
+        { t: 'table', head: ['Mode', 'What happens'], rows: [
+          ['**Learning mode**', 'One question at a time; the answer, explanation and why each other option is wrong appear immediately'],
+          ['**Practice mode**', 'Answer everything, then see your score and explanations'],
+          ['**Exam simulation**', 'Timed CBT with palette and mark for review; answers hidden until you submit'],
+          ['**Revision mode**', 'Your previously incorrect, bookmarked and due-for-revision questions'],
+          ['**Random / Topic-wise / Mixed unit**', 'Random sets, one topic, or several units together'],
+          ['**Advanced challenge**', 'Only HIGH-level questions, timed'],
+        ] },
+        { t: 'p', text: 'Every session is saved like any other test, so Exam History, the Mistake Notebook, the Revision Centre and Weak Area Analysis all update. Under each reviewed question you can **Bookmark** it, **Add to revision** or **Report a problem**.' },
+        { t: 'warn', label: 'About these questions:', text: 'Authored questions are original practice questions written with AI from the official syllabus. Each passed automated checks (one correct option, explanations for every option, numerical answers recomputed, no duplicates), but they are labelled **AI-generated practice** and are pending expert review. Official previous-year questions keep their official label and key. The **Coverage** tab shows exactly how many questions each topic has and which topics still need more.' }),
       P('gaps', 'Gaps and recommendations',
         { t: 'warn', label: 'Gaps are normal.', text: 'The local question bank cannot yet fill all 30 tests for every topic. Tests that cannot be filled are shown as **Not enough questions** instead of being padded with repeats. Pills are green when all 10 tests of a level can be built, amber when some can and red when none can. The **Gap report** lists what is missing and can export a generation request for new practice questions.' },
         { t: 'p', text: '**Suggested next tests** recommend an order based on your results, for example “Move on to Moderate” after scoring 75% or more over two Beginner tests, or “Consolidate with Moderate” if High Level accuracy is below 50%.' },

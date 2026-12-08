@@ -1,0 +1,159 @@
+{
+ "unitId": "ugc-p2-008-u05",
+ "questions": [
+  {
+   "id": "ugc-2013-06r-p2-008-q016",
+   "text": "From a population with mean of 220 and standard deviation of 30, a sample of 36 was drawn at random. Calculate the standard error of the sampling distribution and choose the correct answer from the following options.",
+   "options": [
+    "7.3",
+    "6.2",
+    "6.0",
+    "5.0"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q017",
+   "text": "A committee of six people is to be formed from a group of seven men and four women. What is the probability that the committee will have exactly two women ?",
+   "options": [
+    "0.456",
+    "0.803",
+    "0.962",
+    "None of the above"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q018",
+   "text": "From the following Anova table, calculate the 'F' value and select the correct answer from the options given below :",
+   "options": [
+    "22.2",
+    "31.5",
+    "33.3",
+    "36.2"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q019",
+   "text": "For a hypothesis test, alpha (\u03b1) is 0.05 and beta (\u03b2) is 0.10. The power of this test is",
+   "options": [
+    "0.95",
+    "0.90",
+    "0.80",
+    "0.15"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q016",
+   "text": "Match the following items in List \u2013 I with most suitable options in List \u2013 II :\nList \u2013 I\n(a) Fisher\n(b) Karl Pearson\n(c) Thomas Baye\u2019s\n(d) Karl Gauss\nList \u2013 II\n(i) Inverse probability\n(ii) Normal Distribution\n(iii) Correlation Coefficient\n(iv) Index Numbers\nCodes :\n(a) (b) (c) (d)",
+   "options": [
+    "(iv) (iii) (ii) (i)",
+    "(iv) (iii) (i) (ii)",
+    "(iv) (ii) (iii) (i)",
+    "(iv) (ii) (i) (iii)"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q017",
+   "text": "The law of statistics, which says \u2018Moderately large number of items chosen at random from a large group possess the characteristics of the large group\u2019, is referred to as :",
+   "options": [
+    "The Central Limit Theorem",
+    "The Law of Statistical Regularity",
+    "The Law of Inertia of Large Numbers",
+    "None of the above"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q018",
+   "text": "A distribution, where the value of arithmetic mean is maximum as compared to median and mode, is",
+   "options": [
+    "Normal distribution",
+    "Positively-skewed distribution",
+    "Negatively-skewed distribution",
+    "None of these"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q019",
+   "text": "The most appropriate average to be used to compute the average rate of growth in population is",
+   "options": [
+    "Arithmetic mean",
+    "Median",
+    "Geometric mean",
+    "Harmonic mean"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q020",
+   "text": "\u201cThe life expectancy of people in Kerala is more than that of Tamil Nadu.\u201d This statement is an example of",
+   "options": [
+    "Descriptive Hypothesis",
+    "Causal Hypothesis",
+    "Correlational Hypothesis",
+    "None of the above"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q016",
+   "text": "Which one of the following options deals with the process of making estimates, predictions and decisions ?",
+   "options": [
+    "Descriptive statistics",
+    "Inferential statistics",
+    "Probability theory",
+    "None of the above"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q017",
+   "text": "A hypothesis test is being performed for a process in which a Type-I error will be very costly, but a Type-II error will be relatively inexpensive and unimportant. Which of the following would be the best choice for alpha (\u03b1) in this test ?",
+   "options": [
+    "0.10",
+    "0.05",
+    "0.01",
+    "0.50"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q018",
+   "text": "If the dependent variable increases as the independent variable increases in an estimating equation, the coefficient of correlation will be in the range",
+   "options": [
+    "0 to (\u2013) 1",
+    "0 to (\u2013) 0",
+    "0 to (\u2013) 0.05",
+    "0 to 1"
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q019",
+   "text": "Assertion (A) : When there is an evidence of a linear relationship between two variables, it may not always mean an independentdependent relationship between the two variables.\nReason (R) : The causal relationship between the two variables may not imply a reasonable theoretical relationship between the two. Choose the right answer from the following statements :\nCodes :",
+   "options": [
+    "Both (A) and (R) are true and\n(R) is the correct explanation.",
+    "Both (A) and (R) are true, but\n(R) is not the correct explanation.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q020",
+   "text": "Assertion (A) : User interface is most critical task in DSS design\nReason (R) : DSS is used by outside Customers frequently.",
+   "options": [
+    "(A) is correct, but (R) is wrong.",
+    "Both (A) and (R) are wrong.",
+    "(A) is wrong, but (R) is correct.",
+    "Both (A) and (R) are correct."
+   ],
+   "currentUnit": "ugc-p2-008-u05"
+  }
+ ]
+}

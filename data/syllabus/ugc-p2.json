@@ -194,75 +194,1625 @@
    "code": "08",
    "name": "Commerce",
    "shortName": "Commerce",
-   "syllabusVersion": "Paper 2 subject syllabus (NTA)",
+   "syllabusVersion": "UGC NET Bureau syllabus (applicable from June 2019)",
    "source": {
-    "type": "official-subject-list",
-    "authority": "National Testing Agency",
-    "url": "https://ugcnet.nta.ac.in/",
-    "note": "Subject name and code compiled from the NTA subject list. Verify against the current Information Bulletin."
+    "type": "official-syllabus",
+    "authority": "University Grants Commission, NET Bureau",
+    "url": "https://www.ugcnetonline.in/syllabus-new.php",
+    "document": "NTA_All_R_Syllabus/08/Commerce_English.pdf",
+    "note": "Units and sub-points transcribed from the official Commerce (08) syllabus. Topics group the official sub-points; items marked supplementary are not printed in the syllabus."
    },
-   "verification": "official-unit-titles-transcribed-needs-verification",
-   "syllabusStatus": "units-only",
+   "verification": "official-syllabus-transcribed",
+   "syllabusStatus": "topics",
    "units": [
     {
      "id": "ugc-p2-008-u01",
      "number": 1,
      "name": "Business Environment and International Business",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u01-c01",
+       "name": "Business Environment",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u01-c01-t01",
+         "name": "Concepts and elements of business environment",
+         "subtopics": [
+          "Concept of business environment",
+          "Internal and external environment",
+          "Micro and macro environment",
+          "Elements and dimensions of business environment"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c01-t02",
+         "name": "Economic environment: economic systems and economic policies",
+         "subtopics": [
+          "Economic systems: capitalism, socialism, mixed economy",
+          "Monetary policy",
+          "Fiscal policy",
+          "Economic planning and reforms"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c01-t03",
+         "name": "Political and legal environment",
+         "subtopics": [
+          "Role of government in business",
+          "Consumer Protection Act (2019)",
+          "Foreign Exchange Management Act (FEMA), 1999"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c01-t04",
+         "name": "Socio-cultural environment and Corporate Social Responsibility",
+         "subtopics": [
+          "Socio-cultural factors and their influence on business",
+          "Corporate Social Responsibility (CSR)",
+          "CSR under section 135 of the Companies Act, 2013"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u01-c02",
+       "name": "International Business and Trade",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u01-c02-t01",
+         "name": "Scope of international business, globalization and modes of entry",
+         "subtopics": [
+          "Scope and importance of international business",
+          "Globalization and its drivers",
+          "Modes of entry: exporting, licensing, franchising, contract manufacturing, joint ventures, wholly owned subsidiaries"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c02-t02",
+         "name": "Theories of international trade",
+         "subtopics": [
+          "Mercantilism",
+          "Absolute advantage",
+          "Comparative advantage",
+          "Heckscher-Ohlin theory and Leontief paradox",
+          "Product life cycle theory",
+          "New trade theory and Porter's diamond"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c02-t03",
+         "name": "Government intervention, trade barriers and India's foreign trade policy",
+         "subtopics": [
+          "Government intervention in international trade",
+          "Tariff barriers",
+          "Non-tariff barriers",
+          "India's foreign trade policy",
+          "Export-import procedures and documentation (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c02-t04",
+         "name": "Foreign direct investment and foreign portfolio investment",
+         "subtopics": [
+          "FDI and FPI",
+          "Types of FDI",
+          "Costs and benefits of FDI to home and host countries",
+          "Trends in FDI",
+          "India's FDI policy"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c02-t05",
+         "name": "Balance of payments",
+         "subtopics": [
+          "Importance of BOP",
+          "Components of BOP: current account, capital account, official reserves",
+          "BOP disequilibrium"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u01-c03",
+       "name": "Regional Integration and International Institutions",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u01-c03-t01",
+         "name": "Regional economic integration and regional trade agreements",
+         "subtopics": [
+          "Levels of regional economic integration",
+          "Trade creation and trade diversion effects",
+          "European Union (EU)",
+          "ASEAN",
+          "SAARC",
+          "NAFTA (USMCA)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c03-t02",
+         "name": "International economic institutions: IMF, World Bank and UNCTAD",
+         "subtopics": [
+          "International Monetary Fund",
+          "World Bank group",
+          "UNCTAD"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u01-c03-t03",
+         "name": "World Trade Organisation and its agreements",
+         "subtopics": [
+          "Functions and objectives of WTO",
+          "Agreement on Agriculture",
+          "GATS",
+          "TRIPS",
+          "TRIMS"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u02",
      "number": 2,
      "name": "Accounting and Auditing",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u02-c01",
+       "name": "Financial and Partnership Accounting",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u02-c01-t01",
+         "name": "Basic accounting principles, concepts and postulates",
+         "subtopics": [
+          "Accounting principles",
+          "Accounting concepts",
+          "Accounting conventions and postulates"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c01-t02",
+         "name": "Partnership accounts: admission, retirement and death",
+         "subtopics": [
+          "Admission of a partner",
+          "Retirement of a partner",
+          "Death of a partner",
+          "Goodwill valuation and treatment"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c01-t03",
+         "name": "Dissolution and insolvency of partnership firms",
+         "subtopics": [
+          "Dissolution of partnership firms",
+          "Insolvency of partners: Garner v. Murray rule",
+          "Piecemeal distribution"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u02-c02",
+       "name": "Corporate Accounting",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u02-c02-t01",
+         "name": "Issue, forfeiture and reissue of shares",
+         "subtopics": [
+          "Issue of shares",
+          "Forfeiture of shares",
+          "Reissue of forfeited shares",
+          "Debentures (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c02-t02",
+         "name": "Liquidation of companies",
+         "subtopics": [
+          "Liquidator's final statement of account",
+          "Order of payments in liquidation"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c02-t03",
+         "name": "Acquisition, merger, amalgamation and reconstruction",
+         "subtopics": [
+          "Amalgamation in the nature of merger and purchase",
+          "Purchase consideration",
+          "Internal and external reconstruction"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c02-t04",
+         "name": "Holding company accounts",
+         "subtopics": [
+          "Consolidated balance sheet",
+          "Minority interest",
+          "Pre- and post-acquisition profits",
+          "Cost of control"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u02-c03",
+       "name": "Cost and Management Accounting",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u02-c03-t01",
+         "name": "Marginal costing and break-even analysis",
+         "subtopics": [
+          "Marginal costing",
+          "Contribution and P/V ratio",
+          "Break-even analysis",
+          "Margin of safety"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c03-t02",
+         "name": "Standard costing and variance analysis",
+         "subtopics": [
+          "Standard costing",
+          "Material, labour and overhead variances"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c03-t03",
+         "name": "Budgetary control",
+         "subtopics": [
+          "Budgets and budgetary control",
+          "Flexible budgets",
+          "Zero-based budgeting"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c03-t04",
+         "name": "Process costing",
+         "subtopics": [
+          "Process accounts",
+          "Normal and abnormal loss and gain",
+          "Equivalent production"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c03-t05",
+         "name": "Activity based costing, costing for decision-making and modern costing techniques",
+         "subtopics": [
+          "Activity Based Costing (ABC)",
+          "Costing for decision-making",
+          "Life cycle costing",
+          "Target costing",
+          "Kaizen costing",
+          "Just-in-time (JIT)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u02-c04",
+       "name": "Financial Statement Analysis and Contemporary Accounting",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u02-c04-t01",
+         "name": "Ratio analysis",
+         "subtopics": [
+          "Liquidity ratios",
+          "Solvency ratios",
+          "Profitability ratios",
+          "Activity (turnover) ratios"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c04-t02",
+         "name": "Funds flow and cash flow analysis",
+         "subtopics": [
+          "Funds flow analysis",
+          "Cash flow analysis (AS 3 / Ind AS 7)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c04-t03",
+         "name": "Human resources, inflation and environmental accounting",
+         "subtopics": [
+          "Human Resources Accounting",
+          "Inflation Accounting",
+          "Environmental Accounting"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c04-t04",
+         "name": "Indian Accounting Standards and IFRS",
+         "subtopics": [
+          "Indian Accounting Standards (Ind AS)",
+          "International Financial Reporting Standards (IFRS)",
+          "Convergence with IFRS"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u02-c05",
+       "name": "Auditing",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u02-c05-t01",
+         "name": "Independent financial audit, vouching, verification and valuation",
+         "subtopics": [
+          "Independent financial audit",
+          "Vouching",
+          "Verification and valuation of assets and liabilities"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c05-t02",
+         "name": "Audit of financial statements, audit report and cost audit",
+         "subtopics": [
+          "Audit of financial statements",
+          "Audit report",
+          "Cost audit"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u02-c05-t03",
+         "name": "Recent trends in auditing",
+         "subtopics": [
+          "Management audit",
+          "Energy audit",
+          "Environment audit",
+          "Systems audit",
+          "Safety audit"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u03",
      "number": 3,
      "name": "Business Economics",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u03-c01",
+       "name": "Nature of Business Economics",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u03-c01-t01",
+         "name": "Meaning and scope of business economics and objectives of business firms",
+         "subtopics": [
+          "Meaning and scope of business economics",
+          "Objectives of business firms: profit, sales, growth, managerial theories"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u03-c02",
+       "name": "Demand and Consumer Behaviour",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u03-c02-t01",
+         "name": "Demand analysis: law of demand and AR-MR relationship",
+         "subtopics": [
+          "Law of demand",
+          "Exceptions to the law of demand",
+          "Relationship between AR and MR"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c02-t02",
+         "name": "Elasticity of demand and its measurement",
+         "subtopics": [
+          "Price elasticity",
+          "Income and cross elasticity",
+          "Measurement of elasticity"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c02-t03",
+         "name": "Consumer behaviour: utility analysis",
+         "subtopics": [
+          "Cardinal utility",
+          "Law of diminishing marginal utility",
+          "Law of equi-marginal utility",
+          "Consumer surplus"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c02-t04",
+         "name": "Consumer behaviour: indifference curve analysis",
+         "subtopics": [
+          "Indifference curves and their properties",
+          "Budget line",
+          "Consumer equilibrium",
+          "Income, substitution and price effects"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u03-c03",
+       "name": "Production and Cost",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u03-c03-t01",
+         "name": "Law of variable proportions and returns to scale",
+         "subtopics": [
+          "Law of variable proportions",
+          "Law of returns to scale",
+          "Isoquants and isocost lines (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c03-t02",
+         "name": "Theory of cost: short-run and long-run cost curves",
+         "subtopics": [
+          "Short-run cost curves",
+          "Long-run cost curves",
+          "Economies and diseconomies of scale"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u03-c04",
+       "name": "Market Forms and Pricing",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u03-c04-t01",
+         "name": "Price determination under perfect competition",
+         "subtopics": [
+          "Equilibrium of firm and industry",
+          "Short-run and long-run equilibrium"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c04-t02",
+         "name": "Monopoly and price discrimination",
+         "subtopics": [
+          "Monopoly equilibrium",
+          "Price discrimination: degrees and conditions"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c04-t03",
+         "name": "Monopolistic competition",
+         "subtopics": [
+          "Product differentiation",
+          "Selling costs",
+          "Excess capacity"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c04-t04",
+         "name": "Oligopoly and price leadership model",
+         "subtopics": [
+          "Features of oligopoly",
+          "Kinked demand curve",
+          "Price leadership model"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u03-c04-t05",
+         "name": "Pricing strategies: skimming, penetration and peak load pricing",
+         "subtopics": [
+          "Price skimming",
+          "Price penetration",
+          "Peak load pricing"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u03-c05",
+       "name": "Supplementary: Macroeconomic Concepts",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u03-c05-t01",
+         "name": "National income, inflation and business cycles",
+         "subtopics": [
+          "National income concepts",
+          "Inflation and deflation",
+          "Business cycles"
+         ],
+         "supplementary": true,
+         "note": "Not printed in the official syllabus; commonly studied with this unit."
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u04",
      "number": 4,
      "name": "Business Finance",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u04-c01",
+       "name": "Finance, Time Value and Cost of Capital",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u04-c01-t01",
+         "name": "Scope and sources of finance and lease financing",
+         "subtopics": [
+          "Scope of business finance",
+          "Sources of finance",
+          "Lease financing"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c01-t02",
+         "name": "Time value of money",
+         "subtopics": [
+          "Compounding and discounting",
+          "Annuities and perpetuities"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c01-t03",
+         "name": "Cost of capital",
+         "subtopics": [
+          "Cost of debt, preference and equity capital",
+          "Cost of retained earnings",
+          "Weighted average cost of capital"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u04-c02",
+       "name": "Long-term Financial Decisions",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u04-c02-t01",
+         "name": "Capital structure",
+         "subtopics": [
+          "Net Income approach",
+          "Net Operating Income approach",
+          "Traditional approach",
+          "Modigliani-Miller theory",
+          "Operating, financial and combined leverage (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c02-t02",
+         "name": "Capital budgeting decisions",
+         "subtopics": [
+          "Conventional techniques: payback, accounting rate of return",
+          "Scientific (discounted) techniques: NPV, IRR, profitability index",
+          "Risk and uncertainty in capital budgeting"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c02-t03",
+         "name": "Dividend decision: theories and policies",
+         "subtopics": [
+          "Walter model",
+          "Gordon model",
+          "Modigliani-Miller dividend irrelevance",
+          "Dividend policies"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u04-c03",
+       "name": "Working Capital, Risk and Securitization",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u04-c03-t01",
+         "name": "Working capital management",
+         "subtopics": [
+          "Operating cycle",
+          "Cash management",
+          "Receivables management",
+          "Inventory management"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c03-t02",
+         "name": "Risk and return analysis",
+         "subtopics": [
+          "Risk and return measures",
+          "Diversification",
+          "CAPM and beta"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c03-t03",
+         "name": "Asset securitization",
+         "subtopics": [
+          "Concept and process of securitization",
+          "Special purpose vehicle",
+          "Benefits and risks"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u04-c04",
+       "name": "International Finance",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u04-c04-t01",
+         "name": "International monetary system",
+         "subtopics": [
+          "Gold standard",
+          "Bretton Woods system",
+          "Exchange rate regimes"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c04-t02",
+         "name": "Foreign exchange market, exchange rate risk and hedging",
+         "subtopics": [
+          "Foreign exchange market",
+          "Spot and forward rates",
+          "Exchange rate risk: transaction, translation, economic",
+          "Hedging techniques"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c04-t03",
+         "name": "International financial markets and instruments: Euro currency, GDRs and ADRs",
+         "subtopics": [
+          "Euro currency market",
+          "Global Depository Receipts",
+          "American Depository Receipts",
+          "External commercial borrowings"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u04-c04-t04",
+         "name": "International arbitrage and multinational capital budgeting",
+         "subtopics": [
+          "Locational and triangular arbitrage",
+          "Covered interest arbitrage and interest rate parity",
+          "Multinational capital budgeting"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u05",
      "number": 5,
      "name": "Business Statistics and Research Methods",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u05-c01",
+       "name": "Descriptive Statistics",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u05-c01-t01",
+         "name": "Measures of central tendency",
+         "subtopics": [
+          "Arithmetic mean",
+          "Median and quartiles",
+          "Mode",
+          "Geometric and harmonic mean"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c01-t02",
+         "name": "Measures of dispersion",
+         "subtopics": [
+          "Range",
+          "Quartile deviation",
+          "Mean deviation",
+          "Standard deviation and variance",
+          "Coefficient of variation"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c01-t03",
+         "name": "Measures of skewness",
+         "subtopics": [
+          "Karl Pearson's coefficient of skewness",
+          "Bowley's coefficient of skewness",
+          "Kurtosis (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c01-t04",
+         "name": "Correlation and regression of two variables",
+         "subtopics": [
+          "Karl Pearson's correlation",
+          "Spearman's rank correlation",
+          "Regression lines and coefficients"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u05-c02",
+       "name": "Probability and Distributions",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u05-c02-t01",
+         "name": "Approaches to probability and Bayes' theorem",
+         "subtopics": [
+          "Classical, relative-frequency and subjective approaches",
+          "Addition and multiplication theorems",
+          "Conditional probability",
+          "Bayes' theorem"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c02-t02",
+         "name": "Probability distributions: binomial, Poisson and normal",
+         "subtopics": [
+          "Binomial distribution",
+          "Poisson distribution",
+          "Normal distribution"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u05-c03",
+       "name": "Research Methods",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u05-c03-t01",
+         "name": "Research: concept, types and research designs",
+         "subtopics": [
+          "Concept of research",
+          "Types of research",
+          "Research designs: exploratory, descriptive, experimental"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c03-t02",
+         "name": "Data: collection and classification of data",
+         "subtopics": [
+          "Primary and secondary data",
+          "Questionnaire and schedule",
+          "Classification and tabulation"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c03-t03",
+         "name": "Report writing",
+         "subtopics": [
+          "Types of research reports",
+          "Structure of a report",
+          "Referencing and bibliography"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u05-c04",
+       "name": "Sampling and Hypothesis Testing",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u05-c04-t01",
+         "name": "Sampling and estimation",
+         "subtopics": [
+          "Probability and non-probability sampling",
+          "Sampling distribution",
+          "Central limit theorem",
+          "Standard error",
+          "Statistical estimation and confidence intervals"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c04-t02",
+         "name": "Hypothesis testing: z-test, t-test and ANOVA",
+         "subtopics": [
+          "Null and alternative hypotheses",
+          "Type I and Type II errors",
+          "z-test",
+          "t-test",
+          "ANOVA (F-test)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u05-c04-t03",
+         "name": "Chi-square and non-parametric tests",
+         "subtopics": [
+          "Chi-square test",
+          "Mann-Whitney test (U-test)",
+          "Kruskal-Wallis test (H-test)",
+          "Rank correlation test"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u06",
      "number": 6,
      "name": "Business Management and Human Resource Management",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u06-c01",
+       "name": "Principles of Management",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u06-c01-t01",
+         "name": "Principles and functions of management",
+         "subtopics": [
+          "Functions of management",
+          "Fayol's principles",
+          "Scientific management (Taylor)",
+          "Evolution of management thought (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c01-t02",
+         "name": "Organization structure: formal and informal organizations and span of control",
+         "subtopics": [
+          "Formal and informal organizations",
+          "Span of control",
+          "Types of organization structure"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c01-t03",
+         "name": "Responsibility and authority: delegation and decentralization",
+         "subtopics": [
+          "Authority and responsibility",
+          "Delegation of authority",
+          "Decentralization"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c01-t04",
+         "name": "Motivation: concept and theories",
+         "subtopics": [
+          "Maslow",
+          "Herzberg",
+          "McGregor Theory X and Y",
+          "Vroom expectancy",
+          "Equity and other theories"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c01-t05",
+         "name": "Leadership: concept and theories",
+         "subtopics": [
+          "Trait and behavioural theories",
+          "Contingency and situational theories",
+          "Leadership styles"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c01-t06",
+         "name": "Corporate governance and business ethics",
+         "subtopics": [
+          "Corporate governance",
+          "Business ethics"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u06-c02",
+       "name": "Human Resource Management",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u06-c02-t01",
+         "name": "HRM concept, role and functions, human resource planning and succession planning",
+         "subtopics": [
+          "Concept, role and functions of HRM",
+          "Human resource planning",
+          "Succession planning"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c02-t02",
+         "name": "Recruitment and selection",
+         "subtopics": [
+          "Sources of recruitment",
+          "Selection process and tests"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c02-t03",
+         "name": "Training and development",
+         "subtopics": [
+          "Training methods",
+          "Management development",
+          "Evaluation of training"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c02-t04",
+         "name": "Compensation management: job evaluation, incentives and fringe benefits",
+         "subtopics": [
+          "Job evaluation",
+          "Incentives",
+          "Fringe benefits"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c02-t05",
+         "name": "Performance appraisal including 360 degree appraisal",
+         "subtopics": [
+          "Appraisal methods",
+          "360 degree performance appraisal",
+          "Appraisal errors"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c02-t06",
+         "name": "Collective bargaining and workers' participation in management",
+         "subtopics": [
+          "Collective bargaining",
+          "Workers' participation in management"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u06-c03",
+       "name": "Organisational Behaviour",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u06-c03-t01",
+         "name": "Personality, perception, attitudes and emotions",
+         "subtopics": [
+          "Personality",
+          "Perception",
+          "Attitudes",
+          "Emotions"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c03-t02",
+         "name": "Group dynamics, power and politics",
+         "subtopics": [
+          "Group dynamics",
+          "Power and politics"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c03-t03",
+         "name": "Conflict, negotiation and stress management",
+         "subtopics": [
+          "Conflict and negotiation",
+          "Stress management"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u06-c03-t04",
+         "name": "Organizational culture, organizational development and change",
+         "subtopics": [
+          "Organizational culture",
+          "Organizational development",
+          "Organizational change"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u07",
      "number": 7,
      "name": "Banking and Financial Institutions",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u07-c01",
+       "name": "Financial System and Banks",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u07-c01-t01",
+         "name": "Overview of Indian financial system",
+         "subtopics": [
+          "Components of the financial system",
+          "Financial intermediation"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c01-t02",
+         "name": "Types of banks",
+         "subtopics": [
+          "Commercial banks",
+          "Regional Rural Banks (RRBs)",
+          "Foreign banks",
+          "Cooperative banks",
+          "Small finance banks and payments banks (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c01-t03",
+         "name": "Reserve Bank of India: functions, role and monetary policy management",
+         "subtopics": [
+          "Functions of RBI",
+          "Role of RBI",
+          "Monetary policy management and instruments"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u07-c02",
+       "name": "Banking and Financial Sector Reforms",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u07-c02-t01",
+         "name": "Banking sector reforms and Basel norms",
+         "subtopics": [
+          "Banking sector reforms in India",
+          "Basel norms and capital adequacy"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c02-t02",
+         "name": "Risk management and NPA management",
+         "subtopics": [
+          "Risk management in banks",
+          "NPA classification and management"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c02-t03",
+         "name": "Financial sector reforms including financial inclusion",
+         "subtopics": [
+          "Financial sector reforms",
+          "Financial inclusion"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u07-c03",
+       "name": "Financial Markets, Institutions and Regulators",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u07-c03-t01",
+         "name": "Money market",
+         "subtopics": [
+          "Money market instruments",
+          "Call money, treasury bills, commercial paper, certificates of deposit"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c03-t02",
+         "name": "Capital market and government securities market",
+         "subtopics": [
+          "Primary and secondary capital market",
+          "Government securities market"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c03-t03",
+         "name": "Financial institutions: DFIs, NBFCs, mutual funds and pension funds",
+         "subtopics": [
+          "Development Finance Institutions (DFIs)",
+          "Non-Banking Financial Companies (NBFCs)",
+          "Mutual funds",
+          "Pension funds"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c03-t04",
+         "name": "Financial regulators in India",
+         "subtopics": [
+          "RBI",
+          "SEBI",
+          "IRDAI",
+          "PFRDA",
+          "Other regulators"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u07-c04",
+       "name": "Digital Banking and Insurance",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u07-c04-t01",
+         "name": "Digitisation of banking and financial services",
+         "subtopics": [
+          "Internet banking",
+          "Mobile banking",
+          "Digital payments systems: NEFT, RTGS, IMPS, UPI"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c04-t02",
+         "name": "Insurance: types, risk classification and management, insurability and re-insurance",
+         "subtopics": [
+          "Life and non-life insurance",
+          "Risk classification and management",
+          "Factors limiting the insurability of risk",
+          "Re-insurance"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u07-c04-t03",
+         "name": "Regulatory framework of insurance: IRDA and its role",
+         "subtopics": [
+          "IRDA(I) and its role",
+          "Regulatory framework of insurance"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u08",
      "number": 8,
      "name": "Marketing Management",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u08-c01",
+       "name": "Marketing Fundamentals",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u08-c01-t01",
+         "name": "Marketing: concept, approaches and marketing mix",
+         "subtopics": [
+          "Concept of marketing",
+          "Approaches to marketing",
+          "Marketing mix: 4Ps and 7Ps"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c01-t02",
+         "name": "Strategic marketing planning",
+         "subtopics": [
+          "Strategic marketing planning",
+          "Portfolio tools (BCG, Ansoff)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c01-t03",
+         "name": "Market segmentation, targeting and positioning",
+         "subtopics": [
+          "Market segmentation",
+          "Targeting",
+          "Positioning"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u08-c02",
+       "name": "Product and Pricing Decisions",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u08-c02-t01",
+         "name": "Product decisions: concept, product line and product mix",
+         "subtopics": [
+          "Product concept and levels",
+          "Product line decisions",
+          "Product mix decisions",
+          "Branding and packaging (supplementary)"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c02-t02",
+         "name": "Product life cycle and new product development",
+         "subtopics": [
+          "Product life cycle",
+          "New product development"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c02-t03",
+         "name": "Pricing decisions: factors, policies and strategies",
+         "subtopics": [
+          "Factors affecting price determination",
+          "Pricing policies and strategies"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u08-c03",
+       "name": "Promotion and Distribution",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u08-c03-t01",
+         "name": "Promotion decisions and promotion mix",
+         "subtopics": [
+          "Role of promotion in marketing",
+          "Advertising",
+          "Personal selling",
+          "Publicity",
+          "Sales promotion tools and techniques",
+          "Promotion mix"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c03-t02",
+         "name": "Distribution decisions: channels of distribution and channel management",
+         "subtopics": [
+          "Marketing channels",
+          "Channels of distribution",
+          "Channel management"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c03-t03",
+         "name": "Logistics management",
+         "subtopics": [
+          "Logistics management"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u08-c04",
+       "name": "Consumers, Services and Trends",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u08-c04-t01",
+         "name": "Consumer behaviour and consumer buying process",
+         "subtopics": [
+          "Consumer behaviour",
+          "Consumer buying process",
+          "Factors influencing consumer buying decisions"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c04-t02",
+         "name": "Service marketing",
+         "subtopics": [
+          "Characteristics of services",
+          "Extended marketing mix",
+          "Service quality"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u08-c04-t03",
+         "name": "Trends in marketing",
+         "subtopics": [
+          "Social marketing",
+          "Online marketing",
+          "Green marketing",
+          "Direct marketing",
+          "Rural marketing",
+          "CRM"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u09",
      "number": 9,
      "name": "Legal Aspects of Business",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u09-c01",
+       "name": "Indian Contract Act, 1872",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u09-c01-t01",
+         "name": "Elements of a valid contract",
+         "subtopics": [
+          "Offer and acceptance",
+          "Consideration",
+          "Lawful object",
+          "Void and voidable agreements"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c01-t02",
+         "name": "Capacity of parties and free consent",
+         "subtopics": [
+          "Capacity of parties",
+          "Coercion and undue influence",
+          "Fraud and misrepresentation",
+          "Mistake"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c01-t03",
+         "name": "Discharge of contract, breach, remedies and quasi contracts",
+         "subtopics": [
+          "Discharge of a contract",
+          "Breach of contract and remedies against breach",
+          "Quasi contracts"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c01-t04",
+         "name": "Special contracts: indemnity, guarantee, bailment and pledge",
+         "subtopics": [
+          "Contracts of indemnity and guarantee",
+          "Contracts of bailment and pledge"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c01-t05",
+         "name": "Contracts of agency",
+         "subtopics": [
+          "Creation of agency",
+          "Rights and duties of agent and principal",
+          "Termination of agency"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u09-c02",
+       "name": "Sale of Goods and Negotiable Instruments",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u09-c02-t01",
+         "name": "Sale of Goods Act, 1930",
+         "subtopics": [
+          "Sale and agreement to sell",
+          "Conditions and warranties",
+          "Doctrine of Caveat Emptor",
+          "Rights of unpaid seller and rights of buyer"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c02-t02",
+         "name": "Negotiable Instruments Act, 1881",
+         "subtopics": [
+          "Types of negotiable instruments",
+          "Negotiation and assignment",
+          "Dishonour and discharge of negotiable instruments"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u09-c03",
+       "name": "Company and Corporate Laws",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u09-c03-t01",
+         "name": "Companies Act, 2013: nature, kinds and formation of companies",
+         "subtopics": [
+          "Nature and kinds of companies",
+          "Company formation",
+          "Memorandum and articles of association"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c03-t02",
+         "name": "Companies Act, 2013: management, meetings and winding up",
+         "subtopics": [
+          "Directors and management",
+          "Meetings",
+          "Winding up of a joint stock company"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c03-t03",
+         "name": "Limited Liability Partnership",
+         "subtopics": [
+          "Structure of LLP",
+          "Procedure of formation of LLP in India"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c03-t04",
+         "name": "The Competition Act, 2002",
+         "subtopics": [
+          "Objectives",
+          "Anti-competitive agreements",
+          "Abuse of dominant position",
+          "Combinations and the Competition Commission of India"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u09-c04",
+       "name": "Other Business Laws",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u09-c04-t01",
+         "name": "The Information Technology Act, 2000",
+         "subtopics": [
+          "Objectives and main provisions",
+          "Cyber crimes and penalties"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c04-t02",
+         "name": "The Right to Information Act, 2005",
+         "subtopics": [
+          "Objectives and main provisions"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c04-t03",
+         "name": "Intellectual Property Rights",
+         "subtopics": [
+          "Patents",
+          "Trademarks",
+          "Copyrights",
+          "Emerging issues in intellectual property"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u09-c04-t04",
+         "name": "Goods and Services Tax (GST)",
+         "subtopics": [
+          "Objectives and main provisions",
+          "Benefits of GST",
+          "Implementation mechanism",
+          "Working of dual GST"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "ugc-p2-008-u10",
      "number": 10,
      "name": "Income-tax and Corporate Tax Planning",
-     "chapters": []
+     "chapters": [
+      {
+       "id": "ugc-p2-008-u10-c01",
+       "name": "Income-tax: Basic Concepts",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u10-c01-t01",
+         "name": "Basic concepts of income-tax",
+         "subtopics": [
+          "Previous year and assessment year",
+          "Person and assessee",
+          "Income and gross total income"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c01-t02",
+         "name": "Residential status and tax incidence",
+         "subtopics": [
+          "Residential status of individuals",
+          "Residential status of other persons",
+          "Scope of total income"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c01-t03",
+         "name": "Exempted incomes and agricultural income",
+         "subtopics": [
+          "Exempted incomes",
+          "Agricultural income"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u10-c02",
+       "name": "Computation of Income under Various Heads",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u10-c02-t01",
+         "name": "Income from salaries",
+         "subtopics": [
+          "Salary, allowances and perquisites",
+          "Standard deduction"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c02-t02",
+         "name": "Income from house property",
+         "subtopics": [
+          "Annual value",
+          "Deductions under section 24"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c02-t03",
+         "name": "Profits and gains of business or profession",
+         "subtopics": [
+          "Admissible and inadmissible expenses",
+          "Depreciation"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c02-t04",
+         "name": "Capital gains",
+         "subtopics": [
+          "Short-term and long-term capital gains",
+          "Exemptions"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c02-t05",
+         "name": "Income from other sources",
+         "subtopics": [
+          "Income from other sources"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u10-c03",
+       "name": "Total Income and Assessment of Individuals",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u10-c03-t01",
+         "name": "Deductions from gross total income",
+         "subtopics": [
+          "Deductions under Chapter VI-A"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c03-t02",
+         "name": "Assessment of individuals",
+         "subtopics": [
+          "Computation of total income and tax liability",
+          "Old and new tax regimes",
+          "Rebate and surcharge"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c03-t03",
+         "name": "Clubbing of incomes",
+         "subtopics": [
+          "Clubbing of incomes",
+          "Set-off and carry forward of losses (supplementary)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u10-c04",
+       "name": "International Taxation",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u10-c04-t01",
+         "name": "Double taxation avoidance and transfer pricing",
+         "subtopics": [
+          "Double taxation and its avoidance mechanism",
+          "Transfer pricing"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u10-c05",
+       "name": "Corporate Tax Planning",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u10-c05-t01",
+         "name": "Corporate tax planning: concepts, avoidance versus evasion and techniques",
+         "subtopics": [
+          "Concepts and significance of corporate tax planning",
+          "Tax avoidance versus tax evasion",
+          "Techniques of corporate tax planning"
+         ]
+        },
+        {
+         "id": "ugc-p2-008-u10-c05-t02",
+         "name": "Tax considerations in specific business situations",
+         "subtopics": [
+          "Make or buy decisions",
+          "Own or lease an asset",
+          "Retain, renewal or replacement of asset",
+          "Shut down or continue operations"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ugc-p2-008-u10-c06",
+       "name": "Tax Administration",
+       "topics": [
+        {
+         "id": "ugc-p2-008-u10-c06-t01",
+         "name": "Deduction and collection of tax at source, advance tax and e-filing",
+         "subtopics": [
+          "Deduction and collection of tax at source (TDS/TCS)",
+          "Advance payment of tax",
+          "E-filing of income-tax returns"
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },

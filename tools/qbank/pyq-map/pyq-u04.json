@@ -1,0 +1,170 @@
+{
+ "unitId": "ugc-p2-008-u04",
+ "questions": [
+  {
+   "id": "ugc-2013-06r-p2-008-q031",
+   "text": "Out of the following alternative methods of project evaluation and selection used in capital budgeting, which one of the combinations in the code corresponds to discounted cash flow methods ?\n(i) Internal Rate of Return\n(ii) Pay Back Period\n(iii) Profitability Index\n(iv) Net Present Value\nCodes :",
+   "options": [
+    "(i), (ii), (iii)",
+    "(i), (iii), (iv)",
+    "(ii), (iii), (iv)",
+    "(i), (ii), (iii), (iv)"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q032",
+   "text": "When the expected level of EBIT exceeds the indifferent point for two alternative financial plans, (Equity-financing and Debt-financing), then",
+   "options": [
+    "The use of debt financing would be advantageous to increase EPS.",
+    "the use of equity financing would be advantageous to maximize EPS.",
+    "the use of debt-financing would reduce EPS.",
+    "the use of equity financing would keep the EPS constant."
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q033",
+   "text": "Which one of the following is not the assumption of the Modigliani-Miller Irrelevance Theory of Dividend Policy ?",
+   "options": [
+    "No personal or corporate income taxes.",
+    "Dividend policy has its effect on firm's cost of equity.",
+    "Capital investment policy is independent of its dividend policy.",
+    "Stock floatation or transaction cost does not exist."
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q034",
+   "text": "Match the items of List-I with the items of List-II.\nList \u2013 I\n(i) Financial Break-even-point\n(ii) Cost-Volume-Profit Analysis\n(iii) Internal Rate of Return\n(iv) Net Operating Income Approach\nList \u2013 II\n(a) Rate of discount at which NPV is zero.\n(b) Cost of capital remains the same for different degrees of financial leverage.\n(c) Analysis to study relationship among fixed costs, variable costs, sale",
+   "options": [
+    "(iii) (iv) (ii) (i)",
+    "(i) (ii) (iii) (iv)",
+    "(iv) (iii) (i) (ii)",
+    "(i) (ii) (iv) (iii)"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-06r-p2-008-q035",
+   "text": "Assertion (A) : The focus of working capital management revolves around managing the operating cycle of the working capital.\nReason (R) : It is because the concept is useful to ascertain the requirements of cash to meet the operating expenses of a going concern.\nCodes :",
+   "options": [
+    "Both (A) and (R) are true, but (R) is not the explanation of working capital management.",
+    "Both(A) and (R) are false.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q031",
+   "text": "Which one of the following is not among the assumptions of the Modigliani-Miller model ?",
+   "options": [
+    "Perfect capital market",
+    "Equivalent risk classes",
+    "Unity for dividend payout ratio",
+    "Absence of taxes"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q032",
+   "text": "The most suitable coverage ratio for deciding the debt capacity of a firm is",
+   "options": [
+    "Interest Coverage Ratio",
+    "Cash Flow Coverage Ratio",
+    "Debt Service Coverage Ratio",
+    "Fixed Assets Coverage Ratio"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q033",
+   "text": "Which one of the following is the most popular method for estimating the cost of equity ?",
+   "options": [
+    "Capital asset pricing model",
+    "Dividend yield method",
+    "Gordon\u2019s dividend discount model",
+    "Earnings yield method"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q034",
+   "text": "Which one of the following is not the internal factor affecting the weighted average cost of capital of a firm ?",
+   "options": [
+    "Investment policy of the firm",
+    "Capital structure of the firm",
+    "Dividend policy followed",
+    "Market risk premium for the firm"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2013-12-p2-008-q035",
+   "text": "Most common approach for analysing the capital structure of a firm is",
+   "options": [
+    "Ratio Analysis",
+    "Cash Flow Analysis",
+    "Comparative Analysis",
+    "Leverage Analysis"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q031",
+   "text": "Assertion (A) : Weighted average cost of capital should be used as a hurdle rate for accepting or rejecting a capital budgeting proposal.\nReason (R) : It is because by financing in the proportions specified and accepting the project, yielding more than the weighted average required return, the firm is able to increase the market price of its stock.\nCodes :",
+   "options": [
+    "Both (A) and (R) are false.",
+    "Both (A) and (R) are true.",
+    "(A) is true, while (R) is false.",
+    "(A) is false, while (R) is true."
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q032",
+   "text": "A firm wants to know the Degree of Operating Leverage (DOL) with the following information :\nCurrent level of sales : 6000 units\nBreak-even point sales : 4000 units\nWhat would be the DOL ?",
+   "options": [
+    "1.50",
+    "0.67",
+    "3.00",
+    "None of the above"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q033",
+   "text": "Assertion (A) : When two or more investment proposals are mutually exclusive, ranking the proposals on the basis of IRR, NPV and PI methods may give contradictory results.\nReason (R) : The contradictory results in the ranking are due to differing dimensions relating to the scale of investments, cash flow patterns and project lives.\nIndicate the correct answer :\nCodes :",
+   "options": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is a necessary condition, but not a sufficient condition.",
+    "Both (A) and (R) are false.",
+    "Both (A) and (R) are true and (R) explains the reason sufficiently."
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q034",
+   "text": "Which one of the following assumptions is not covered in the Walter\u2019s Model of the dividend policy ?",
+   "options": [
+    "All financing is done through retained earnings.",
+    "Firm\u2019s business risk does not change due to additional investments.",
+    "The firm has an infinite life.",
+    "The key variables like EPS and DPS keep on changing."
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  },
+  {
+   "id": "ugc-2014-06-p2-008-q035",
+   "text": "Which one of the following emphasizes the qualitative aspects of working capital management ?",
+   "options": [
+    "Gross working capital",
+    "Quick working capital",
+    "Net working capital",
+    "None of the above"
+   ],
+   "currentUnit": "ugc-p2-008-u04"
+  }
+ ]
+}

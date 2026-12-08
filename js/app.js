@@ -31,6 +31,7 @@ const NAV = [
   { group: 'Practice', items: [
     { id: 'pyq', label: 'Previous-Year Papers', icon: 'archive', href: '#/pyq' },
     { id: 'practice', label: 'Practice Centre', icon: 'layers-3', href: '#/practice' },
+    { id: 'qhub', label: 'Topic Question Bank', icon: 'library-big', href: '#/qbank' },
     { id: 'mocks', label: 'Mock Tests', icon: 'timer', href: '#/mocks' },
     { id: 'qbank', label: 'Question Bank', icon: 'database', href: '#/question-bank' },
     { id: 'descriptive', label: 'Descriptive Practice', icon: 'pen-line', href: '#/descriptive' },
@@ -259,6 +260,7 @@ async function boot() {
   }
   watchSession();
   document.addEventListener('click', e => { if (e.target.closest('[data-logout]')) { e.preventDefault(); logout(); } });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-qact]'); if (b) { e.preventDefault(); questionAction(b); } });
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if ((getUi().theme || 'system') === 'system') applyUi(); });
   try {
     await openDatabase();
@@ -297,6 +299,35 @@ async function boot() {
   await render();
   if ((await getSetting('persistRequested')) !== true) requestPersistence(true);
   startReminderLoop();
+}
+
+/** Bookmark / add to revision / report buttons under any reviewed question (components.questionActions). */
+async function questionAction(btn) {
+  const qid = btn.closest('[data-qid]')?.dataset.qid;
+  const q = qid && await db.questionBank.get(qid);
+  if (!q) return;
+  const act = btn.dataset.qact;
+  const qb = await import('./qbank.js');
+  if (act === 'bookmark') {
+    const { toggleBookmark } = await import('./user-data.js');
+    const on = await toggleBookmark({ type: 'question', refId: q.id, title: q.text.slice(0, 120), href: `#/question-bank?q=${encodeURIComponent(q.id)}`, examId: q.examId, meta: q.topicId || '' });
+    btn.innerHTML = `<i data-lucide="${on ? 'bookmark-check' : 'bookmark'}"></i> ${on ? 'Bookmarked' : 'Bookmark'}`; icons(btn);
+    toast(on ? 'Question bookmarked.' : 'Bookmark removed.', 'success', 2000);
+  } else if (act === 'revise') {
+    const r = await qb.addToRevision(q);
+    btn.disabled = true; btn.innerHTML = '<i data-lucide="check"></i> In revision'; icons(btn);
+    toast(`Added to the Revision Centre (next review ${new Date(r.dueAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}).`, 'success', 2600);
+  } else if (act === 'report') {
+    const reasons = Object.entries(qb.REPORT_REASONS);
+    const res = await modal({
+      title: 'Report a problem with this question', iconName: 'flag',
+      body: `<p class="small text-2" style="margin-top:0">Your report is saved on this device and listed under Question Bank Hub → Manage, where the question can be corrected. It is not sent anywhere.</p>
+        <fieldset class="stack" style="border:0;padding:0;margin:0">${reasons.map(([k, l], i) => `<label class="check"><input type="radio" name="rep" value="${k}" ${i ? '' : 'checked'}> ${esc(l)}</label>`).join('')}</fieldset>
+        <div class="field mt-4"><label for="rep-d">Details (optional)</label><textarea class="textarea" id="rep-d" rows="3" placeholder="What is wrong, and what should it be?"></textarea></div>`,
+      actions: [{ label: 'Cancel', value: null }, { label: 'Save report', kind: 'primary', collect: el => ({ reason: el.querySelector('input[name=rep]:checked').value, details: el.querySelector('#rep-d').value.trim() }) }],
+    });
+    if (res) { await qb.reportQuestion(q, res); btn.disabled = true; btn.innerHTML = '<i data-lucide="check"></i> Reported'; icons(btn); toast('Report saved. Review it in Question Bank Hub → Manage.', 'success', 3000); }
+  }
 }
 
 /**
